@@ -1,0 +1,1774 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alto xmlns="http://www.loc.gov/standards/alto/ns-v4#"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v4# http://www.loc.gov/standards/alto/v4/alto-4-2.xsd">
+  <Description>
+    <MeasurementUnit>pixel</MeasurementUnit>
+    <sourceImageInformation>
+      <fileName>https://s2w.hbz-nrw.de/download/webcache/0/985187</fileName>
+    </sourceImageInformation>
+    <Processing ID="P1">
+      <processingCategory>contentGeneration</processingCategory>
+      <processingAgency>Nils Lüpke</processingAgency>
+      <processingStepDescription>Satzspiegel automatisch erkannt, Fraktur durch Kraken gelesen (hausliste), Korrektur gegen den Band</processingStepDescription>
+      <processingStepSettings>Engine: Kraken (austriannewspapers)</processingStepSettings>
+      <processingSoftware>
+        <softwareCreator>Nils Lüpke</softwareCreator>
+        <softwareName>ahnenforschung-owl.nilsluepke.de</softwareName>
+        <softwareVersion>Kraken</softwareVersion>
+        <applicationDescription>ahnenforschung-owl.nilsluepke.de</applicationDescription>
+      </processingSoftware>
+    </Processing>
+  </Description>
+  <Tags>
+    <OtherTag ID="SP_ort" TYPE="column" LABEL="Ort"/>
+    <OtherTag ID="SP_gemeinde" TYPE="column" LABEL="Gemeinde"/>
+    <OtherTag ID="SP_hausnr" TYPE="column" LABEL="Haus-Nr."/>
+    <OtherTag ID="SP_ortsteil" TYPE="column" LABEL="Ortsteil"/>
+    <OtherTag ID="SP_eigentuemer" TYPE="column" LABEL="Eigentümer"/>
+    <OtherTag ID="SP_nachname" TYPE="column" LABEL="Name"/>
+    <OtherTag ID="SP_vorname" TYPE="column" LABEL="Vorname"/>
+    <OtherTag ID="SP_beruf" TYPE="column" LABEL="Stand oder Gewerbe"/>
+    <OtherTag ID="SP_zusatz" TYPE="column" LABEL="Zusatz"/>
+    <OtherTag ID="SP_text" TYPE="column" LABEL="Text"/>
+  </Tags>
+  <Layout>
+    <Page ID="seite_267" PRINTED_IMG_NR="257" PHYSICAL_IMG_NR="267" WIDTH="2315" HEIGHT="3060"
+          ACCURACY="98.8">
+      <PrintSpace HPOS="0" VPOS="0" WIDTH="2315" HEIGHT="3060">
+      <TextBlock ID="eintrag_0" HPOS="204" VPOS="355" WIDTH="472" HEIGHT="58">
+        <TextLine ID="e0_ort" HPOS="204" VPOS="355" WIDTH="1" HEIGHT="52">
+          <String ID="s_e0_ort" CONTENT="Amt Lage" HPOS="204" VPOS="355" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e0_gemeinde" HPOS="204" VPOS="355" WIDTH="1" HEIGHT="52">
+          <String ID="s_e0_gemeinde" CONTENT="Bauerschaft Hardissen" HPOS="204" VPOS="355" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e0_hausnr" HPOS="204" VPOS="355" WIDTH="19" HEIGHT="45">
+          <String ID="s_e0_hausnr" CONTENT="13" HPOS="204" VPOS="355" WIDTH="19" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e0_nachname" HPOS="253" VPOS="357" WIDTH="121" HEIGHT="52">
+          <String ID="s_e0_nachname" CONTENT="Fischer" HPOS="253" VPOS="357" WIDTH="121" HEIGHT="52" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e0_vorname" HPOS="391" VPOS="362" WIDTH="103" HEIGHT="50">
+          <String ID="s_e0_vorname" CONTENT="Adolf" HPOS="391" VPOS="362" WIDTH="103" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e0_beruf" HPOS="510" VPOS="364" WIDTH="166" HEIGHT="49">
+          <String ID="s_e0_beruf" CONTENT="Landwirth." HPOS="510" VPOS="364" WIDTH="166" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_1" HPOS="249" VPOS="394" WIDTH="416" HEIGHT="53">
+        <TextLine ID="e1_ort" HPOS="249" VPOS="394" WIDTH="1" HEIGHT="46">
+          <String ID="s_e1_ort" CONTENT="Amt Lage" HPOS="249" VPOS="394" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e1_gemeinde" HPOS="249" VPOS="394" WIDTH="1" HEIGHT="46">
+          <String ID="s_e1_gemeinde" CONTENT="Bauerschaft Hardissen" HPOS="249" VPOS="394" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e1_hausnr" HPOS="249" VPOS="394" WIDTH="1" HEIGHT="46">
+          <String ID="s_e1_hausnr" CONTENT="13" HPOS="249" VPOS="394" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e1_nachname" HPOS="249" VPOS="394" WIDTH="116" HEIGHT="43">
+          <String ID="s_e1_nachname" CONTENT="Büker" HPOS="249" VPOS="394" WIDTH="116" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e1_vorname" HPOS="377" VPOS="399" WIDTH="189" HEIGHT="46">
+          <String ID="s_e1_vorname" CONTENT="Florentine" HPOS="377" VPOS="399" WIDTH="189" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e1_beruf" HPOS="578" VPOS="404" WIDTH="87" HEIGHT="43">
+          <String ID="s_e1_beruf" CONTENT="Wwe." HPOS="578" VPOS="404" WIDTH="87" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_2" HPOS="251" VPOS="435" WIDTH="403" HEIGHT="49">
+        <TextLine ID="e2_ort" HPOS="251" VPOS="435" WIDTH="1" HEIGHT="47">
+          <String ID="s_e2_ort" CONTENT="Amt Lage" HPOS="251" VPOS="435" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e2_gemeinde" HPOS="251" VPOS="435" WIDTH="1" HEIGHT="47">
+          <String ID="s_e2_gemeinde" CONTENT="Bauerschaft Hardissen" HPOS="251" VPOS="435" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e2_hausnr" HPOS="251" VPOS="435" WIDTH="1" HEIGHT="47">
+          <String ID="s_e2_hausnr" CONTENT="13" HPOS="251" VPOS="435" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e2_nachname" HPOS="251" VPOS="435" WIDTH="125" HEIGHT="44">
+          <String ID="s_e2_nachname" CONTENT="Heßloh" HPOS="251" VPOS="435" WIDTH="125" HEIGHT="44" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e2_vorname" HPOS="389" VPOS="435" WIDTH="111" HEIGHT="47">
+          <String ID="s_e2_vorname" CONTENT="Anton" HPOS="389" VPOS="435" WIDTH="111" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e2_beruf" HPOS="516" VPOS="439" WIDTH="138" HEIGHT="45">
+          <String ID="s_e2_beruf" CONTENT="Rentner." HPOS="516" VPOS="439" WIDTH="138" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_3" HPOS="249" VPOS="469" WIDTH="490" HEIGHT="50">
+        <TextLine ID="e3_ort" HPOS="249" VPOS="469" WIDTH="1" HEIGHT="49">
+          <String ID="s_e3_ort" CONTENT="Amt Lage" HPOS="249" VPOS="469" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e3_gemeinde" HPOS="249" VPOS="469" WIDTH="1" HEIGHT="49">
+          <String ID="s_e3_gemeinde" CONTENT="Bauerschaft Hardissen" HPOS="249" VPOS="469" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e3_hausnr" HPOS="249" VPOS="469" WIDTH="1" HEIGHT="49">
+          <String ID="s_e3_hausnr" CONTENT="13" HPOS="249" VPOS="469" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e3_nachname" HPOS="249" VPOS="469" WIDTH="191" HEIGHT="49">
+          <String ID="s_e3_nachname" CONTENT="Piehlmeier" HPOS="249" VPOS="469" WIDTH="191" HEIGHT="49" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e3_vorname" HPOS="453" VPOS="477" WIDTH="168" HEIGHT="41">
+          <String ID="s_e3_vorname" CONTENT="Hermann" HPOS="453" VPOS="477" WIDTH="168" HEIGHT="41" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e3_beruf" HPOS="634" VPOS="476" WIDTH="105" HEIGHT="43">
+          <String ID="s_e3_beruf" CONTENT="Knecht." HPOS="634" VPOS="476" WIDTH="105" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_4" HPOS="204" VPOS="498" WIDTH="480" HEIGHT="61">
+        <TextLine ID="e4_ort" HPOS="204" VPOS="498" WIDTH="1" HEIGHT="48">
+          <String ID="s_e4_ort" CONTENT="Amt Lage" HPOS="204" VPOS="498" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e4_gemeinde" HPOS="204" VPOS="498" WIDTH="1" HEIGHT="48">
+          <String ID="s_e4_gemeinde" CONTENT="Bauerschaft Hardissen" HPOS="204" VPOS="498" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e4_hausnr" HPOS="204" VPOS="498" WIDTH="20" HEIGHT="45">
+          <String ID="s_e4_hausnr" CONTENT="14" HPOS="204" VPOS="498" WIDTH="20" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e4_nachname" HPOS="251" VPOS="504" WIDTH="141" HEIGHT="48">
+          <String ID="s_e4_nachname" CONTENT="Wächter" HPOS="251" VPOS="504" WIDTH="141" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e4_vorname" HPOS="405" VPOS="509" WIDTH="149" HEIGHT="47">
+          <String ID="s_e4_vorname" CONTENT="Gottlieb" HPOS="405" VPOS="509" WIDTH="149" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e4_beruf" HPOS="567" VPOS="511" WIDTH="117" HEIGHT="48">
+          <String ID="s_e4_beruf" CONTENT="Ziegler." HPOS="567" VPOS="511" WIDTH="117" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_5" HPOS="248" VPOS="543" WIDTH="431" HEIGHT="48">
+        <TextLine ID="e5_ort" HPOS="248" VPOS="543" WIDTH="1" HEIGHT="47">
+          <String ID="s_e5_ort" CONTENT="Amt Lage" HPOS="248" VPOS="543" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e5_gemeinde" HPOS="248" VPOS="543" WIDTH="1" HEIGHT="47">
+          <String ID="s_e5_gemeinde" CONTENT="Bauerschaft Hardissen" HPOS="248" VPOS="543" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e5_hausnr" HPOS="248" VPOS="543" WIDTH="1" HEIGHT="47">
+          <String ID="s_e5_hausnr" CONTENT="14" HPOS="248" VPOS="543" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e5_nachname" HPOS="248" VPOS="543" WIDTH="139" HEIGHT="47">
+          <String ID="s_e5_nachname" CONTENT="Kespohl" HPOS="248" VPOS="543" WIDTH="139" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e5_vorname" HPOS="404" VPOS="546" WIDTH="127" HEIGHT="44">
+          <String ID="s_e5_vorname" CONTENT="August" HPOS="404" VPOS="546" WIDTH="127" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e5_beruf" HPOS="546" VPOS="548" WIDTH="133" HEIGHT="43">
+          <String ID="s_e5_beruf" CONTENT="Maurer." HPOS="546" VPOS="548" WIDTH="133" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_6" HPOS="201" VPOS="575" WIDTH="701" HEIGHT="58">
+        <TextLine ID="e6_ort" HPOS="201" VPOS="575" WIDTH="1" HEIGHT="50">
+          <String ID="s_e6_ort" CONTENT="Amt Lage" HPOS="201" VPOS="575" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e6_gemeinde" HPOS="201" VPOS="575" WIDTH="1" HEIGHT="50">
+          <String ID="s_e6_gemeinde" CONTENT="Bauerschaft Hardissen" HPOS="201" VPOS="575" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e6_hausnr" HPOS="201" VPOS="575" WIDTH="16" HEIGHT="41">
+          <String ID="s_e6_hausnr" CONTENT="15" HPOS="201" VPOS="575" WIDTH="16" HEIGHT="41" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e6_ortsteil" HPOS="255" VPOS="580" WIDTH="244" HEIGHT="50">
+          <String ID="s_e6_ortsteil" CONTENT="Hardisserheide" HPOS="255" VPOS="580" WIDTH="244" HEIGHT="50" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e6_nachname" HPOS="538" VPOS="584" WIDTH="120" HEIGHT="48">
+          <String ID="s_e6_nachname" CONTENT="Boberg" HPOS="538" VPOS="584" WIDTH="120" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e6_vorname" HPOS="671" VPOS="585" WIDTH="98" HEIGHT="48">
+          <String ID="s_e6_vorname" CONTENT="Wilh." HPOS="671" VPOS="585" WIDTH="98" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e6_beruf" HPOS="782" VPOS="585" WIDTH="120" HEIGHT="47">
+          <String ID="s_e6_beruf" CONTENT="Ziegler." HPOS="782" VPOS="585" WIDTH="120" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_7" HPOS="203" VPOS="612" WIDTH="522" HEIGHT="55">
+        <TextLine ID="e7_ort" HPOS="203" VPOS="612" WIDTH="1" HEIGHT="46">
+          <String ID="s_e7_ort" CONTENT="Amt Lage" HPOS="203" VPOS="612" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e7_gemeinde" HPOS="203" VPOS="612" WIDTH="1" HEIGHT="46">
+          <String ID="s_e7_gemeinde" CONTENT="Bauerschaft Hardissen" HPOS="203" VPOS="612" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e7_hausnr" HPOS="203" VPOS="612" WIDTH="13" HEIGHT="39">
+          <String ID="s_e7_hausnr" CONTENT="16" HPOS="203" VPOS="612" WIDTH="13" HEIGHT="39" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e7_nachname" HPOS="251" VPOS="618" WIDTH="161" HEIGHT="45">
+          <String ID="s_e7_nachname" CONTENT="Werning" HPOS="251" VPOS="618" WIDTH="161" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e7_vorname" HPOS="423" VPOS="621" WIDTH="302" HEIGHT="46">
+          <String ID="s_e7_vorname" CONTENT="Hermann &quot;Ziegler." HPOS="423" VPOS="621" WIDTH="302" HEIGHT="46" WC="0.80" TAGREFS="SP_vorname"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_8" HPOS="247" VPOS="689" WIDTH="584" HEIGHT="54">
+        <TextLine ID="e8_ort" HPOS="247" VPOS="689" WIDTH="1" HEIGHT="49">
+          <String ID="s_e8_ort" CONTENT="Amt Lage" HPOS="247" VPOS="689" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e8_gemeinde" HPOS="247" VPOS="689" WIDTH="1" HEIGHT="49">
+          <String ID="s_e8_gemeinde" CONTENT="Bauerschaft Hardissen" HPOS="247" VPOS="689" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e8_hausnr" HPOS="247" VPOS="689" WIDTH="1" HEIGHT="49">
+          <String ID="s_e8_hausnr" CONTENT="17" HPOS="247" VPOS="689" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e8_ortsteil" HPOS="247" VPOS="689" WIDTH="1" HEIGHT="49">
+          <String ID="s_e8_ortsteil" CONTENT="Büllinghausen" HPOS="247" VPOS="689" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e8_eigentuemer" HPOS="247" VPOS="689" WIDTH="1" HEIGHT="49">
+          <String ID="s_e8_eigentuemer" CONTENT="Fürstl. Rentkammer" HPOS="247" VPOS="689" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e8_nachname" HPOS="247" VPOS="689" WIDTH="210" HEIGHT="48">
+          <String ID="s_e8_nachname" CONTENT="Meier-Ernst" HPOS="247" VPOS="689" WIDTH="210" HEIGHT="48" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e8_vorname" HPOS="470" VPOS="692" WIDTH="83" HEIGHT="48">
+          <String ID="s_e8_vorname" CONTENT="Fritz" HPOS="470" VPOS="692" WIDTH="83" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e8_beruf" HPOS="566" VPOS="694" WIDTH="265" HEIGHT="49">
+          <String ID="s_e8_beruf" CONTENT="Pächter, Müller." HPOS="566" VPOS="694" WIDTH="265" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_9" HPOS="202" VPOS="719" WIDTH="700" HEIGHT="55">
+        <TextLine ID="e9_ort" HPOS="202" VPOS="719" WIDTH="1" HEIGHT="47">
+          <String ID="s_e9_ort" CONTENT="Amt Lage" HPOS="202" VPOS="719" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e9_gemeinde" HPOS="202" VPOS="719" WIDTH="1" HEIGHT="47">
+          <String ID="s_e9_gemeinde" CONTENT="Bauerschaft Hardissen" HPOS="202" VPOS="719" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e9_hausnr" HPOS="202" VPOS="719" WIDTH="16" HEIGHT="47">
+          <String ID="s_e9_hausnr" CONTENT="18" HPOS="202" VPOS="719" WIDTH="16" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e9_ortsteil" HPOS="255" VPOS="727" WIDTH="195" HEIGHT="44">
+          <String ID="s_e9_ortsteil" CONTENT="Hardisserh" HPOS="255" VPOS="727" WIDTH="195" HEIGHT="44" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e9_nachname" HPOS="480" VPOS="730" WIDTH="194" HEIGHT="43">
+          <String ID="s_e9_nachname" CONTENT="Brinkmann" HPOS="480" VPOS="730" WIDTH="194" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e9_vorname" HPOS="687" VPOS="730" WIDTH="85" HEIGHT="43">
+          <String ID="s_e9_vorname" CONTENT="Karl" HPOS="687" VPOS="730" WIDTH="85" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e9_beruf" HPOS="787" VPOS="735" WIDTH="115" HEIGHT="39">
+          <String ID="s_e9_beruf" CONTENT="Landw." HPOS="787" VPOS="735" WIDTH="115" HEIGHT="39" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_10" HPOS="203" VPOS="758" WIDTH="695" HEIGHT="57">
+        <TextLine ID="e10_ort" HPOS="203" VPOS="758" WIDTH="1" HEIGHT="47">
+          <String ID="s_e10_ort" CONTENT="Amt Lage" HPOS="203" VPOS="758" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e10_gemeinde" HPOS="203" VPOS="758" WIDTH="1" HEIGHT="47">
+          <String ID="s_e10_gemeinde" CONTENT="Bauerschaft Hardissen" HPOS="203" VPOS="758" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e10_hausnr" HPOS="203" VPOS="758" WIDTH="14" HEIGHT="38">
+          <String ID="s_e10_hausnr" CONTENT="19" HPOS="203" VPOS="758" WIDTH="14" HEIGHT="38" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e10_ortsteil" HPOS="256" VPOS="765" WIDTH="193" HEIGHT="45">
+          <String ID="s_e10_ortsteil" CONTENT="Hardisserh" HPOS="256" VPOS="765" WIDTH="193" HEIGHT="45" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e10_nachname" HPOS="482" VPOS="767" WIDTH="157" HEIGHT="47">
+          <String ID="s_e10_nachname" CONTENT="Wiebusch" HPOS="482" VPOS="767" WIDTH="157" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e10_vorname" HPOS="650" VPOS="770" WIDTH="118" HEIGHT="43">
+          <String ID="s_e10_vorname" CONTENT="Heinr." HPOS="650" VPOS="770" WIDTH="118" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e10_beruf" HPOS="782" VPOS="769" WIDTH="116" HEIGHT="46">
+          <String ID="s_e10_beruf" CONTENT="Ziegler." HPOS="782" VPOS="769" WIDTH="116" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_11" HPOS="196" VPOS="790" WIDTH="702" HEIGHT="61">
+        <TextLine ID="e11_ort" HPOS="196" VPOS="790" WIDTH="1" HEIGHT="47">
+          <String ID="s_e11_ort" CONTENT="Amt Lage" HPOS="196" VPOS="790" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e11_gemeinde" HPOS="196" VPOS="790" WIDTH="1" HEIGHT="47">
+          <String ID="s_e11_gemeinde" CONTENT="Bauerschaft Hardissen" HPOS="196" VPOS="790" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e11_hausnr" HPOS="196" VPOS="790" WIDTH="20" HEIGHT="45">
+          <String ID="s_e11_hausnr" CONTENT="20" HPOS="196" VPOS="790" WIDTH="20" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e11_ortsteil" HPOS="258" VPOS="801" WIDTH="191" HEIGHT="46">
+          <String ID="s_e11_ortsteil" CONTENT="Hardisserh" HPOS="258" VPOS="801" WIDTH="191" HEIGHT="46" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e11_nachname" HPOS="487" VPOS="803" WIDTH="125" HEIGHT="45">
+          <String ID="s_e11_nachname" CONTENT="Hebrok" HPOS="487" VPOS="803" WIDTH="125" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e11_vorname" HPOS="623" VPOS="804" WIDTH="89" HEIGHT="47">
+          <String ID="s_e11_vorname" CONTENT="Karl" HPOS="623" VPOS="804" WIDTH="89" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e11_beruf" HPOS="728" VPOS="807" WIDTH="170" HEIGHT="44">
+          <String ID="s_e11_beruf" CONTENT="Landwirth." HPOS="728" VPOS="807" WIDTH="170" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_12" HPOS="195" VPOS="829" WIDTH="686" HEIGHT="60">
+        <TextLine ID="e12_ort" HPOS="195" VPOS="829" WIDTH="1" HEIGHT="49">
+          <String ID="s_e12_ort" CONTENT="Amt Lage" HPOS="195" VPOS="829" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e12_gemeinde" HPOS="195" VPOS="829" WIDTH="1" HEIGHT="49">
+          <String ID="s_e12_gemeinde" CONTENT="Bauerschaft Hardissen" HPOS="195" VPOS="829" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e12_hausnr" HPOS="195" VPOS="829" WIDTH="25" HEIGHT="43">
+          <String ID="s_e12_hausnr" CONTENT="21" HPOS="195" VPOS="829" WIDTH="25" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e12_ortsteil" HPOS="269" VPOS="837" WIDTH="226" HEIGHT="49">
+          <String ID="s_e12_ortsteil" CONTENT="Hardisserheide" HPOS="269" VPOS="837" WIDTH="226" HEIGHT="49" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e12_nachname" HPOS="532" VPOS="842" WIDTH="95" HEIGHT="44">
+          <String ID="s_e12_nachname" CONTENT="Helle" HPOS="532" VPOS="842" WIDTH="95" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e12_vorname" HPOS="643" VPOS="840" WIDTH="105" HEIGHT="48">
+          <String ID="s_e12_vorname" CONTENT="Adolf" HPOS="643" VPOS="840" WIDTH="105" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e12_beruf" HPOS="761" VPOS="841" WIDTH="120" HEIGHT="48">
+          <String ID="s_e12_beruf" CONTENT="Ziegler." HPOS="761" VPOS="841" WIDTH="120" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_13" HPOS="196" VPOS="865" WIDTH="702" HEIGHT="61">
+        <TextLine ID="e13_ort" HPOS="196" VPOS="865" WIDTH="1" HEIGHT="46">
+          <String ID="s_e13_ort" CONTENT="Amt Lage" HPOS="196" VPOS="865" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e13_gemeinde" HPOS="196" VPOS="865" WIDTH="1" HEIGHT="46">
+          <String ID="s_e13_gemeinde" CONTENT="Bauerschaft Hardissen" HPOS="196" VPOS="865" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e13_hausnr" HPOS="196" VPOS="865" WIDTH="23" HEIGHT="41">
+          <String ID="s_e13_hausnr" CONTENT="22" HPOS="196" VPOS="865" WIDTH="23" HEIGHT="41" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e13_ortsteil" HPOS="269" VPOS="875" WIDTH="178" HEIGHT="46">
+          <String ID="s_e13_ortsteil" CONTENT="Hardisserh" HPOS="269" VPOS="875" WIDTH="178" HEIGHT="46" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e13_nachname" HPOS="481" VPOS="878" WIDTH="190" HEIGHT="46">
+          <String ID="s_e13_nachname" CONTENT="Berkemeier" HPOS="481" VPOS="878" WIDTH="190" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e13_vorname" HPOS="683" VPOS="880" WIDTH="112" HEIGHT="46">
+          <String ID="s_e13_vorname" CONTENT="Marie" HPOS="683" VPOS="880" WIDTH="112" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e13_beruf" HPOS="811" VPOS="880" WIDTH="87" HEIGHT="46">
+          <String ID="s_e13_beruf" CONTENT="Wwe." HPOS="811" VPOS="880" WIDTH="87" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_14" HPOS="244" VPOS="910" WIDTH="535" HEIGHT="54">
+        <TextLine ID="e14_ort" HPOS="244" VPOS="910" WIDTH="1" HEIGHT="50">
+          <String ID="s_e14_ort" CONTENT="Amt Lage" HPOS="244" VPOS="910" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e14_gemeinde" HPOS="244" VPOS="910" WIDTH="1" HEIGHT="50">
+          <String ID="s_e14_gemeinde" CONTENT="Bauerschaft Hardissen" HPOS="244" VPOS="910" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e14_hausnr" HPOS="244" VPOS="910" WIDTH="1" HEIGHT="50">
+          <String ID="s_e14_hausnr" CONTENT="22" HPOS="244" VPOS="910" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e14_ortsteil" HPOS="244" VPOS="910" WIDTH="1" HEIGHT="50">
+          <String ID="s_e14_ortsteil" CONTENT="Hardisserh" HPOS="244" VPOS="910" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e14_nachname" HPOS="244" VPOS="910" WIDTH="192" HEIGHT="50">
+          <String ID="s_e14_nachname" CONTENT="Berkemeier" HPOS="244" VPOS="910" WIDTH="192" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e14_vorname" HPOS="447" VPOS="913" WIDTH="92" HEIGHT="47">
+          <String ID="s_e14_vorname" CONTENT="Fritz" HPOS="447" VPOS="913" WIDTH="92" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e14_beruf" HPOS="555" VPOS="914" WIDTH="224" HEIGHT="50">
+          <String ID="s_e14_beruf" CONTENT="Zimmermann." HPOS="555" VPOS="914" WIDTH="224" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_15" HPOS="192" VPOS="940" WIDTH="679" HEIGHT="57">
+        <TextLine ID="e15_ort" HPOS="192" VPOS="940" WIDTH="1" HEIGHT="48">
+          <String ID="s_e15_ort" CONTENT="Amt Lage" HPOS="192" VPOS="940" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e15_gemeinde" HPOS="192" VPOS="940" WIDTH="1" HEIGHT="48">
+          <String ID="s_e15_gemeinde" CONTENT="Bauerschaft Hardissen" HPOS="192" VPOS="940" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e15_hausnr" HPOS="192" VPOS="940" WIDTH="25" HEIGHT="40">
+          <String ID="s_e15_hausnr" CONTENT="23" HPOS="192" VPOS="940" WIDTH="25" HEIGHT="40" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e15_ortsteil" HPOS="268" VPOS="948" WIDTH="178" HEIGHT="48">
+          <String ID="s_e15_ortsteil" CONTENT="Hardisserh" HPOS="268" VPOS="948" WIDTH="178" HEIGHT="48" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e15_nachname" HPOS="488" VPOS="950" WIDTH="153" HEIGHT="47">
+          <String ID="s_e15_nachname" CONTENT="Ostmann" HPOS="488" VPOS="950" WIDTH="153" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e15_vorname" HPOS="654" VPOS="951" WIDTH="70" HEIGHT="45">
+          <String ID="s_e15_vorname" CONTENT="Hch." HPOS="654" VPOS="951" WIDTH="70" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e15_beruf" HPOS="737" VPOS="957" WIDTH="134" HEIGHT="38">
+          <String ID="s_e15_beruf" CONTENT="Maurer." HPOS="737" VPOS="957" WIDTH="134" HEIGHT="38" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_16" HPOS="195" VPOS="974" WIDTH="692" HEIGHT="62">
+        <TextLine ID="e16_ort" HPOS="195" VPOS="974" WIDTH="1" HEIGHT="49">
+          <String ID="s_e16_ort" CONTENT="Amt Lage" HPOS="195" VPOS="974" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e16_gemeinde" HPOS="195" VPOS="974" WIDTH="1" HEIGHT="49">
+          <String ID="s_e16_gemeinde" CONTENT="Bauerschaft Hardissen" HPOS="195" VPOS="974" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e16_hausnr" HPOS="195" VPOS="974" WIDTH="23" HEIGHT="46">
+          <String ID="s_e16_hausnr" CONTENT="24" HPOS="195" VPOS="974" WIDTH="23" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e16_ortsteil" HPOS="266" VPOS="985" WIDTH="180" HEIGHT="49">
+          <String ID="s_e16_ortsteil" CONTENT="Hardisserh" HPOS="266" VPOS="985" WIDTH="180" HEIGHT="49" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e16_nachname" HPOS="492" VPOS="988" WIDTH="220" HEIGHT="48">
+          <String ID="s_e16_nachname" CONTENT="Hagenböhmer" HPOS="492" VPOS="988" WIDTH="220" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e16_vorname" HPOS="723" VPOS="990" WIDTH="78" HEIGHT="43">
+          <String ID="s_e16_vorname" CONTENT="Joh." HPOS="723" VPOS="990" WIDTH="78" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e16_beruf" HPOS="814" VPOS="991" WIDTH="73" HEIGHT="42">
+          <String ID="s_e16_beruf" CONTENT="Ww." HPOS="814" VPOS="991" WIDTH="73" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_17" HPOS="243" VPOS="1021" WIDTH="600" HEIGHT="52">
+        <TextLine ID="e17_ort" HPOS="243" VPOS="1021" WIDTH="1" HEIGHT="48">
+          <String ID="s_e17_ort" CONTENT="Amt Lage" HPOS="243" VPOS="1021" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e17_gemeinde" HPOS="243" VPOS="1021" WIDTH="1" HEIGHT="48">
+          <String ID="s_e17_gemeinde" CONTENT="Bauerschaft Hardissen" HPOS="243" VPOS="1021" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e17_hausnr" HPOS="243" VPOS="1021" WIDTH="1" HEIGHT="48">
+          <String ID="s_e17_hausnr" CONTENT="24" HPOS="243" VPOS="1021" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e17_ortsteil" HPOS="243" VPOS="1021" WIDTH="1" HEIGHT="48">
+          <String ID="s_e17_ortsteil" CONTENT="Hardisserh" HPOS="243" VPOS="1021" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e17_nachname" HPOS="243" VPOS="1021" WIDTH="233" HEIGHT="48">
+          <String ID="s_e17_nachname" CONTENT="Hagenböhmer" HPOS="243" VPOS="1021" WIDTH="233" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e17_vorname" HPOS="489" VPOS="1025" WIDTH="126" HEIGHT="45">
+          <String ID="s_e17_vorname" CONTENT="Simon" HPOS="489" VPOS="1025" WIDTH="126" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e17_beruf" HPOS="632" VPOS="1026" WIDTH="211" HEIGHT="47">
+          <String ID="s_e17_beruf" CONTENT="Ziegelmeister." HPOS="632" VPOS="1026" WIDTH="211" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_18" HPOS="267" VPOS="1059" WIDTH="627" HEIGHT="50">
+        <TextLine ID="e18_ort" HPOS="267" VPOS="1059" WIDTH="1" HEIGHT="48">
+          <String ID="s_e18_ort" CONTENT="Amt Lage" HPOS="267" VPOS="1059" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e18_gemeinde" HPOS="267" VPOS="1059" WIDTH="1" HEIGHT="48">
+          <String ID="s_e18_gemeinde" CONTENT="Bauerschaft Hardissen" HPOS="267" VPOS="1059" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e18_hausnr" HPOS="267" VPOS="1059" WIDTH="1" HEIGHT="48">
+          <String ID="s_e18_hausnr" CONTENT="25" HPOS="267" VPOS="1059" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e18_ortsteil" HPOS="267" VPOS="1059" WIDTH="179" HEIGHT="47">
+          <String ID="s_e18_ortsteil" CONTENT="Hardisserh" HPOS="267" VPOS="1059" WIDTH="179" HEIGHT="47" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e18_nachname" HPOS="484" VPOS="1061" WIDTH="203" HEIGHT="48">
+          <String ID="s_e18_nachname" CONTENT="Kuhlemann" HPOS="484" VPOS="1061" WIDTH="203" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e18_vorname" HPOS="701" VPOS="1064" WIDTH="98" HEIGHT="44">
+          <String ID="s_e18_vorname" CONTENT="Henr." HPOS="701" VPOS="1064" WIDTH="98" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e18_beruf" HPOS="812" VPOS="1064" WIDTH="82" HEIGHT="43">
+          <String ID="s_e18_beruf" CONTENT="Wwe." HPOS="812" VPOS="1064" WIDTH="82" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_19" HPOS="194" VPOS="1083" WIDTH="699" HEIGHT="67">
+        <TextLine ID="e19_ort" HPOS="194" VPOS="1083" WIDTH="1" HEIGHT="48">
+          <String ID="s_e19_ort" CONTENT="Amt Lage" HPOS="194" VPOS="1083" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e19_gemeinde" HPOS="194" VPOS="1083" WIDTH="1" HEIGHT="48">
+          <String ID="s_e19_gemeinde" CONTENT="Bauerschaft Hardissen" HPOS="194" VPOS="1083" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e19_hausnr" HPOS="194" VPOS="1083" WIDTH="20" HEIGHT="46">
+          <String ID="s_e19_hausnr" CONTENT="26" HPOS="194" VPOS="1083" WIDTH="20" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e19_ortsteil" HPOS="266" VPOS="1095" WIDTH="177" HEIGHT="48">
+          <String ID="s_e19_ortsteil" CONTENT="Hardisserh" HPOS="266" VPOS="1095" WIDTH="177" HEIGHT="48" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e19_nachname" HPOS="482" VPOS="1098" WIDTH="234" HEIGHT="46">
+          <String ID="s_e19_nachname" CONTENT="Schlingheider" HPOS="482" VPOS="1098" WIDTH="234" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e19_vorname" HPOS="729" VPOS="1100" WIDTH="76" HEIGHT="45">
+          <String ID="s_e19_vorname" CONTENT="Ad." HPOS="729" VPOS="1100" WIDTH="76" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e19_beruf" HPOS="821" VPOS="1102" WIDTH="72" HEIGHT="48">
+          <String ID="s_e19_beruf" CONTENT="Zglr." HPOS="821" VPOS="1102" WIDTH="72" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_20" HPOS="196" VPOS="1121" WIDTH="699" HEIGHT="64">
+        <TextLine ID="e20_ort" HPOS="196" VPOS="1121" WIDTH="1" HEIGHT="48">
+          <String ID="s_e20_ort" CONTENT="Amt Lage" HPOS="196" VPOS="1121" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e20_gemeinde" HPOS="196" VPOS="1121" WIDTH="1" HEIGHT="48">
+          <String ID="s_e20_gemeinde" CONTENT="Bauerschaft Hardissen" HPOS="196" VPOS="1121" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e20_hausnr" HPOS="196" VPOS="1121" WIDTH="21" HEIGHT="43">
+          <String ID="s_e20_hausnr" CONTENT="27" HPOS="196" VPOS="1121" WIDTH="21" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e20_ortsteil" HPOS="268" VPOS="1132" WIDTH="229" HEIGHT="48">
+          <String ID="s_e20_ortsteil" CONTENT="Hardisserheide" HPOS="268" VPOS="1132" WIDTH="229" HEIGHT="48" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e20_nachname" HPOS="534" VPOS="1138" WIDTH="95" HEIGHT="43">
+          <String ID="s_e20_nachname" CONTENT="Vogt" HPOS="534" VPOS="1138" WIDTH="95" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e20_vorname" HPOS="642" VPOS="1139" WIDTH="120" HEIGHT="43">
+          <String ID="s_e20_vorname" CONTENT="Heinr." HPOS="642" VPOS="1139" WIDTH="120" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e20_beruf" HPOS="779" VPOS="1138" WIDTH="116" HEIGHT="47">
+          <String ID="s_e20_beruf" CONTENT="Ziegler." HPOS="779" VPOS="1138" WIDTH="116" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_21" HPOS="190" VPOS="1158" WIDTH="703" HEIGHT="373">
+        <TextLine ID="e21_ort" HPOS="190" VPOS="1158" WIDTH="1" HEIGHT="56">
+          <String ID="s_e21_ort" CONTENT="Amt Lage" HPOS="190" VPOS="1158" WIDTH="1" HEIGHT="56" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e21_gemeinde" HPOS="190" VPOS="1158" WIDTH="1" HEIGHT="56">
+          <String ID="s_e21_gemeinde" CONTENT="Bauerschaft Hardissen" HPOS="190" VPOS="1158" WIDTH="1" HEIGHT="56" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e21_hausnr" HPOS="190" VPOS="1158" WIDTH="24" HEIGHT="53">
+          <String ID="s_e21_hausnr" CONTENT="28" HPOS="190" VPOS="1158" WIDTH="24" HEIGHT="53" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e21_ortsteil" HPOS="252" VPOS="1168" WIDTH="243" HEIGHT="54">
+          <String ID="s_e21_ortsteil" CONTENT="Hardisserheide" HPOS="252" VPOS="1168" WIDTH="243" HEIGHT="54" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e21_nachname" HPOS="527" VPOS="1171" WIDTH="135" HEIGHT="52">
+          <String ID="s_e21_nachname" CONTENT="Schäfer" HPOS="527" VPOS="1171" WIDTH="135" HEIGHT="52" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e21_vorname" HPOS="677" VPOS="1174" WIDTH="85" HEIGHT="52">
+          <String ID="s_e21_vorname" CONTENT="Fritz" HPOS="677" VPOS="1174" WIDTH="85" HEIGHT="52" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e21_beruf" HPOS="776" VPOS="1175" WIDTH="117" HEIGHT="52">
+          <String ID="s_e21_beruf" CONTENT="Ziegler." HPOS="776" VPOS="1175" WIDTH="117" HEIGHT="52" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e21_zusatz" HPOS="223" VPOS="1475" WIDTH="662" HEIGHT="56">
+          <String ID="s_e21_zusatz" CONTENT="Bauerschaft Hedderhagen. Vorsteher: Aug. Otto. - Gemeindevertr.:" HPOS="223" VPOS="1475" WIDTH="662" HEIGHT="56" WC="0.98" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_22" HPOS="182" VPOS="1507" WIDTH="432" HEIGHT="236">
+        <TextLine ID="e22_ort" HPOS="182" VPOS="1507" WIDTH="1" HEIGHT="56">
+          <String ID="s_e22_ort" CONTENT="Amt Lage" HPOS="182" VPOS="1507" WIDTH="1" HEIGHT="56" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e22_hausnr" HPOS="182" VPOS="1507" WIDTH="1" HEIGHT="56">
+          <String ID="s_e22_hausnr" CONTENT="28" HPOS="182" VPOS="1507" WIDTH="1" HEIGHT="56" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e22_ortsteil" HPOS="182" VPOS="1507" WIDTH="1" HEIGHT="56">
+          <String ID="s_e22_ortsteil" CONTENT="Hardisserheide" HPOS="182" VPOS="1507" WIDTH="1" HEIGHT="56" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e22_nachname" HPOS="182" VPOS="1507" WIDTH="134" HEIGHT="51">
+          <String ID="s_e22_nachname" CONTENT="L. Kruel" HPOS="182" VPOS="1507" WIDTH="134" HEIGHT="51" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e22_vorname" HPOS="325" VPOS="1513" WIDTH="182" HEIGHT="48">
+          <String ID="s_e22_vorname" CONTENT="Kronshage" HPOS="325" VPOS="1513" WIDTH="182" HEIGHT="48" WC="0.90" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e22_beruf" HPOS="520" VPOS="1517" WIDTH="94" HEIGHT="48">
+          <String ID="s_e22_beruf" CONTENT="Seiger" HPOS="520" VPOS="1517" WIDTH="94" HEIGHT="48" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e22_zusatz" HPOS="243" VPOS="1687" WIDTH="294" HEIGHT="56">
+          <String ID="s_e22_zusatz" CONTENT="Kirchenvorst.: Otto. - Schulvorst.: L. Kruel. - Bauerrichter: Wrampe-Heiden. - Polizeidiener: (Kaspar Kämper)." HPOS="243" VPOS="1687" WIDTH="294" HEIGHT="56" WC="1.00" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_23" HPOS="240" VPOS="1727" WIDTH="414" HEIGHT="57">
+        <TextLine ID="e23_ort" HPOS="240" VPOS="1727" WIDTH="1" HEIGHT="49">
+          <String ID="s_e23_ort" CONTENT="Amt Lage" HPOS="240" VPOS="1727" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e23_gemeinde" HPOS="240" VPOS="1727" WIDTH="1" HEIGHT="49">
+          <String ID="s_e23_gemeinde" CONTENT="Bauerschaft Hedderhagen" HPOS="240" VPOS="1727" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e23_hausnr" HPOS="240" VPOS="1727" WIDTH="1" HEIGHT="49">
+          <String ID="s_e23_hausnr" CONTENT="28" HPOS="240" VPOS="1727" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e23_ortsteil" HPOS="240" VPOS="1727" WIDTH="1" HEIGHT="49">
+          <String ID="s_e23_ortsteil" CONTENT="Hardisserheide" HPOS="240" VPOS="1727" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e23_nachname" HPOS="240" VPOS="1727" WIDTH="142" HEIGHT="49">
+          <String ID="s_e23_nachname" CONTENT="Kämper" HPOS="240" VPOS="1727" WIDTH="142" HEIGHT="49" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e23_vorname" HPOS="392" VPOS="1735" WIDTH="127" HEIGHT="45">
+          <String ID="s_e23_vorname" CONTENT="Gustav" HPOS="392" VPOS="1735" WIDTH="127" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e23_beruf" HPOS="531" VPOS="1735" WIDTH="123" HEIGHT="49">
+          <String ID="s_e23_beruf" CONTENT="Pächter." HPOS="531" VPOS="1735" WIDTH="123" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_24" HPOS="204" VPOS="1754" WIDTH="434" HEIGHT="64">
+        <TextLine ID="e24_ort" HPOS="204" VPOS="1754" WIDTH="1" HEIGHT="50">
+          <String ID="s_e24_ort" CONTENT="Amt Lage" HPOS="204" VPOS="1754" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e24_gemeinde" HPOS="204" VPOS="1754" WIDTH="1" HEIGHT="50">
+          <String ID="s_e24_gemeinde" CONTENT="Bauerschaft Hedderhagen" HPOS="204" VPOS="1754" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e24_hausnr" HPOS="204" VPOS="1754" WIDTH="10" HEIGHT="43">
+          <String ID="s_e24_hausnr" CONTENT="2" HPOS="204" VPOS="1754" WIDTH="10" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e24_nachname" HPOS="238" VPOS="1763" WIDTH="84" HEIGHT="43">
+          <String ID="s_e24_nachname" CONTENT="Otto" HPOS="238" VPOS="1763" WIDTH="84" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e24_vorname" HPOS="333" VPOS="1766" WIDTH="118" HEIGHT="50">
+          <String ID="s_e24_vorname" CONTENT="August" HPOS="333" VPOS="1766" WIDTH="118" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e24_beruf" HPOS="467" VPOS="1769" WIDTH="171" HEIGHT="49">
+          <String ID="s_e24_beruf" CONTENT="Landwirth." HPOS="467" VPOS="1769" WIDTH="171" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_25" HPOS="239" VPOS="1798" WIDTH="527" HEIGHT="61">
+        <TextLine ID="e25_ort" HPOS="239" VPOS="1798" WIDTH="1" HEIGHT="54">
+          <String ID="s_e25_ort" CONTENT="Amt Lage" HPOS="239" VPOS="1798" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e25_gemeinde" HPOS="239" VPOS="1798" WIDTH="1" HEIGHT="54">
+          <String ID="s_e25_gemeinde" CONTENT="Bauerschaft Hedderhagen" HPOS="239" VPOS="1798" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e25_hausnr" HPOS="239" VPOS="1798" WIDTH="1" HEIGHT="54">
+          <String ID="s_e25_hausnr" CONTENT="2" HPOS="239" VPOS="1798" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e25_nachname" HPOS="239" VPOS="1798" WIDTH="107" HEIGHT="48">
+          <String ID="s_e25_nachname" CONTENT="Büker" HPOS="239" VPOS="1798" WIDTH="107" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e25_vorname" HPOS="352" VPOS="1805" WIDTH="98" HEIGHT="48">
+          <String ID="s_e25_vorname" CONTENT="Jobst" HPOS="352" VPOS="1805" WIDTH="98" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e25_beruf" HPOS="464" VPOS="1805" WIDTH="302" HEIGHT="54">
+          <String ID="s_e25_beruf" CONTENT="Ziegelmeister a. D." HPOS="464" VPOS="1805" WIDTH="302" HEIGHT="54" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_26" HPOS="237" VPOS="1834" WIDTH="313" HEIGHT="58">
+        <TextLine ID="e26_ort" HPOS="237" VPOS="1834" WIDTH="1" HEIGHT="53">
+          <String ID="s_e26_ort" CONTENT="Amt Lage" HPOS="237" VPOS="1834" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e26_gemeinde" HPOS="237" VPOS="1834" WIDTH="1" HEIGHT="53">
+          <String ID="s_e26_gemeinde" CONTENT="Bauerschaft Hedderhagen" HPOS="237" VPOS="1834" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e26_hausnr" HPOS="237" VPOS="1834" WIDTH="1" HEIGHT="53">
+          <String ID="s_e26_hausnr" CONTENT="2" HPOS="237" VPOS="1834" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e26_nachname" HPOS="237" VPOS="1834" WIDTH="182" HEIGHT="53">
+          <String ID="s_e26_nachname" CONTENT="Klußmann" HPOS="237" VPOS="1834" WIDTH="182" HEIGHT="53" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e26_beruf" HPOS="431" VPOS="1844" WIDTH="119" HEIGHT="48">
+          <String ID="s_e26_beruf" CONTENT="Ziegler." HPOS="431" VPOS="1844" WIDTH="119" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_27" HPOS="237" VPOS="1873" WIDTH="411" HEIGHT="55">
+        <TextLine ID="e27_ort" HPOS="237" VPOS="1873" WIDTH="1" HEIGHT="48">
+          <String ID="s_e27_ort" CONTENT="Amt Lage" HPOS="237" VPOS="1873" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e27_gemeinde" HPOS="237" VPOS="1873" WIDTH="1" HEIGHT="48">
+          <String ID="s_e27_gemeinde" CONTENT="Bauerschaft Hedderhagen" HPOS="237" VPOS="1873" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e27_hausnr" HPOS="237" VPOS="1873" WIDTH="1" HEIGHT="48">
+          <String ID="s_e27_hausnr" CONTENT="2" HPOS="237" VPOS="1873" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e27_nachname" HPOS="237" VPOS="1873" WIDTH="114" HEIGHT="46">
+          <String ID="s_e27_nachname" CONTENT="Brand" HPOS="237" VPOS="1873" WIDTH="114" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e27_vorname" HPOS="361" VPOS="1879" WIDTH="87" HEIGHT="44">
+          <String ID="s_e27_vorname" CONTENT="Karl" HPOS="361" VPOS="1879" WIDTH="87" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e27_beruf" HPOS="464" VPOS="1880" WIDTH="184" HEIGHT="48">
+          <String ID="s_e27_beruf" CONTENT="Tagelöhner." HPOS="464" VPOS="1880" WIDTH="184" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_28" HPOS="203" VPOS="1908" WIDTH="494" HEIGHT="73">
+        <TextLine ID="e28_ort" HPOS="203" VPOS="1908" WIDTH="1" HEIGHT="53">
+          <String ID="s_e28_ort" CONTENT="Amt Lage" HPOS="203" VPOS="1908" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e28_gemeinde" HPOS="203" VPOS="1908" WIDTH="1" HEIGHT="53">
+          <String ID="s_e28_gemeinde" CONTENT="Bauerschaft Hedderhagen" HPOS="203" VPOS="1908" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e28_hausnr" HPOS="203" VPOS="1928" WIDTH="14" HEIGHT="53">
+          <String ID="s_e28_hausnr" CONTENT="2" HPOS="203" VPOS="1928" WIDTH="14" HEIGHT="53" WC="0.58" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e28_nachname" HPOS="237" VPOS="1908" WIDTH="188" HEIGHT="52">
+          <String ID="s_e28_nachname" CONTENT="Rottschäfer" HPOS="237" VPOS="1908" WIDTH="188" HEIGHT="52" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e28_vorname" HPOS="434" VPOS="1916" WIDTH="143" HEIGHT="48">
+          <String ID="s_e28_vorname" CONTENT="Heinrich" HPOS="434" VPOS="1916" WIDTH="143" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e28_beruf" HPOS="590" VPOS="1919" WIDTH="107" HEIGHT="48">
+          <String ID="s_e28_beruf" CONTENT="Knecht." HPOS="590" VPOS="1919" WIDTH="107" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_29" HPOS="236" VPOS="1945" WIDTH="414" HEIGHT="57">
+        <TextLine ID="e29_ort" HPOS="236" VPOS="1945" WIDTH="1" HEIGHT="48">
+          <String ID="s_e29_ort" CONTENT="Amt Lage" HPOS="236" VPOS="1945" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e29_gemeinde" HPOS="236" VPOS="1945" WIDTH="1" HEIGHT="48">
+          <String ID="s_e29_gemeinde" CONTENT="Bauerschaft Hedderhagen" HPOS="236" VPOS="1945" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e29_hausnr" HPOS="236" VPOS="1945" WIDTH="1" HEIGHT="48">
+          <String ID="s_e29_hausnr" CONTENT="2" HPOS="236" VPOS="1945" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e29_nachname" HPOS="236" VPOS="1945" WIDTH="101" HEIGHT="46">
+          <String ID="s_e29_nachname" CONTENT="Kruel" HPOS="236" VPOS="1945" WIDTH="101" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e29_vorname" HPOS="346" VPOS="1950" WIDTH="122" HEIGHT="46">
+          <String ID="s_e29_vorname" CONTENT="August" HPOS="346" VPOS="1950" WIDTH="122" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e29_beruf" HPOS="479" VPOS="1954" WIDTH="171" HEIGHT="48">
+          <String ID="s_e29_beruf" CONTENT="Landwirth." HPOS="479" VPOS="1954" WIDTH="171" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_30" HPOS="235" VPOS="1983" WIDTH="440" HEIGHT="56">
+        <TextLine ID="e30_ort" HPOS="235" VPOS="1983" WIDTH="1" HEIGHT="50">
+          <String ID="s_e30_ort" CONTENT="Amt Lage" HPOS="235" VPOS="1983" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e30_gemeinde" HPOS="235" VPOS="1983" WIDTH="1" HEIGHT="50">
+          <String ID="s_e30_gemeinde" CONTENT="Bauerschaft Hedderhagen" HPOS="235" VPOS="1983" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e30_hausnr" HPOS="235" VPOS="1983" WIDTH="1" HEIGHT="50">
+          <String ID="s_e30_hausnr" CONTENT="2" HPOS="235" VPOS="1983" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e30_nachname" HPOS="235" VPOS="1983" WIDTH="104" HEIGHT="49">
+          <String ID="s_e30_nachname" CONTENT="Kruel" HPOS="235" VPOS="1983" WIDTH="104" HEIGHT="49" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e30_vorname" HPOS="349" VPOS="1985" WIDTH="135" HEIGHT="50">
+          <String ID="s_e30_vorname" CONTENT="Ludwig" HPOS="349" VPOS="1985" WIDTH="135" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e30_beruf" HPOS="500" VPOS="1989" WIDTH="175" HEIGHT="50">
+          <String ID="s_e30_beruf" CONTENT="Leibzüchter." HPOS="500" VPOS="1989" WIDTH="175" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_31" HPOS="236" VPOS="2019" WIDTH="472" HEIGHT="61">
+        <TextLine ID="e31_ort" HPOS="236" VPOS="2019" WIDTH="1" HEIGHT="52">
+          <String ID="s_e31_ort" CONTENT="Amt Lage" HPOS="236" VPOS="2019" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e31_gemeinde" HPOS="236" VPOS="2019" WIDTH="1" HEIGHT="52">
+          <String ID="s_e31_gemeinde" CONTENT="Bauerschaft Hedderhagen" HPOS="236" VPOS="2019" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e31_hausnr" HPOS="236" VPOS="2019" WIDTH="1" HEIGHT="52">
+          <String ID="s_e31_hausnr" CONTENT="2" HPOS="236" VPOS="2019" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e31_nachname" HPOS="236" VPOS="2019" WIDTH="114" HEIGHT="48">
+          <String ID="s_e31_nachname" CONTENT="Seiger" HPOS="236" VPOS="2019" WIDTH="114" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e31_vorname" HPOS="361" VPOS="2022" WIDTH="149" HEIGHT="52">
+          <String ID="s_e31_vorname" CONTENT="Friedrich" HPOS="361" VPOS="2022" WIDTH="149" HEIGHT="52" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e31_beruf" HPOS="524" VPOS="2028" WIDTH="184" HEIGHT="52">
+          <String ID="s_e31_beruf" CONTENT="Briefträger." HPOS="524" VPOS="2028" WIDTH="184" HEIGHT="52" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_32" HPOS="960" VPOS="366" WIDTH="648" HEIGHT="55">
+        <TextLine ID="e32_ort" HPOS="960" VPOS="366" WIDTH="1" HEIGHT="49">
+          <String ID="s_e32_ort" CONTENT="Amt Lage" HPOS="960" VPOS="366" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e32_gemeinde" HPOS="960" VPOS="366" WIDTH="1" HEIGHT="49">
+          <String ID="s_e32_gemeinde" CONTENT="Bauerschaft Hedderhagen" HPOS="960" VPOS="366" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e32_hausnr" HPOS="960" VPOS="366" WIDTH="20" HEIGHT="45">
+          <String ID="s_e32_hausnr" CONTENT="29" HPOS="960" VPOS="366" WIDTH="20" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e32_ortsteil" HPOS="1022" VPOS="367" WIDTH="194" HEIGHT="48">
+          <String ID="s_e32_ortsteil" CONTENT="Hardisserh" HPOS="1022" VPOS="367" WIDTH="194" HEIGHT="48" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e32_nachname" HPOS="1250" VPOS="370" WIDTH="123" HEIGHT="48">
+          <String ID="s_e32_nachname" CONTENT="Fischer" HPOS="1250" VPOS="370" WIDTH="123" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e32_vorname" HPOS="1390" VPOS="371" WIDTH="87" HEIGHT="48">
+          <String ID="s_e32_vorname" CONTENT="Fritz" HPOS="1390" VPOS="371" WIDTH="87" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e32_beruf" HPOS="1493" VPOS="372" WIDTH="115" HEIGHT="49">
+          <String ID="s_e32_beruf" CONTENT="Ziegler." HPOS="1493" VPOS="372" WIDTH="115" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_33" HPOS="959" VPOS="402" WIDTH="687" HEIGHT="56">
+        <TextLine ID="e33_ort" HPOS="959" VPOS="402" WIDTH="1" HEIGHT="48">
+          <String ID="s_e33_ort" CONTENT="Amt Lage" HPOS="959" VPOS="402" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e33_gemeinde" HPOS="959" VPOS="402" WIDTH="1" HEIGHT="48">
+          <String ID="s_e33_gemeinde" CONTENT="Bauerschaft Hedderhagen" HPOS="959" VPOS="402" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e33_hausnr" HPOS="959" VPOS="402" WIDTH="22" HEIGHT="41">
+          <String ID="s_e33_hausnr" CONTENT="30" HPOS="959" VPOS="402" WIDTH="22" HEIGHT="41" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e33_ortsteil" HPOS="1021" VPOS="405" WIDTH="193" HEIGHT="48">
+          <String ID="s_e33_ortsteil" CONTENT="Hardisserh" HPOS="1021" VPOS="405" WIDTH="193" HEIGHT="48" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e33_nachname" HPOS="1247" VPOS="408" WIDTH="123" HEIGHT="48">
+          <String ID="s_e33_nachname" CONTENT="Blanke" HPOS="1247" VPOS="408" WIDTH="123" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e33_vorname" HPOS="1383" VPOS="411" WIDTH="165" HEIGHT="47">
+          <String ID="s_e33_vorname" CONTENT="Charlotte" HPOS="1383" VPOS="411" WIDTH="165" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e33_beruf" HPOS="1560" VPOS="413" WIDTH="86" HEIGHT="45">
+          <String ID="s_e33_beruf" CONTENT="Wwe." HPOS="1560" VPOS="413" WIDTH="86" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_34" HPOS="1013" VPOS="442" WIDTH="497" HEIGHT="50">
+        <TextLine ID="e34_ort" HPOS="1013" VPOS="442" WIDTH="1" HEIGHT="45">
+          <String ID="s_e34_ort" CONTENT="Amt Lage" HPOS="1013" VPOS="442" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e34_gemeinde" HPOS="1013" VPOS="442" WIDTH="1" HEIGHT="45">
+          <String ID="s_e34_gemeinde" CONTENT="Bauerschaft Hedderhagen" HPOS="1013" VPOS="442" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e34_hausnr" HPOS="1013" VPOS="442" WIDTH="1" HEIGHT="45">
+          <String ID="s_e34_hausnr" CONTENT="30" HPOS="1013" VPOS="442" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e34_ortsteil" HPOS="1013" VPOS="442" WIDTH="1" HEIGHT="45">
+          <String ID="s_e34_ortsteil" CONTENT="Hardisserh" HPOS="1013" VPOS="442" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e34_nachname" HPOS="1013" VPOS="442" WIDTH="188" HEIGHT="45">
+          <String ID="s_e34_nachname" CONTENT="Pohlmann" HPOS="1013" VPOS="442" WIDTH="188" HEIGHT="45" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e34_vorname" HPOS="1213" VPOS="448" WIDTH="166" HEIGHT="43">
+          <String ID="s_e34_vorname" CONTENT="Hermann" HPOS="1213" VPOS="448" WIDTH="166" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e34_beruf" HPOS="1391" VPOS="449" WIDTH="119" HEIGHT="43">
+          <String ID="s_e34_beruf" CONTENT="Ziegler." HPOS="1391" VPOS="449" WIDTH="119" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_35" HPOS="959" VPOS="471" WIDTH="680" HEIGHT="60">
+        <TextLine ID="e35_ort" HPOS="959" VPOS="471" WIDTH="1" HEIGHT="48">
+          <String ID="s_e35_ort" CONTENT="Amt Lage" HPOS="959" VPOS="471" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e35_gemeinde" HPOS="959" VPOS="471" WIDTH="1" HEIGHT="48">
+          <String ID="s_e35_gemeinde" CONTENT="Bauerschaft Hedderhagen" HPOS="959" VPOS="471" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e35_hausnr" HPOS="959" VPOS="471" WIDTH="28" HEIGHT="45">
+          <String ID="s_e35_hausnr" CONTENT="31" HPOS="959" VPOS="471" WIDTH="28" HEIGHT="45" WC="0.85" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e35_ortsteil" HPOS="1019" VPOS="478" WIDTH="198" HEIGHT="48">
+          <String ID="s_e35_ortsteil" CONTENT="Hardisserh" HPOS="1019" VPOS="478" WIDTH="198" HEIGHT="48" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e35_nachname" HPOS="1245" VPOS="480" WIDTH="153" HEIGHT="48">
+          <String ID="s_e35_nachname" CONTENT="Stölting" HPOS="1245" VPOS="480" WIDTH="153" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e35_vorname" HPOS="1413" VPOS="484" WIDTH="111" HEIGHT="45">
+          <String ID="s_e35_vorname" CONTENT="Herm." HPOS="1413" VPOS="484" WIDTH="111" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e35_beruf" HPOS="1541" VPOS="483" WIDTH="98" HEIGHT="48">
+          <String ID="s_e35_beruf" CONTENT="Tagel." HPOS="1541" VPOS="483" WIDTH="98" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_36" HPOS="957" VPOS="513" WIDTH="706" HEIGHT="58">
+        <TextLine ID="e36_ort" HPOS="957" VPOS="513" WIDTH="1" HEIGHT="51">
+          <String ID="s_e36_ort" CONTENT="Amt Lage" HPOS="957" VPOS="513" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e36_gemeinde" HPOS="957" VPOS="513" WIDTH="1" HEIGHT="51">
+          <String ID="s_e36_gemeinde" CONTENT="Bauerschaft Hedderhagen" HPOS="957" VPOS="513" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e36_hausnr" HPOS="957" VPOS="513" WIDTH="19" HEIGHT="44">
+          <String ID="s_e36_hausnr" CONTENT="32" HPOS="957" VPOS="513" WIDTH="19" HEIGHT="44" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e36_ortsteil" HPOS="1022" VPOS="515" WIDTH="194" HEIGHT="50">
+          <String ID="s_e36_ortsteil" CONTENT="Hardisserh" HPOS="1022" VPOS="515" WIDTH="194" HEIGHT="50" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e36_nachname" HPOS="1245" VPOS="517" WIDTH="198" HEIGHT="51">
+          <String ID="s_e36_nachname" CONTENT="Schürmann" HPOS="1245" VPOS="517" WIDTH="198" HEIGHT="51" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e36_vorname" HPOS="1456" VPOS="520" WIDTH="80" HEIGHT="47">
+          <String ID="s_e36_vorname" CONTENT="Wh." HPOS="1456" VPOS="520" WIDTH="80" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e36_beruf" HPOS="1553" VPOS="522" WIDTH="110" HEIGHT="49">
+          <String ID="s_e36_beruf" CONTENT="Zglmst." HPOS="1553" VPOS="522" WIDTH="110" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_37" HPOS="1015" VPOS="552" WIDTH="424" HEIGHT="50">
+        <TextLine ID="e37_ort" HPOS="1015" VPOS="552" WIDTH="1" HEIGHT="47">
+          <String ID="s_e37_ort" CONTENT="Amt Lage" HPOS="1015" VPOS="552" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e37_gemeinde" HPOS="1015" VPOS="552" WIDTH="1" HEIGHT="47">
+          <String ID="s_e37_gemeinde" CONTENT="Bauerschaft Hedderhagen" HPOS="1015" VPOS="552" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e37_hausnr" HPOS="1015" VPOS="552" WIDTH="1" HEIGHT="47">
+          <String ID="s_e37_hausnr" CONTENT="32" HPOS="1015" VPOS="552" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e37_ortsteil" HPOS="1015" VPOS="552" WIDTH="1" HEIGHT="47">
+          <String ID="s_e37_ortsteil" CONTENT="Hardisserh" HPOS="1015" VPOS="552" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e37_nachname" HPOS="1015" VPOS="552" WIDTH="154" HEIGHT="46">
+          <String ID="s_e37_nachname" CONTENT="Schnasse" HPOS="1015" VPOS="552" WIDTH="154" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e37_vorname" HPOS="1179" VPOS="553" WIDTH="132" HEIGHT="47">
+          <String ID="s_e37_vorname" CONTENT="Simon" HPOS="1179" VPOS="553" WIDTH="132" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e37_beruf" HPOS="1323" VPOS="557" WIDTH="116" HEIGHT="45">
+          <String ID="s_e37_beruf" CONTENT="Ziegler." HPOS="1323" VPOS="557" WIDTH="116" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_38" HPOS="1015" VPOS="589" WIDTH="426" HEIGHT="49">
+        <TextLine ID="e38_ort" HPOS="1015" VPOS="589" WIDTH="1" HEIGHT="48">
+          <String ID="s_e38_ort" CONTENT="Amt Lage" HPOS="1015" VPOS="589" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e38_gemeinde" HPOS="1015" VPOS="589" WIDTH="1" HEIGHT="48">
+          <String ID="s_e38_gemeinde" CONTENT="Bauerschaft Hedderhagen" HPOS="1015" VPOS="589" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e38_hausnr" HPOS="1015" VPOS="589" WIDTH="1" HEIGHT="48">
+          <String ID="s_e38_hausnr" CONTENT="32" HPOS="1015" VPOS="589" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e38_ortsteil" HPOS="1015" VPOS="589" WIDTH="1" HEIGHT="48">
+          <String ID="s_e38_ortsteil" CONTENT="Hardisserh" HPOS="1015" VPOS="589" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e38_nachname" HPOS="1015" VPOS="589" WIDTH="157" HEIGHT="45">
+          <String ID="s_e38_nachname" CONTENT="Schröder" HPOS="1015" VPOS="589" WIDTH="157" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e38_vorname" HPOS="1185" VPOS="589" WIDTH="125" HEIGHT="48">
+          <String ID="s_e38_vorname" CONTENT="August" HPOS="1185" VPOS="589" WIDTH="125" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e38_beruf" HPOS="1326" VPOS="593" WIDTH="115" HEIGHT="45">
+          <String ID="s_e38_beruf" CONTENT="Ziegler." HPOS="1326" VPOS="593" WIDTH="115" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_39" HPOS="960" VPOS="622" WIDTH="480" HEIGHT="56">
+        <TextLine ID="e39_ort" HPOS="960" VPOS="622" WIDTH="1" HEIGHT="49">
+          <String ID="s_e39_ort" CONTENT="Amt Lage" HPOS="960" VPOS="622" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e39_gemeinde" HPOS="960" VPOS="622" WIDTH="1" HEIGHT="49">
+          <String ID="s_e39_gemeinde" CONTENT="Bauerschaft Hedderhagen" HPOS="960" VPOS="622" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e39_hausnr" HPOS="960" VPOS="622" WIDTH="20" HEIGHT="40">
+          <String ID="s_e39_hausnr" CONTENT="33" HPOS="960" VPOS="622" WIDTH="20" HEIGHT="40" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e39_nachname" HPOS="1016" VPOS="622" WIDTH="146" HEIGHT="49">
+          <String ID="s_e39_nachname" CONTENT="Wächter" HPOS="1016" VPOS="622" WIDTH="146" HEIGHT="49" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e39_vorname" HPOS="1174" VPOS="625" WIDTH="89" HEIGHT="48">
+          <String ID="s_e39_vorname" CONTENT="Fritz" HPOS="1174" VPOS="625" WIDTH="89" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e39_beruf" HPOS="1277" VPOS="630" WIDTH="163" HEIGHT="48">
+          <String ID="s_e39_beruf" CONTENT="Gastwirth." HPOS="1277" VPOS="630" WIDTH="163" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_40" HPOS="956" VPOS="662" WIDTH="669" HEIGHT="56">
+        <TextLine ID="e40_ort" HPOS="956" VPOS="662" WIDTH="1" HEIGHT="50">
+          <String ID="s_e40_ort" CONTENT="Amt Lage" HPOS="956" VPOS="662" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e40_gemeinde" HPOS="956" VPOS="662" WIDTH="1" HEIGHT="50">
+          <String ID="s_e40_gemeinde" CONTENT="Bauerschaft Hedderhagen" HPOS="956" VPOS="662" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e40_hausnr" HPOS="956" VPOS="666" WIDTH="22" HEIGHT="43">
+          <String ID="s_e40_hausnr" CONTENT="34" HPOS="956" VPOS="666" WIDTH="22" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e40_ortsteil" HPOS="1018" VPOS="662" WIDTH="246" HEIGHT="50">
+          <String ID="s_e40_ortsteil" CONTENT="Hardisserheide" HPOS="1018" VPOS="662" WIDTH="246" HEIGHT="50" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e40_nachname" HPOS="1299" VPOS="666" WIDTH="90" HEIGHT="47">
+          <String ID="s_e40_nachname" CONTENT="Vogt" HPOS="1299" VPOS="666" WIDTH="90" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e40_vorname" HPOS="1403" VPOS="666" WIDTH="123" HEIGHT="49">
+          <String ID="s_e40_vorname" CONTENT="Emilie" HPOS="1403" VPOS="666" WIDTH="123" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e40_beruf" HPOS="1541" VPOS="670" WIDTH="84" HEIGHT="48">
+          <String ID="s_e40_beruf" CONTENT="Wwe." HPOS="1541" VPOS="670" WIDTH="84" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_41" HPOS="1014" VPOS="699" WIDTH="384" HEIGHT="51">
+        <TextLine ID="e41_ort" HPOS="1014" VPOS="699" WIDTH="1" HEIGHT="46">
+          <String ID="s_e41_ort" CONTENT="Amt Lage" HPOS="1014" VPOS="699" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e41_gemeinde" HPOS="1014" VPOS="699" WIDTH="1" HEIGHT="46">
+          <String ID="s_e41_gemeinde" CONTENT="Bauerschaft Hedderhagen" HPOS="1014" VPOS="699" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e41_hausnr" HPOS="1014" VPOS="699" WIDTH="1" HEIGHT="46">
+          <String ID="s_e41_hausnr" CONTENT="34" HPOS="1014" VPOS="699" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e41_ortsteil" HPOS="1014" VPOS="699" WIDTH="1" HEIGHT="46">
+          <String ID="s_e41_ortsteil" CONTENT="Hardisserheide" HPOS="1014" VPOS="699" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e41_nachname" HPOS="1014" VPOS="699" WIDTH="98" HEIGHT="46">
+          <String ID="s_e41_nachname" CONTENT="Busse" HPOS="1014" VPOS="699" WIDTH="98" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e41_vorname" HPOS="1128" VPOS="703" WIDTH="125" HEIGHT="46">
+          <String ID="s_e41_vorname" CONTENT="August" HPOS="1128" VPOS="703" WIDTH="125" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e41_beruf" HPOS="1265" VPOS="707" WIDTH="133" HEIGHT="43">
+          <String ID="s_e41_beruf" CONTENT="Maurer." HPOS="1265" VPOS="707" WIDTH="133" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_42" HPOS="1011" VPOS="735" WIDTH="358" HEIGHT="52">
+        <TextLine ID="e42_ort" HPOS="1011" VPOS="735" WIDTH="1" HEIGHT="49">
+          <String ID="s_e42_ort" CONTENT="Amt Lage" HPOS="1011" VPOS="735" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e42_gemeinde" HPOS="1011" VPOS="735" WIDTH="1" HEIGHT="49">
+          <String ID="s_e42_gemeinde" CONTENT="Bauerschaft Hedderhagen" HPOS="1011" VPOS="735" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e42_hausnr" HPOS="1011" VPOS="735" WIDTH="1" HEIGHT="49">
+          <String ID="s_e42_hausnr" CONTENT="34" HPOS="1011" VPOS="735" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e42_ortsteil" HPOS="1011" VPOS="735" WIDTH="1" HEIGHT="49">
+          <String ID="s_e42_ortsteil" CONTENT="Hardisserheide" HPOS="1011" VPOS="735" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e42_nachname" HPOS="1011" VPOS="735" WIDTH="84" HEIGHT="48">
+          <String ID="s_e42_nachname" CONTENT="Doß" HPOS="1011" VPOS="735" WIDTH="84" HEIGHT="48" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e42_vorname" HPOS="1109" VPOS="739" WIDTH="127" HEIGHT="45">
+          <String ID="s_e42_vorname" CONTENT="Gustav" HPOS="1109" VPOS="739" WIDTH="127" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e42_beruf" HPOS="1249" VPOS="738" WIDTH="120" HEIGHT="49">
+          <String ID="s_e42_beruf" CONTENT="Ziegler." HPOS="1249" VPOS="738" WIDTH="120" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_43" HPOS="957" VPOS="772" WIDTH="666" HEIGHT="54">
+        <TextLine ID="e43_ort" HPOS="957" VPOS="772" WIDTH="1" HEIGHT="48">
+          <String ID="s_e43_ort" CONTENT="Amt Lage" HPOS="957" VPOS="772" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e43_gemeinde" HPOS="957" VPOS="772" WIDTH="1" HEIGHT="48">
+          <String ID="s_e43_gemeinde" CONTENT="Bauerschaft Hedderhagen" HPOS="957" VPOS="772" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e43_hausnr" HPOS="957" VPOS="772" WIDTH="20" HEIGHT="41">
+          <String ID="s_e43_hausnr" CONTENT="35" HPOS="957" VPOS="772" WIDTH="20" HEIGHT="41" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e43_ortsteil" HPOS="1018" VPOS="772" WIDTH="194" HEIGHT="48">
+          <String ID="s_e43_ortsteil" CONTENT="Hardisserh" HPOS="1018" VPOS="772" WIDTH="194" HEIGHT="48" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e43_nachname" HPOS="1249" VPOS="776" WIDTH="113" HEIGHT="46">
+          <String ID="s_e43_nachname" CONTENT="Böger" HPOS="1249" VPOS="776" WIDTH="113" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e43_vorname" HPOS="1375" VPOS="780" WIDTH="120" HEIGHT="45">
+          <String ID="s_e43_vorname" CONTENT="Heinr." HPOS="1375" VPOS="780" WIDTH="120" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e43_beruf" HPOS="1511" VPOS="780" WIDTH="112" HEIGHT="46">
+          <String ID="s_e43_beruf" CONTENT="Ziegler." HPOS="1511" VPOS="780" WIDTH="112" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_44" HPOS="1014" VPOS="808" WIDTH="448" HEIGHT="54">
+        <TextLine ID="e44_ort" HPOS="1014" VPOS="808" WIDTH="1" HEIGHT="48">
+          <String ID="s_e44_ort" CONTENT="Amt Lage" HPOS="1014" VPOS="808" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e44_gemeinde" HPOS="1014" VPOS="808" WIDTH="1" HEIGHT="48">
+          <String ID="s_e44_gemeinde" CONTENT="Bauerschaft Hedderhagen" HPOS="1014" VPOS="808" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e44_hausnr" HPOS="1014" VPOS="808" WIDTH="1" HEIGHT="48">
+          <String ID="s_e44_hausnr" CONTENT="35" HPOS="1014" VPOS="808" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e44_ortsteil" HPOS="1014" VPOS="808" WIDTH="1" HEIGHT="48">
+          <String ID="s_e44_ortsteil" CONTENT="Hardisserh" HPOS="1014" VPOS="808" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e44_nachname" HPOS="1014" VPOS="808" WIDTH="148" HEIGHT="48">
+          <String ID="s_e44_nachname" CONTENT="Rettberg" HPOS="1014" VPOS="808" WIDTH="148" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e44_vorname" HPOS="1179" VPOS="810" WIDTH="152" HEIGHT="48">
+          <String ID="s_e44_vorname" CONTENT="Wilhelm" HPOS="1179" VPOS="810" WIDTH="152" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e44_beruf" HPOS="1343" VPOS="815" WIDTH="119" HEIGHT="47">
+          <String ID="s_e44_beruf" CONTENT="Ziegler." HPOS="1343" VPOS="815" WIDTH="119" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_45" HPOS="954" VPOS="847" WIDTH="661" HEIGHT="55">
+        <TextLine ID="e45_ort" HPOS="954" VPOS="847" WIDTH="1" HEIGHT="50">
+          <String ID="s_e45_ort" CONTENT="Amt Lage" HPOS="954" VPOS="847" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e45_gemeinde" HPOS="954" VPOS="847" WIDTH="1" HEIGHT="50">
+          <String ID="s_e45_gemeinde" CONTENT="Bauerschaft Hedderhagen" HPOS="954" VPOS="847" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e45_hausnr" HPOS="954" VPOS="847" WIDTH="21" HEIGHT="43">
+          <String ID="s_e45_hausnr" CONTENT="36" HPOS="954" VPOS="847" WIDTH="21" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e45_ortsteil" HPOS="1019" VPOS="847" WIDTH="194" HEIGHT="50">
+          <String ID="s_e45_ortsteil" CONTENT="Hardisserh" HPOS="1019" VPOS="847" WIDTH="194" HEIGHT="50" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e45_nachname" HPOS="1247" VPOS="848" WIDTH="134" HEIGHT="48">
+          <String ID="s_e45_nachname" CONTENT="Schulte" HPOS="1247" VPOS="848" WIDTH="134" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e45_vorname" HPOS="1395" VPOS="852" WIDTH="91" HEIGHT="48">
+          <String ID="s_e45_vorname" CONTENT="Fritz" HPOS="1395" VPOS="852" WIDTH="91" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e45_beruf" HPOS="1499" VPOS="853" WIDTH="116" HEIGHT="49">
+          <String ID="s_e45_beruf" CONTENT="Ziegler." HPOS="1499" VPOS="853" WIDTH="116" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_46" HPOS="1013" VPOS="882" WIDTH="410" HEIGHT="47">
+        <TextLine ID="e46_ort" HPOS="1013" VPOS="882" WIDTH="1" HEIGHT="45">
+          <String ID="s_e46_ort" CONTENT="Amt Lage" HPOS="1013" VPOS="882" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e46_gemeinde" HPOS="1013" VPOS="882" WIDTH="1" HEIGHT="45">
+          <String ID="s_e46_gemeinde" CONTENT="Bauerschaft Hedderhagen" HPOS="1013" VPOS="882" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e46_hausnr" HPOS="1013" VPOS="882" WIDTH="1" HEIGHT="45">
+          <String ID="s_e46_hausnr" CONTENT="36" HPOS="1013" VPOS="882" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e46_ortsteil" HPOS="1013" VPOS="882" WIDTH="1" HEIGHT="45">
+          <String ID="s_e46_ortsteil" CONTENT="Hardisserh" HPOS="1013" VPOS="882" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e46_nachname" HPOS="1013" VPOS="882" WIDTH="175" HEIGHT="45">
+          <String ID="s_e46_nachname" CONTENT="Nieländer" HPOS="1013" VPOS="882" WIDTH="175" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e46_vorname" HPOS="1199" VPOS="885" WIDTH="92" HEIGHT="43">
+          <String ID="s_e46_vorname" CONTENT="Fritz" HPOS="1199" VPOS="885" WIDTH="92" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e46_beruf" HPOS="1306" VPOS="885" WIDTH="117" HEIGHT="44">
+          <String ID="s_e46_beruf" CONTENT="Ziegler." HPOS="1306" VPOS="885" WIDTH="117" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_47" HPOS="955" VPOS="916" WIDTH="570" HEIGHT="55">
+        <TextLine ID="e47_ort" HPOS="955" VPOS="916" WIDTH="1" HEIGHT="48">
+          <String ID="s_e47_ort" CONTENT="Amt Lage" HPOS="955" VPOS="916" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e47_gemeinde" HPOS="955" VPOS="916" WIDTH="1" HEIGHT="48">
+          <String ID="s_e47_gemeinde" CONTENT="Bauerschaft Hedderhagen" HPOS="955" VPOS="916" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e47_hausnr" HPOS="955" VPOS="916" WIDTH="26" HEIGHT="43">
+          <String ID="s_e47_hausnr" CONTENT="37" HPOS="955" VPOS="916" WIDTH="26" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e47_nachname" HPOS="1013" VPOS="921" WIDTH="207" HEIGHT="47">
+          <String ID="s_e47_nachname" CONTENT="Watermann" HPOS="1013" VPOS="921" WIDTH="207" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e47_vorname" HPOS="1236" VPOS="922" WIDTH="155" HEIGHT="48">
+          <String ID="s_e47_vorname" CONTENT="Friedrich" HPOS="1236" VPOS="922" WIDTH="155" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e47_beruf" HPOS="1406" VPOS="924" WIDTH="119" HEIGHT="47">
+          <String ID="s_e47_beruf" CONTENT="Ziegler." HPOS="1406" VPOS="924" WIDTH="119" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_48" HPOS="954" VPOS="957" WIDTH="706" HEIGHT="55">
+        <TextLine ID="e48_ort" HPOS="954" VPOS="957" WIDTH="1" HEIGHT="48">
+          <String ID="s_e48_ort" CONTENT="Amt Lage" HPOS="954" VPOS="957" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e48_gemeinde" HPOS="954" VPOS="957" WIDTH="1" HEIGHT="48">
+          <String ID="s_e48_gemeinde" CONTENT="Bauerschaft Hedderhagen" HPOS="954" VPOS="957" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e48_hausnr" HPOS="954" VPOS="957" WIDTH="21" HEIGHT="43">
+          <String ID="s_e48_hausnr" CONTENT="38" HPOS="954" VPOS="957" WIDTH="21" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e48_ortsteil" HPOS="1018" VPOS="958" WIDTH="194" HEIGHT="48">
+          <String ID="s_e48_ortsteil" CONTENT="Hardisserh" HPOS="1018" VPOS="958" WIDTH="194" HEIGHT="48" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e48_nachname" HPOS="1244" VPOS="960" WIDTH="147" HEIGHT="48">
+          <String ID="s_e48_nachname" CONTENT="Höweler" HPOS="1244" VPOS="960" WIDTH="147" HEIGHT="48" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e48_vorname" HPOS="1404" VPOS="962" WIDTH="127" HEIGHT="48">
+          <String ID="s_e48_vorname" CONTENT="Bernh." HPOS="1404" VPOS="962" WIDTH="127" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e48_beruf" HPOS="1543" VPOS="964" WIDTH="117" HEIGHT="48">
+          <String ID="s_e48_beruf" CONTENT="Ziegler." HPOS="1543" VPOS="964" WIDTH="117" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_49" HPOS="954" VPOS="990" WIDTH="648" HEIGHT="59">
+        <TextLine ID="e49_ort" HPOS="954" VPOS="990" WIDTH="1" HEIGHT="50">
+          <String ID="s_e49_ort" CONTENT="Amt Lage" HPOS="954" VPOS="990" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e49_gemeinde" HPOS="954" VPOS="990" WIDTH="1" HEIGHT="50">
+          <String ID="s_e49_gemeinde" CONTENT="Bauerschaft Hedderhagen" HPOS="954" VPOS="990" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e49_hausnr" HPOS="954" VPOS="990" WIDTH="23" HEIGHT="42">
+          <String ID="s_e49_hausnr" CONTENT="39" HPOS="954" VPOS="990" WIDTH="23" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e49_ortsteil" HPOS="1019" VPOS="994" WIDTH="193" HEIGHT="50">
+          <String ID="s_e49_ortsteil" CONTENT="Hardisserh" HPOS="1019" VPOS="994" WIDTH="193" HEIGHT="50" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e49_nachname" HPOS="1246" VPOS="997" WIDTH="88" HEIGHT="47">
+          <String ID="s_e49_nachname" CONTENT="Koch" HPOS="1246" VPOS="997" WIDTH="88" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e49_vorname" HPOS="1346" VPOS="998" WIDTH="123" HEIGHT="48">
+          <String ID="s_e49_vorname" CONTENT="August" HPOS="1346" VPOS="998" WIDTH="123" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e49_beruf" HPOS="1486" VPOS="1001" WIDTH="116" HEIGHT="48">
+          <String ID="s_e49_beruf" CONTENT="Ziegler." HPOS="1486" VPOS="1001" WIDTH="116" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_50" HPOS="1013" VPOS="1030" WIDTH="371" HEIGHT="51">
+        <TextLine ID="e50_ort" HPOS="1013" VPOS="1030" WIDTH="1" HEIGHT="48">
+          <String ID="s_e50_ort" CONTENT="Amt Lage" HPOS="1013" VPOS="1030" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e50_gemeinde" HPOS="1013" VPOS="1030" WIDTH="1" HEIGHT="48">
+          <String ID="s_e50_gemeinde" CONTENT="Bauerschaft Hedderhagen" HPOS="1013" VPOS="1030" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e50_hausnr" HPOS="1013" VPOS="1030" WIDTH="1" HEIGHT="48">
+          <String ID="s_e50_hausnr" CONTENT="39" HPOS="1013" VPOS="1030" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e50_ortsteil" HPOS="1013" VPOS="1030" WIDTH="1" HEIGHT="48">
+          <String ID="s_e50_ortsteil" CONTENT="Hardisserh" HPOS="1013" VPOS="1030" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e50_nachname" HPOS="1013" VPOS="1030" WIDTH="103" HEIGHT="45">
+          <String ID="s_e50_nachname" CONTENT="Büker" HPOS="1013" VPOS="1030" WIDTH="103" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e50_vorname" HPOS="1129" VPOS="1032" WIDTH="125" HEIGHT="47">
+          <String ID="s_e50_vorname" CONTENT="August" HPOS="1129" VPOS="1032" WIDTH="125" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e50_beruf" HPOS="1266" VPOS="1033" WIDTH="118" HEIGHT="48">
+          <String ID="s_e50_beruf" CONTENT="Ziegler." HPOS="1266" VPOS="1033" WIDTH="118" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_51" HPOS="1010" VPOS="1108" WIDTH="424" HEIGHT="47">
+        <TextLine ID="e51_ort" HPOS="1010" VPOS="1108" WIDTH="1" HEIGHT="46">
+          <String ID="s_e51_ort" CONTENT="Amt Lage" HPOS="1010" VPOS="1108" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e51_gemeinde" HPOS="1010" VPOS="1108" WIDTH="1" HEIGHT="46">
+          <String ID="s_e51_gemeinde" CONTENT="Bauerschaft Hedderhagen" HPOS="1010" VPOS="1108" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e51_hausnr" HPOS="1010" VPOS="1108" WIDTH="1" HEIGHT="46">
+          <String ID="s_e51_hausnr" CONTENT="40" HPOS="1010" VPOS="1108" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e51_eigentuemer" HPOS="1010" VPOS="1108" WIDTH="1" HEIGHT="46">
+          <String ID="s_e51_eigentuemer" CONTENT="Pferdehändler Meier, Lage." HPOS="1010" VPOS="1108" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e51_nachname" HPOS="1010" VPOS="1108" WIDTH="139" HEIGHT="40">
+          <String ID="s_e51_nachname" CONTENT="Kramer" HPOS="1010" VPOS="1108" WIDTH="139" HEIGHT="40" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e51_vorname" HPOS="1164" VPOS="1108" WIDTH="89" HEIGHT="43">
+          <String ID="s_e51_vorname" CONTENT="Fritz" HPOS="1164" VPOS="1108" WIDTH="89" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e51_beruf" HPOS="1268" VPOS="1109" WIDTH="166" HEIGHT="46">
+          <String ID="s_e51_beruf" CONTENT="Ziegelmstr." HPOS="1268" VPOS="1109" WIDTH="166" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_52" HPOS="1018" VPOS="1140" WIDTH="396" HEIGHT="51">
+        <TextLine ID="e52_ort" HPOS="1018" VPOS="1140" WIDTH="1" HEIGHT="51">
+          <String ID="s_e52_ort" CONTENT="Amt Lage" HPOS="1018" VPOS="1140" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e52_text" HPOS="1018" VPOS="1140" WIDTH="396" HEIGHT="51">
+          <String ID="s_e52_text" CONTENT="(Schulgemeinde) Schule." HPOS="1018" VPOS="1140" WIDTH="396" HEIGHT="51" WC="1.00" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_53" HPOS="1004" VPOS="1177" WIDTH="323" HEIGHT="53">
+        <TextLine ID="e53_ort" HPOS="1004" VPOS="1177" WIDTH="1" HEIGHT="50">
+          <String ID="s_e53_ort" CONTENT="Amt Lage" HPOS="1004" VPOS="1177" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e53_gemeinde" HPOS="1004" VPOS="1177" WIDTH="1" HEIGHT="50">
+          <String ID="s_e53_gemeinde" CONTENT="Bauerschaft Hedderhagen" HPOS="1004" VPOS="1177" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e53_hausnr" HPOS="1004" VPOS="1177" WIDTH="1" HEIGHT="50">
+          <String ID="s_e53_hausnr" CONTENT="40" HPOS="1004" VPOS="1177" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e53_eigentuemer" HPOS="1004" VPOS="1177" WIDTH="1" HEIGHT="50">
+          <String ID="s_e53_eigentuemer" CONTENT="Pferdehändler Meier, Lage." HPOS="1004" VPOS="1177" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e53_nachname" HPOS="1004" VPOS="1177" WIDTH="105" HEIGHT="50">
+          <String ID="s_e53_nachname" CONTENT="Reese" HPOS="1004" VPOS="1177" WIDTH="105" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e53_vorname" HPOS="1122" VPOS="1180" WIDTH="84" HEIGHT="46">
+          <String ID="s_e53_vorname" CONTENT="Chr." HPOS="1122" VPOS="1180" WIDTH="84" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e53_beruf" HPOS="1220" VPOS="1182" WIDTH="107" HEIGHT="48">
+          <String ID="s_e53_beruf" CONTENT="Lehrer." HPOS="1220" VPOS="1182" WIDTH="107" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_54" HPOS="948" VPOS="1485" WIDTH="707" HEIGHT="163">
+        <TextLine ID="e54_ort" HPOS="948" VPOS="1485" WIDTH="1" HEIGHT="54">
+          <String ID="s_e54_ort" CONTENT="Amt Lage" HPOS="948" VPOS="1485" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e54_zusatz" HPOS="1009" VPOS="1597" WIDTH="435" HEIGHT="51">
+          <String ID="s_e54_zusatz" CONTENT="* Amtsger.: Detmold 1. - Schiedsmann: Niewald. - Pfarr- u. Schulbezirk: Heiden. Einwohnerzahl 1895: 102." HPOS="1009" VPOS="1597" WIDTH="435" HEIGHT="51" WC="1.00" TAGREFS="SP_zusatz"/>
+        </TextLine>
+        <TextLine ID="e54_text" HPOS="948" VPOS="1485" WIDTH="707" HEIGHT="54">
+          <String ID="s_e54_text" CONTENT="Hüls-Heiden. - Post, Standesamt: Heiden." HPOS="948" VPOS="1485" WIDTH="707" HEIGHT="54" WC="1.00" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_55" HPOS="1000" VPOS="1742" WIDTH="469" HEIGHT="51">
+        <TextLine ID="e55_ort" HPOS="1000" VPOS="1742" WIDTH="1" HEIGHT="50">
+          <String ID="s_e55_ort" CONTENT="Amt Lage" HPOS="1000" VPOS="1742" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e55_gemeinde" HPOS="1000" VPOS="1742" WIDTH="1" HEIGHT="50">
+          <String ID="s_e55_gemeinde" CONTENT="Bauerschaft Hedderhagen" HPOS="1000" VPOS="1742" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e55_hausnr" HPOS="1000" VPOS="1742" WIDTH="1" HEIGHT="50">
+          <String ID="s_e55_hausnr" CONTENT="4" HPOS="1000" VPOS="1742" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e55_eigentuemer" HPOS="1000" VPOS="1742" WIDTH="1" HEIGHT="50">
+          <String ID="s_e55_eigentuemer" CONTENT="Kfm. Friedr. Hüls, Lage" HPOS="1000" VPOS="1742" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e55_nachname" HPOS="1000" VPOS="1742" WIDTH="180" HEIGHT="48">
+          <String ID="s_e55_nachname" CONTENT="Kronshage" HPOS="1000" VPOS="1742" WIDTH="180" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e55_vorname" HPOS="1194" VPOS="1742" WIDTH="139" HEIGHT="50">
+          <String ID="s_e55_vorname" CONTENT="Heinrich" HPOS="1194" VPOS="1742" WIDTH="139" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e55_beruf" HPOS="1346" VPOS="1744" WIDTH="123" HEIGHT="49">
+          <String ID="s_e55_beruf" CONTENT="Pächter." HPOS="1346" VPOS="1744" WIDTH="123" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_56" HPOS="964" VPOS="1779" WIDTH="440" HEIGHT="48">
+        <TextLine ID="e56_ort" HPOS="964" VPOS="1779" WIDTH="1" HEIGHT="46">
+          <String ID="s_e56_ort" CONTENT="Amt Lage" HPOS="964" VPOS="1779" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e56_gemeinde" HPOS="964" VPOS="1779" WIDTH="1" HEIGHT="46">
+          <String ID="s_e56_gemeinde" CONTENT="Bauerschaft Hedderhagen" HPOS="964" VPOS="1779" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e56_hausnr" HPOS="964" VPOS="1781" WIDTH="0" HEIGHT="38">
+          <String ID="s_e56_hausnr" CONTENT="5" HPOS="964" VPOS="1781" WIDTH="0" HEIGHT="38" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e56_nachname" HPOS="1001" VPOS="1779" WIDTH="117" HEIGHT="44">
+          <String ID="s_e56_nachname" CONTENT="Strate" HPOS="1001" VPOS="1779" WIDTH="117" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e56_vorname" HPOS="1134" VPOS="1780" WIDTH="83" HEIGHT="46">
+          <String ID="s_e56_vorname" CONTENT="Fritz" HPOS="1134" VPOS="1780" WIDTH="83" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e56_beruf" HPOS="1229" VPOS="1783" WIDTH="175" HEIGHT="44">
+          <String ID="s_e56_beruf" CONTENT="Landwirth." HPOS="1229" VPOS="1783" WIDTH="175" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_57" HPOS="1001" VPOS="1817" WIDTH="456" HEIGHT="47">
+        <TextLine ID="e57_ort" HPOS="1001" VPOS="1817" WIDTH="1" HEIGHT="47">
+          <String ID="s_e57_ort" CONTENT="Amt Lage" HPOS="1001" VPOS="1817" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e57_gemeinde" HPOS="1001" VPOS="1817" WIDTH="1" HEIGHT="47">
+          <String ID="s_e57_gemeinde" CONTENT="Bauerschaft Hedderhagen" HPOS="1001" VPOS="1817" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e57_hausnr" HPOS="1001" VPOS="1817" WIDTH="1" HEIGHT="47">
+          <String ID="s_e57_hausnr" CONTENT="5" HPOS="1001" VPOS="1817" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e57_nachname" HPOS="1001" VPOS="1817" WIDTH="114" HEIGHT="46">
+          <String ID="s_e57_nachname" CONTENT="Strate" HPOS="1001" VPOS="1817" WIDTH="114" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e57_vorname" HPOS="1127" VPOS="1817" WIDTH="130" HEIGHT="47">
+          <String ID="s_e57_vorname" CONTENT="Konrad" HPOS="1127" VPOS="1817" WIDTH="130" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e57_beruf" HPOS="1271" VPOS="1817" WIDTH="186" HEIGHT="47">
+          <String ID="s_e57_beruf" CONTENT="Tagelöhner." HPOS="1271" VPOS="1817" WIDTH="186" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_58" HPOS="1000" VPOS="1888" WIDTH="446" HEIGHT="50">
+        <TextLine ID="e58_ort" HPOS="1000" VPOS="1888" WIDTH="1" HEIGHT="48">
+          <String ID="s_e58_ort" CONTENT="Amt Lage" HPOS="1000" VPOS="1888" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e58_gemeinde" HPOS="1000" VPOS="1888" WIDTH="1" HEIGHT="48">
+          <String ID="s_e58_gemeinde" CONTENT="Bauerschaft Hedderhagen" HPOS="1000" VPOS="1888" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e58_hausnr" HPOS="1000" VPOS="1888" WIDTH="1" HEIGHT="48">
+          <String ID="s_e58_hausnr" CONTENT="5" HPOS="1000" VPOS="1888" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e58_eigentuemer" HPOS="1000" VPOS="1888" WIDTH="1" HEIGHT="48">
+          <String ID="s_e58_eigentuemer" CONTENT="Hackemak, Bentrup" HPOS="1000" VPOS="1888" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e58_nachname" HPOS="1000" VPOS="1888" WIDTH="181" HEIGHT="42">
+          <String ID="s_e58_nachname" CONTENT="Lütkemeier" HPOS="1000" VPOS="1888" WIDTH="181" HEIGHT="42" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e58_vorname" HPOS="1195" VPOS="1891" WIDTH="127" HEIGHT="44">
+          <String ID="s_e58_vorname" CONTENT="Konrad" HPOS="1195" VPOS="1891" WIDTH="127" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e58_beruf" HPOS="1336" VPOS="1890" WIDTH="110" HEIGHT="48">
+          <String ID="s_e58_beruf" CONTENT="Knecht." HPOS="1336" VPOS="1890" WIDTH="110" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_59" HPOS="999" VPOS="1925" WIDTH="359" HEIGHT="48">
+        <TextLine ID="e59_ort" HPOS="999" VPOS="1925" WIDTH="1" HEIGHT="46">
+          <String ID="s_e59_ort" CONTENT="Amt Lage" HPOS="999" VPOS="1925" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e59_gemeinde" HPOS="999" VPOS="1925" WIDTH="1" HEIGHT="46">
+          <String ID="s_e59_gemeinde" CONTENT="Bauerschaft Hedderhagen" HPOS="999" VPOS="1925" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e59_hausnr" HPOS="999" VPOS="1925" WIDTH="1" HEIGHT="46">
+          <String ID="s_e59_hausnr" CONTENT="5" HPOS="999" VPOS="1925" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e59_eigentuemer" HPOS="999" VPOS="1925" WIDTH="1" HEIGHT="46">
+          <String ID="s_e59_eigentuemer" CONTENT="Hackemak, Bentrup" HPOS="999" VPOS="1925" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e59_nachname" HPOS="999" VPOS="1925" WIDTH="143" HEIGHT="43">
+          <String ID="s_e59_nachname" CONTENT="Reckefuß" HPOS="999" VPOS="1925" WIDTH="143" HEIGHT="43" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e59_vorname" HPOS="1154" VPOS="1926" WIDTH="81" HEIGHT="43">
+          <String ID="s_e59_vorname" CONTENT="Fritz" HPOS="1154" VPOS="1926" WIDTH="81" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e59_beruf" HPOS="1249" VPOS="1927" WIDTH="109" HEIGHT="46">
+          <String ID="s_e59_beruf" CONTENT="Knecht." HPOS="1249" VPOS="1927" WIDTH="109" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_60" HPOS="998" VPOS="1960" WIDTH="616" HEIGHT="54">
+        <TextLine ID="e60_ort" HPOS="998" VPOS="1960" WIDTH="1" HEIGHT="49">
+          <String ID="s_e60_ort" CONTENT="Amt Lage" HPOS="998" VPOS="1960" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e60_gemeinde" HPOS="998" VPOS="1960" WIDTH="1" HEIGHT="49">
+          <String ID="s_e60_gemeinde" CONTENT="Bauerschaft Hedderhagen" HPOS="998" VPOS="1960" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e60_hausnr" HPOS="998" VPOS="1960" WIDTH="1" HEIGHT="49">
+          <String ID="s_e60_hausnr" CONTENT="5" HPOS="998" VPOS="1960" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e60_eigentuemer" HPOS="998" VPOS="1960" WIDTH="1" HEIGHT="49">
+          <String ID="s_e60_eigentuemer" CONTENT="Hackemak, Bentrup" HPOS="998" VPOS="1960" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e60_nachname" HPOS="998" VPOS="1960" WIDTH="216" HEIGHT="49">
+          <String ID="s_e60_nachname" CONTENT="Stührenberg" HPOS="998" VPOS="1960" WIDTH="216" HEIGHT="49" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e60_vorname" HPOS="1227" VPOS="1964" WIDTH="161" HEIGHT="48">
+          <String ID="s_e60_vorname" CONTENT="Hermann" HPOS="1227" VPOS="1964" WIDTH="161" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e60_beruf" HPOS="1405" VPOS="1965" WIDTH="209" HEIGHT="49">
+          <String ID="s_e60_beruf" CONTENT="Ziegelmeister." HPOS="1405" VPOS="1965" WIDTH="209" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_61" HPOS="995" VPOS="1998" WIDTH="494" HEIGHT="55">
+        <TextLine ID="e61_ort" HPOS="995" VPOS="1998" WIDTH="1" HEIGHT="52">
+          <String ID="s_e61_ort" CONTENT="Amt Lage" HPOS="995" VPOS="1998" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e61_gemeinde" HPOS="995" VPOS="1998" WIDTH="1" HEIGHT="52">
+          <String ID="s_e61_gemeinde" CONTENT="Bauerschaft Hedderhagen" HPOS="995" VPOS="1998" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e61_hausnr" HPOS="995" VPOS="1998" WIDTH="1" HEIGHT="52">
+          <String ID="s_e61_hausnr" CONTENT="5" HPOS="995" VPOS="1998" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e61_eigentuemer" HPOS="995" VPOS="1998" WIDTH="1" HEIGHT="52">
+          <String ID="s_e61_eigentuemer" CONTENT="Hackemak, Bentrup" HPOS="995" VPOS="1998" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e61_nachname" HPOS="995" VPOS="1998" WIDTH="93" HEIGHT="52">
+          <String ID="s_e61_nachname" CONTENT="Vogt" HPOS="995" VPOS="1998" WIDTH="93" HEIGHT="52" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e61_vorname" HPOS="1102" VPOS="1999" WIDTH="160" HEIGHT="51">
+          <String ID="s_e61_vorname" CONTENT="Christoph" HPOS="1102" VPOS="1999" WIDTH="160" HEIGHT="51" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e61_beruf" HPOS="1277" VPOS="2001" WIDTH="212" HEIGHT="52">
+          <String ID="s_e61_beruf" CONTENT="Ziegelmeister." HPOS="1277" VPOS="2001" WIDTH="212" HEIGHT="52" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_62" HPOS="707" VPOS="2264" WIDTH="1" HEIGHT="63">
+        <TextLine ID="e62_ort" HPOS="707" VPOS="2264" WIDTH="1" HEIGHT="63">
+          <String ID="s_e62_ort" CONTENT="Amt Lage" HPOS="707" VPOS="2264" WIDTH="1" HEIGHT="63" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_63" HPOS="230" VPOS="2336" WIDTH="644" HEIGHT="47">
+        <TextLine ID="e63_ort" HPOS="230" VPOS="2336" WIDTH="1" HEIGHT="47">
+          <String ID="s_e63_ort" CONTENT="Amt Lage" HPOS="230" VPOS="2336" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e63_gemeinde" HPOS="230" VPOS="2336" WIDTH="1" HEIGHT="47">
+          <String ID="s_e63_gemeinde" CONTENT="auter" HPOS="230" VPOS="2336" WIDTH="1" HEIGHT="47" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e63_text" HPOS="230" VPOS="2336" WIDTH="644" HEIGHT="47">
+          <String ID="s_e63_text" CONTENT="sorsteher: riedr. Berkenkamp. le-" HPOS="230" VPOS="2336" WIDTH="644" HEIGHT="47" WC="0.75" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_64" HPOS="182" VPOS="2373" WIDTH="696" HEIGHT="52">
+        <TextLine ID="e64_ort" HPOS="182" VPOS="2373" WIDTH="1" HEIGHT="52">
+          <String ID="s_e64_ort" CONTENT="Amt Lage" HPOS="182" VPOS="2373" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e64_gemeinde" HPOS="182" VPOS="2373" WIDTH="1" HEIGHT="52">
+          <String ID="s_e64_gemeinde" CONTENT="auter" HPOS="182" VPOS="2373" WIDTH="1" HEIGHT="52" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e64_text" HPOS="182" VPOS="2373" WIDTH="696" HEIGHT="52">
+          <String ID="s_e64_text" CONTENT="eleindevertreter: Ernst Avenhaus jun., Gust." HPOS="182" VPOS="2373" WIDTH="696" HEIGHT="52" WC="0.95" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_65" HPOS="210" VPOS="2407" WIDTH="660" HEIGHT="53">
+        <TextLine ID="e65_ort" HPOS="210" VPOS="2407" WIDTH="1" HEIGHT="53">
+          <String ID="s_e65_ort" CONTENT="Amt Lage" HPOS="210" VPOS="2407" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e65_gemeinde" HPOS="210" VPOS="2407" WIDTH="1" HEIGHT="53">
+          <String ID="s_e65_gemeinde" CONTENT="auter" HPOS="210" VPOS="2407" WIDTH="1" HEIGHT="53" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e65_text" HPOS="210" VPOS="2407" WIDTH="660" HEIGHT="53">
+          <String ID="s_e65_text" CONTENT="rone Wilh. Moritz, Fritz Ernst" HPOS="210" VPOS="2407" WIDTH="660" HEIGHT="53" WC="0.95" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_66" HPOS="182" VPOS="2425" WIDTH="584" HEIGHT="53">
+        <TextLine ID="e66_ort" HPOS="182" VPOS="2425" WIDTH="1" HEIGHT="53">
+          <String ID="s_e66_ort" CONTENT="Amt Lage" HPOS="182" VPOS="2425" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e66_gemeinde" HPOS="182" VPOS="2425" WIDTH="1" HEIGHT="53">
+          <String ID="s_e66_gemeinde" CONTENT="auter" HPOS="182" VPOS="2425" WIDTH="1" HEIGHT="53" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e66_text" HPOS="182" VPOS="2425" WIDTH="584" HEIGHT="53">
+          <String ID="s_e66_text" CONTENT="Moritz Neese," HPOS="182" VPOS="2425" WIDTH="584" HEIGHT="53" WC="0.92" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_67" HPOS="298" VPOS="2446" WIDTH="578" HEIGHT="49">
+        <TextLine ID="e67_ort" HPOS="298" VPOS="2446" WIDTH="1" HEIGHT="49">
+          <String ID="s_e67_ort" CONTENT="Amt Lage" HPOS="298" VPOS="2446" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e67_gemeinde" HPOS="298" VPOS="2446" WIDTH="1" HEIGHT="49">
+          <String ID="s_e67_gemeinde" CONTENT="auter" HPOS="298" VPOS="2446" WIDTH="1" HEIGHT="49" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e67_text" HPOS="298" VPOS="2446" WIDTH="578" HEIGHT="49">
+          <String ID="s_e67_text" CONTENT="5 seinr. Sültemeier, Gstw. Büngener," HPOS="298" VPOS="2446" WIDTH="578" HEIGHT="49" WC="0.68" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_68" HPOS="180" VPOS="2463" WIDTH="62" HEIGHT="43">
+        <TextLine ID="e68_ort" HPOS="180" VPOS="2463" WIDTH="1" HEIGHT="43">
+          <String ID="s_e68_ort" CONTENT="Amt Lage" HPOS="180" VPOS="2463" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e68_gemeinde" HPOS="180" VPOS="2463" WIDTH="1" HEIGHT="43">
+          <String ID="s_e68_gemeinde" CONTENT="auter" HPOS="180" VPOS="2463" WIDTH="1" HEIGHT="43" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e68_text" HPOS="180" VPOS="2463" WIDTH="62" HEIGHT="43">
+          <String ID="s_e68_text" CONTENT="Ri rd" HPOS="180" VPOS="2463" WIDTH="62" HEIGHT="43" WC="0.51" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_69" HPOS="274" VPOS="2482" WIDTH="602" HEIGHT="49">
+        <TextLine ID="e69_ort" HPOS="274" VPOS="2482" WIDTH="1" HEIGHT="49">
+          <String ID="s_e69_ort" CONTENT="Amt Lage" HPOS="274" VPOS="2482" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e69_gemeinde" HPOS="274" VPOS="2482" WIDTH="1" HEIGHT="49">
+          <String ID="s_e69_gemeinde" CONTENT="auter" HPOS="274" VPOS="2482" WIDTH="1" HEIGHT="49" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e69_text" HPOS="274" VPOS="2482" WIDTH="602" HEIGHT="49">
+          <String ID="s_e69_text" CONTENT="ek, Sim. Büker, Heinr. Avenhaus," HPOS="274" VPOS="2482" WIDTH="602" HEIGHT="49" WC="0.89" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_70" HPOS="204" VPOS="2514" WIDTH="318" HEIGHT="50">
+        <TextLine ID="e70_ort" HPOS="204" VPOS="2514" WIDTH="1" HEIGHT="50">
+          <String ID="s_e70_ort" CONTENT="Amt Lage" HPOS="204" VPOS="2514" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e70_gemeinde" HPOS="204" VPOS="2514" WIDTH="1" HEIGHT="50">
+          <String ID="s_e70_gemeinde" CONTENT="auter" HPOS="204" VPOS="2514" WIDTH="1" HEIGHT="50" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e70_text" HPOS="204" VPOS="2514" WIDTH="318" HEIGHT="50">
+          <String ID="s_e70_text" CONTENT="einr. Hackemack, H." HPOS="204" VPOS="2514" WIDTH="318" HEIGHT="50" WC="0.99" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_71" HPOS="196" VPOS="2527" WIDTH="674" HEIGHT="47">
+        <TextLine ID="e71_ort" HPOS="196" VPOS="2527" WIDTH="1" HEIGHT="47">
+          <String ID="s_e71_ort" CONTENT="Amt Lage" HPOS="196" VPOS="2527" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e71_gemeinde" HPOS="196" VPOS="2527" WIDTH="1" HEIGHT="47">
+          <String ID="s_e71_gemeinde" CONTENT="auter" HPOS="196" VPOS="2527" WIDTH="1" HEIGHT="47" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e71_text" HPOS="196" VPOS="2527" WIDTH="674" HEIGHT="47">
+          <String ID="s_e71_text" CONTENT="1 c . Schäfer. Bauer-" HPOS="196" VPOS="2527" WIDTH="674" HEIGHT="47" WC="0.17" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_72" HPOS="240" VPOS="2555" WIDTH="625" HEIGHT="48">
+        <TextLine ID="e72_ort" HPOS="240" VPOS="2555" WIDTH="1" HEIGHT="48">
+          <String ID="s_e72_ort" CONTENT="Amt Lage" HPOS="240" VPOS="2555" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e72_gemeinde" HPOS="240" VPOS="2555" WIDTH="1" HEIGHT="48">
+          <String ID="s_e72_gemeinde" CONTENT="auter" HPOS="240" VPOS="2555" WIDTH="1" HEIGHT="48" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e72_text" HPOS="240" VPOS="2555" WIDTH="625" HEIGHT="48">
+          <String ID="s_e72_text" CONTENT="er Prampe Nr. 5. Polizeid.: Hüls" HPOS="240" VPOS="2555" WIDTH="625" HEIGHT="48" WC="0.47" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_73" HPOS="179" VPOS="2571" WIDTH="137" HEIGHT="49">
+        <TextLine ID="e73_ort" HPOS="179" VPOS="2571" WIDTH="1" HEIGHT="49">
+          <String ID="s_e73_ort" CONTENT="Amt Lage" HPOS="179" VPOS="2571" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e73_gemeinde" HPOS="179" VPOS="2571" WIDTH="1" HEIGHT="49">
+          <String ID="s_e73_gemeinde" CONTENT="auter" HPOS="179" VPOS="2571" WIDTH="1" HEIGHT="49" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e73_text" HPOS="179" VPOS="2571" WIDTH="137" HEIGHT="49">
+          <String ID="s_e73_text" CONTENT="Nr. 20." HPOS="179" VPOS="2571" WIDTH="137" HEIGHT="49" WC="1.00" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_74" HPOS="178" VPOS="2600" WIDTH="689" HEIGHT="47">
+        <TextLine ID="e74_ort" HPOS="178" VPOS="2600" WIDTH="1" HEIGHT="47">
+          <String ID="s_e74_ort" CONTENT="Amt Lage" HPOS="178" VPOS="2600" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e74_gemeinde" HPOS="178" VPOS="2600" WIDTH="1" HEIGHT="47">
+          <String ID="s_e74_gemeinde" CONTENT="auter" HPOS="178" VPOS="2600" WIDTH="1" HEIGHT="47" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e74_text" HPOS="178" VPOS="2600" WIDTH="689" HEIGHT="47">
+          <String ID="s_e74_text" CONTENT="Nr. Postagent.: Gastw. Büngener" HPOS="178" VPOS="2600" WIDTH="689" HEIGHT="47" WC="1.00" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_75" HPOS="176" VPOS="2633" WIDTH="695" HEIGHT="43">
+        <TextLine ID="e75_ort" HPOS="176" VPOS="2633" WIDTH="1" HEIGHT="43">
+          <String ID="s_e75_ort" CONTENT="Amt Lage" HPOS="176" VPOS="2633" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e75_gemeinde" HPOS="176" VPOS="2633" WIDTH="1" HEIGHT="43">
+          <String ID="s_e75_gemeinde" CONTENT="auter" HPOS="176" VPOS="2633" WIDTH="1" HEIGHT="43" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e75_text" HPOS="176" VPOS="2633" WIDTH="695" HEIGHT="43">
+          <String ID="s_e75_text" CONTENT="K Amtsger.: Lage. Standesamt:" HPOS="176" VPOS="2633" WIDTH="695" HEIGHT="43" WC="0.36" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_76" HPOS="219" VPOS="2659" WIDTH="432" HEIGHT="48">
+        <TextLine ID="e76_ort" HPOS="219" VPOS="2659" WIDTH="1" HEIGHT="48">
+          <String ID="s_e76_ort" CONTENT="Amt Lage" HPOS="219" VPOS="2659" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e76_gemeinde" HPOS="219" VPOS="2659" WIDTH="1" HEIGHT="48">
+          <String ID="s_e76_gemeinde" CONTENT="auter" HPOS="219" VPOS="2659" WIDTH="1" HEIGHT="48" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e76_text" HPOS="219" VPOS="2659" WIDTH="432" HEIGHT="48">
+          <String ID="s_e76_text" CONTENT="n. Lilh. Büngener Nr. 18." HPOS="219" VPOS="2659" WIDTH="432" HEIGHT="48" WC="0.74" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_77" HPOS="193" VPOS="2677" WIDTH="676" HEIGHT="41">
+        <TextLine ID="e77_ort" HPOS="193" VPOS="2677" WIDTH="1" HEIGHT="41">
+          <String ID="s_e77_ort" CONTENT="Amt Lage" HPOS="193" VPOS="2677" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e77_gemeinde" HPOS="193" VPOS="2677" WIDTH="1" HEIGHT="41">
+          <String ID="s_e77_gemeinde" CONTENT="auter" HPOS="193" VPOS="2677" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e77_text" HPOS="193" VPOS="2677" WIDTH="676" HEIGHT="41">
+          <String ID="s_e77_text" CONTENT="Ur Schiedm.:" HPOS="193" VPOS="2677" WIDTH="676" HEIGHT="41" WC="0.73" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_78" HPOS="257" VPOS="2698" WIDTH="604" HEIGHT="50">
+        <TextLine ID="e78_ort" HPOS="257" VPOS="2698" WIDTH="1" HEIGHT="50">
+          <String ID="s_e78_ort" CONTENT="Amt Lage" HPOS="257" VPOS="2698" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e78_gemeinde" HPOS="257" VPOS="2698" WIDTH="1" HEIGHT="50">
+          <String ID="s_e78_gemeinde" CONTENT="auter" HPOS="257" VPOS="2698" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e78_text" HPOS="257" VPOS="2698" WIDTH="604" HEIGHT="50">
+          <String ID="s_e78_text" CONTENT="en nördl. Theil in Hörstmar, für den" HPOS="257" VPOS="2698" WIDTH="604" HEIGHT="50" WC="0.84" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_79" HPOS="191" VPOS="2723" WIDTH="103" HEIGHT="43">
+        <TextLine ID="e79_ort" HPOS="191" VPOS="2723" WIDTH="1" HEIGHT="43">
+          <String ID="s_e79_ort" CONTENT="Amt Lage" HPOS="191" VPOS="2723" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e79_gemeinde" HPOS="191" VPOS="2723" WIDTH="1" HEIGHT="43">
+          <String ID="s_e79_gemeinde" CONTENT="auter" HPOS="191" VPOS="2723" WIDTH="1" HEIGHT="43" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e79_text" HPOS="191" VPOS="2723" WIDTH="103" HEIGHT="43">
+          <String ID="s_e79_text" CONTENT="üdl. 111" HPOS="191" VPOS="2723" WIDTH="103" HEIGHT="43" WC="0.93" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_80" HPOS="205" VPOS="2741" WIDTH="669" HEIGHT="53">
+        <TextLine ID="e80_ort" HPOS="205" VPOS="2741" WIDTH="1" HEIGHT="53">
+          <String ID="s_e80_ort" CONTENT="Amt Lage" HPOS="205" VPOS="2741" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e80_gemeinde" HPOS="205" VPOS="2741" WIDTH="1" HEIGHT="53">
+          <String ID="s_e80_gemeinde" CONTENT="auter" HPOS="205" VPOS="2741" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e80_text" HPOS="205" VPOS="2741" WIDTH="669" HEIGHT="53">
+          <String ID="s_e80_text" CONTENT="a Niewald. Pfarrbez.. Heiden." HPOS="205" VPOS="2741" WIDTH="669" HEIGHT="53" WC="0.96" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_81" HPOS="229" VPOS="2764" WIDTH="87" HEIGHT="42">
+        <TextLine ID="e81_ort" HPOS="229" VPOS="2764" WIDTH="1" HEIGHT="42">
+          <String ID="s_e81_ort" CONTENT="Amt Lage" HPOS="229" VPOS="2764" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e81_gemeinde" HPOS="229" VPOS="2764" WIDTH="1" HEIGHT="42">
+          <String ID="s_e81_gemeinde" CONTENT="auter" HPOS="229" VPOS="2764" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e81_text" HPOS="229" VPOS="2764" WIDTH="87" HEIGHT="42">
+          <String ID="s_e81_text" CONTENT="toi Ke." HPOS="229" VPOS="2764" WIDTH="87" HEIGHT="42" WC="0.70" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_82" HPOS="355" VPOS="2779" WIDTH="516" HEIGHT="43">
+        <TextLine ID="e82_ort" HPOS="355" VPOS="2779" WIDTH="1" HEIGHT="43">
+          <String ID="s_e82_ort" CONTENT="Amt Lage" HPOS="355" VPOS="2779" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e82_gemeinde" HPOS="355" VPOS="2779" WIDTH="1" HEIGHT="43">
+          <String ID="s_e82_gemeinde" CONTENT="auter" HPOS="355" VPOS="2779" WIDTH="1" HEIGHT="43" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e82_text" HPOS="355" VPOS="2779" WIDTH="516" HEIGHT="43">
+          <String ID="s_e82_text" CONTENT="sturhahn, Hilfsprediger Jeenicke," HPOS="355" VPOS="2779" WIDTH="516" HEIGHT="43" WC="0.92" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_83" HPOS="256" VPOS="2806" WIDTH="599" HEIGHT="56">
+        <TextLine ID="e83_ort" HPOS="256" VPOS="2806" WIDTH="1" HEIGHT="56">
+          <String ID="s_e83_ort" CONTENT="Amt Lage" HPOS="256" VPOS="2806" WIDTH="1" HEIGHT="56" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e83_gemeinde" HPOS="256" VPOS="2806" WIDTH="1" HEIGHT="56">
+          <String ID="s_e83_gemeinde" CONTENT="auter" HPOS="256" VPOS="2806" WIDTH="1" HEIGHT="56" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e83_text" HPOS="256" VPOS="2806" WIDTH="599" HEIGHT="56">
+          <String ID="s_e83_text" CONTENT="Schulbe Heiden. Kantor Schelling" HPOS="256" VPOS="2806" WIDTH="599" HEIGHT="56" WC="0.90" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_84" HPOS="940" VPOS="2352" WIDTH="703" HEIGHT="45">
+        <TextLine ID="e84_ort" HPOS="940" VPOS="2352" WIDTH="1" HEIGHT="45">
+          <String ID="s_e84_ort" CONTENT="Amt Lage" HPOS="940" VPOS="2352" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e84_gemeinde" HPOS="940" VPOS="2352" WIDTH="1" HEIGHT="45">
+          <String ID="s_e84_gemeinde" CONTENT="auter" HPOS="940" VPOS="2352" WIDTH="1" HEIGHT="45" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e84_text" HPOS="940" VPOS="2352" WIDTH="703" HEIGHT="45">
+          <String ID="s_e84_text" CONTENT="Küster Sallerländer, Nebenlehrer Tempel." HPOS="940" VPOS="2352" WIDTH="703" HEIGHT="45" WC="0.94" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_85" HPOS="999" VPOS="2389" WIDTH="643" HEIGHT="42">
+        <TextLine ID="e85_ort" HPOS="999" VPOS="2389" WIDTH="1" HEIGHT="42">
+          <String ID="s_e85_ort" CONTENT="Amt Lage" HPOS="999" VPOS="2389" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e85_gemeinde" HPOS="999" VPOS="2389" WIDTH="1" HEIGHT="42">
+          <String ID="s_e85_gemeinde" CONTENT="auter" HPOS="999" VPOS="2389" WIDTH="1" HEIGHT="42" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e85_text" HPOS="999" VPOS="2389" WIDTH="643" HEIGHT="42">
+          <String ID="s_e85_text" CONTENT="Darlehnskassenverein zu Heiden, e. G." HPOS="999" VPOS="2389" WIDTH="643" HEIGHT="42" WC="0.96" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_86" HPOS="940" VPOS="2427" WIDTH="700" HEIGHT="42">
+        <TextLine ID="e86_ort" HPOS="940" VPOS="2427" WIDTH="1" HEIGHT="42">
+          <String ID="s_e86_ort" CONTENT="Amt Lage" HPOS="940" VPOS="2427" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e86_gemeinde" HPOS="940" VPOS="2427" WIDTH="1" HEIGHT="42">
+          <String ID="s_e86_gemeinde" CONTENT="auter" HPOS="940" VPOS="2427" WIDTH="1" HEIGHT="42" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e86_text" HPOS="940" VPOS="2427" WIDTH="700" HEIGHT="42">
+          <String ID="s_e86_text" CONTENT="m. u. H. Vors.: Ldw. Windmeye Nienhagen." HPOS="940" VPOS="2427" WIDTH="700" HEIGHT="42" WC="1.00" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_87" HPOS="1001" VPOS="2464" WIDTH="640" HEIGHT="43">
+        <TextLine ID="e87_ort" HPOS="1001" VPOS="2464" WIDTH="1" HEIGHT="43">
+          <String ID="s_e87_ort" CONTENT="Amt Lage" HPOS="1001" VPOS="2464" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e87_gemeinde" HPOS="1001" VPOS="2464" WIDTH="1" HEIGHT="43">
+          <String ID="s_e87_gemeinde" CONTENT="auter" HPOS="1001" VPOS="2464" WIDTH="1" HEIGHT="43" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e87_text" HPOS="1001" VPOS="2464" WIDTH="640" HEIGHT="43">
+          <String ID="s_e87_text" CONTENT="Vereine: Kriegerverein Heiden-Heßloh." HPOS="1001" VPOS="2464" WIDTH="640" HEIGHT="43" WC="1.00" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_88" HPOS="965" VPOS="2500" WIDTH="672" HEIGHT="42">
+        <TextLine ID="e88_ort" HPOS="965" VPOS="2500" WIDTH="1" HEIGHT="42">
+          <String ID="s_e88_ort" CONTENT="Amt Lage" HPOS="965" VPOS="2500" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e88_gemeinde" HPOS="965" VPOS="2500" WIDTH="1" HEIGHT="42">
+          <String ID="s_e88_gemeinde" CONTENT="auter" HPOS="965" VPOS="2500" WIDTH="1" HEIGHT="42" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e88_text" HPOS="965" VPOS="2500" WIDTH="672" HEIGHT="42">
+          <String ID="s_e88_text" CONTENT="Ors.. Wrampe, Heßloh. Vereinslokal:" HPOS="965" VPOS="2500" WIDTH="672" HEIGHT="42" WC="0.82" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_89" HPOS="949" VPOS="2533" WIDTH="684" HEIGHT="42">
+        <TextLine ID="e89_ort" HPOS="949" VPOS="2533" WIDTH="1" HEIGHT="42">
+          <String ID="s_e89_ort" CONTENT="Amt Lage" HPOS="949" VPOS="2533" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e89_gemeinde" HPOS="949" VPOS="2533" WIDTH="1" HEIGHT="42">
+          <String ID="s_e89_gemeinde" CONTENT="auter" HPOS="949" VPOS="2533" WIDTH="1" HEIGHT="42" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e89_text" HPOS="949" VPOS="2533" WIDTH="684" HEIGHT="42">
+          <String ID="s_e89_text" CONTENT="Schröder, Heiden. Kriegerverein Sülter-" HPOS="949" VPOS="2533" WIDTH="684" HEIGHT="42" WC="1.00" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_90" HPOS="939" VPOS="2569" WIDTH="700" HEIGHT="44">
+        <TextLine ID="e90_ort" HPOS="939" VPOS="2569" WIDTH="1" HEIGHT="44">
+          <String ID="s_e90_ort" CONTENT="Amt Lage" HPOS="939" VPOS="2569" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e90_gemeinde" HPOS="939" VPOS="2569" WIDTH="1" HEIGHT="44">
+          <String ID="s_e90_gemeinde" CONTENT="auter" HPOS="939" VPOS="2569" WIDTH="1" HEIGHT="44" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e90_text" HPOS="939" VPOS="2569" WIDTH="700" HEIGHT="44">
+          <String ID="s_e90_text" CONTENT="heide-Wellenheide. Vors.: H. Sültemeier," HPOS="939" VPOS="2569" WIDTH="700" HEIGHT="44" WC="0.99" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_91" HPOS="947" VPOS="2609" WIDTH="685" HEIGHT="41">
+        <TextLine ID="e91_ort" HPOS="947" VPOS="2609" WIDTH="1" HEIGHT="41">
+          <String ID="s_e91_ort" CONTENT="Amt Lage" HPOS="947" VPOS="2609" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e91_gemeinde" HPOS="947" VPOS="2609" WIDTH="1" HEIGHT="41">
+          <String ID="s_e91_gemeinde" CONTENT="auter" HPOS="947" VPOS="2609" WIDTH="1" HEIGHT="41" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e91_text" HPOS="947" VPOS="2609" WIDTH="685" HEIGHT="41">
+          <String ID="s_e91_text" CONTENT="deiden. Vereinslokal: Ellernkrug. je." HPOS="947" VPOS="2609" WIDTH="685" HEIGHT="41" WC="0.53" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_92" HPOS="946" VPOS="2647" WIDTH="689" HEIGHT="41">
+        <TextLine ID="e92_ort" HPOS="946" VPOS="2647" WIDTH="1" HEIGHT="41">
+          <String ID="s_e92_ort" CONTENT="Amt Lage" HPOS="946" VPOS="2647" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e92_gemeinde" HPOS="946" VPOS="2647" WIDTH="1" HEIGHT="41">
+          <String ID="s_e92_gemeinde" CONTENT="auter" HPOS="946" VPOS="2647" WIDTH="1" HEIGHT="41" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e92_text" HPOS="946" VPOS="2647" WIDTH="689" HEIGHT="41">
+          <String ID="s_e92_text" CONTENT="angverein Concordia. Einwohnerzahl" HPOS="946" VPOS="2647" WIDTH="689" HEIGHT="41" WC="0.99" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_93" HPOS="956" VPOS="2680" WIDTH="666" HEIGHT="43">
+        <TextLine ID="e93_ort" HPOS="956" VPOS="2680" WIDTH="1" HEIGHT="43">
+          <String ID="s_e93_ort" CONTENT="Amt Lage" HPOS="956" VPOS="2680" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e93_gemeinde" HPOS="956" VPOS="2680" WIDTH="1" HEIGHT="43">
+          <String ID="s_e93_gemeinde" CONTENT="auter" HPOS="956" VPOS="2680" WIDTH="1" HEIGHT="43" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e93_text" HPOS="956" VPOS="2680" WIDTH="666" HEIGHT="43">
+          <String ID="s_e93_text" CONTENT="895: 1189. - Wohnplätze: Avenhaus (35)" HPOS="956" VPOS="2680" WIDTH="666" HEIGHT="43" WC="0.99" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_94" HPOS="960" VPOS="2717" WIDTH="677" HEIGHT="45">
+        <TextLine ID="e94_ort" HPOS="960" VPOS="2717" WIDTH="1" HEIGHT="45">
+          <String ID="s_e94_ort" CONTENT="Amt Lage" HPOS="960" VPOS="2717" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e94_gemeinde" HPOS="960" VPOS="2717" WIDTH="1" HEIGHT="45">
+          <String ID="s_e94_gemeinde" CONTENT="auter" HPOS="960" VPOS="2717" WIDTH="1" HEIGHT="45" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e94_text" HPOS="960" VPOS="2717" WIDTH="677" HEIGHT="45">
+          <String ID="s_e94_text" CONTENT="entehof 24) Sreckhof 15), Ellernkrig." HPOS="960" VPOS="2717" WIDTH="677" HEIGHT="45" WC="0.93" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_95" HPOS="959" VPOS="2751" WIDTH="671" HEIGHT="46">
+        <TextLine ID="e95_ort" HPOS="959" VPOS="2751" WIDTH="1" HEIGHT="46">
+          <String ID="s_e95_ort" CONTENT="Amt Lage" HPOS="959" VPOS="2751" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e95_gemeinde" HPOS="959" VPOS="2751" WIDTH="1" HEIGHT="46">
+          <String ID="s_e95_gemeinde" CONTENT="auter" HPOS="959" VPOS="2751" WIDTH="1" HEIGHT="46" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e95_text" HPOS="959" VPOS="2751" WIDTH="671" HEIGHT="46">
+          <String ID="s_e95_text" CONTENT="eiden (831), Heidenscheheide 57), Lake" HPOS="959" VPOS="2751" WIDTH="671" HEIGHT="46" WC="0.99" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_96" HPOS="958" VPOS="2788" WIDTH="664" HEIGHT="48">
+        <TextLine ID="e96_ort" HPOS="958" VPOS="2788" WIDTH="1" HEIGHT="48">
+          <String ID="s_e96_ort" CONTENT="Amt Lage" HPOS="958" VPOS="2788" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e96_gemeinde" HPOS="958" VPOS="2788" WIDTH="1" HEIGHT="48">
+          <String ID="s_e96_gemeinde" CONTENT="auter" HPOS="958" VPOS="2788" WIDTH="1" HEIGHT="48" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e96_text" HPOS="958" VPOS="2788" WIDTH="664" HEIGHT="48">
+          <String ID="s_e96_text" CONTENT="16) Sultehof 10) Sulterheide 113)" HPOS="958" VPOS="2788" WIDTH="664" HEIGHT="48" WC="0.89" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_97" HPOS="966" VPOS="2825" WIDTH="247" HEIGHT="43">
+        <TextLine ID="e97_ort" HPOS="966" VPOS="2825" WIDTH="1" HEIGHT="43">
+          <String ID="s_e97_ort" CONTENT="Amt Lage" HPOS="966" VPOS="2825" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e97_gemeinde" HPOS="966" VPOS="2825" WIDTH="1" HEIGHT="43">
+          <String ID="s_e97_gemeinde" CONTENT="auter" HPOS="966" VPOS="2825" WIDTH="1" HEIGHT="43" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e97_text" HPOS="966" VPOS="2825" WIDTH="247" HEIGHT="43">
+          <String ID="s_e97_text" CONTENT="ellenheide 89)." HPOS="966" VPOS="2825" WIDTH="247" HEIGHT="43" WC="0.92" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      </PrintSpace>
+    </Page>
+  </Layout>
+</alto>

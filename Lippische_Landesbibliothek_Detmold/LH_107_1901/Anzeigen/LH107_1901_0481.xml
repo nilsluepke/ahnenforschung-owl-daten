@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alto xmlns="http://www.loc.gov/standards/alto/ns-v4#"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v4# http://www.loc.gov/standards/alto/v4/alto-4-2.xsd">
+  <Description>
+    <MeasurementUnit>pixel</MeasurementUnit>
+    <sourceImageInformation>
+      <fileName>https://s2w.hbz-nrw.de/download/webcache/0/985408</fileName>
+    </sourceImageInformation>
+    <Processing ID="P1">
+      <processingCategory>contentGeneration</processingCategory>
+      <processingAgency>Nils Lüpke</processingAgency>
+      <processingStepDescription>Satzspiegel automatisch erkannt, Fraktur durch Kraken gelesen (register_ort), Korrektur gegen den Band</processingStepDescription>
+      <processingStepSettings>Engine: Kraken (austriannewspapers)</processingStepSettings>
+      <processingSoftware>
+        <softwareCreator>Nils Lüpke</softwareCreator>
+        <softwareName>ahnenforschung-owl.nilsluepke.de</softwareName>
+        <softwareVersion>Kraken</softwareVersion>
+        <applicationDescription>ahnenforschung-owl.nilsluepke.de</applicationDescription>
+      </processingSoftware>
+    </Processing>
+  </Description>
+  <Tags>
+    <OtherTag ID="SP_ort" TYPE="column" LABEL="Ort"/>
+    <OtherTag ID="SP_gemeinde" TYPE="column" LABEL="Gemeinde"/>
+  </Tags>
+  <Layout>
+    <Page ID="seite_481" PHYSICAL_IMG_NR="481" WIDTH="2315" HEIGHT="3060"
+          ACCURACY="100.0">
+      <PrintSpace HPOS="0" VPOS="0" WIDTH="2315" HEIGHT="3060">
+      <TextBlock ID="eintrag_0" HPOS="1243" VPOS="1314" WIDTH="283" HEIGHT="99">
+        <TextLine ID="e0_ort" HPOS="1243" VPOS="1314" WIDTH="1" HEIGHT="99">
+          <String ID="s_e0_ort" CONTENT="Geschäfts-Empfehlungen" HPOS="1243" VPOS="1314" WIDTH="1" HEIGHT="99" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e0_gemeinde" HPOS="1243" VPOS="1314" WIDTH="283" HEIGHT="99">
+          <String ID="s_e0_gemeinde" CONTENT="u1R1C ell" HPOS="1243" VPOS="1314" WIDTH="283" HEIGHT="99" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+      </TextBlock>
+      </PrintSpace>
+    </Page>
+  </Layout>
+</alto>

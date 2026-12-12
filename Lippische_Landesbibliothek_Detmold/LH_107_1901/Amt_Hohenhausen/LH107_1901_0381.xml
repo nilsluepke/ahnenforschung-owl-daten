@@ -1,0 +1,2295 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alto xmlns="http://www.loc.gov/standards/alto/ns-v4#"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v4# http://www.loc.gov/standards/alto/v4/alto-4-2.xsd">
+  <Description>
+    <MeasurementUnit>pixel</MeasurementUnit>
+    <sourceImageInformation>
+      <fileName>https://s2w.hbz-nrw.de/download/webcache/0/985302</fileName>
+    </sourceImageInformation>
+    <Processing ID="P1">
+      <processingCategory>contentGeneration</processingCategory>
+      <processingAgency>Nils Lüpke</processingAgency>
+      <processingStepDescription>Satzspiegel automatisch erkannt, Fraktur durch Kraken gelesen (hausliste), Korrektur gegen den Band</processingStepDescription>
+      <processingStepSettings>Engine: Kraken (austriannewspapers)</processingStepSettings>
+      <processingSoftware>
+        <softwareCreator>Nils Lüpke</softwareCreator>
+        <softwareName>ahnenforschung-owl.nilsluepke.de</softwareName>
+        <softwareVersion>Kraken</softwareVersion>
+        <applicationDescription>ahnenforschung-owl.nilsluepke.de</applicationDescription>
+      </processingSoftware>
+    </Processing>
+  </Description>
+  <Tags>
+    <OtherTag ID="SP_ort" TYPE="column" LABEL="Ort"/>
+    <OtherTag ID="SP_gemeinde" TYPE="column" LABEL="Gemeinde"/>
+    <OtherTag ID="SP_hausnr" TYPE="column" LABEL="Haus-Nr."/>
+    <OtherTag ID="SP_gebaeude" TYPE="column" LABEL="Gebäude"/>
+    <OtherTag ID="SP_ortsteil" TYPE="column" LABEL="Ortsteil"/>
+    <OtherTag ID="SP_eigentuemer" TYPE="column" LABEL="Eigentümer"/>
+    <OtherTag ID="SP_nachname" TYPE="column" LABEL="Name"/>
+    <OtherTag ID="SP_firma" TYPE="column" LABEL="Firma"/>
+    <OtherTag ID="SP_vorname" TYPE="column" LABEL="Vorname"/>
+    <OtherTag ID="SP_beruf" TYPE="column" LABEL="Stand oder Gewerbe"/>
+    <OtherTag ID="SP_zusatz" TYPE="column" LABEL="Zusatz"/>
+    <OtherTag ID="SP_text" TYPE="column" LABEL="Text"/>
+  </Tags>
+  <Layout>
+    <Page ID="seite_381" PRINTED_IMG_NR="371" PHYSICAL_IMG_NR="381" WIDTH="2315" HEIGHT="3060"
+          ACCURACY="95.8">
+      <PrintSpace HPOS="0" VPOS="0" WIDTH="2315" HEIGHT="3060">
+      <TextBlock ID="eintrag_0" HPOS="156" VPOS="394" WIDTH="618" HEIGHT="61">
+        <TextLine ID="e0_ort" HPOS="156" VPOS="394" WIDTH="1" HEIGHT="50">
+          <String ID="s_e0_ort" CONTENT="Amt Hohenhausen" HPOS="156" VPOS="394" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e0_gemeinde" HPOS="156" VPOS="394" WIDTH="1" HEIGHT="50">
+          <String ID="s_e0_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="156" VPOS="394" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e0_hausnr" HPOS="156" VPOS="394" WIDTH="27" HEIGHT="41">
+          <String ID="s_e0_hausnr" CONTENT="95" HPOS="156" VPOS="394" WIDTH="27" HEIGHT="41" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e0_nachname" HPOS="210" VPOS="401" WIDTH="209" HEIGHT="50">
+          <String ID="s_e0_nachname" CONTENT="Dannenberg" HPOS="210" VPOS="401" WIDTH="209" HEIGHT="50" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e0_vorname" HPOS="435" VPOS="409" WIDTH="113" HEIGHT="42">
+          <String ID="s_e0_vorname" CONTENT="Herm." HPOS="435" VPOS="409" WIDTH="113" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e0_beruf" HPOS="560" VPOS="406" WIDTH="214" HEIGHT="49">
+          <String ID="s_e0_beruf" CONTENT="Bäckermeister." HPOS="560" VPOS="406" WIDTH="214" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_1" HPOS="208" VPOS="439" WIDTH="624" HEIGHT="54">
+        <TextLine ID="e1_ort" HPOS="208" VPOS="439" WIDTH="1" HEIGHT="50">
+          <String ID="s_e1_ort" CONTENT="Amt Hohenhausen" HPOS="208" VPOS="439" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e1_gemeinde" HPOS="208" VPOS="439" WIDTH="1" HEIGHT="50">
+          <String ID="s_e1_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="208" VPOS="439" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e1_hausnr" HPOS="208" VPOS="439" WIDTH="1" HEIGHT="50">
+          <String ID="s_e1_hausnr" CONTENT="95" HPOS="208" VPOS="439" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e1_nachname" HPOS="208" VPOS="439" WIDTH="230" HEIGHT="50">
+          <String ID="s_e1_nachname" CONTENT="Sundermann" HPOS="208" VPOS="439" WIDTH="230" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e1_vorname" HPOS="454" VPOS="442" WIDTH="96" HEIGHT="47">
+          <String ID="s_e1_vorname" CONTENT="Fritz" HPOS="454" VPOS="442" WIDTH="96" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e1_beruf" HPOS="567" VPOS="444" WIDTH="265" HEIGHT="49">
+          <String ID="s_e1_beruf" CONTENT="Cigarrenarbeiter." HPOS="567" VPOS="444" WIDTH="265" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_2" HPOS="207" VPOS="471" WIDTH="394" HEIGHT="53">
+        <TextLine ID="e2_ort" HPOS="207" VPOS="471" WIDTH="1" HEIGHT="50">
+          <String ID="s_e2_ort" CONTENT="Amt Hohenhausen" HPOS="207" VPOS="471" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e2_gemeinde" HPOS="207" VPOS="471" WIDTH="1" HEIGHT="50">
+          <String ID="s_e2_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="207" VPOS="471" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e2_hausnr" HPOS="207" VPOS="471" WIDTH="1" HEIGHT="50">
+          <String ID="s_e2_hausnr" CONTENT="95" HPOS="207" VPOS="471" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e2_nachname" HPOS="207" VPOS="471" WIDTH="122" HEIGHT="50">
+          <String ID="s_e2_nachname" CONTENT="Wülker" HPOS="207" VPOS="471" WIDTH="122" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e2_vorname" HPOS="341" VPOS="477" WIDTH="122" HEIGHT="45">
+          <String ID="s_e2_vorname" CONTENT="Gustav" HPOS="341" VPOS="477" WIDTH="122" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e2_beruf" HPOS="475" VPOS="478" WIDTH="126" HEIGHT="46">
+          <String ID="s_e2_beruf" CONTENT="Sattler." HPOS="475" VPOS="478" WIDTH="126" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_3" HPOS="158" VPOS="503" WIDTH="619" HEIGHT="62">
+        <TextLine ID="e3_ort" HPOS="158" VPOS="503" WIDTH="1" HEIGHT="50">
+          <String ID="s_e3_ort" CONTENT="Amt Hohenhausen" HPOS="158" VPOS="503" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e3_gemeinde" HPOS="158" VPOS="503" WIDTH="1" HEIGHT="50">
+          <String ID="s_e3_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="158" VPOS="503" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e3_hausnr" HPOS="158" VPOS="503" WIDTH="19" HEIGHT="42">
+          <String ID="s_e3_hausnr" CONTENT="96" HPOS="158" VPOS="503" WIDTH="19" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e3_nachname" HPOS="207" VPOS="511" WIDTH="125" HEIGHT="46">
+          <String ID="s_e3_nachname" CONTENT="Buckup" HPOS="207" VPOS="511" WIDTH="125" HEIGHT="46" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e3_vorname" HPOS="343" VPOS="516" WIDTH="126" HEIGHT="45">
+          <String ID="s_e3_vorname" CONTENT="Minna" HPOS="343" VPOS="516" WIDTH="126" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e3_beruf" HPOS="483" VPOS="515" WIDTH="294" HEIGHT="50">
+          <String ID="s_e3_beruf" CONTENT="Wwe., Kaufmann." HPOS="483" VPOS="515" WIDTH="294" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_4" HPOS="160" VPOS="535" WIDTH="571" HEIGHT="63">
+        <TextLine ID="e4_ort" HPOS="160" VPOS="535" WIDTH="1" HEIGHT="46">
+          <String ID="s_e4_ort" CONTENT="Amt Hohenhausen" HPOS="160" VPOS="535" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e4_gemeinde" HPOS="160" VPOS="535" WIDTH="1" HEIGHT="46">
+          <String ID="s_e4_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="160" VPOS="535" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e4_hausnr" HPOS="160" VPOS="535" WIDTH="22" HEIGHT="41">
+          <String ID="s_e4_hausnr" CONTENT="97" HPOS="160" VPOS="535" WIDTH="22" HEIGHT="41" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e4_nachname" HPOS="210" VPOS="548" WIDTH="168" HEIGHT="46">
+          <String ID="s_e4_nachname" CONTENT="Siekmeier" HPOS="210" VPOS="548" WIDTH="168" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e4_vorname" HPOS="391" VPOS="550" WIDTH="142" HEIGHT="46">
+          <String ID="s_e4_vorname" CONTENT="Heinrich" HPOS="391" VPOS="550" WIDTH="142" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e4_beruf" HPOS="545" VPOS="552" WIDTH="186" HEIGHT="46">
+          <String ID="s_e4_beruf" CONTENT="Werkführer." HPOS="545" VPOS="552" WIDTH="186" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_5" HPOS="155" VPOS="574" WIDTH="516" HEIGHT="94">
+        <TextLine ID="e5_ort" HPOS="155" VPOS="574" WIDTH="1" HEIGHT="58">
+          <String ID="s_e5_ort" CONTENT="Amt Hohenhausen" HPOS="155" VPOS="574" WIDTH="1" HEIGHT="58" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e5_gemeinde" HPOS="155" VPOS="574" WIDTH="1" HEIGHT="58">
+          <String ID="s_e5_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="155" VPOS="574" WIDTH="1" HEIGHT="58" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e5_hausnr" HPOS="155" VPOS="574" WIDTH="26" HEIGHT="58">
+          <String ID="s_e5_hausnr" CONTENT="98" HPOS="155" VPOS="574" WIDTH="26" HEIGHT="58" WC="0.50" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e5_nachname" HPOS="212" VPOS="584" WIDTH="99" HEIGHT="46">
+          <String ID="s_e5_nachname" CONTENT="Twick" HPOS="212" VPOS="584" WIDTH="99" HEIGHT="46" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e5_vorname" HPOS="327" VPOS="584" WIDTH="156" HEIGHT="53">
+          <String ID="s_e5_vorname" CONTENT="Wilhelm" HPOS="327" VPOS="584" WIDTH="156" HEIGHT="53" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e5_beruf" HPOS="498" VPOS="590" WIDTH="173" HEIGHT="47">
+          <String ID="s_e5_beruf" CONTENT="Gastwirth." HPOS="498" VPOS="590" WIDTH="173" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e5_zusatz" HPOS="239" VPOS="622" WIDTH="178" HEIGHT="46">
+          <String ID="s_e5_zusatz" CONTENT="Siehe Inserat." HPOS="239" VPOS="622" WIDTH="178" HEIGHT="46" WC="0.95" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_6" HPOS="202" VPOS="652" WIDTH="343" HEIGHT="54">
+        <TextLine ID="e6_ort" HPOS="202" VPOS="652" WIDTH="1" HEIGHT="50">
+          <String ID="s_e6_ort" CONTENT="Amt Hohenhausen" HPOS="202" VPOS="652" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e6_gemeinde" HPOS="202" VPOS="652" WIDTH="1" HEIGHT="50">
+          <String ID="s_e6_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="202" VPOS="652" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e6_hausnr" HPOS="202" VPOS="652" WIDTH="1" HEIGHT="50">
+          <String ID="s_e6_hausnr" CONTENT="98" HPOS="202" VPOS="652" WIDTH="1" HEIGHT="50" WC="0.50" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e6_nachname" HPOS="202" VPOS="652" WIDTH="146" HEIGHT="50">
+          <String ID="s_e6_nachname" CONTENT="Overbeck" HPOS="202" VPOS="652" WIDTH="146" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e6_vorname" HPOS="361" VPOS="658" WIDTH="184" HEIGHT="48">
+          <String ID="s_e6_vorname" CONTENT="Referendar." HPOS="361" VPOS="658" WIDTH="184" HEIGHT="48" WC="0.90" TAGREFS="SP_vorname"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_7" HPOS="205" VPOS="686" WIDTH="624" HEIGHT="61">
+        <TextLine ID="e7_ort" HPOS="205" VPOS="686" WIDTH="1" HEIGHT="55">
+          <String ID="s_e7_ort" CONTENT="Amt Hohenhausen" HPOS="205" VPOS="686" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e7_gemeinde" HPOS="205" VPOS="686" WIDTH="1" HEIGHT="55">
+          <String ID="s_e7_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="205" VPOS="686" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e7_hausnr" HPOS="205" VPOS="686" WIDTH="1" HEIGHT="55">
+          <String ID="s_e7_hausnr" CONTENT="90" HPOS="205" VPOS="686" WIDTH="1" HEIGHT="55" WC="0.50" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e7_nachname" HPOS="205" VPOS="686" WIDTH="211" HEIGHT="55">
+          <String ID="s_e7_nachname" CONTENT="Hieronhmus" HPOS="205" VPOS="686" WIDTH="211" HEIGHT="55" WC="0.80" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e7_vorname" HPOS="429" VPOS="694" WIDTH="154" HEIGHT="51">
+          <String ID="s_e7_vorname" CONTENT="Friedrich" HPOS="429" VPOS="694" WIDTH="154" HEIGHT="51" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e7_beruf" HPOS="600" VPOS="693" WIDTH="229" HEIGHT="54">
+          <String ID="s_e7_beruf" CONTENT="Mühlenbesitzer." HPOS="600" VPOS="693" WIDTH="229" HEIGHT="54" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_8" HPOS="201" VPOS="727" WIDTH="520" HEIGHT="90">
+        <TextLine ID="e8_ort" HPOS="201" VPOS="727" WIDTH="1" HEIGHT="50">
+          <String ID="s_e8_ort" CONTENT="Amt Hohenhausen" HPOS="201" VPOS="727" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e8_gemeinde" HPOS="201" VPOS="727" WIDTH="1" HEIGHT="50">
+          <String ID="s_e8_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="201" VPOS="727" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e8_hausnr" HPOS="201" VPOS="727" WIDTH="1" HEIGHT="50">
+          <String ID="s_e8_hausnr" CONTENT="90" HPOS="201" VPOS="727" WIDTH="1" HEIGHT="50" WC="0.50" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e8_nachname" HPOS="201" VPOS="727" WIDTH="186" HEIGHT="50">
+          <String ID="s_e8_nachname" CONTENT="Oberbracht" HPOS="201" VPOS="727" WIDTH="186" HEIGHT="50" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e8_vorname" HPOS="400" VPOS="732" WIDTH="86" HEIGHT="46">
+          <String ID="s_e8_vorname" CONTENT="Karl" HPOS="400" VPOS="732" WIDTH="86" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e8_beruf" HPOS="500" VPOS="731" WIDTH="221" HEIGHT="49">
+          <String ID="s_e8_beruf" CONTENT="Postverwalter." HPOS="500" VPOS="731" WIDTH="221" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e8_zusatz" HPOS="291" VPOS="767" WIDTH="292" HEIGHT="50">
+          <String ID="s_e8_zusatz" CONTENT="Postamt 3. Klasse." HPOS="291" VPOS="767" WIDTH="292" HEIGHT="50" WC="0.99" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_9" HPOS="147" VPOS="788" WIDTH="442" HEIGHT="64">
+        <TextLine ID="e9_ort" HPOS="147" VPOS="788" WIDTH="1" HEIGHT="54">
+          <String ID="s_e9_ort" CONTENT="Amt Hohenhausen" HPOS="147" VPOS="788" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e9_gemeinde" HPOS="147" VPOS="788" WIDTH="1" HEIGHT="54">
+          <String ID="s_e9_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="147" VPOS="788" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e9_hausnr" HPOS="147" VPOS="788" WIDTH="35" HEIGHT="54">
+          <String ID="s_e9_hausnr" CONTENT="100" HPOS="147" VPOS="788" WIDTH="35" HEIGHT="54" WC="0.50" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e9_nachname" HPOS="209" VPOS="798" WIDTH="94" HEIGHT="49">
+          <String ID="s_e9_nachname" CONTENT="Stock" HPOS="209" VPOS="798" WIDTH="94" HEIGHT="49" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e9_vorname" HPOS="312" VPOS="804" WIDTH="143" HEIGHT="46">
+          <String ID="s_e9_vorname" CONTENT="Heinrich" HPOS="312" VPOS="804" WIDTH="143" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e9_beruf" HPOS="471" VPOS="802" WIDTH="118" HEIGHT="50">
+          <String ID="s_e9_beruf" CONTENT="Ziegler." HPOS="471" VPOS="802" WIDTH="118" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_10" HPOS="204" VPOS="834" WIDTH="420" HEIGHT="53">
+        <TextLine ID="e10_ort" HPOS="204" VPOS="834" WIDTH="1" HEIGHT="52">
+          <String ID="s_e10_ort" CONTENT="Amt Hohenhausen" HPOS="204" VPOS="834" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e10_gemeinde" HPOS="204" VPOS="834" WIDTH="1" HEIGHT="52">
+          <String ID="s_e10_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="204" VPOS="834" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e10_hausnr" HPOS="204" VPOS="834" WIDTH="1" HEIGHT="52">
+          <String ID="s_e10_hausnr" CONTENT="100" HPOS="204" VPOS="834" WIDTH="1" HEIGHT="52" WC="0.50" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e10_nachname" HPOS="204" VPOS="834" WIDTH="181" HEIGHT="52">
+          <String ID="s_e10_nachname" CONTENT="Johanning" HPOS="204" VPOS="834" WIDTH="181" HEIGHT="52" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e10_vorname" HPOS="398" VPOS="839" WIDTH="98" HEIGHT="47">
+          <String ID="s_e10_vorname" CONTENT="Ernst" HPOS="398" VPOS="839" WIDTH="98" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e10_beruf" HPOS="511" VPOS="841" WIDTH="113" HEIGHT="46">
+          <String ID="s_e10_beruf" CONTENT="Ziegler." HPOS="511" VPOS="841" WIDTH="113" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_11" HPOS="201" VPOS="874" WIDTH="430" HEIGHT="51">
+        <TextLine ID="e11_ort" HPOS="201" VPOS="874" WIDTH="1" HEIGHT="47">
+          <String ID="s_e11_ort" CONTENT="Amt Hohenhausen" HPOS="201" VPOS="874" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e11_gemeinde" HPOS="201" VPOS="874" WIDTH="1" HEIGHT="47">
+          <String ID="s_e11_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="201" VPOS="874" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e11_hausnr" HPOS="201" VPOS="874" WIDTH="1" HEIGHT="47">
+          <String ID="s_e11_hausnr" CONTENT="100" HPOS="201" VPOS="874" WIDTH="1" HEIGHT="47" WC="0.50" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e11_nachname" HPOS="201" VPOS="874" WIDTH="147" HEIGHT="46">
+          <String ID="s_e11_nachname" CONTENT="Schlüter" HPOS="201" VPOS="874" WIDTH="147" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e11_vorname" HPOS="360" VPOS="878" WIDTH="144" HEIGHT="45">
+          <String ID="s_e11_vorname" CONTENT="Heinrich" HPOS="360" VPOS="878" WIDTH="144" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e11_beruf" HPOS="519" VPOS="878" WIDTH="112" HEIGHT="47">
+          <String ID="s_e11_beruf" CONTENT="Ziegler." HPOS="519" VPOS="878" WIDTH="112" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_12" HPOS="147" VPOS="902" WIDTH="528" HEIGHT="60">
+        <TextLine ID="e12_ort" HPOS="147" VPOS="902" WIDTH="1" HEIGHT="51">
+          <String ID="s_e12_ort" CONTENT="Amt Hohenhausen" HPOS="147" VPOS="902" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e12_gemeinde" HPOS="147" VPOS="902" WIDTH="1" HEIGHT="51">
+          <String ID="s_e12_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="147" VPOS="902" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e12_hausnr" HPOS="147" VPOS="902" WIDTH="12" HEIGHT="33">
+          <String ID="s_e12_hausnr" CONTENT="10" HPOS="147" VPOS="902" WIDTH="12" HEIGHT="33" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e12_ortsteil" HPOS="213" VPOS="907" WIDTH="110" HEIGHT="51">
+          <String ID="s_e12_ortsteil" CONTENT="Bruch" HPOS="213" VPOS="907" WIDTH="110" HEIGHT="51" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e12_nachname" HPOS="357" VPOS="913" WIDTH="93" HEIGHT="47">
+          <String ID="s_e12_nachname" CONTENT="Graf" HPOS="357" VPOS="913" WIDTH="93" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e12_vorname" HPOS="459" VPOS="913" WIDTH="88" HEIGHT="48">
+          <String ID="s_e12_vorname" CONTENT="Fritz" HPOS="459" VPOS="913" WIDTH="88" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e12_beruf" HPOS="561" VPOS="916" WIDTH="114" HEIGHT="46">
+          <String ID="s_e12_beruf" CONTENT="Ziegler." HPOS="561" VPOS="916" WIDTH="114" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_13" HPOS="209" VPOS="946" WIDTH="419" HEIGHT="53">
+        <TextLine ID="e13_ort" HPOS="209" VPOS="946" WIDTH="1" HEIGHT="50">
+          <String ID="s_e13_ort" CONTENT="Amt Hohenhausen" HPOS="209" VPOS="946" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e13_gemeinde" HPOS="209" VPOS="946" WIDTH="1" HEIGHT="50">
+          <String ID="s_e13_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="209" VPOS="946" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e13_hausnr" HPOS="209" VPOS="946" WIDTH="1" HEIGHT="50">
+          <String ID="s_e13_hausnr" CONTENT="102" HPOS="209" VPOS="946" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e13_nachname" HPOS="209" VPOS="946" WIDTH="122" HEIGHT="50">
+          <String ID="s_e13_nachname" CONTENT="Schauf" HPOS="209" VPOS="946" WIDTH="122" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e13_vorname" HPOS="343" VPOS="948" WIDTH="154" HEIGHT="50">
+          <String ID="s_e13_vorname" CONTENT="Friedrich" HPOS="343" VPOS="948" WIDTH="154" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e13_beruf" HPOS="511" VPOS="951" WIDTH="117" HEIGHT="48">
+          <String ID="s_e13_beruf" CONTENT="Ziegler." HPOS="511" VPOS="951" WIDTH="117" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_14" HPOS="202" VPOS="982" WIDTH="622" HEIGHT="54">
+        <TextLine ID="e14_ort" HPOS="202" VPOS="982" WIDTH="1" HEIGHT="49">
+          <String ID="s_e14_ort" CONTENT="Amt Hohenhausen" HPOS="202" VPOS="982" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e14_gemeinde" HPOS="202" VPOS="982" WIDTH="1" HEIGHT="49">
+          <String ID="s_e14_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="202" VPOS="982" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e14_hausnr" HPOS="202" VPOS="982" WIDTH="1" HEIGHT="49">
+          <String ID="s_e14_hausnr" CONTENT="102" HPOS="202" VPOS="982" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e14_nachname" HPOS="202" VPOS="982" WIDTH="223" HEIGHT="49">
+          <String ID="s_e14_nachname" CONTENT="Hempelmann" HPOS="202" VPOS="982" WIDTH="223" HEIGHT="49" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e14_vorname" HPOS="442" VPOS="988" WIDTH="116" HEIGHT="46">
+          <String ID="s_e14_vorname" CONTENT="Heinr." HPOS="442" VPOS="988" WIDTH="116" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e14_beruf" HPOS="575" VPOS="987" WIDTH="249" HEIGHT="49">
+          <String ID="s_e14_beruf" CONTENT="Cigarrenarbeiter" HPOS="575" VPOS="987" WIDTH="249" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_15" HPOS="0" VPOS="1037" WIDTH="1" HEIGHT="10">
+        <TextLine ID="e15_ort" HPOS="0" VPOS="1037" WIDTH="1" HEIGHT="10">
+          <String ID="s_e15_ort" CONTENT="Amt Hohenhausen" HPOS="0" VPOS="1037" WIDTH="1" HEIGHT="10" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e15_text" HPOS="0" VPOS="1037" WIDTH="1" HEIGHT="10">
+          <String ID="s_e15_text" CONTENT="103 104 Königsbrügge, Heinr., Polizeidiener." HPOS="0" VPOS="1037" WIDTH="1" HEIGHT="10" WC="1.00" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_16" HPOS="211" VPOS="1055" WIDTH="532" HEIGHT="54">
+        <TextLine ID="e16_ort" HPOS="211" VPOS="1055" WIDTH="1" HEIGHT="49">
+          <String ID="s_e16_ort" CONTENT="Amt Hohenhausen" HPOS="211" VPOS="1055" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e16_gemeinde" HPOS="211" VPOS="1055" WIDTH="1" HEIGHT="49">
+          <String ID="s_e16_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="211" VPOS="1055" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e16_hausnr" HPOS="211" VPOS="1055" WIDTH="1" HEIGHT="49">
+          <String ID="s_e16_hausnr" CONTENT="102" HPOS="211" VPOS="1055" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e16_nachname" HPOS="211" VPOS="1055" WIDTH="114" HEIGHT="47">
+          <String ID="s_e16_nachname" CONTENT="Tracht" HPOS="211" VPOS="1055" WIDTH="114" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e16_vorname" HPOS="335" VPOS="1060" WIDTH="161" HEIGHT="46">
+          <String ID="s_e16_vorname" CONTENT="Hermann" HPOS="335" VPOS="1060" WIDTH="161" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e16_beruf" HPOS="511" VPOS="1060" WIDTH="232" HEIGHT="49">
+          <String ID="s_e16_beruf" CONTENT="Mühlenbesitzer." HPOS="511" VPOS="1060" WIDTH="232" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_17" HPOS="210" VPOS="1089" WIDTH="511" HEIGHT="57">
+        <TextLine ID="e17_ort" HPOS="210" VPOS="1089" WIDTH="1" HEIGHT="53">
+          <String ID="s_e17_ort" CONTENT="Amt Hohenhausen" HPOS="210" VPOS="1089" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e17_gemeinde" HPOS="210" VPOS="1089" WIDTH="1" HEIGHT="53">
+          <String ID="s_e17_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="210" VPOS="1089" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e17_hausnr" HPOS="210" VPOS="1089" WIDTH="1" HEIGHT="53">
+          <String ID="s_e17_hausnr" CONTENT="105" HPOS="210" VPOS="1089" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e17_nachname" HPOS="210" VPOS="1089" WIDTH="246" HEIGHT="53">
+          <String ID="s_e17_nachname" CONTENT="Schäferbartold" HPOS="210" VPOS="1089" WIDTH="246" HEIGHT="53" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e17_vorname" HPOS="468" VPOS="1097" WIDTH="126" HEIGHT="46">
+          <String ID="s_e17_vorname" CONTENT="Simon" HPOS="468" VPOS="1097" WIDTH="126" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e17_beruf" HPOS="607" VPOS="1100" WIDTH="114" HEIGHT="46">
+          <String ID="s_e17_beruf" CONTENT="Ziegler." HPOS="607" VPOS="1100" WIDTH="114" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_18" HPOS="140" VPOS="1115" WIDTH="38" HEIGHT="43">
+        <TextLine ID="e18_ort" HPOS="140" VPOS="1115" WIDTH="1" HEIGHT="43">
+          <String ID="s_e18_ort" CONTENT="Amt Hohenhausen" HPOS="140" VPOS="1115" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e18_gemeinde" HPOS="140" VPOS="1115" WIDTH="1" HEIGHT="43">
+          <String ID="s_e18_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="140" VPOS="1115" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e18_hausnr" HPOS="140" VPOS="1115" WIDTH="38" HEIGHT="43">
+          <String ID="s_e18_hausnr" CONTENT="10" HPOS="140" VPOS="1115" WIDTH="38" HEIGHT="43" WC="0.87" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e18_nachname" HPOS="140" VPOS="1115" WIDTH="38" HEIGHT="43">
+          <String ID="s_e18_nachname" CONTENT="G" HPOS="140" VPOS="1115" WIDTH="38" HEIGHT="43" WC="0.45" TAGREFS="SP_nachname"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_19" HPOS="207" VPOS="1128" WIDTH="517" HEIGHT="55">
+        <TextLine ID="e19_ort" HPOS="207" VPOS="1128" WIDTH="1" HEIGHT="50">
+          <String ID="s_e19_ort" CONTENT="Amt Hohenhausen" HPOS="207" VPOS="1128" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e19_gemeinde" HPOS="207" VPOS="1128" WIDTH="1" HEIGHT="50">
+          <String ID="s_e19_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="207" VPOS="1128" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e19_hausnr" HPOS="207" VPOS="1128" WIDTH="1" HEIGHT="50">
+          <String ID="s_e19_hausnr" CONTENT="106" HPOS="207" VPOS="1128" WIDTH="1" HEIGHT="50" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e19_nachname" HPOS="207" VPOS="1128" WIDTH="102" HEIGHT="44">
+          <String ID="s_e19_nachname" CONTENT="Reker" HPOS="207" VPOS="1128" WIDTH="102" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e19_vorname" HPOS="319" VPOS="1132" WIDTH="107" HEIGHT="46">
+          <String ID="s_e19_vorname" CONTENT="Adolf" HPOS="319" VPOS="1132" WIDTH="107" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e19_beruf" HPOS="442" VPOS="1133" WIDTH="282" HEIGHT="50">
+          <String ID="s_e19_beruf" CONTENT="Gerichtsvollzieher." HPOS="442" VPOS="1133" WIDTH="282" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_20" HPOS="207" VPOS="1166" WIDTH="544" HEIGHT="51">
+        <TextLine ID="e20_ort" HPOS="207" VPOS="1166" WIDTH="1" HEIGHT="48">
+          <String ID="s_e20_ort" CONTENT="Amt Hohenhausen" HPOS="207" VPOS="1166" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e20_gemeinde" HPOS="207" VPOS="1166" WIDTH="1" HEIGHT="48">
+          <String ID="s_e20_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="207" VPOS="1166" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e20_hausnr" HPOS="207" VPOS="1166" WIDTH="1" HEIGHT="48">
+          <String ID="s_e20_hausnr" CONTENT="107" HPOS="207" VPOS="1166" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e20_nachname" HPOS="207" VPOS="1166" WIDTH="228" HEIGHT="48">
+          <String ID="s_e20_nachname" CONTENT="Simonsmeier" HPOS="207" VPOS="1166" WIDTH="228" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e20_vorname" HPOS="444" VPOS="1170" WIDTH="125" HEIGHT="45">
+          <String ID="s_e20_vorname" CONTENT="Simon" HPOS="444" VPOS="1170" WIDTH="125" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e20_beruf" HPOS="582" VPOS="1170" WIDTH="169" HEIGHT="47">
+          <String ID="s_e20_beruf" CONTENT="Landwirth." HPOS="582" VPOS="1170" WIDTH="169" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_21" HPOS="144" VPOS="1188" WIDTH="411" HEIGHT="65">
+        <TextLine ID="e21_ort" HPOS="144" VPOS="1188" WIDTH="1" HEIGHT="49">
+          <String ID="s_e21_ort" CONTENT="Amt Hohenhausen" HPOS="144" VPOS="1188" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e21_gemeinde" HPOS="144" VPOS="1188" WIDTH="1" HEIGHT="49">
+          <String ID="s_e21_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="144" VPOS="1188" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e21_hausnr" HPOS="144" VPOS="1188" WIDTH="34" HEIGHT="43">
+          <String ID="s_e21_hausnr" CONTENT="108" HPOS="144" VPOS="1188" WIDTH="34" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e21_nachname" HPOS="207" VPOS="1197" WIDTH="89" HEIGHT="47">
+          <String ID="s_e21_nachname" CONTENT="Böke" HPOS="207" VPOS="1197" WIDTH="89" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e21_vorname" HPOS="307" VPOS="1205" WIDTH="118" HEIGHT="45">
+          <String ID="s_e21_vorname" CONTENT="Anton" HPOS="307" VPOS="1205" WIDTH="118" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e21_beruf" HPOS="438" VPOS="1204" WIDTH="117" HEIGHT="49">
+          <String ID="s_e21_beruf" CONTENT="Ziegler." HPOS="438" VPOS="1204" WIDTH="117" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_22" HPOS="208" VPOS="1238" WIDTH="589" HEIGHT="52">
+        <TextLine ID="e22_ort" HPOS="208" VPOS="1238" WIDTH="1" HEIGHT="48">
+          <String ID="s_e22_ort" CONTENT="Amt Hohenhausen" HPOS="208" VPOS="1238" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e22_gemeinde" HPOS="208" VPOS="1238" WIDTH="1" HEIGHT="48">
+          <String ID="s_e22_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="208" VPOS="1238" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e22_hausnr" HPOS="208" VPOS="1238" WIDTH="1" HEIGHT="48">
+          <String ID="s_e22_hausnr" CONTENT="109" HPOS="208" VPOS="1238" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e22_nachname" HPOS="208" VPOS="1238" WIDTH="180" HEIGHT="46">
+          <String ID="s_e22_nachname" CONTENT="Hagemann" HPOS="208" VPOS="1238" WIDTH="180" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e22_vorname" HPOS="401" VPOS="1240" WIDTH="113" HEIGHT="47">
+          <String ID="s_e22_vorname" CONTENT="Heinr." HPOS="401" VPOS="1240" WIDTH="113" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e22_beruf" HPOS="527" VPOS="1242" WIDTH="270" HEIGHT="48">
+          <String ID="s_e22_beruf" CONTENT="Cigarrenarbeiter." HPOS="527" VPOS="1242" WIDTH="270" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_23" HPOS="144" VPOS="1274" WIDTH="685" HEIGHT="91">
+        <TextLine ID="e23_ort" HPOS="144" VPOS="1274" WIDTH="1" HEIGHT="55">
+          <String ID="s_e23_ort" CONTENT="Amt Hohenhausen" HPOS="144" VPOS="1274" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e23_gemeinde" HPOS="144" VPOS="1274" WIDTH="1" HEIGHT="55">
+          <String ID="s_e23_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="144" VPOS="1274" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e23_hausnr" HPOS="144" VPOS="1294" WIDTH="33" HEIGHT="44">
+          <String ID="s_e23_hausnr" CONTENT="110" HPOS="144" VPOS="1294" WIDTH="33" HEIGHT="44" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e23_nachname" HPOS="198" VPOS="1274" WIDTH="223" HEIGHT="47">
+          <String ID="s_e23_nachname" CONTENT="Hempelmann" HPOS="198" VPOS="1274" WIDTH="223" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e23_vorname" HPOS="435" VPOS="1277" WIDTH="126" HEIGHT="46">
+          <String ID="s_e23_vorname" CONTENT="Simon" HPOS="435" VPOS="1277" WIDTH="126" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e23_beruf" HPOS="570" VPOS="1281" WIDTH="249" HEIGHT="46">
+          <String ID="s_e23_beruf" CONTENT="Cigarrenarbeiter" HPOS="570" VPOS="1281" WIDTH="249" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e23_zusatz" HPOS="215" VPOS="1310" WIDTH="614" HEIGHT="55">
+          <String ID="s_e23_zusatz" CONTENT="(Bruch) Wolf, Herm., Schuhmchrmstr." HPOS="215" VPOS="1310" WIDTH="614" HEIGHT="55" WC="0.97" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_24" HPOS="143" VPOS="1345" WIDTH="576" HEIGHT="68">
+        <TextLine ID="e24_ort" HPOS="143" VPOS="1345" WIDTH="1" HEIGHT="52">
+          <String ID="s_e24_ort" CONTENT="Amt Hohenhausen" HPOS="143" VPOS="1345" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e24_gemeinde" HPOS="143" VPOS="1345" WIDTH="1" HEIGHT="52">
+          <String ID="s_e24_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="143" VPOS="1345" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e24_hausnr" HPOS="143" VPOS="1367" WIDTH="38" HEIGHT="46">
+          <String ID="s_e24_hausnr" CONTENT="111" HPOS="143" VPOS="1367" WIDTH="38" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e24_nachname" HPOS="204" VPOS="1345" WIDTH="226" HEIGHT="52">
+          <String ID="s_e24_nachname" CONTENT="Sundermann" HPOS="204" VPOS="1345" WIDTH="226" HEIGHT="52" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e24_vorname" HPOS="443" VPOS="1350" WIDTH="143" HEIGHT="49">
+          <String ID="s_e24_vorname" CONTENT="Heinrich" HPOS="443" VPOS="1350" WIDTH="143" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e24_beruf" HPOS="603" VPOS="1352" WIDTH="116" HEIGHT="50">
+          <String ID="s_e24_beruf" CONTENT="Ziegler." HPOS="603" VPOS="1352" WIDTH="116" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_25" HPOS="207" VPOS="1383" WIDTH="532" HEIGHT="49">
+        <TextLine ID="e25_ort" HPOS="207" VPOS="1383" WIDTH="1" HEIGHT="47">
+          <String ID="s_e25_ort" CONTENT="Amt Hohenhausen" HPOS="207" VPOS="1383" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e25_gemeinde" HPOS="207" VPOS="1383" WIDTH="1" HEIGHT="47">
+          <String ID="s_e25_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="207" VPOS="1383" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e25_hausnr" HPOS="207" VPOS="1383" WIDTH="1" HEIGHT="47">
+          <String ID="s_e25_hausnr" CONTENT="111" HPOS="207" VPOS="1383" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e25_nachname" HPOS="207" VPOS="1383" WIDTH="116" HEIGHT="47">
+          <String ID="s_e25_nachname" CONTENT="Pieper" HPOS="207" VPOS="1383" WIDTH="116" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e25_vorname" HPOS="335" VPOS="1386" WIDTH="125" HEIGHT="46">
+          <String ID="s_e25_vorname" CONTENT="August" HPOS="335" VPOS="1386" WIDTH="125" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e25_beruf" HPOS="471" VPOS="1386" WIDTH="268" HEIGHT="46">
+          <String ID="s_e25_beruf" CONTENT="Schneidermeister." HPOS="471" VPOS="1386" WIDTH="268" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_26" HPOS="206" VPOS="1417" WIDTH="423" HEIGHT="53">
+        <TextLine ID="e26_ort" HPOS="206" VPOS="1417" WIDTH="1" HEIGHT="52">
+          <String ID="s_e26_ort" CONTENT="Amt Hohenhausen" HPOS="206" VPOS="1417" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e26_gemeinde" HPOS="206" VPOS="1417" WIDTH="1" HEIGHT="52">
+          <String ID="s_e26_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="206" VPOS="1417" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e26_hausnr" HPOS="206" VPOS="1417" WIDTH="1" HEIGHT="52">
+          <String ID="s_e26_hausnr" CONTENT="112" HPOS="206" VPOS="1417" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e26_nachname" HPOS="206" VPOS="1417" WIDTH="118" HEIGHT="52">
+          <String ID="s_e26_nachname" CONTENT="Lüking" HPOS="206" VPOS="1417" WIDTH="118" HEIGHT="52" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e26_vorname" HPOS="336" VPOS="1422" WIDTH="81" HEIGHT="47">
+          <String ID="s_e26_vorname" CONTENT="Fritz" HPOS="336" VPOS="1422" WIDTH="81" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e26_beruf" HPOS="433" VPOS="1423" WIDTH="196" HEIGHT="47">
+          <String ID="s_e26_beruf" CONTENT="Werkmeister." HPOS="433" VPOS="1423" WIDTH="196" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_27" HPOS="207" VPOS="1455" WIDTH="548" HEIGHT="54">
+        <TextLine ID="e27_ort" HPOS="207" VPOS="1455" WIDTH="1" HEIGHT="49">
+          <String ID="s_e27_ort" CONTENT="Amt Hohenhausen" HPOS="207" VPOS="1455" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e27_gemeinde" HPOS="207" VPOS="1455" WIDTH="1" HEIGHT="49">
+          <String ID="s_e27_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="207" VPOS="1455" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e27_hausnr" HPOS="207" VPOS="1455" WIDTH="1" HEIGHT="49">
+          <String ID="s_e27_hausnr" CONTENT="112" HPOS="207" VPOS="1455" WIDTH="1" HEIGHT="49" WC="0.40" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e27_nachname" HPOS="207" VPOS="1455" WIDTH="210" HEIGHT="49">
+          <String ID="s_e27_nachname" CONTENT="Krügermeier" HPOS="207" VPOS="1455" WIDTH="210" HEIGHT="49" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e27_vorname" HPOS="434" VPOS="1458" WIDTH="103" HEIGHT="49">
+          <String ID="s_e27_vorname" CONTENT="Wilh." HPOS="434" VPOS="1458" WIDTH="103" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e27_beruf" HPOS="547" VPOS="1460" WIDTH="208" HEIGHT="49">
+          <String ID="s_e27_beruf" CONTENT="Schlossermstr." HPOS="547" VPOS="1460" WIDTH="208" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_28" HPOS="201" VPOS="1490" WIDTH="327" HEIGHT="51">
+        <TextLine ID="e28_ort" HPOS="201" VPOS="1490" WIDTH="1" HEIGHT="49">
+          <String ID="s_e28_ort" CONTENT="Amt Hohenhausen" HPOS="201" VPOS="1490" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e28_gemeinde" HPOS="201" VPOS="1490" WIDTH="1" HEIGHT="49">
+          <String ID="s_e28_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="201" VPOS="1490" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e28_hausnr" HPOS="201" VPOS="1490" WIDTH="1" HEIGHT="49">
+          <String ID="s_e28_hausnr" CONTENT="112" HPOS="201" VPOS="1490" WIDTH="1" HEIGHT="49" WC="0.40" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e28_nachname" HPOS="201" VPOS="1490" WIDTH="122" HEIGHT="49">
+          <String ID="s_e28_nachname" CONTENT="Krüger" HPOS="201" VPOS="1490" WIDTH="122" HEIGHT="49" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e28_vorname" HPOS="335" VPOS="1496" WIDTH="122" HEIGHT="45">
+          <String ID="s_e28_vorname" CONTENT="Minna" HPOS="335" VPOS="1496" WIDTH="122" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e28_beruf" HPOS="468" VPOS="1498" WIDTH="60" HEIGHT="42">
+          <String ID="s_e28_beruf" CONTENT="Frl." HPOS="468" VPOS="1498" WIDTH="60" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_29" HPOS="199" VPOS="1526" WIDTH="474" HEIGHT="54">
+        <TextLine ID="e29_ort" HPOS="199" VPOS="1526" WIDTH="1" HEIGHT="48">
+          <String ID="s_e29_ort" CONTENT="Amt Hohenhausen" HPOS="199" VPOS="1526" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e29_gemeinde" HPOS="199" VPOS="1526" WIDTH="1" HEIGHT="48">
+          <String ID="s_e29_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="199" VPOS="1526" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e29_hausnr" HPOS="199" VPOS="1526" WIDTH="1" HEIGHT="48">
+          <String ID="s_e29_hausnr" CONTENT="112" HPOS="199" VPOS="1526" WIDTH="1" HEIGHT="48" WC="0.40" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e29_nachname" HPOS="199" VPOS="1526" WIDTH="94" HEIGHT="48">
+          <String ID="s_e29_nachname" CONTENT="Stock" HPOS="199" VPOS="1526" WIDTH="94" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e29_vorname" HPOS="303" VPOS="1530" WIDTH="87" HEIGHT="48">
+          <String ID="s_e29_vorname" CONTENT="Fritz" HPOS="303" VPOS="1530" WIDTH="87" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e29_beruf" HPOS="403" VPOS="1532" WIDTH="270" HEIGHT="48">
+          <String ID="s_e29_beruf" CONTENT="Cigarrenarbeiter." HPOS="403" VPOS="1532" WIDTH="270" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_30" HPOS="143" VPOS="1554" WIDTH="558" HEIGHT="62">
+        <TextLine ID="e30_ort" HPOS="143" VPOS="1554" WIDTH="1" HEIGHT="49">
+          <String ID="s_e30_ort" CONTENT="Amt Hohenhausen" HPOS="143" VPOS="1554" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e30_gemeinde" HPOS="143" VPOS="1554" WIDTH="1" HEIGHT="49">
+          <String ID="s_e30_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="143" VPOS="1554" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e30_hausnr" HPOS="143" VPOS="1554" WIDTH="37" HEIGHT="42">
+          <String ID="s_e30_hausnr" CONTENT="14" HPOS="143" VPOS="1554" WIDTH="37" HEIGHT="42" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e30_nachname" HPOS="207" VPOS="1562" WIDTH="102" HEIGHT="47">
+          <String ID="s_e30_nachname" CONTENT="Berke" HPOS="207" VPOS="1562" WIDTH="102" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e30_vorname" HPOS="320" VPOS="1566" WIDTH="154" HEIGHT="49">
+          <String ID="s_e30_vorname" CONTENT="Wilhelm" HPOS="320" VPOS="1566" WIDTH="154" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e30_beruf" HPOS="487" VPOS="1568" WIDTH="214" HEIGHT="48">
+          <String ID="s_e30_beruf" CONTENT="Bäckermeister." HPOS="487" VPOS="1568" WIDTH="214" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_31" HPOS="227" VPOS="1603" WIDTH="593" HEIGHT="52">
+        <TextLine ID="e31_ort" HPOS="227" VPOS="1603" WIDTH="1" HEIGHT="48">
+          <String ID="s_e31_ort" CONTENT="Amt Hohenhausen" HPOS="227" VPOS="1603" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e31_gemeinde" HPOS="227" VPOS="1603" WIDTH="1" HEIGHT="48">
+          <String ID="s_e31_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="227" VPOS="1603" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e31_hausnr" HPOS="227" VPOS="1603" WIDTH="1" HEIGHT="48">
+          <String ID="s_e31_hausnr" CONTENT="15" HPOS="227" VPOS="1603" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e31_ortsteil" HPOS="227" VPOS="1603" WIDTH="161" HEIGHT="48">
+          <String ID="s_e31_ortsteil" CONTENT="Hegerbecke" HPOS="227" VPOS="1603" WIDTH="161" HEIGHT="48" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e31_nachname" HPOS="435" VPOS="1606" WIDTH="212" HEIGHT="46">
+          <String ID="s_e31_nachname" CONTENT="Tünnermeier" HPOS="435" VPOS="1606" WIDTH="212" HEIGHT="46" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e31_vorname" HPOS="656" VPOS="1608" WIDTH="82" HEIGHT="46">
+          <String ID="s_e31_vorname" CONTENT="Aug." HPOS="656" VPOS="1608" WIDTH="82" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e31_beruf" HPOS="751" VPOS="1609" WIDTH="69" HEIGHT="46">
+          <String ID="s_e31_beruf" CONTENT="Ldw." HPOS="751" VPOS="1609" WIDTH="69" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_32" HPOS="198" VPOS="1634" WIDTH="415" HEIGHT="58">
+        <TextLine ID="e32_ort" HPOS="198" VPOS="1634" WIDTH="1" HEIGHT="52">
+          <String ID="s_e32_ort" CONTENT="Amt Hohenhausen" HPOS="198" VPOS="1634" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e32_gemeinde" HPOS="198" VPOS="1634" WIDTH="1" HEIGHT="52">
+          <String ID="s_e32_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="198" VPOS="1634" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e32_hausnr" HPOS="198" VPOS="1634" WIDTH="1" HEIGHT="52">
+          <String ID="s_e32_hausnr" CONTENT="15" HPOS="198" VPOS="1634" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e32_ortsteil" HPOS="198" VPOS="1634" WIDTH="1" HEIGHT="52">
+          <String ID="s_e32_ortsteil" CONTENT="Hegerbecke" HPOS="198" VPOS="1634" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e32_nachname" HPOS="198" VPOS="1634" WIDTH="187" HEIGHT="52">
+          <String ID="s_e32_nachname" CONTENT="Berkemeier" HPOS="198" VPOS="1634" WIDTH="187" HEIGHT="52" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e32_vorname" HPOS="397" VPOS="1640" WIDTH="86" HEIGHT="48">
+          <String ID="s_e32_vorname" CONTENT="Fritz" HPOS="397" VPOS="1640" WIDTH="86" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e32_beruf" HPOS="499" VPOS="1642" WIDTH="114" HEIGHT="50">
+          <String ID="s_e32_beruf" CONTENT="Ziegler." HPOS="499" VPOS="1642" WIDTH="114" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_33" HPOS="198" VPOS="1671" WIDTH="501" HEIGHT="54">
+        <TextLine ID="e33_ort" HPOS="198" VPOS="1671" WIDTH="1" HEIGHT="50">
+          <String ID="s_e33_ort" CONTENT="Amt Hohenhausen" HPOS="198" VPOS="1671" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e33_gemeinde" HPOS="198" VPOS="1671" WIDTH="1" HEIGHT="50">
+          <String ID="s_e33_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="198" VPOS="1671" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e33_hausnr" HPOS="198" VPOS="1671" WIDTH="1" HEIGHT="50">
+          <String ID="s_e33_hausnr" CONTENT="15" HPOS="198" VPOS="1671" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e33_ortsteil" HPOS="198" VPOS="1671" WIDTH="1" HEIGHT="50">
+          <String ID="s_e33_ortsteil" CONTENT="Hegerbecke" HPOS="198" VPOS="1671" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e33_nachname" HPOS="198" VPOS="1671" WIDTH="230" HEIGHT="50">
+          <String ID="s_e33_nachname" CONTENT="Sundermann" HPOS="198" VPOS="1671" WIDTH="230" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e33_vorname" HPOS="441" VPOS="1675" WIDTH="130" HEIGHT="50">
+          <String ID="s_e33_vorname" CONTENT="Simon" HPOS="441" VPOS="1675" WIDTH="130" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e33_beruf" HPOS="586" VPOS="1678" WIDTH="113" HEIGHT="47">
+          <String ID="s_e33_beruf" CONTENT="Ziegler" HPOS="586" VPOS="1678" WIDTH="113" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_34" HPOS="196" VPOS="1706" WIDTH="381" HEIGHT="56">
+        <TextLine ID="e34_ort" HPOS="196" VPOS="1706" WIDTH="1" HEIGHT="50">
+          <String ID="s_e34_ort" CONTENT="Amt Hohenhausen" HPOS="196" VPOS="1706" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e34_gemeinde" HPOS="196" VPOS="1706" WIDTH="1" HEIGHT="50">
+          <String ID="s_e34_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="196" VPOS="1706" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e34_hausnr" HPOS="196" VPOS="1706" WIDTH="1" HEIGHT="50">
+          <String ID="s_e34_hausnr" CONTENT="15" HPOS="196" VPOS="1706" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e34_ortsteil" HPOS="196" VPOS="1706" WIDTH="1" HEIGHT="50">
+          <String ID="s_e34_ortsteil" CONTENT="Hegerbecke" HPOS="196" VPOS="1706" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e34_nachname" HPOS="196" VPOS="1706" WIDTH="114" HEIGHT="50">
+          <String ID="s_e34_nachname" CONTENT="Vetter" HPOS="196" VPOS="1706" WIDTH="114" HEIGHT="50" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e34_vorname" HPOS="323" VPOS="1713" WIDTH="124" HEIGHT="49">
+          <String ID="s_e34_vorname" CONTENT="August" HPOS="323" VPOS="1713" WIDTH="124" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e34_beruf" HPOS="459" VPOS="1713" WIDTH="118" HEIGHT="49">
+          <String ID="s_e34_beruf" CONTENT="Ziegler." HPOS="459" VPOS="1713" WIDTH="118" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_35" HPOS="204" VPOS="1744" WIDTH="474" HEIGHT="54">
+        <TextLine ID="e35_ort" HPOS="204" VPOS="1744" WIDTH="1" HEIGHT="50">
+          <String ID="s_e35_ort" CONTENT="Amt Hohenhausen" HPOS="204" VPOS="1744" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e35_gemeinde" HPOS="204" VPOS="1744" WIDTH="1" HEIGHT="50">
+          <String ID="s_e35_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="204" VPOS="1744" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e35_hausnr" HPOS="204" VPOS="1744" WIDTH="1" HEIGHT="50">
+          <String ID="s_e35_hausnr" CONTENT="15" HPOS="204" VPOS="1744" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e35_ortsteil" HPOS="204" VPOS="1744" WIDTH="1" HEIGHT="50">
+          <String ID="s_e35_ortsteil" CONTENT="Hegerbecke" HPOS="204" VPOS="1744" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e35_nachname" HPOS="204" VPOS="1744" WIDTH="94" HEIGHT="46">
+          <String ID="s_e35_nachname" CONTENT="Kloke" HPOS="204" VPOS="1744" WIDTH="94" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e35_vorname" HPOS="309" VPOS="1748" WIDTH="86" HEIGHT="46">
+          <String ID="s_e35_vorname" CONTENT="Fritz" HPOS="309" VPOS="1748" WIDTH="86" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e35_beruf" HPOS="408" VPOS="1748" WIDTH="270" HEIGHT="50">
+          <String ID="s_e35_beruf" CONTENT="Cigarrenarbeiter." HPOS="408" VPOS="1748" WIDTH="270" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_36" HPOS="210" VPOS="1780" WIDTH="584" HEIGHT="56">
+        <TextLine ID="e36_ort" HPOS="210" VPOS="1780" WIDTH="1" HEIGHT="48">
+          <String ID="s_e36_ort" CONTENT="Amt Hohenhausen" HPOS="210" VPOS="1780" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e36_gemeinde" HPOS="210" VPOS="1780" WIDTH="1" HEIGHT="48">
+          <String ID="s_e36_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="210" VPOS="1780" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e36_hausnr" HPOS="210" VPOS="1780" WIDTH="1" HEIGHT="48">
+          <String ID="s_e36_hausnr" CONTENT="18" HPOS="210" VPOS="1780" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e36_ortsteil" HPOS="210" VPOS="1780" WIDTH="110" HEIGHT="48">
+          <String ID="s_e36_ortsteil" CONTENT="Bruch" HPOS="210" VPOS="1780" WIDTH="110" HEIGHT="48" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e36_nachname" HPOS="350" VPOS="1784" WIDTH="190" HEIGHT="48">
+          <String ID="s_e36_nachname" CONTENT="Berkemeier" HPOS="350" VPOS="1784" WIDTH="190" HEIGHT="48" WC="0.85" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e36_vorname" HPOS="553" VPOS="1790" WIDTH="111" HEIGHT="44">
+          <String ID="s_e36_vorname" CONTENT="Heinr." HPOS="553" VPOS="1790" WIDTH="111" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e36_beruf" HPOS="676" VPOS="1789" WIDTH="118" HEIGHT="47">
+          <String ID="s_e36_beruf" CONTENT="Ziegler." HPOS="676" VPOS="1789" WIDTH="118" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_37" HPOS="201" VPOS="1814" WIDTH="400" HEIGHT="52">
+        <TextLine ID="e37_ort" HPOS="201" VPOS="1814" WIDTH="1" HEIGHT="50">
+          <String ID="s_e37_ort" CONTENT="Amt Hohenhausen" HPOS="201" VPOS="1814" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e37_gemeinde" HPOS="201" VPOS="1814" WIDTH="1" HEIGHT="50">
+          <String ID="s_e37_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="201" VPOS="1814" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e37_hausnr" HPOS="201" VPOS="1814" WIDTH="1" HEIGHT="50">
+          <String ID="s_e37_hausnr" CONTENT="18" HPOS="201" VPOS="1814" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e37_ortsteil" HPOS="201" VPOS="1814" WIDTH="1" HEIGHT="50">
+          <String ID="s_e37_ortsteil" CONTENT="Bruch" HPOS="201" VPOS="1814" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e37_nachname" HPOS="201" VPOS="1814" WIDTH="103" HEIGHT="50">
+          <String ID="s_e37_nachname" CONTENT="Stille" HPOS="201" VPOS="1814" WIDTH="103" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e37_vorname" HPOS="315" VPOS="1818" WIDTH="155" HEIGHT="48">
+          <String ID="s_e37_vorname" CONTENT="Wilhelm" HPOS="315" VPOS="1818" WIDTH="155" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e37_beruf" HPOS="483" VPOS="1822" WIDTH="118" HEIGHT="44">
+          <String ID="s_e37_beruf" CONTENT="Ziegler." HPOS="483" VPOS="1822" WIDTH="118" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_38" HPOS="220" VPOS="1854" WIDTH="596" HEIGHT="55">
+        <TextLine ID="e38_ort" HPOS="220" VPOS="1854" WIDTH="1" HEIGHT="55">
+          <String ID="s_e38_ort" CONTENT="Amt Hohenhausen" HPOS="220" VPOS="1854" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e38_gemeinde" HPOS="220" VPOS="1854" WIDTH="1" HEIGHT="55">
+          <String ID="s_e38_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="220" VPOS="1854" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e38_hausnr" HPOS="220" VPOS="1854" WIDTH="1" HEIGHT="55">
+          <String ID="s_e38_hausnr" CONTENT="119" HPOS="220" VPOS="1854" WIDTH="1" HEIGHT="55" WC="0.50" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e38_nachname" HPOS="220" VPOS="1854" WIDTH="596" HEIGHT="55">
+          <String ID="s_e38_nachname" CONTENT="Bruch) (Aug. Dreischmeier-Bentorf.)" HPOS="220" VPOS="1854" WIDTH="596" HEIGHT="55" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_39" HPOS="199" VPOS="1890" WIDTH="505" HEIGHT="51">
+        <TextLine ID="e39_ort" HPOS="199" VPOS="1890" WIDTH="1" HEIGHT="50">
+          <String ID="s_e39_ort" CONTENT="Amt Hohenhausen" HPOS="199" VPOS="1890" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e39_gemeinde" HPOS="199" VPOS="1890" WIDTH="1" HEIGHT="50">
+          <String ID="s_e39_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="199" VPOS="1890" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e39_hausnr" HPOS="199" VPOS="1890" WIDTH="1" HEIGHT="50">
+          <String ID="s_e39_hausnr" CONTENT="119" HPOS="199" VPOS="1890" WIDTH="1" HEIGHT="50" WC="0.50" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e39_nachname" HPOS="199" VPOS="1890" WIDTH="171" HEIGHT="50">
+          <String ID="s_e39_nachname" CONTENT="Kixmüller" HPOS="199" VPOS="1890" WIDTH="171" HEIGHT="50" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e39_vorname" HPOS="382" VPOS="1895" WIDTH="124" HEIGHT="46">
+          <String ID="s_e39_vorname" CONTENT="Simon" HPOS="382" VPOS="1895" WIDTH="124" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e39_beruf" HPOS="519" VPOS="1895" WIDTH="185" HEIGHT="46">
+          <String ID="s_e39_beruf" CONTENT="Tagelöhner." HPOS="519" VPOS="1895" WIDTH="185" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_40" HPOS="199" VPOS="1925" WIDTH="419" HEIGHT="55">
+        <TextLine ID="e40_ort" HPOS="199" VPOS="1925" WIDTH="1" HEIGHT="49">
+          <String ID="s_e40_ort" CONTENT="Amt Hohenhausen" HPOS="199" VPOS="1925" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e40_gemeinde" HPOS="199" VPOS="1925" WIDTH="1" HEIGHT="49">
+          <String ID="s_e40_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="199" VPOS="1925" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e40_hausnr" HPOS="199" VPOS="1925" WIDTH="1" HEIGHT="49">
+          <String ID="s_e40_hausnr" CONTENT="119" HPOS="199" VPOS="1925" WIDTH="1" HEIGHT="49" WC="0.50" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e40_nachname" HPOS="199" VPOS="1925" WIDTH="143" HEIGHT="49">
+          <String ID="s_e40_nachname" CONTENT="Schmidt" HPOS="199" VPOS="1925" WIDTH="143" HEIGHT="49" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e40_vorname" HPOS="353" VPOS="1930" WIDTH="158" HEIGHT="47">
+          <String ID="s_e40_vorname" CONTENT="Wilhelm" HPOS="353" VPOS="1930" WIDTH="158" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e40_beruf" HPOS="524" VPOS="1933" WIDTH="94" HEIGHT="47">
+          <String ID="s_e40_beruf" CONTENT="Ziegler" HPOS="524" VPOS="1933" WIDTH="94" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_41" HPOS="224" VPOS="1962" WIDTH="604" HEIGHT="56">
+        <TextLine ID="e41_ort" HPOS="224" VPOS="1962" WIDTH="1" HEIGHT="50">
+          <String ID="s_e41_ort" CONTENT="Amt Hohenhausen" HPOS="224" VPOS="1962" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e41_gemeinde" HPOS="224" VPOS="1962" WIDTH="1" HEIGHT="50">
+          <String ID="s_e41_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="224" VPOS="1962" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e41_hausnr" HPOS="224" VPOS="1962" WIDTH="1" HEIGHT="50">
+          <String ID="s_e41_hausnr" CONTENT="120" HPOS="224" VPOS="1962" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e41_ortsteil" HPOS="224" VPOS="1962" WIDTH="113" HEIGHT="50">
+          <String ID="s_e41_ortsteil" CONTENT="Dalbke" HPOS="224" VPOS="1962" WIDTH="113" HEIGHT="50" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e41_nachname" HPOS="376" VPOS="1966" WIDTH="126" HEIGHT="48">
+          <String ID="s_e41_nachname" CONTENT="Blanke" HPOS="376" VPOS="1966" WIDTH="126" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e41_vorname" HPOS="519" VPOS="1970" WIDTH="125" HEIGHT="46">
+          <String ID="s_e41_vorname" CONTENT="August" HPOS="519" VPOS="1970" WIDTH="125" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e41_beruf" HPOS="657" VPOS="1968" WIDTH="171" HEIGHT="50">
+          <String ID="s_e41_beruf" CONTENT="Mühlenbes." HPOS="657" VPOS="1968" WIDTH="171" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_42" HPOS="203" VPOS="1999" WIDTH="506" HEIGHT="50">
+        <TextLine ID="e42_ort" HPOS="203" VPOS="1999" WIDTH="1" HEIGHT="48">
+          <String ID="s_e42_ort" CONTENT="Amt Hohenhausen" HPOS="203" VPOS="1999" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e42_gemeinde" HPOS="203" VPOS="1999" WIDTH="1" HEIGHT="48">
+          <String ID="s_e42_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="203" VPOS="1999" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e42_hausnr" HPOS="203" VPOS="1999" WIDTH="1" HEIGHT="48">
+          <String ID="s_e42_hausnr" CONTENT="120" HPOS="203" VPOS="1999" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e42_ortsteil" HPOS="203" VPOS="1999" WIDTH="1" HEIGHT="48">
+          <String ID="s_e42_ortsteil" CONTENT="Dalbke" HPOS="203" VPOS="1999" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e42_nachname" HPOS="203" VPOS="1999" WIDTH="122" HEIGHT="48">
+          <String ID="s_e42_nachname" CONTENT="Römer" HPOS="203" VPOS="1999" WIDTH="122" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e42_vorname" HPOS="339" VPOS="2002" WIDTH="98" HEIGHT="47">
+          <String ID="s_e42_vorname" CONTENT="Luise" HPOS="339" VPOS="2002" WIDTH="98" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e42_beruf" HPOS="450" VPOS="2003" WIDTH="259" HEIGHT="46">
+          <String ID="s_e42_beruf" CONTENT="Frl., Arbeiterin." HPOS="450" VPOS="2003" WIDTH="259" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_43" HPOS="152" VPOS="2021" WIDTH="603" HEIGHT="71">
+        <TextLine ID="e43_ort" HPOS="152" VPOS="2021" WIDTH="1" HEIGHT="58">
+          <String ID="s_e43_ort" CONTENT="Amt Hohenhausen" HPOS="152" VPOS="2021" WIDTH="1" HEIGHT="58" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e43_gemeinde" HPOS="152" VPOS="2021" WIDTH="1" HEIGHT="58">
+          <String ID="s_e43_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="152" VPOS="2021" WIDTH="1" HEIGHT="58" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e43_hausnr" HPOS="152" VPOS="2021" WIDTH="32" HEIGHT="58">
+          <String ID="s_e43_hausnr" CONTENT="21" HPOS="152" VPOS="2021" WIDTH="32" HEIGHT="58" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e43_nachname" HPOS="204" VPOS="2036" WIDTH="194" HEIGHT="50">
+          <String ID="s_e43_nachname" CONTENT="Kampmeier" HPOS="204" VPOS="2036" WIDTH="194" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e43_vorname" HPOS="411" VPOS="2042" WIDTH="122" HEIGHT="46">
+          <String ID="s_e43_vorname" CONTENT="August" HPOS="411" VPOS="2042" WIDTH="122" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e43_beruf" HPOS="549" VPOS="2041" WIDTH="206" HEIGHT="51">
+          <String ID="s_e43_beruf" CONTENT="Ziegelmeister." HPOS="549" VPOS="2041" WIDTH="206" HEIGHT="51" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_44" HPOS="200" VPOS="2070" WIDTH="418" HEIGHT="59">
+        <TextLine ID="e44_ort" HPOS="200" VPOS="2070" WIDTH="1" HEIGHT="51">
+          <String ID="s_e44_ort" CONTENT="Amt Hohenhausen" HPOS="200" VPOS="2070" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e44_gemeinde" HPOS="200" VPOS="2070" WIDTH="1" HEIGHT="51">
+          <String ID="s_e44_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="200" VPOS="2070" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e44_hausnr" HPOS="200" VPOS="2070" WIDTH="1" HEIGHT="51">
+          <String ID="s_e44_hausnr" CONTENT="21" HPOS="200" VPOS="2070" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e44_nachname" HPOS="200" VPOS="2070" WIDTH="190" HEIGHT="51">
+          <String ID="s_e44_nachname" CONTENT="Kampmeier" HPOS="200" VPOS="2070" WIDTH="190" HEIGHT="51" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e44_vorname" HPOS="403" VPOS="2080" WIDTH="84" HEIGHT="44">
+          <String ID="s_e44_vorname" CONTENT="Fritz" HPOS="403" VPOS="2080" WIDTH="84" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e44_beruf" HPOS="500" VPOS="2078" WIDTH="118" HEIGHT="51">
+          <String ID="s_e44_beruf" CONTENT="Ziegler." HPOS="500" VPOS="2078" WIDTH="118" HEIGHT="51" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_45" HPOS="196" VPOS="2110" WIDTH="445" HEIGHT="53">
+        <TextLine ID="e45_ort" HPOS="196" VPOS="2110" WIDTH="1" HEIGHT="50">
+          <String ID="s_e45_ort" CONTENT="Amt Hohenhausen" HPOS="196" VPOS="2110" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e45_gemeinde" HPOS="196" VPOS="2110" WIDTH="1" HEIGHT="50">
+          <String ID="s_e45_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="196" VPOS="2110" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e45_hausnr" HPOS="196" VPOS="2110" WIDTH="1" HEIGHT="50">
+          <String ID="s_e45_hausnr" CONTENT="21" HPOS="196" VPOS="2110" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e45_nachname" HPOS="196" VPOS="2110" WIDTH="212" HEIGHT="50">
+          <String ID="s_e45_nachname" CONTENT="Dreischmeier" HPOS="196" VPOS="2110" WIDTH="212" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e45_vorname" HPOS="421" VPOS="2116" WIDTH="90" HEIGHT="46">
+          <String ID="s_e45_vorname" CONTENT="Karl" HPOS="421" VPOS="2116" WIDTH="90" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e45_beruf" HPOS="523" VPOS="2115" WIDTH="118" HEIGHT="48">
+          <String ID="s_e45_beruf" CONTENT="Ziegler." HPOS="523" VPOS="2115" WIDTH="118" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_46" HPOS="139" VPOS="2134" WIDTH="593" HEIGHT="63">
+        <TextLine ID="e46_ort" HPOS="139" VPOS="2134" WIDTH="1" HEIGHT="46">
+          <String ID="s_e46_ort" CONTENT="Amt Hohenhausen" HPOS="139" VPOS="2134" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e46_gemeinde" HPOS="139" VPOS="2134" WIDTH="1" HEIGHT="46">
+          <String ID="s_e46_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="139" VPOS="2134" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e46_hausnr" HPOS="139" VPOS="2134" WIDTH="35" HEIGHT="42">
+          <String ID="s_e46_hausnr" CONTENT="122" HPOS="139" VPOS="2134" WIDTH="35" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e46_nachname" HPOS="204" VPOS="2146" WIDTH="112" HEIGHT="46">
+          <String ID="s_e46_nachname" CONTENT="Meier" HPOS="204" VPOS="2146" WIDTH="112" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e46_vorname" HPOS="326" VPOS="2151" WIDTH="157" HEIGHT="46">
+          <String ID="s_e46_vorname" CONTENT="Hermann" HPOS="326" VPOS="2151" WIDTH="157" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e46_beruf" HPOS="495" VPOS="2153" WIDTH="237" HEIGHT="44">
+          <String ID="s_e46_beruf" CONTENT="Pferdehändler." HPOS="495" VPOS="2153" WIDTH="237" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_47" HPOS="141" VPOS="2166" WIDTH="477" HEIGHT="70">
+        <TextLine ID="e47_ort" HPOS="141" VPOS="2166" WIDTH="1" HEIGHT="53">
+          <String ID="s_e47_ort" CONTENT="Amt Hohenhausen" HPOS="141" VPOS="2166" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e47_gemeinde" HPOS="141" VPOS="2166" WIDTH="1" HEIGHT="53">
+          <String ID="s_e47_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="141" VPOS="2166" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e47_hausnr" HPOS="141" VPOS="2166" WIDTH="38" HEIGHT="53">
+          <String ID="s_e47_hausnr" CONTENT="127" HPOS="141" VPOS="2166" WIDTH="38" HEIGHT="53" WC="0.40" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e47_nachname" HPOS="207" VPOS="2180" WIDTH="133" HEIGHT="51">
+          <String ID="s_e47_nachname" CONTENT="Missing" HPOS="207" VPOS="2180" WIDTH="133" HEIGHT="51" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e47_vorname" HPOS="351" VPOS="2186" WIDTH="142" HEIGHT="50">
+          <String ID="s_e47_vorname" CONTENT="Heinrich" HPOS="351" VPOS="2186" WIDTH="142" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e47_beruf" HPOS="510" VPOS="2187" WIDTH="108" HEIGHT="46">
+          <String ID="s_e47_beruf" CONTENT="Maler." HPOS="510" VPOS="2187" WIDTH="108" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_48" HPOS="199" VPOS="2217" WIDTH="469" HEIGHT="58">
+        <TextLine ID="e48_ort" HPOS="199" VPOS="2217" WIDTH="1" HEIGHT="50">
+          <String ID="s_e48_ort" CONTENT="Amt Hohenhausen" HPOS="199" VPOS="2217" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e48_gemeinde" HPOS="199" VPOS="2217" WIDTH="1" HEIGHT="50">
+          <String ID="s_e48_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="199" VPOS="2217" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e48_hausnr" HPOS="199" VPOS="2217" WIDTH="1" HEIGHT="50">
+          <String ID="s_e48_hausnr" CONTENT="127" HPOS="199" VPOS="2217" WIDTH="1" HEIGHT="50" WC="0.40" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e48_nachname" HPOS="199" VPOS="2217" WIDTH="200" HEIGHT="50">
+          <String ID="s_e48_nachname" CONTENT="Austermann" HPOS="199" VPOS="2217" WIDTH="200" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e48_vorname" HPOS="411" VPOS="2223" WIDTH="105" HEIGHT="48">
+          <String ID="s_e48_vorname" CONTENT="Willy" HPOS="411" VPOS="2223" WIDTH="105" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e48_beruf" HPOS="526" VPOS="2226" WIDTH="142" HEIGHT="49">
+          <String ID="s_e48_beruf" CONTENT="Sekretär." HPOS="526" VPOS="2226" WIDTH="142" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_49" HPOS="443" VPOS="2259" WIDTH="326" HEIGHT="52">
+        <TextLine ID="e49_ort" HPOS="443" VPOS="2259" WIDTH="1" HEIGHT="50">
+          <String ID="s_e49_ort" CONTENT="Amt Hohenhausen" HPOS="443" VPOS="2259" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e49_gemeinde" HPOS="443" VPOS="2259" WIDTH="1" HEIGHT="50">
+          <String ID="s_e49_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="443" VPOS="2259" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e49_hausnr" HPOS="443" VPOS="2259" WIDTH="1" HEIGHT="50">
+          <String ID="s_e49_hausnr" CONTENT="127" HPOS="443" VPOS="2259" WIDTH="1" HEIGHT="50" WC="0.40" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e49_nachname" HPOS="443" VPOS="2259" WIDTH="1" HEIGHT="50">
+          <String ID="s_e49_nachname" CONTENT="24 125 Schweinebart" HPOS="443" VPOS="2259" WIDTH="1" HEIGHT="50" WC="0.80" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e49_vorname" HPOS="443" VPOS="2259" WIDTH="146" HEIGHT="50">
+          <String ID="s_e49_vorname" CONTENT="Heinrich" HPOS="443" VPOS="2259" WIDTH="146" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e49_beruf" HPOS="603" VPOS="2263" WIDTH="166" HEIGHT="48">
+          <String ID="s_e49_beruf" CONTENT="Landwirth." HPOS="603" VPOS="2263" WIDTH="166" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_50" HPOS="210" VPOS="2294" WIDTH="511" HEIGHT="53">
+        <TextLine ID="e50_ort" HPOS="210" VPOS="2294" WIDTH="1" HEIGHT="47">
+          <String ID="s_e50_ort" CONTENT="Amt Hohenhausen" HPOS="210" VPOS="2294" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e50_gemeinde" HPOS="210" VPOS="2294" WIDTH="1" HEIGHT="47">
+          <String ID="s_e50_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="210" VPOS="2294" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e50_hausnr" HPOS="210" VPOS="2294" WIDTH="1" HEIGHT="47">
+          <String ID="s_e50_hausnr" CONTENT="127" HPOS="210" VPOS="2294" WIDTH="1" HEIGHT="47" WC="0.40" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e50_ortsteil" HPOS="210" VPOS="2294" WIDTH="113" HEIGHT="45">
+          <String ID="s_e50_ortsteil" CONTENT="Bruch" HPOS="210" VPOS="2294" WIDTH="113" HEIGHT="45" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e50_nachname" HPOS="351" VPOS="2294" WIDTH="86" HEIGHT="47">
+          <String ID="s_e50_nachname" CONTENT="Böke" HPOS="351" VPOS="2294" WIDTH="86" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e50_vorname" HPOS="450" VPOS="2298" WIDTH="142" HEIGHT="47">
+          <String ID="s_e50_vorname" CONTENT="Heinrich" HPOS="450" VPOS="2298" WIDTH="142" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e50_beruf" HPOS="607" VPOS="2300" WIDTH="114" HEIGHT="47">
+          <String ID="s_e50_beruf" CONTENT="Ziegler." HPOS="607" VPOS="2300" WIDTH="114" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_51" HPOS="899" VPOS="411" WIDTH="449" HEIGHT="48">
+        <TextLine ID="e51_ort" HPOS="899" VPOS="411" WIDTH="1" HEIGHT="42">
+          <String ID="s_e51_ort" CONTENT="Amt Hohenhausen" HPOS="899" VPOS="411" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e51_gemeinde" HPOS="899" VPOS="411" WIDTH="1" HEIGHT="42">
+          <String ID="s_e51_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="899" VPOS="411" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e51_hausnr" HPOS="899" VPOS="411" WIDTH="38" HEIGHT="41">
+          <String ID="s_e51_hausnr" CONTENT="127" HPOS="899" VPOS="411" WIDTH="38" HEIGHT="41" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e51_nachname" HPOS="971" VPOS="413" WIDTH="118" HEIGHT="42">
+          <String ID="s_e51_nachname" CONTENT="Pieper" HPOS="971" VPOS="413" WIDTH="118" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e51_vorname" HPOS="1101" VPOS="414" WIDTH="108" HEIGHT="42">
+          <String ID="s_e51_vorname" CONTENT="Franz" HPOS="1101" VPOS="414" WIDTH="108" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e51_beruf" HPOS="1222" VPOS="417" WIDTH="126" HEIGHT="42">
+          <String ID="s_e51_beruf" CONTENT="Maurer." HPOS="1222" VPOS="417" WIDTH="126" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_52" HPOS="959" VPOS="446" WIDTH="480" HEIGHT="51">
+        <TextLine ID="e52_ort" HPOS="959" VPOS="446" WIDTH="1" HEIGHT="47">
+          <String ID="s_e52_ort" CONTENT="Amt Hohenhausen" HPOS="959" VPOS="446" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e52_gemeinde" HPOS="959" VPOS="446" WIDTH="1" HEIGHT="47">
+          <String ID="s_e52_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="959" VPOS="446" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e52_hausnr" HPOS="959" VPOS="446" WIDTH="1" HEIGHT="47">
+          <String ID="s_e52_hausnr" CONTENT="127" HPOS="959" VPOS="446" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e52_nachname" HPOS="959" VPOS="446" WIDTH="221" HEIGHT="46">
+          <String ID="s_e52_nachname" CONTENT="Dreischmeier" HPOS="959" VPOS="446" WIDTH="221" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e52_vorname" HPOS="1188" VPOS="449" WIDTH="126" HEIGHT="46">
+          <String ID="s_e52_vorname" CONTENT="Simon" HPOS="1188" VPOS="449" WIDTH="126" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e52_beruf" HPOS="1328" VPOS="450" WIDTH="111" HEIGHT="47">
+          <String ID="s_e52_beruf" CONTENT="Ziegler." HPOS="1328" VPOS="450" WIDTH="111" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_53" HPOS="895" VPOS="486" WIDTH="557" HEIGHT="49">
+        <TextLine ID="e53_ort" HPOS="895" VPOS="486" WIDTH="1" HEIGHT="49">
+          <String ID="s_e53_ort" CONTENT="Amt Hohenhausen" HPOS="895" VPOS="486" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e53_gemeinde" HPOS="895" VPOS="486" WIDTH="1" HEIGHT="49">
+          <String ID="s_e53_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="895" VPOS="486" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e53_hausnr" HPOS="895" VPOS="486" WIDTH="36" HEIGHT="46">
+          <String ID="s_e53_hausnr" CONTENT="128" HPOS="895" VPOS="486" WIDTH="36" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e53_nachname" HPOS="968" VPOS="486" WIDTH="119" HEIGHT="46">
+          <String ID="s_e53_nachname" CONTENT="Kracht" HPOS="968" VPOS="486" WIDTH="119" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e53_vorname" HPOS="1100" VPOS="486" WIDTH="126" HEIGHT="48">
+          <String ID="s_e53_vorname" CONTENT="August" HPOS="1100" VPOS="486" WIDTH="126" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e53_beruf" HPOS="1243" VPOS="486" WIDTH="209" HEIGHT="49">
+          <String ID="s_e53_beruf" CONTENT="Malermeister." HPOS="1243" VPOS="486" WIDTH="209" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_54" HPOS="960" VPOS="521" WIDTH="613" HEIGHT="52">
+        <TextLine ID="e54_ort" HPOS="960" VPOS="521" WIDTH="1" HEIGHT="50">
+          <String ID="s_e54_ort" CONTENT="Amt Hohenhausen" HPOS="960" VPOS="521" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e54_gemeinde" HPOS="960" VPOS="521" WIDTH="1" HEIGHT="50">
+          <String ID="s_e54_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="960" VPOS="521" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e54_hausnr" HPOS="960" VPOS="521" WIDTH="1" HEIGHT="50">
+          <String ID="s_e54_hausnr" CONTENT="128" HPOS="960" VPOS="521" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e54_nachname" HPOS="960" VPOS="521" WIDTH="148" HEIGHT="47">
+          <String ID="s_e54_nachname" CONTENT="Overbeck" HPOS="960" VPOS="521" WIDTH="148" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e54_vorname" HPOS="1120" VPOS="522" WIDTH="90" HEIGHT="48">
+          <String ID="s_e54_vorname" CONTENT="Karl" HPOS="1120" VPOS="522" WIDTH="90" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e54_beruf" HPOS="1223" VPOS="523" WIDTH="350" HEIGHT="50">
+          <String ID="s_e54_beruf" CONTENT="Dr. med., prakt. Arzt." HPOS="1223" VPOS="523" WIDTH="350" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_55" HPOS="897" VPOS="556" WIDTH="469" HEIGHT="49">
+        <TextLine ID="e55_ort" HPOS="897" VPOS="556" WIDTH="1" HEIGHT="49">
+          <String ID="s_e55_ort" CONTENT="Amt Hohenhausen" HPOS="897" VPOS="556" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e55_gemeinde" HPOS="897" VPOS="556" WIDTH="1" HEIGHT="49">
+          <String ID="s_e55_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="897" VPOS="556" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e55_hausnr" HPOS="897" VPOS="556" WIDTH="36" HEIGHT="46">
+          <String ID="s_e55_hausnr" CONTENT="129" HPOS="897" VPOS="556" WIDTH="36" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e55_nachname" HPOS="970" VPOS="556" WIDTH="106" HEIGHT="49">
+          <String ID="s_e55_nachname" CONTENT="Kruse" HPOS="970" VPOS="556" WIDTH="106" HEIGHT="49" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e55_vorname" HPOS="1089" VPOS="558" WIDTH="146" HEIGHT="47">
+          <String ID="s_e55_vorname" CONTENT="Heinrich" HPOS="1089" VPOS="558" WIDTH="146" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e55_beruf" HPOS="1248" VPOS="559" WIDTH="118" HEIGHT="46">
+          <String ID="s_e55_beruf" CONTENT="Ziegler." HPOS="1248" VPOS="559" WIDTH="118" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_56" HPOS="964" VPOS="594" WIDTH="466" HEIGHT="51">
+        <TextLine ID="e56_ort" HPOS="964" VPOS="594" WIDTH="1" HEIGHT="50">
+          <String ID="s_e56_ort" CONTENT="Amt Hohenhausen" HPOS="964" VPOS="594" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e56_gemeinde" HPOS="964" VPOS="594" WIDTH="1" HEIGHT="50">
+          <String ID="s_e56_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="964" VPOS="594" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e56_hausnr" HPOS="964" VPOS="594" WIDTH="1" HEIGHT="50">
+          <String ID="s_e56_hausnr" CONTENT="129" HPOS="964" VPOS="594" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e56_nachname" HPOS="964" VPOS="594" WIDTH="118" HEIGHT="46">
+          <String ID="s_e56_nachname" CONTENT="Pieper" HPOS="964" VPOS="594" WIDTH="118" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e56_vorname" HPOS="1095" VPOS="594" WIDTH="141" HEIGHT="50">
+          <String ID="s_e56_vorname" CONTENT="Heinrich" HPOS="1095" VPOS="594" WIDTH="141" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e56_beruf" HPOS="1249" VPOS="597" WIDTH="181" HEIGHT="48">
+          <String ID="s_e56_beruf" CONTENT="Tagelöhner." HPOS="1249" VPOS="597" WIDTH="181" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_57" HPOS="896" VPOS="629" WIDTH="383" HEIGHT="46">
+        <TextLine ID="e57_ort" HPOS="896" VPOS="629" WIDTH="1" HEIGHT="43">
+          <String ID="s_e57_ort" CONTENT="Amt Hohenhausen" HPOS="896" VPOS="629" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e57_gemeinde" HPOS="896" VPOS="629" WIDTH="1" HEIGHT="43">
+          <String ID="s_e57_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="896" VPOS="629" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e57_hausnr" HPOS="896" VPOS="629" WIDTH="38" HEIGHT="42">
+          <String ID="s_e57_hausnr" CONTENT="130" HPOS="896" VPOS="629" WIDTH="38" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e57_nachname" HPOS="971" VPOS="630" WIDTH="84" HEIGHT="42">
+          <String ID="s_e57_nachname" CONTENT="Sack" HPOS="971" VPOS="630" WIDTH="84" HEIGHT="42" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e57_vorname" HPOS="1066" VPOS="630" WIDTH="87" HEIGHT="43">
+          <String ID="s_e57_vorname" CONTENT="Karl" HPOS="1066" VPOS="630" WIDTH="87" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e57_beruf" HPOS="1164" VPOS="633" WIDTH="115" HEIGHT="42">
+          <String ID="s_e57_beruf" CONTENT="Ziegler." HPOS="1164" VPOS="633" WIDTH="115" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_58" HPOS="964" VPOS="666" WIDTH="323" HEIGHT="48">
+        <TextLine ID="e58_ort" HPOS="964" VPOS="666" WIDTH="1" HEIGHT="47">
+          <String ID="s_e58_ort" CONTENT="Amt Hohenhausen" HPOS="964" VPOS="666" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e58_gemeinde" HPOS="964" VPOS="666" WIDTH="1" HEIGHT="47">
+          <String ID="s_e58_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="964" VPOS="666" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e58_hausnr" HPOS="964" VPOS="666" WIDTH="1" HEIGHT="47">
+          <String ID="s_e58_hausnr" CONTENT="130" HPOS="964" VPOS="666" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e58_nachname" HPOS="964" VPOS="666" WIDTH="98" HEIGHT="47">
+          <String ID="s_e58_nachname" CONTENT="Finke" HPOS="964" VPOS="666" WIDTH="98" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e58_vorname" HPOS="1075" VPOS="668" WIDTH="82" HEIGHT="46">
+          <String ID="s_e58_vorname" CONTENT="Fritz" HPOS="1075" VPOS="668" WIDTH="82" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e58_beruf" HPOS="1173" VPOS="670" WIDTH="114" HEIGHT="40">
+          <String ID="s_e58_beruf" CONTENT="Ziegler." HPOS="1173" VPOS="670" WIDTH="114" HEIGHT="40" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_59" HPOS="894" VPOS="703" WIDTH="623" HEIGHT="52">
+        <TextLine ID="e59_ort" HPOS="894" VPOS="703" WIDTH="1" HEIGHT="49">
+          <String ID="s_e59_ort" CONTENT="Amt Hohenhausen" HPOS="894" VPOS="703" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e59_gemeinde" HPOS="894" VPOS="703" WIDTH="1" HEIGHT="49">
+          <String ID="s_e59_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="894" VPOS="703" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e59_hausnr" HPOS="894" VPOS="703" WIDTH="39" HEIGHT="44">
+          <String ID="s_e59_hausnr" CONTENT="131" HPOS="894" VPOS="703" WIDTH="39" HEIGHT="44" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e59_nachname" HPOS="969" VPOS="703" WIDTH="98" HEIGHT="46">
+          <String ID="s_e59_nachname" CONTENT="Höfer" HPOS="969" VPOS="703" WIDTH="98" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e59_vorname" HPOS="1084" VPOS="704" WIDTH="196" HEIGHT="48">
+          <String ID="s_e59_vorname" CONTENT="Wilhelmine" HPOS="1084" VPOS="704" WIDTH="196" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e59_beruf" HPOS="1296" VPOS="706" WIDTH="221" HEIGHT="49">
+          <String ID="s_e59_beruf" CONTENT="Wwe., Landw." HPOS="1296" VPOS="706" WIDTH="221" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_60" HPOS="962" VPOS="742" WIDTH="384" HEIGHT="47">
+        <TextLine ID="e60_ort" HPOS="962" VPOS="742" WIDTH="1" HEIGHT="47">
+          <String ID="s_e60_ort" CONTENT="Amt Hohenhausen" HPOS="962" VPOS="742" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e60_gemeinde" HPOS="962" VPOS="742" WIDTH="1" HEIGHT="47">
+          <String ID="s_e60_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="962" VPOS="742" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e60_hausnr" HPOS="962" VPOS="742" WIDTH="1" HEIGHT="47">
+          <String ID="s_e60_hausnr" CONTENT="131" HPOS="962" VPOS="742" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e60_nachname" HPOS="962" VPOS="742" WIDTH="158" HEIGHT="46">
+          <String ID="s_e60_nachname" CONTENT="Brakhage" HPOS="962" VPOS="742" WIDTH="158" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e60_vorname" HPOS="1132" VPOS="742" WIDTH="83" HEIGHT="47">
+          <String ID="s_e60_vorname" CONTENT="Fritz" HPOS="1132" VPOS="742" WIDTH="83" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e60_beruf" HPOS="1228" VPOS="742" WIDTH="118" HEIGHT="45">
+          <String ID="s_e60_beruf" CONTENT="Ziegler." HPOS="1228" VPOS="742" WIDTH="118" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_61" HPOS="892" VPOS="775" WIDTH="476" HEIGHT="50">
+        <TextLine ID="e61_ort" HPOS="892" VPOS="775" WIDTH="1" HEIGHT="48">
+          <String ID="s_e61_ort" CONTENT="Amt Hohenhausen" HPOS="892" VPOS="775" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e61_gemeinde" HPOS="892" VPOS="775" WIDTH="1" HEIGHT="48">
+          <String ID="s_e61_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="892" VPOS="775" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e61_hausnr" HPOS="892" VPOS="776" WIDTH="38" HEIGHT="46">
+          <String ID="s_e61_hausnr" CONTENT="132" HPOS="892" VPOS="776" WIDTH="38" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e61_nachname" HPOS="969" VPOS="775" WIDTH="154" HEIGHT="48">
+          <String ID="s_e61_nachname" CONTENT="Schröder" HPOS="969" VPOS="775" WIDTH="154" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e61_vorname" HPOS="1136" VPOS="778" WIDTH="102" HEIGHT="46">
+          <String ID="s_e61_vorname" CONTENT="Ernst" HPOS="1136" VPOS="778" WIDTH="102" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e61_beruf" HPOS="1254" VPOS="778" WIDTH="114" HEIGHT="47">
+          <String ID="s_e61_beruf" CONTENT="Ziegler." HPOS="1254" VPOS="778" WIDTH="114" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_62" HPOS="960" VPOS="814" WIDTH="412" HEIGHT="50">
+        <TextLine ID="e62_ort" HPOS="960" VPOS="814" WIDTH="1" HEIGHT="50">
+          <String ID="s_e62_ort" CONTENT="Amt Hohenhausen" HPOS="960" VPOS="814" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e62_gemeinde" HPOS="960" VPOS="814" WIDTH="1" HEIGHT="50">
+          <String ID="s_e62_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="960" VPOS="814" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e62_hausnr" HPOS="960" VPOS="814" WIDTH="1" HEIGHT="50">
+          <String ID="s_e62_hausnr" CONTENT="132" HPOS="960" VPOS="814" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e62_nachname" HPOS="960" VPOS="814" WIDTH="115" HEIGHT="47">
+          <String ID="s_e62_nachname" CONTENT="Kracht" HPOS="960" VPOS="814" WIDTH="115" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e62_vorname" HPOS="1088" VPOS="814" WIDTH="154" HEIGHT="50">
+          <String ID="s_e62_vorname" CONTENT="Wilhelm" HPOS="1088" VPOS="814" WIDTH="154" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e62_beruf" HPOS="1255" VPOS="817" WIDTH="117" HEIGHT="47">
+          <String ID="s_e62_beruf" CONTENT="Ziegler." HPOS="1255" VPOS="817" WIDTH="117" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_63" HPOS="960" VPOS="849" WIDTH="341" HEIGHT="49">
+        <TextLine ID="e63_ort" HPOS="960" VPOS="849" WIDTH="1" HEIGHT="49">
+          <String ID="s_e63_ort" CONTENT="Amt Hohenhausen" HPOS="960" VPOS="849" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e63_gemeinde" HPOS="960" VPOS="849" WIDTH="1" HEIGHT="49">
+          <String ID="s_e63_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="960" VPOS="849" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e63_hausnr" HPOS="960" VPOS="849" WIDTH="1" HEIGHT="49">
+          <String ID="s_e63_hausnr" CONTENT="132" HPOS="960" VPOS="849" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e63_nachname" HPOS="960" VPOS="850" WIDTH="108" HEIGHT="46">
+          <String ID="s_e63_nachname" CONTENT="Meise" HPOS="960" VPOS="850" WIDTH="108" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e63_vorname" HPOS="1080" VPOS="850" WIDTH="88" HEIGHT="47">
+          <String ID="s_e63_vorname" CONTENT="Fritz" HPOS="1080" VPOS="850" WIDTH="88" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e63_beruf" HPOS="1184" VPOS="849" WIDTH="117" HEIGHT="49">
+          <String ID="s_e63_beruf" CONTENT="Ziegler." HPOS="1184" VPOS="849" WIDTH="117" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_64" HPOS="894" VPOS="883" WIDTH="560" HEIGHT="50">
+        <TextLine ID="e64_ort" HPOS="894" VPOS="883" WIDTH="1" HEIGHT="49">
+          <String ID="s_e64_ort" CONTENT="Amt Hohenhausen" HPOS="894" VPOS="883" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e64_gemeinde" HPOS="894" VPOS="883" WIDTH="1" HEIGHT="49">
+          <String ID="s_e64_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="894" VPOS="883" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e64_hausnr" HPOS="894" VPOS="883" WIDTH="38" HEIGHT="46">
+          <String ID="s_e64_hausnr" CONTENT="133" HPOS="894" VPOS="883" WIDTH="38" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e64_nachname" HPOS="968" VPOS="884" WIDTH="192" HEIGHT="49">
+          <String ID="s_e64_nachname" CONTENT="Bebermeier" HPOS="968" VPOS="884" WIDTH="192" HEIGHT="49" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e64_vorname" HPOS="1173" VPOS="887" WIDTH="150" HEIGHT="46">
+          <String ID="s_e64_vorname" CONTENT="Friedrich" HPOS="1173" VPOS="887" WIDTH="150" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e64_beruf" HPOS="1340" VPOS="886" WIDTH="114" HEIGHT="46">
+          <String ID="s_e64_beruf" CONTENT="Ziegler." HPOS="1340" VPOS="886" WIDTH="114" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_65" HPOS="893" VPOS="922" WIDTH="627" HEIGHT="49">
+        <TextLine ID="e65_ort" HPOS="893" VPOS="922" WIDTH="1" HEIGHT="47">
+          <String ID="s_e65_ort" CONTENT="Amt Hohenhausen" HPOS="893" VPOS="922" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e65_gemeinde" HPOS="893" VPOS="922" WIDTH="1" HEIGHT="47">
+          <String ID="s_e65_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="893" VPOS="922" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e65_hausnr" HPOS="893" VPOS="923" WIDTH="39" HEIGHT="43">
+          <String ID="s_e65_hausnr" CONTENT="134" HPOS="893" VPOS="923" WIDTH="39" HEIGHT="43" WC="0.85" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e65_nachname" HPOS="968" VPOS="922" WIDTH="186" HEIGHT="47">
+          <String ID="s_e65_nachname" CONTENT="Johanning" HPOS="968" VPOS="922" WIDTH="186" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e65_vorname" HPOS="1168" VPOS="923" WIDTH="143" HEIGHT="46">
+          <String ID="s_e65_vorname" CONTENT="Heinrich" HPOS="1168" VPOS="923" WIDTH="143" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e65_beruf" HPOS="1325" VPOS="924" WIDTH="195" HEIGHT="47">
+          <String ID="s_e65_beruf" CONTENT="Werkmeister." HPOS="1325" VPOS="924" WIDTH="195" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_66" HPOS="958" VPOS="958" WIDTH="621" HEIGHT="47">
+        <TextLine ID="e66_ort" HPOS="958" VPOS="958" WIDTH="1" HEIGHT="46">
+          <String ID="s_e66_ort" CONTENT="Amt Hohenhausen" HPOS="958" VPOS="958" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e66_gemeinde" HPOS="958" VPOS="958" WIDTH="1" HEIGHT="46">
+          <String ID="s_e66_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="958" VPOS="958" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e66_hausnr" HPOS="958" VPOS="958" WIDTH="1" HEIGHT="46">
+          <String ID="s_e66_hausnr" CONTENT="134" HPOS="958" VPOS="958" WIDTH="1" HEIGHT="46" WC="0.85" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e66_nachname" HPOS="958" VPOS="959" WIDTH="162" HEIGHT="44">
+          <String ID="s_e66_nachname" CONTENT="Siesenop" HPOS="958" VPOS="959" WIDTH="162" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e66_vorname" HPOS="1132" VPOS="958" WIDTH="93" HEIGHT="46">
+          <String ID="s_e66_vorname" CONTENT="Fritz" HPOS="1132" VPOS="958" WIDTH="93" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e66_beruf" HPOS="1236" VPOS="959" WIDTH="343" HEIGHT="46">
+          <String ID="s_e66_beruf" CONTENT="Dreschmaschinenbesitzer" HPOS="1236" VPOS="959" WIDTH="343" HEIGHT="46" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_67" HPOS="960" VPOS="995" WIDTH="542" HEIGHT="50">
+        <TextLine ID="e67_ort" HPOS="960" VPOS="995" WIDTH="1" HEIGHT="48">
+          <String ID="s_e67_ort" CONTENT="Amt Hohenhausen" HPOS="960" VPOS="995" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e67_gemeinde" HPOS="960" VPOS="995" WIDTH="1" HEIGHT="48">
+          <String ID="s_e67_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="960" VPOS="995" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e67_hausnr" HPOS="960" VPOS="995" WIDTH="1" HEIGHT="48">
+          <String ID="s_e67_hausnr" CONTENT="134" HPOS="960" VPOS="995" WIDTH="1" HEIGHT="48" WC="0.85" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e67_nachname" HPOS="960" VPOS="995" WIDTH="162" HEIGHT="47">
+          <String ID="s_e67_nachname" CONTENT="Schwarze" HPOS="960" VPOS="995" WIDTH="162" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e67_vorname" HPOS="1136" VPOS="998" WIDTH="82" HEIGHT="47">
+          <String ID="s_e67_vorname" CONTENT="Fritz" HPOS="1136" VPOS="998" WIDTH="82" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e67_beruf" HPOS="1232" VPOS="997" WIDTH="270" HEIGHT="48">
+          <String ID="s_e67_beruf" CONTENT="Cigarrenarbeiter." HPOS="1232" VPOS="997" WIDTH="270" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_68" HPOS="894" VPOS="1030" WIDTH="624" HEIGHT="85">
+        <TextLine ID="e68_ort" HPOS="894" VPOS="1030" WIDTH="1" HEIGHT="49">
+          <String ID="s_e68_ort" CONTENT="Amt Hohenhausen" HPOS="894" VPOS="1030" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e68_gemeinde" HPOS="894" VPOS="1030" WIDTH="1" HEIGHT="49">
+          <String ID="s_e68_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="894" VPOS="1030" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e68_hausnr" HPOS="894" VPOS="1030" WIDTH="36" HEIGHT="47">
+          <String ID="s_e68_hausnr" CONTENT="135" HPOS="894" VPOS="1030" WIDTH="36" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e68_nachname" HPOS="967" VPOS="1031" WIDTH="226" HEIGHT="49">
+          <String ID="s_e68_nachname" CONTENT="Engelsmeier" HPOS="967" VPOS="1031" WIDTH="226" HEIGHT="49" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e68_vorname" HPOS="1206" VPOS="1035" WIDTH="136" HEIGHT="46">
+          <String ID="s_e68_vorname" CONTENT="August" HPOS="1206" VPOS="1035" WIDTH="136" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e68_beruf" HPOS="1356" VPOS="1034" WIDTH="162" HEIGHT="49">
+          <String ID="s_e68_beruf" CONTENT="Gastwirth." HPOS="1356" VPOS="1034" WIDTH="162" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e68_zusatz" HPOS="993" VPOS="1069" WIDTH="295" HEIGHT="46">
+          <String ID="s_e68_zusatz" CONTENT="Siehe Inserat." HPOS="993" VPOS="1069" WIDTH="295" HEIGHT="46" WC="0.98" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_69" HPOS="895" VPOS="1102" WIDTH="657" HEIGHT="51">
+        <TextLine ID="e69_ort" HPOS="895" VPOS="1102" WIDTH="1" HEIGHT="50">
+          <String ID="s_e69_ort" CONTENT="Amt Hohenhausen" HPOS="895" VPOS="1102" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e69_gemeinde" HPOS="895" VPOS="1102" WIDTH="1" HEIGHT="50">
+          <String ID="s_e69_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="895" VPOS="1102" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e69_hausnr" HPOS="895" VPOS="1106" WIDTH="36" HEIGHT="42">
+          <String ID="s_e69_hausnr" CONTENT="136" HPOS="895" VPOS="1106" WIDTH="36" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e69_nachname" HPOS="968" VPOS="1102" WIDTH="138" HEIGHT="50">
+          <String ID="s_e69_nachname" CONTENT="Hölscher" HPOS="968" VPOS="1102" WIDTH="138" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e69_vorname" HPOS="1123" VPOS="1103" WIDTH="149" HEIGHT="49">
+          <String ID="s_e69_vorname" CONTENT="Wilhelm" HPOS="1123" VPOS="1103" WIDTH="149" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e69_beruf" HPOS="1285" VPOS="1106" WIDTH="267" HEIGHT="47">
+          <String ID="s_e69_beruf" CONTENT="Cigarrenarbeiter." HPOS="1285" VPOS="1106" WIDTH="267" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_70" HPOS="895" VPOS="1140" WIDTH="538" HEIGHT="48">
+        <TextLine ID="e70_ort" HPOS="895" VPOS="1140" WIDTH="1" HEIGHT="45">
+          <String ID="s_e70_ort" CONTENT="Amt Hohenhausen" HPOS="895" VPOS="1140" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e70_gemeinde" HPOS="895" VPOS="1140" WIDTH="1" HEIGHT="45">
+          <String ID="s_e70_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="895" VPOS="1140" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e70_hausnr" HPOS="895" VPOS="1140" WIDTH="40" HEIGHT="41">
+          <String ID="s_e70_hausnr" CONTENT="137" HPOS="895" VPOS="1140" WIDTH="40" HEIGHT="41" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e70_nachname" HPOS="968" VPOS="1142" WIDTH="192" HEIGHT="42">
+          <String ID="s_e70_nachname" CONTENT="Kampmeier" HPOS="968" VPOS="1142" WIDTH="192" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e70_vorname" HPOS="1172" VPOS="1142" WIDTH="122" HEIGHT="45">
+          <String ID="s_e70_vorname" CONTENT="August" HPOS="1172" VPOS="1142" WIDTH="122" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e70_beruf" HPOS="1307" VPOS="1143" WIDTH="126" HEIGHT="45">
+          <String ID="s_e70_beruf" CONTENT="Tischler." HPOS="1307" VPOS="1143" WIDTH="126" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_71" HPOS="960" VPOS="1177" WIDTH="498" HEIGHT="50">
+        <TextLine ID="e71_ort" HPOS="960" VPOS="1177" WIDTH="1" HEIGHT="50">
+          <String ID="s_e71_ort" CONTENT="Amt Hohenhausen" HPOS="960" VPOS="1177" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e71_gemeinde" HPOS="960" VPOS="1177" WIDTH="1" HEIGHT="50">
+          <String ID="s_e71_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="960" VPOS="1177" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e71_hausnr" HPOS="960" VPOS="1177" WIDTH="1" HEIGHT="50">
+          <String ID="s_e71_hausnr" CONTENT="137" HPOS="960" VPOS="1177" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e71_nachname" HPOS="960" VPOS="1177" WIDTH="170" HEIGHT="49">
+          <String ID="s_e71_nachname" CONTENT="Osterhage" HPOS="960" VPOS="1177" WIDTH="170" HEIGHT="49" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e71_vorname" HPOS="1143" VPOS="1177" WIDTH="121" HEIGHT="50">
+          <String ID="s_e71_vorname" CONTENT="August" HPOS="1143" VPOS="1177" WIDTH="121" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e71_beruf" HPOS="1276" VPOS="1178" WIDTH="182" HEIGHT="48">
+          <String ID="s_e71_beruf" CONTENT="Briefträger." HPOS="1276" VPOS="1178" WIDTH="182" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_72" HPOS="894" VPOS="1214" WIDTH="528" HEIGHT="46">
+        <TextLine ID="e72_ort" HPOS="894" VPOS="1214" WIDTH="1" HEIGHT="46">
+          <String ID="s_e72_ort" CONTENT="Amt Hohenhausen" HPOS="894" VPOS="1214" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e72_gemeinde" HPOS="894" VPOS="1214" WIDTH="1" HEIGHT="46">
+          <String ID="s_e72_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="894" VPOS="1214" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e72_hausnr" HPOS="894" VPOS="1214" WIDTH="38" HEIGHT="45">
+          <String ID="s_e72_hausnr" CONTENT="138" HPOS="894" VPOS="1214" WIDTH="38" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e72_nachname" HPOS="966" VPOS="1215" WIDTH="174" HEIGHT="45">
+          <String ID="s_e72_nachname" CONTENT="Baumann" HPOS="966" VPOS="1215" WIDTH="174" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e72_vorname" HPOS="1152" VPOS="1214" WIDTH="89" HEIGHT="46">
+          <String ID="s_e72_vorname" CONTENT="Fritz" HPOS="1152" VPOS="1214" WIDTH="89" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e72_beruf" HPOS="1252" VPOS="1214" WIDTH="170" HEIGHT="43">
+          <String ID="s_e72_beruf" CONTENT="Landwirth." HPOS="1252" VPOS="1214" WIDTH="170" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_73" HPOS="960" VPOS="1250" WIDTH="422" HEIGHT="46">
+        <TextLine ID="e73_ort" HPOS="960" VPOS="1250" WIDTH="1" HEIGHT="46">
+          <String ID="s_e73_ort" CONTENT="Amt Hohenhausen" HPOS="960" VPOS="1250" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e73_gemeinde" HPOS="960" VPOS="1250" WIDTH="1" HEIGHT="46">
+          <String ID="s_e73_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="960" VPOS="1250" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e73_hausnr" HPOS="960" VPOS="1250" WIDTH="1" HEIGHT="46">
+          <String ID="s_e73_hausnr" CONTENT="138" HPOS="960" VPOS="1250" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e73_nachname" HPOS="960" VPOS="1250" WIDTH="121" HEIGHT="46">
+          <String ID="s_e73_nachname" CONTENT="Dalbke" HPOS="960" VPOS="1250" WIDTH="121" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e73_vorname" HPOS="1093" VPOS="1256" WIDTH="159" HEIGHT="39">
+          <String ID="s_e73_vorname" CONTENT="Hermann" HPOS="1093" VPOS="1256" WIDTH="159" HEIGHT="39" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e73_beruf" HPOS="1268" VPOS="1251" WIDTH="114" HEIGHT="42">
+          <String ID="s_e73_beruf" CONTENT="Ziegler." HPOS="1268" VPOS="1251" WIDTH="114" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_74" HPOS="894" VPOS="1286" WIDTH="455" HEIGHT="49">
+        <TextLine ID="e74_ort" HPOS="894" VPOS="1286" WIDTH="1" HEIGHT="49">
+          <String ID="s_e74_ort" CONTENT="Amt Hohenhausen" HPOS="894" VPOS="1286" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e74_gemeinde" HPOS="894" VPOS="1286" WIDTH="1" HEIGHT="49">
+          <String ID="s_e74_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="894" VPOS="1286" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e74_hausnr" HPOS="894" VPOS="1287" WIDTH="36" HEIGHT="46">
+          <String ID="s_e74_hausnr" CONTENT="139" HPOS="894" VPOS="1287" WIDTH="36" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e74_nachname" HPOS="966" VPOS="1286" WIDTH="119" HEIGHT="49">
+          <String ID="s_e74_nachname" CONTENT="Rehme" HPOS="966" VPOS="1286" WIDTH="119" HEIGHT="49" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e74_vorname" HPOS="1099" VPOS="1286" WIDTH="119" HEIGHT="49">
+          <String ID="s_e74_vorname" CONTENT="August" HPOS="1099" VPOS="1286" WIDTH="119" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e74_beruf" HPOS="1231" VPOS="1286" WIDTH="118" HEIGHT="46">
+          <String ID="s_e74_beruf" CONTENT="Ziegler." HPOS="1231" VPOS="1286" WIDTH="118" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_75" HPOS="960" VPOS="1323" WIDTH="350" HEIGHT="48">
+        <TextLine ID="e75_ort" HPOS="960" VPOS="1323" WIDTH="1" HEIGHT="47">
+          <String ID="s_e75_ort" CONTENT="Amt Hohenhausen" HPOS="960" VPOS="1323" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e75_gemeinde" HPOS="960" VPOS="1323" WIDTH="1" HEIGHT="47">
+          <String ID="s_e75_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="960" VPOS="1323" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e75_hausnr" HPOS="960" VPOS="1323" WIDTH="1" HEIGHT="47">
+          <String ID="s_e75_hausnr" CONTENT="139" HPOS="960" VPOS="1323" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e75_nachname" HPOS="960" VPOS="1326" WIDTH="119" HEIGHT="45">
+          <String ID="s_e75_nachname" CONTENT="Plöger" HPOS="960" VPOS="1326" WIDTH="119" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e75_vorname" HPOS="1092" VPOS="1323" WIDTH="87" HEIGHT="46">
+          <String ID="s_e75_vorname" CONTENT="Fritz" HPOS="1092" VPOS="1323" WIDTH="87" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e75_beruf" HPOS="1192" VPOS="1324" WIDTH="118" HEIGHT="47">
+          <String ID="s_e75_beruf" CONTENT="Ziegler." HPOS="1192" VPOS="1324" WIDTH="118" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_76" HPOS="892" VPOS="1359" WIDTH="612" HEIGHT="50">
+        <TextLine ID="e76_ort" HPOS="892" VPOS="1359" WIDTH="1" HEIGHT="50">
+          <String ID="s_e76_ort" CONTENT="Amt Hohenhausen" HPOS="892" VPOS="1359" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e76_gemeinde" HPOS="892" VPOS="1359" WIDTH="1" HEIGHT="50">
+          <String ID="s_e76_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="892" VPOS="1359" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e76_hausnr" HPOS="892" VPOS="1359" WIDTH="36" HEIGHT="46">
+          <String ID="s_e76_hausnr" CONTENT="140" HPOS="892" VPOS="1359" WIDTH="36" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e76_ortsteil" HPOS="971" VPOS="1359" WIDTH="111" HEIGHT="48">
+          <String ID="s_e76_ortsteil" CONTENT="Bruch" HPOS="971" VPOS="1359" WIDTH="111" HEIGHT="48" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e76_nachname" HPOS="1111" VPOS="1359" WIDTH="134" HEIGHT="50">
+          <String ID="s_e76_nachname" CONTENT="Schäfer" HPOS="1111" VPOS="1359" WIDTH="134" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e76_vorname" HPOS="1254" VPOS="1361" WIDTH="121" HEIGHT="46">
+          <String ID="s_e76_vorname" CONTENT="Simon" HPOS="1254" VPOS="1361" WIDTH="121" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e76_beruf" HPOS="1391" VPOS="1361" WIDTH="113" HEIGHT="48">
+          <String ID="s_e76_beruf" CONTENT="Ziegler." HPOS="1391" VPOS="1361" WIDTH="113" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_77" HPOS="960" VPOS="1397" WIDTH="375" HEIGHT="49">
+        <TextLine ID="e77_ort" HPOS="960" VPOS="1397" WIDTH="1" HEIGHT="49">
+          <String ID="s_e77_ort" CONTENT="Amt Hohenhausen" HPOS="960" VPOS="1397" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e77_gemeinde" HPOS="960" VPOS="1397" WIDTH="1" HEIGHT="49">
+          <String ID="s_e77_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="960" VPOS="1397" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e77_hausnr" HPOS="960" VPOS="1397" WIDTH="1" HEIGHT="49">
+          <String ID="s_e77_hausnr" CONTENT="140" HPOS="960" VPOS="1397" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e77_ortsteil" HPOS="960" VPOS="1397" WIDTH="1" HEIGHT="49">
+          <String ID="s_e77_ortsteil" CONTENT="Bruch" HPOS="960" VPOS="1397" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e77_nachname" HPOS="960" VPOS="1398" WIDTH="90" HEIGHT="46">
+          <String ID="s_e77_nachname" CONTENT="Graf" HPOS="960" VPOS="1398" WIDTH="90" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e77_vorname" HPOS="1063" VPOS="1397" WIDTH="140" HEIGHT="49">
+          <String ID="s_e77_vorname" CONTENT="Heinrich" HPOS="1063" VPOS="1397" WIDTH="140" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e77_beruf" HPOS="1220" VPOS="1397" WIDTH="115" HEIGHT="49">
+          <String ID="s_e77_beruf" CONTENT="Ziegler." HPOS="1220" VPOS="1397" WIDTH="115" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_78" HPOS="892" VPOS="1432" WIDTH="445" HEIGHT="48">
+        <TextLine ID="e78_ort" HPOS="892" VPOS="1432" WIDTH="1" HEIGHT="45">
+          <String ID="s_e78_ort" CONTENT="Amt Hohenhausen" HPOS="892" VPOS="1432" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e78_gemeinde" HPOS="892" VPOS="1432" WIDTH="1" HEIGHT="45">
+          <String ID="s_e78_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="892" VPOS="1432" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e78_hausnr" HPOS="892" VPOS="1432" WIDTH="44" HEIGHT="45">
+          <String ID="s_e78_hausnr" CONTENT="141" HPOS="892" VPOS="1432" WIDTH="44" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e78_nachname" HPOS="968" VPOS="1434" WIDTH="104" HEIGHT="42">
+          <String ID="s_e78_nachname" CONTENT="Hanke" HPOS="968" VPOS="1434" WIDTH="104" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e78_vorname" HPOS="1085" VPOS="1435" WIDTH="124" HEIGHT="45">
+          <String ID="s_e78_vorname" CONTENT="Simon" HPOS="1085" VPOS="1435" WIDTH="124" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e78_beruf" HPOS="1222" VPOS="1434" WIDTH="115" HEIGHT="45">
+          <String ID="s_e78_beruf" CONTENT="Ziegler." HPOS="1222" VPOS="1434" WIDTH="115" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_79" HPOS="959" VPOS="1469" WIDTH="420" HEIGHT="42">
+        <TextLine ID="e79_ort" HPOS="959" VPOS="1469" WIDTH="1" HEIGHT="42">
+          <String ID="s_e79_ort" CONTENT="Amt Hohenhausen" HPOS="959" VPOS="1469" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e79_gemeinde" HPOS="959" VPOS="1469" WIDTH="1" HEIGHT="42">
+          <String ID="s_e79_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="959" VPOS="1469" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e79_hausnr" HPOS="959" VPOS="1469" WIDTH="1" HEIGHT="42">
+          <String ID="s_e79_hausnr" CONTENT="141" HPOS="959" VPOS="1469" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e79_nachname" HPOS="959" VPOS="1470" WIDTH="128" HEIGHT="40">
+          <String ID="s_e79_nachname" CONTENT="Piderit" HPOS="959" VPOS="1470" WIDTH="128" HEIGHT="40" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e79_vorname" HPOS="1098" VPOS="1469" WIDTH="150" HEIGHT="42">
+          <String ID="s_e79_vorname" CONTENT="Wilhelm" HPOS="1098" VPOS="1469" WIDTH="150" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e79_beruf" HPOS="1263" VPOS="1470" WIDTH="116" HEIGHT="41">
+          <String ID="s_e79_beruf" CONTENT="Ziegler." HPOS="1263" VPOS="1470" WIDTH="116" HEIGHT="41" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_80" HPOS="960" VPOS="1506" WIDTH="461" HEIGHT="47">
+        <TextLine ID="e80_ort" HPOS="960" VPOS="1506" WIDTH="1" HEIGHT="46">
+          <String ID="s_e80_ort" CONTENT="Amt Hohenhausen" HPOS="960" VPOS="1506" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e80_gemeinde" HPOS="960" VPOS="1506" WIDTH="1" HEIGHT="46">
+          <String ID="s_e80_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="960" VPOS="1506" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e80_hausnr" HPOS="960" VPOS="1506" WIDTH="1" HEIGHT="46">
+          <String ID="s_e80_hausnr" CONTENT="141" HPOS="960" VPOS="1506" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e80_nachname" HPOS="960" VPOS="1506" WIDTH="139" HEIGHT="46">
+          <String ID="s_e80_nachname" CONTENT="Schäfer" HPOS="960" VPOS="1506" WIDTH="139" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e80_vorname" HPOS="1109" VPOS="1507" WIDTH="145" HEIGHT="46">
+          <String ID="s_e80_vorname" CONTENT="Heinrich" HPOS="1109" VPOS="1507" WIDTH="145" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e80_beruf" HPOS="1267" VPOS="1510" WIDTH="154" HEIGHT="42">
+          <String ID="s_e80_beruf" CONTENT="Gendarm." HPOS="1267" VPOS="1510" WIDTH="154" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_81" HPOS="886" VPOS="1542" WIDTH="492" HEIGHT="49">
+        <TextLine ID="e81_ort" HPOS="886" VPOS="1542" WIDTH="1" HEIGHT="49">
+          <String ID="s_e81_ort" CONTENT="Amt Hohenhausen" HPOS="886" VPOS="1542" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e81_gemeinde" HPOS="886" VPOS="1542" WIDTH="1" HEIGHT="49">
+          <String ID="s_e81_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="886" VPOS="1542" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e81_hausnr" HPOS="886" VPOS="1542" WIDTH="43" HEIGHT="49">
+          <String ID="s_e81_hausnr" CONTENT="142" HPOS="886" VPOS="1542" WIDTH="43" HEIGHT="49" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e81_nachname" HPOS="966" VPOS="1542" WIDTH="146" HEIGHT="46">
+          <String ID="s_e81_nachname" CONTENT="Depping" HPOS="966" VPOS="1542" WIDTH="146" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e81_vorname" HPOS="1123" VPOS="1543" WIDTH="123" HEIGHT="46">
+          <String ID="s_e81_vorname" CONTENT="Simon" HPOS="1123" VPOS="1543" WIDTH="123" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e81_beruf" HPOS="1262" VPOS="1542" WIDTH="116" HEIGHT="44">
+          <String ID="s_e81_beruf" CONTENT="Ziegler." HPOS="1262" VPOS="1542" WIDTH="116" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_82" HPOS="957" VPOS="1578" WIDTH="488" HEIGHT="47">
+        <TextLine ID="e82_ort" HPOS="957" VPOS="1578" WIDTH="1" HEIGHT="47">
+          <String ID="s_e82_ort" CONTENT="Amt Hohenhausen" HPOS="957" VPOS="1578" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e82_gemeinde" HPOS="957" VPOS="1578" WIDTH="1" HEIGHT="47">
+          <String ID="s_e82_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="957" VPOS="1578" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e82_hausnr" HPOS="957" VPOS="1578" WIDTH="1" HEIGHT="47">
+          <String ID="s_e82_hausnr" CONTENT="142" HPOS="957" VPOS="1578" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e82_nachname" HPOS="957" VPOS="1578" WIDTH="222" HEIGHT="47">
+          <String ID="s_e82_nachname" CONTENT="Berensmeier" HPOS="957" VPOS="1578" WIDTH="222" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e82_beruf" HPOS="1192" VPOS="1578" WIDTH="253" HEIGHT="47">
+          <String ID="s_e82_beruf" CONTENT="August, Ziegler." HPOS="1192" VPOS="1578" WIDTH="253" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_83" HPOS="892" VPOS="1614" WIDTH="605" HEIGHT="47">
+        <TextLine ID="e83_ort" HPOS="892" VPOS="1614" WIDTH="1" HEIGHT="47">
+          <String ID="s_e83_ort" CONTENT="Amt Hohenhausen" HPOS="892" VPOS="1614" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e83_gemeinde" HPOS="892" VPOS="1614" WIDTH="1" HEIGHT="47">
+          <String ID="s_e83_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="892" VPOS="1614" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e83_hausnr" HPOS="892" VPOS="1614" WIDTH="34" HEIGHT="44">
+          <String ID="s_e83_hausnr" CONTENT="143" HPOS="892" VPOS="1614" WIDTH="34" HEIGHT="44" WC="0.85" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e83_nachname" HPOS="965" VPOS="1614" WIDTH="117" HEIGHT="47">
+          <String ID="s_e83_nachname" CONTENT="Kracht" HPOS="965" VPOS="1614" WIDTH="117" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e83_vorname" HPOS="1092" VPOS="1614" WIDTH="126" HEIGHT="46">
+          <String ID="s_e83_vorname" CONTENT="Simon" HPOS="1092" VPOS="1614" WIDTH="126" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e83_beruf" HPOS="1230" VPOS="1615" WIDTH="267" HEIGHT="46">
+          <String ID="s_e83_beruf" CONTENT="Cigarrenarbeiter." HPOS="1230" VPOS="1615" WIDTH="267" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_84" HPOS="959" VPOS="1651" WIDTH="396" HEIGHT="43">
+        <TextLine ID="e84_ort" HPOS="959" VPOS="1651" WIDTH="1" HEIGHT="43">
+          <String ID="s_e84_ort" CONTENT="Amt Hohenhausen" HPOS="959" VPOS="1651" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e84_gemeinde" HPOS="959" VPOS="1651" WIDTH="1" HEIGHT="43">
+          <String ID="s_e84_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="959" VPOS="1651" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e84_hausnr" HPOS="959" VPOS="1651" WIDTH="1" HEIGHT="43">
+          <String ID="s_e84_hausnr" CONTENT="143" HPOS="959" VPOS="1651" WIDTH="1" HEIGHT="43" WC="0.85" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e84_nachname" HPOS="959" VPOS="1651" WIDTH="167" HEIGHT="42">
+          <String ID="s_e84_nachname" CONTENT="Kixmüller" HPOS="959" VPOS="1651" WIDTH="167" HEIGHT="42" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e84_vorname" HPOS="1138" VPOS="1651" WIDTH="86" HEIGHT="42">
+          <String ID="s_e84_vorname" CONTENT="Karl" HPOS="1138" VPOS="1651" WIDTH="86" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e84_beruf" HPOS="1235" VPOS="1651" WIDTH="120" HEIGHT="43">
+          <String ID="s_e84_beruf" CONTENT="Ziegler." HPOS="1235" VPOS="1651" WIDTH="120" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_85" HPOS="890" VPOS="1687" WIDTH="659" HEIGHT="44">
+        <TextLine ID="e85_ort" HPOS="890" VPOS="1687" WIDTH="1" HEIGHT="43">
+          <String ID="s_e85_ort" CONTENT="Amt Hohenhausen" HPOS="890" VPOS="1687" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e85_gemeinde" HPOS="890" VPOS="1687" WIDTH="1" HEIGHT="43">
+          <String ID="s_e85_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="890" VPOS="1687" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e85_hausnr" HPOS="890" VPOS="1689" WIDTH="38" HEIGHT="42">
+          <String ID="s_e85_hausnr" CONTENT="144" HPOS="890" VPOS="1689" WIDTH="38" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e85_nachname" HPOS="963" VPOS="1687" WIDTH="211" HEIGHT="43">
+          <String ID="s_e85_nachname" CONTENT="Schäferhans" HPOS="963" VPOS="1687" WIDTH="211" HEIGHT="43" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e85_vorname" HPOS="1186" VPOS="1687" WIDTH="153" HEIGHT="43">
+          <String ID="s_e85_vorname" CONTENT="Friedrich" HPOS="1186" VPOS="1687" WIDTH="153" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e85_beruf" HPOS="1353" VPOS="1687" WIDTH="196" HEIGHT="43">
+          <String ID="s_e85_beruf" CONTENT="Cigarrenarb." HPOS="1353" VPOS="1687" WIDTH="196" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_86" HPOS="891" VPOS="1723" WIDTH="457" HEIGHT="45">
+        <TextLine ID="e86_ort" HPOS="891" VPOS="1723" WIDTH="1" HEIGHT="44">
+          <String ID="s_e86_ort" CONTENT="Amt Hohenhausen" HPOS="891" VPOS="1723" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e86_gemeinde" HPOS="891" VPOS="1723" WIDTH="1" HEIGHT="44">
+          <String ID="s_e86_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="891" VPOS="1723" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e86_hausnr" HPOS="891" VPOS="1725" WIDTH="38" HEIGHT="40">
+          <String ID="s_e86_hausnr" CONTENT="145" HPOS="891" VPOS="1725" WIDTH="38" HEIGHT="40" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e86_nachname" HPOS="966" VPOS="1723" WIDTH="95" HEIGHT="43">
+          <String ID="s_e86_nachname" CONTENT="Kloke" HPOS="966" VPOS="1723" WIDTH="95" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e86_vorname" HPOS="1073" VPOS="1724" WIDTH="144" HEIGHT="43">
+          <String ID="s_e86_vorname" CONTENT="Heinrich" HPOS="1073" VPOS="1724" WIDTH="144" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e86_beruf" HPOS="1226" VPOS="1724" WIDTH="122" HEIGHT="44">
+          <String ID="s_e86_beruf" CONTENT="Ziegler." HPOS="1226" VPOS="1724" WIDTH="122" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_87" HPOS="958" VPOS="1761" WIDTH="560" HEIGHT="44">
+        <TextLine ID="e87_ort" HPOS="958" VPOS="1761" WIDTH="1" HEIGHT="44">
+          <String ID="s_e87_ort" CONTENT="Amt Hohenhausen" HPOS="958" VPOS="1761" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e87_gemeinde" HPOS="958" VPOS="1761" WIDTH="1" HEIGHT="44">
+          <String ID="s_e87_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="958" VPOS="1761" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e87_hausnr" HPOS="958" VPOS="1761" WIDTH="1" HEIGHT="44">
+          <String ID="s_e87_hausnr" CONTENT="145" HPOS="958" VPOS="1761" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e87_nachname" HPOS="958" VPOS="1761" WIDTH="120" HEIGHT="44">
+          <String ID="s_e87_nachname" CONTENT="Lüking" HPOS="958" VPOS="1761" WIDTH="120" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e87_vorname" HPOS="1090" VPOS="1761" WIDTH="144" HEIGHT="42">
+          <String ID="s_e87_vorname" CONTENT="Heinrich" HPOS="1090" VPOS="1761" WIDTH="144" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e87_beruf" HPOS="1249" VPOS="1761" WIDTH="269" HEIGHT="42">
+          <String ID="s_e87_beruf" CONTENT="Cigarrenarbeiter." HPOS="1249" VPOS="1761" WIDTH="269" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_88" HPOS="956" VPOS="1798" WIDTH="570" HEIGHT="44">
+        <TextLine ID="e88_ort" HPOS="956" VPOS="1798" WIDTH="1" HEIGHT="42">
+          <String ID="s_e88_ort" CONTENT="Amt Hohenhausen" HPOS="956" VPOS="1798" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e88_gemeinde" HPOS="956" VPOS="1798" WIDTH="1" HEIGHT="42">
+          <String ID="s_e88_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="956" VPOS="1798" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e88_hausnr" HPOS="956" VPOS="1798" WIDTH="1" HEIGHT="42">
+          <String ID="s_e88_hausnr" CONTENT="145" HPOS="956" VPOS="1798" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e88_nachname" HPOS="956" VPOS="1800" WIDTH="219" HEIGHT="42">
+          <String ID="s_e88_nachname" CONTENT="Schaumburg" HPOS="956" VPOS="1800" WIDTH="219" HEIGHT="42" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e88_vorname" HPOS="1186" VPOS="1798" WIDTH="147" HEIGHT="42">
+          <String ID="s_e88_vorname" CONTENT="Heinrich" HPOS="1186" VPOS="1798" WIDTH="147" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e88_beruf" HPOS="1348" VPOS="1798" WIDTH="178" HEIGHT="42">
+          <String ID="s_e88_beruf" CONTENT="Tagelöhner." HPOS="1348" VPOS="1798" WIDTH="178" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_89" HPOS="892" VPOS="1833" WIDTH="472" HEIGHT="47">
+        <TextLine ID="e89_ort" HPOS="892" VPOS="1833" WIDTH="1" HEIGHT="46">
+          <String ID="s_e89_ort" CONTENT="Amt Hohenhausen" HPOS="892" VPOS="1833" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e89_gemeinde" HPOS="892" VPOS="1833" WIDTH="1" HEIGHT="46">
+          <String ID="s_e89_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="892" VPOS="1833" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e89_hausnr" HPOS="892" VPOS="1834" WIDTH="35" HEIGHT="42">
+          <String ID="s_e89_hausnr" CONTENT="146" HPOS="892" VPOS="1834" WIDTH="35" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e89_nachname" HPOS="966" VPOS="1834" WIDTH="118" HEIGHT="46">
+          <String ID="s_e89_nachname" CONTENT="Rehme" HPOS="966" VPOS="1834" WIDTH="118" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e89_vorname" HPOS="1097" VPOS="1834" WIDTH="80" HEIGHT="45">
+          <String ID="s_e89_vorname" CONTENT="Fritz" HPOS="1097" VPOS="1834" WIDTH="80" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e89_beruf" HPOS="1193" VPOS="1833" WIDTH="171" HEIGHT="46">
+          <String ID="s_e89_beruf" CONTENT="Kaufmann." HPOS="1193" VPOS="1833" WIDTH="171" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_90" HPOS="889" VPOS="1869" WIDTH="591" HEIGHT="47">
+        <TextLine ID="e90_ort" HPOS="889" VPOS="1869" WIDTH="1" HEIGHT="47">
+          <String ID="s_e90_ort" CONTENT="Amt Hohenhausen" HPOS="889" VPOS="1869" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e90_gemeinde" HPOS="889" VPOS="1869" WIDTH="1" HEIGHT="47">
+          <String ID="s_e90_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="889" VPOS="1869" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e90_hausnr" HPOS="889" VPOS="1870" WIDTH="42" HEIGHT="46">
+          <String ID="s_e90_hausnr" CONTENT="147" HPOS="889" VPOS="1870" WIDTH="42" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e90_nachname" HPOS="963" VPOS="1869" WIDTH="154" HEIGHT="47">
+          <String ID="s_e90_nachname" CONTENT="Schröder" HPOS="963" VPOS="1869" WIDTH="154" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e90_vorname" HPOS="1130" VPOS="1869" WIDTH="100" HEIGHT="46">
+          <String ID="s_e90_vorname" CONTENT="Ernst" HPOS="1130" VPOS="1869" WIDTH="100" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e90_beruf" HPOS="1243" VPOS="1869" WIDTH="237" HEIGHT="46">
+          <String ID="s_e90_beruf" CONTENT="Maurermeister." HPOS="1243" VPOS="1869" WIDTH="237" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_91" HPOS="891" VPOS="1905" WIDTH="526" HEIGHT="49">
+        <TextLine ID="e91_ort" HPOS="891" VPOS="1905" WIDTH="1" HEIGHT="47">
+          <String ID="s_e91_ort" CONTENT="Amt Hohenhausen" HPOS="891" VPOS="1905" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e91_gemeinde" HPOS="891" VPOS="1905" WIDTH="1" HEIGHT="47">
+          <String ID="s_e91_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="891" VPOS="1905" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e91_hausnr" HPOS="891" VPOS="1906" WIDTH="36" HEIGHT="47">
+          <String ID="s_e91_hausnr" CONTENT="148" HPOS="891" VPOS="1906" WIDTH="36" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e91_nachname" HPOS="963" VPOS="1905" WIDTH="128" HEIGHT="47">
+          <String ID="s_e91_nachname" CONTENT="Höving" HPOS="963" VPOS="1905" WIDTH="128" HEIGHT="47" WC="0.80" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e91_vorname" HPOS="1104" VPOS="1908" WIDTH="124" HEIGHT="46">
+          <String ID="s_e91_vorname" CONTENT="August" HPOS="1104" VPOS="1908" WIDTH="124" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e91_beruf" HPOS="1244" VPOS="1906" WIDTH="173" HEIGHT="47">
+          <String ID="s_e91_beruf" CONTENT="Fuhrmann." HPOS="1244" VPOS="1906" WIDTH="173" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_92" HPOS="889" VPOS="1948" WIDTH="425" HEIGHT="41">
+        <TextLine ID="e92_ort" HPOS="889" VPOS="1948" WIDTH="1" HEIGHT="41">
+          <String ID="s_e92_ort" CONTENT="Amt Hohenhausen" HPOS="889" VPOS="1948" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e92_gemeinde" HPOS="889" VPOS="1948" WIDTH="1" HEIGHT="41">
+          <String ID="s_e92_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="889" VPOS="1948" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e92_hausnr" HPOS="889" VPOS="1948" WIDTH="35" HEIGHT="40">
+          <String ID="s_e92_hausnr" CONTENT="149" HPOS="889" VPOS="1948" WIDTH="35" HEIGHT="40" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e92_nachname" HPOS="960" VPOS="1948" WIDTH="121" HEIGHT="38">
+          <String ID="s_e92_nachname" CONTENT="Brand" HPOS="960" VPOS="1948" WIDTH="121" HEIGHT="38" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e92_vorname" HPOS="1091" VPOS="1948" WIDTH="93" HEIGHT="41">
+          <String ID="s_e92_vorname" CONTENT="Karl" HPOS="1091" VPOS="1948" WIDTH="93" HEIGHT="41" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e92_beruf" HPOS="1195" VPOS="1948" WIDTH="119" HEIGHT="38">
+          <String ID="s_e92_beruf" CONTENT="Ziegler." HPOS="1195" VPOS="1948" WIDTH="119" HEIGHT="38" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_93" HPOS="971" VPOS="1976" WIDTH="577" HEIGHT="51">
+        <TextLine ID="e93_ort" HPOS="971" VPOS="1976" WIDTH="1" HEIGHT="51">
+          <String ID="s_e93_ort" CONTENT="Amt Hohenhausen" HPOS="971" VPOS="1976" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e93_gemeinde" HPOS="971" VPOS="1976" WIDTH="1" HEIGHT="51">
+          <String ID="s_e93_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="971" VPOS="1976" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e93_hausnr" HPOS="971" VPOS="1976" WIDTH="1" HEIGHT="51">
+          <String ID="s_e93_hausnr" CONTENT="149" HPOS="971" VPOS="1976" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e93_gebaeude" HPOS="1438" VPOS="1977" WIDTH="110" HEIGHT="46">
+          <String ID="s_e93_gebaeude" CONTENT="Pfarre." HPOS="1438" VPOS="1977" WIDTH="110" HEIGHT="46" WC="0.90" TAGREFS="SP_gebaeude"/>
+        </TextLine>
+        <TextLine ID="e93_eigentuemer" HPOS="971" VPOS="1976" WIDTH="433" HEIGHT="51">
+          <String ID="s_e93_eigentuemer" CONTENT="Kirchengem. Hohenhausen." HPOS="971" VPOS="1976" WIDTH="433" HEIGHT="51" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_94" HPOS="957" VPOS="2015" WIDTH="453" HEIGHT="48">
+        <TextLine ID="e94_ort" HPOS="957" VPOS="2015" WIDTH="1" HEIGHT="46">
+          <String ID="s_e94_ort" CONTENT="Amt Hohenhausen" HPOS="957" VPOS="2015" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e94_gemeinde" HPOS="957" VPOS="2015" WIDTH="1" HEIGHT="46">
+          <String ID="s_e94_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="957" VPOS="2015" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e94_hausnr" HPOS="957" VPOS="2015" WIDTH="1" HEIGHT="46">
+          <String ID="s_e94_hausnr" CONTENT="149" HPOS="957" VPOS="2015" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e94_eigentuemer" HPOS="957" VPOS="2015" WIDTH="1" HEIGHT="46">
+          <String ID="s_e94_eigentuemer" CONTENT="Kirchengem. Hohenhausen." HPOS="957" VPOS="2015" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e94_nachname" HPOS="957" VPOS="2017" WIDTH="126" HEIGHT="46">
+          <String ID="s_e94_nachname" CONTENT="Dreves" HPOS="957" VPOS="2017" WIDTH="126" HEIGHT="46" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e94_vorname" HPOS="1096" VPOS="2018" WIDTH="50" HEIGHT="40">
+          <String ID="s_e94_vorname" CONTENT="A." HPOS="1096" VPOS="2018" WIDTH="50" HEIGHT="40" WC="0.90" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e94_beruf" HPOS="1160" VPOS="2015" WIDTH="250" HEIGHT="45">
+          <String ID="s_e94_beruf" CONTENT="Superintendent." HPOS="1160" VPOS="2015" WIDTH="250" HEIGHT="45" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_95" HPOS="964" VPOS="2049" WIDTH="548" HEIGHT="53">
+        <TextLine ID="e95_ort" HPOS="964" VPOS="2049" WIDTH="1" HEIGHT="53">
+          <String ID="s_e95_ort" CONTENT="Amt Hohenhausen" HPOS="964" VPOS="2049" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e95_gemeinde" HPOS="964" VPOS="2049" WIDTH="1" HEIGHT="53">
+          <String ID="s_e95_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="964" VPOS="2049" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e95_hausnr" HPOS="964" VPOS="2049" WIDTH="1" HEIGHT="53">
+          <String ID="s_e95_hausnr" CONTENT="149" HPOS="964" VPOS="2049" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e95_gebaeude" HPOS="1406" VPOS="2051" WIDTH="106" HEIGHT="50">
+          <String ID="s_e95_gebaeude" CONTENT="Schule." HPOS="1406" VPOS="2051" WIDTH="106" HEIGHT="50" WC="0.90" TAGREFS="SP_gebaeude"/>
+        </TextLine>
+        <TextLine ID="e95_eigentuemer" HPOS="964" VPOS="2049" WIDTH="408" HEIGHT="53">
+          <String ID="s_e95_eigentuemer" CONTENT="Schulgem. Hohenhausen" HPOS="964" VPOS="2049" WIDTH="408" HEIGHT="53" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_96" HPOS="956" VPOS="2086" WIDTH="278" HEIGHT="48">
+        <TextLine ID="e96_ort" HPOS="956" VPOS="2086" WIDTH="1" HEIGHT="46">
+          <String ID="s_e96_ort" CONTENT="Amt Hohenhausen" HPOS="956" VPOS="2086" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e96_gemeinde" HPOS="956" VPOS="2086" WIDTH="1" HEIGHT="46">
+          <String ID="s_e96_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="956" VPOS="2086" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e96_hausnr" HPOS="956" VPOS="2086" WIDTH="1" HEIGHT="46">
+          <String ID="s_e96_hausnr" CONTENT="149" HPOS="956" VPOS="2086" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e96_eigentuemer" HPOS="956" VPOS="2086" WIDTH="1" HEIGHT="46">
+          <String ID="s_e96_eigentuemer" CONTENT="Schulgem. Hohenhausen" HPOS="956" VPOS="2086" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e96_nachname" HPOS="956" VPOS="2086" WIDTH="157" HEIGHT="46">
+          <String ID="s_e96_nachname" CONTENT="Wolfram" HPOS="956" VPOS="2086" WIDTH="157" HEIGHT="46" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e96_vorname" HPOS="1129" VPOS="2089" WIDTH="105" HEIGHT="45">
+          <String ID="s_e96_vorname" CONTENT="Küster." HPOS="1129" VPOS="2089" WIDTH="105" HEIGHT="45" WC="0.90" TAGREFS="SP_vorname"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_97" HPOS="955" VPOS="2123" WIDTH="209" HEIGHT="42">
+        <TextLine ID="e97_ort" HPOS="955" VPOS="2123" WIDTH="1" HEIGHT="42">
+          <String ID="s_e97_ort" CONTENT="Amt Hohenhausen" HPOS="955" VPOS="2123" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e97_gemeinde" HPOS="955" VPOS="2123" WIDTH="1" HEIGHT="42">
+          <String ID="s_e97_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="955" VPOS="2123" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e97_hausnr" HPOS="955" VPOS="2123" WIDTH="1" HEIGHT="42">
+          <String ID="s_e97_hausnr" CONTENT="149" HPOS="955" VPOS="2123" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e97_eigentuemer" HPOS="955" VPOS="2123" WIDTH="1" HEIGHT="42">
+          <String ID="s_e97_eigentuemer" CONTENT="Schulgem. Hohenhausen" HPOS="955" VPOS="2123" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e97_nachname" HPOS="955" VPOS="2125" WIDTH="85" HEIGHT="38">
+          <String ID="s_e97_nachname" CONTENT="Koch" HPOS="955" VPOS="2125" WIDTH="85" HEIGHT="38" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e97_beruf" HPOS="1054" VPOS="2123" WIDTH="110" HEIGHT="42">
+          <String ID="s_e97_beruf" CONTENT="Lehrer." HPOS="1054" VPOS="2123" WIDTH="110" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_98" HPOS="953" VPOS="2158" WIDTH="461" HEIGHT="44">
+        <TextLine ID="e98_ort" HPOS="953" VPOS="2158" WIDTH="1" HEIGHT="44">
+          <String ID="s_e98_ort" CONTENT="Amt Hohenhausen" HPOS="953" VPOS="2158" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e98_text" HPOS="953" VPOS="2158" WIDTH="461" HEIGHT="44">
+          <String ID="s_e98_text" CONTENT="Brüggensmeier, Nebenlehrer." HPOS="953" VPOS="2158" WIDTH="461" HEIGHT="44" WC="1.00" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_99" HPOS="966" VPOS="2194" WIDTH="441" HEIGHT="50">
+        <TextLine ID="e99_ort" HPOS="966" VPOS="2194" WIDTH="1" HEIGHT="50">
+          <String ID="s_e99_ort" CONTENT="Amt Hohenhausen" HPOS="966" VPOS="2194" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e99_gemeinde" HPOS="966" VPOS="2194" WIDTH="1" HEIGHT="50">
+          <String ID="s_e99_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="966" VPOS="2194" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e99_hausnr" HPOS="966" VPOS="2194" WIDTH="1" HEIGHT="50">
+          <String ID="s_e99_hausnr" CONTENT="149" HPOS="966" VPOS="2194" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e99_eigentuemer" HPOS="966" VPOS="2194" WIDTH="216" HEIGHT="46">
+          <String ID="s_e99_eigentuemer" CONTENT="Lipp. Staat" HPOS="966" VPOS="2194" WIDTH="216" HEIGHT="46" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e99_nachname" HPOS="1221" VPOS="2194" WIDTH="186" HEIGHT="50">
+          <String ID="s_e99_nachname" CONTENT="Amtsgericht." HPOS="1221" VPOS="2194" WIDTH="186" HEIGHT="50" WC="0.90" TAGREFS="SP_firma"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_100" HPOS="955" VPOS="2226" WIDTH="356" HEIGHT="52">
+        <TextLine ID="e100_ort" HPOS="955" VPOS="2226" WIDTH="1" HEIGHT="49">
+          <String ID="s_e100_ort" CONTENT="Amt Hohenhausen" HPOS="955" VPOS="2226" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e100_gemeinde" HPOS="955" VPOS="2226" WIDTH="1" HEIGHT="49">
+          <String ID="s_e100_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="955" VPOS="2226" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e100_hausnr" HPOS="955" VPOS="2226" WIDTH="1" HEIGHT="49">
+          <String ID="s_e100_hausnr" CONTENT="149" HPOS="955" VPOS="2226" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e100_eigentuemer" HPOS="955" VPOS="2226" WIDTH="1" HEIGHT="49">
+          <String ID="s_e100_eigentuemer" CONTENT="Lipp. Staat" HPOS="955" VPOS="2226" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e100_nachname" HPOS="955" VPOS="2226" WIDTH="154" HEIGHT="49">
+          <String ID="s_e100_nachname" CONTENT="Riekehof" HPOS="955" VPOS="2226" WIDTH="154" HEIGHT="49" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e100_vorname" HPOS="1122" VPOS="2232" WIDTH="189" HEIGHT="46">
+          <String ID="s_e100_vorname" CONTENT="Amtsrichter." HPOS="1122" VPOS="2232" WIDTH="189" HEIGHT="46" WC="0.90" TAGREFS="SP_vorname"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_101" HPOS="956" VPOS="2264" WIDTH="332" HEIGHT="53">
+        <TextLine ID="e101_ort" HPOS="956" VPOS="2264" WIDTH="1" HEIGHT="53">
+          <String ID="s_e101_ort" CONTENT="Amt Hohenhausen" HPOS="956" VPOS="2264" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e101_gemeinde" HPOS="956" VPOS="2264" WIDTH="1" HEIGHT="53">
+          <String ID="s_e101_gemeinde" CONTENT="Bauerschaft Henstorf" HPOS="956" VPOS="2264" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e101_hausnr" HPOS="956" VPOS="2264" WIDTH="1" HEIGHT="53">
+          <String ID="s_e101_hausnr" CONTENT="149" HPOS="956" VPOS="2264" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e101_eigentuemer" HPOS="956" VPOS="2264" WIDTH="1" HEIGHT="53">
+          <String ID="s_e101_eigentuemer" CONTENT="Lipp. Staat" HPOS="956" VPOS="2264" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e101_nachname" HPOS="956" VPOS="2264" WIDTH="89" HEIGHT="49">
+          <String ID="s_e101_nachname" CONTENT="Böke" HPOS="956" VPOS="2264" WIDTH="89" HEIGHT="49" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e101_vorname" HPOS="1060" VPOS="2264" WIDTH="228" HEIGHT="53">
+          <String ID="s_e101_vorname" CONTENT="Gerichtsdiener." HPOS="1060" VPOS="2264" WIDTH="228" HEIGHT="53" WC="0.90" TAGREFS="SP_vorname"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_102" HPOS="243" VPOS="2522" WIDTH="578" HEIGHT="40">
+        <TextLine ID="e102_ort" HPOS="243" VPOS="2522" WIDTH="1" HEIGHT="40">
+          <String ID="s_e102_ort" CONTENT="Amt Hohenhausen" HPOS="243" VPOS="2522" WIDTH="1" HEIGHT="40" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e102_text" HPOS="243" VPOS="2522" WIDTH="578" HEIGHT="40">
+          <String ID="s_e102_text" CONTENT="eher: Hilker. lemeindevertreter: ." HPOS="243" VPOS="2522" WIDTH="578" HEIGHT="40" WC="0.61" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_103" HPOS="167" VPOS="2543" WIDTH="161" HEIGHT="52">
+        <TextLine ID="e103_ort" HPOS="167" VPOS="2543" WIDTH="1" HEIGHT="52">
+          <String ID="s_e103_ort" CONTENT="Amt Hohenhausen" HPOS="167" VPOS="2543" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e103_text" HPOS="167" VPOS="2543" WIDTH="161" HEIGHT="52">
+          <String ID="s_e103_text" CONTENT="b 11 rmieier," HPOS="167" VPOS="2543" WIDTH="161" HEIGHT="52" WC="0.75" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_104" HPOS="351" VPOS="2564" WIDTH="469" HEIGHT="34">
+        <TextLine ID="e104_ort" HPOS="351" VPOS="2564" WIDTH="1" HEIGHT="34">
+          <String ID="s_e104_ort" CONTENT="Amt Hohenhausen" HPOS="351" VPOS="2564" WIDTH="1" HEIGHT="34" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e104_text" HPOS="351" VPOS="2564" WIDTH="469" HEIGHT="34">
+          <String ID="s_e104_text" CONTENT="Hollmeier, Brakemeier, Bern-" HPOS="351" VPOS="2564" WIDTH="469" HEIGHT="34" WC="1.00" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_105" HPOS="161" VPOS="2580" WIDTH="21" HEIGHT="35">
+        <TextLine ID="e105_ort" HPOS="161" VPOS="2580" WIDTH="1" HEIGHT="35">
+          <String ID="s_e105_ort" CONTENT="Amt Hohenhausen" HPOS="161" VPOS="2580" WIDTH="1" HEIGHT="35" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e105_text" HPOS="161" VPOS="2580" WIDTH="21" HEIGHT="35">
+          <String ID="s_e105_text" CONTENT="1ch" HPOS="161" VPOS="2580" WIDTH="21" HEIGHT="35" WC="0.46" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_106" HPOS="140" VPOS="2599" WIDTH="680" HEIGHT="50">
+        <TextLine ID="e106_ort" HPOS="140" VPOS="2599" WIDTH="1" HEIGHT="50">
+          <String ID="s_e106_ort" CONTENT="Amt Hohenhausen" HPOS="140" VPOS="2599" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e106_text" HPOS="140" VPOS="2599" WIDTH="680" HEIGHT="50">
+          <String ID="s_e106_text" CONTENT="Al1 01 er, Wefet. Kirchenvorstand:" HPOS="140" VPOS="2599" WIDTH="680" HEIGHT="50" WC="0.47" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_107" HPOS="202" VPOS="2627" WIDTH="622" HEIGHT="45">
+        <TextLine ID="e107_ort" HPOS="202" VPOS="2627" WIDTH="1" HEIGHT="45">
+          <String ID="s_e107_ort" CONTENT="Amt Hohenhausen" HPOS="202" VPOS="2627" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e107_text" HPOS="202" VPOS="2627" WIDTH="622" HEIGHT="45">
+          <String ID="s_e107_text" CONTENT="rt ilker, Bäcker, Wefel, Böhmer, Toke," HPOS="202" VPOS="2627" WIDTH="622" HEIGHT="45" WC="0.79" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_108" HPOS="176" VPOS="2658" WIDTH="648" HEIGHT="48">
+        <TextLine ID="e108_ort" HPOS="176" VPOS="2658" WIDTH="1" HEIGHT="48">
+          <String ID="s_e108_ort" CONTENT="Amt Hohenhausen" HPOS="176" VPOS="2658" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e108_text" HPOS="176" VPOS="2658" WIDTH="648" HEIGHT="48">
+          <String ID="s_e108_text" CONTENT="ent 1c Stille. ochulvorstand: Albert," HPOS="176" VPOS="2658" WIDTH="648" HEIGHT="48" WC="0.51" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_109" HPOS="138" VPOS="2693" WIDTH="43" HEIGHT="29">
+        <TextLine ID="e109_ort" HPOS="138" VPOS="2693" WIDTH="1" HEIGHT="29">
+          <String ID="s_e109_ort" CONTENT="Amt Hohenhausen" HPOS="138" VPOS="2693" WIDTH="1" HEIGHT="29" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e109_text" HPOS="138" VPOS="2693" WIDTH="43" HEIGHT="29">
+          <String ID="s_e109_text" CONTENT="1 a" HPOS="138" VPOS="2693" WIDTH="43" HEIGHT="29" WC="0.32" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_110" HPOS="215" VPOS="2706" WIDTH="610" HEIGHT="39">
+        <TextLine ID="e110_ort" HPOS="215" VPOS="2706" WIDTH="1" HEIGHT="39">
+          <String ID="s_e110_ort" CONTENT="Amt Hohenhausen" HPOS="215" VPOS="2706" WIDTH="1" HEIGHT="39" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e110_text" HPOS="215" VPOS="2706" WIDTH="610" HEIGHT="39">
+          <String ID="s_e110_text" CONTENT="omann, Hilker, Böhmer, Knaup, Toke," HPOS="215" VPOS="2706" WIDTH="610" HEIGHT="39" WC="0.91" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_111" HPOS="221" VPOS="2739" WIDTH="604" HEIGHT="42">
+        <TextLine ID="e111_ort" HPOS="221" VPOS="2739" WIDTH="1" HEIGHT="42">
+          <String ID="s_e111_ort" CONTENT="Amt Hohenhausen" HPOS="221" VPOS="2739" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e111_text" HPOS="221" VPOS="2739" WIDTH="604" HEIGHT="42">
+          <String ID="s_e111_text" CONTENT="auerrichter: Hilker. Postagentur:" HPOS="221" VPOS="2739" WIDTH="604" HEIGHT="42" WC="0.99" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_112" HPOS="171" VPOS="2767" WIDTH="142" HEIGHT="43">
+        <TextLine ID="e112_ort" HPOS="171" VPOS="2767" WIDTH="1" HEIGHT="43">
+          <String ID="s_e112_ort" CONTENT="Amt Hohenhausen" HPOS="171" VPOS="2767" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e112_text" HPOS="171" VPOS="2767" WIDTH="142" HEIGHT="43">
+          <String ID="s_e112_text" CONTENT="1 w. Kror" HPOS="171" VPOS="2767" WIDTH="142" HEIGHT="43" WC="0.83" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_113" HPOS="363" VPOS="2780" WIDTH="456" HEIGHT="37">
+        <TextLine ID="e113_ort" HPOS="363" VPOS="2780" WIDTH="1" HEIGHT="37">
+          <String ID="s_e113_ort" CONTENT="Amt Hohenhausen" HPOS="363" VPOS="2780" WIDTH="1" HEIGHT="37" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e113_text" HPOS="363" VPOS="2780" WIDTH="456" HEIGHT="37">
+          <String ID="s_e113_text" CONTENT="Nr. 82. Amtsger.: Hohen-" HPOS="363" VPOS="2780" WIDTH="456" HEIGHT="37" WC="0.76" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_114" HPOS="155" VPOS="2800" WIDTH="82" HEIGHT="37">
+        <TextLine ID="e114_ort" HPOS="155" VPOS="2800" WIDTH="1" HEIGHT="37">
+          <String ID="s_e114_ort" CONTENT="Amt Hohenhausen" HPOS="155" VPOS="2800" WIDTH="1" HEIGHT="37" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e114_text" HPOS="155" VPOS="2800" WIDTH="82" HEIGHT="37">
+          <String ID="s_e114_text" CONTENT="au n." HPOS="155" VPOS="2800" WIDTH="82" HEIGHT="37" WC="0.69" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_115" HPOS="140" VPOS="2818" WIDTH="679" HEIGHT="41">
+        <TextLine ID="e115_ort" HPOS="140" VPOS="2818" WIDTH="1" HEIGHT="41">
+          <String ID="s_e115_ort" CONTENT="Amt Hohenhausen" HPOS="140" VPOS="2818" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e115_text" HPOS="140" VPOS="2818" WIDTH="679" HEIGHT="41">
+          <String ID="s_e115_text" CONTENT="0 Standesbeamter und Schieds-" HPOS="140" VPOS="2818" WIDTH="679" HEIGHT="41" WC="0.31" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_116" HPOS="183" VPOS="2841" WIDTH="642" HEIGHT="49">
+        <TextLine ID="e116_ort" HPOS="183" VPOS="2841" WIDTH="1" HEIGHT="49">
+          <String ID="s_e116_ort" CONTENT="Amt Hohenhausen" HPOS="183" VPOS="2841" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e116_text" HPOS="183" VPOS="2841" WIDTH="642" HEIGHT="49">
+          <String ID="s_e116_text" CONTENT="nn Vorsteher Hilker. färrbezirt: r." HPOS="183" VPOS="2841" WIDTH="642" HEIGHT="49" WC="0.49" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_117" HPOS="970" VPOS="2485" WIDTH="182" HEIGHT="17">
+        <TextLine ID="e117_ort" HPOS="970" VPOS="2485" WIDTH="1" HEIGHT="17">
+          <String ID="s_e117_ort" CONTENT="Amt Hohenhausen" HPOS="970" VPOS="2485" WIDTH="1" HEIGHT="17" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e117_text" HPOS="970" VPOS="2485" WIDTH="182" HEIGHT="17">
+          <String ID="s_e117_text" CONTENT="-&quot; (--" HPOS="970" VPOS="2485" WIDTH="182" HEIGHT="17" WC="0.53" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_118" HPOS="885" VPOS="2531" WIDTH="697" HEIGHT="40">
+        <TextLine ID="e118_ort" HPOS="885" VPOS="2531" WIDTH="1" HEIGHT="40">
+          <String ID="s_e118_ort" CONTENT="Amt Hohenhausen" HPOS="885" VPOS="2531" WIDTH="1" HEIGHT="40" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e118_text" HPOS="885" VPOS="2531" WIDTH="697" HEIGHT="40">
+          <String ID="s_e118_text" CONTENT="Ludenhausen, Pastor Pollem. schulbez.:" HPOS="885" VPOS="2531" WIDTH="697" HEIGHT="40" WC="0.93" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_119" HPOS="888" VPOS="2567" WIDTH="689" HEIGHT="37">
+        <TextLine ID="e119_ort" HPOS="888" VPOS="2567" WIDTH="1" HEIGHT="37">
+          <String ID="s_e119_ort" CONTENT="Amt Hohenhausen" HPOS="888" VPOS="2567" WIDTH="1" HEIGHT="37" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e119_text" HPOS="888" VPOS="2567" WIDTH="689" HEIGHT="37">
+          <String ID="s_e119_text" CONTENT="Lüdenhausen, Kuster Knappmann, Lehrer" HPOS="888" VPOS="2567" WIDTH="689" HEIGHT="37" WC="0.95" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_120" HPOS="885" VPOS="2602" WIDTH="691" HEIGHT="37">
+        <TextLine ID="e120_ort" HPOS="885" VPOS="2602" WIDTH="1" HEIGHT="37">
+          <String ID="s_e120_ort" CONTENT="Amt Hohenhausen" HPOS="885" VPOS="2602" WIDTH="1" HEIGHT="37" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e120_text" HPOS="885" VPOS="2602" WIDTH="691" HEIGHT="37">
+          <String ID="s_e120_text" CONTENT="Albert. iegler-Kranken- und Unter-" HPOS="885" VPOS="2602" WIDTH="691" HEIGHT="37" WC="0.98" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_121" HPOS="892" VPOS="2638" WIDTH="689" HEIGHT="40">
+        <TextLine ID="e121_ort" HPOS="892" VPOS="2638" WIDTH="1" HEIGHT="40">
+          <String ID="s_e121_ort" CONTENT="Amt Hohenhausen" HPOS="892" VPOS="2638" WIDTH="1" HEIGHT="40" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e121_text" HPOS="892" VPOS="2638" WIDTH="689" HEIGHT="40">
+          <String ID="s_e121_text" CONTENT="tützungskasse in Lüdenhausen (e. H.) Vors." HPOS="892" VPOS="2638" WIDTH="689" HEIGHT="40" WC="0.90" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_122" HPOS="886" VPOS="2676" WIDTH="695" HEIGHT="36">
+        <TextLine ID="e122_ort" HPOS="886" VPOS="2676" WIDTH="1" HEIGHT="36">
+          <String ID="s_e122_ort" CONTENT="Amt Hohenhausen" HPOS="886" VPOS="2676" WIDTH="1" HEIGHT="36" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e122_text" HPOS="886" VPOS="2676" WIDTH="695" HEIGHT="36">
+          <String ID="s_e122_text" CONTENT="u. Rechnungsf.: Heinr. Hilker; Revisoren:" HPOS="886" VPOS="2676" WIDTH="695" HEIGHT="36" WC="0.74" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_123" HPOS="939" VPOS="2713" WIDTH="639" HEIGHT="38">
+        <TextLine ID="e123_ort" HPOS="939" VPOS="2713" WIDTH="1" HEIGHT="38">
+          <String ID="s_e123_ort" CONTENT="Amt Hohenhausen" HPOS="939" VPOS="2713" WIDTH="1" HEIGHT="38" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e123_text" HPOS="939" VPOS="2713" WIDTH="639" HEIGHT="38">
+          <String ID="s_e123_text" CONTENT="Böke, W. Strate, F. Werkmeister, 4 freie" HPOS="939" VPOS="2713" WIDTH="639" HEIGHT="38" WC="0.34" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_124" HPOS="884" VPOS="2747" WIDTH="698" HEIGHT="37">
+        <TextLine ID="e124_ort" HPOS="884" VPOS="2747" WIDTH="1" HEIGHT="37">
+          <String ID="s_e124_ort" CONTENT="Amt Hohenhausen" HPOS="884" VPOS="2747" WIDTH="1" HEIGHT="37" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e124_text" HPOS="884" VPOS="2747" WIDTH="698" HEIGHT="37">
+          <String ID="s_e124_text" CONTENT="Arztwahl. - Vereine. Kriegerverein. Vorst.:" HPOS="884" VPOS="2747" WIDTH="698" HEIGHT="37" WC="0.36" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_125" HPOS="885" VPOS="2781" WIDTH="697" HEIGHT="39">
+        <TextLine ID="e125_ort" HPOS="885" VPOS="2781" WIDTH="1" HEIGHT="39">
+          <String ID="s_e125_ort" CONTENT="Amt Hohenhausen" HPOS="885" VPOS="2781" WIDTH="1" HEIGHT="39" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e125_text" HPOS="885" VPOS="2781" WIDTH="697" HEIGHT="39">
+          <String ID="s_e125_text" CONTENT="Hilker. Bezirksverein des 7 iegler-Gewerk-" HPOS="885" VPOS="2781" WIDTH="697" HEIGHT="39" WC="0.30" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_126" HPOS="887" VPOS="2819" WIDTH="692" HEIGHT="40">
+        <TextLine ID="e126_ort" HPOS="887" VPOS="2819" WIDTH="1" HEIGHT="40">
+          <String ID="s_e126_ort" CONTENT="Amt Hohenhausen" HPOS="887" VPOS="2819" WIDTH="1" HEIGHT="40" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e126_text" HPOS="887" VPOS="2819" WIDTH="692" HEIGHT="40">
+          <String ID="s_e126_text" CONTENT="vereins. Vorst.: Wilh. Holzkamp. zesang-" HPOS="887" VPOS="2819" WIDTH="692" HEIGHT="40" WC="0.89" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_127" HPOS="887" VPOS="2855" WIDTH="682" HEIGHT="43">
+        <TextLine ID="e127_ort" HPOS="887" VPOS="2855" WIDTH="1" HEIGHT="43">
+          <String ID="s_e127_ort" CONTENT="Amt Hohenhausen" HPOS="887" VPOS="2855" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e127_text" HPOS="887" VPOS="2855" WIDTH="682" HEIGHT="43">
+          <String ID="s_e127_text" CONTENT="verein Eintracht. Vorst.: Friedr. Rügge" HPOS="887" VPOS="2855" WIDTH="682" HEIGHT="43" WC="0.97" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      </PrintSpace>
+    </Page>
+  </Layout>
+</alto>

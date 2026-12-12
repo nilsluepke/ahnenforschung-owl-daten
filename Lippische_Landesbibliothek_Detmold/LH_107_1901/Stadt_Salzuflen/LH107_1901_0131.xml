@@ -1,0 +1,2357 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alto xmlns="http://www.loc.gov/standards/alto/ns-v4#"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v4# http://www.loc.gov/standards/alto/v4/alto-4-2.xsd">
+  <Description>
+    <MeasurementUnit>pixel</MeasurementUnit>
+    <sourceImageInformation>
+      <fileName>https://s2w.hbz-nrw.de/download/webcache/0/985046</fileName>
+    </sourceImageInformation>
+    <Processing ID="P1">
+      <processingCategory>contentGeneration</processingCategory>
+      <processingAgency>Nils Lüpke</processingAgency>
+      <processingStepDescription>Satzspiegel automatisch erkannt, Fraktur durch Kraken gelesen (hausliste), Korrektur gegen den Band</processingStepDescription>
+      <processingStepSettings>Engine: Kraken (austriannewspapers)</processingStepSettings>
+      <processingSoftware>
+        <softwareCreator>Nils Lüpke</softwareCreator>
+        <softwareName>ahnenforschung-owl.nilsluepke.de</softwareName>
+        <softwareVersion>Kraken</softwareVersion>
+        <applicationDescription>ahnenforschung-owl.nilsluepke.de</applicationDescription>
+      </processingSoftware>
+    </Processing>
+  </Description>
+  <Tags>
+    <OtherTag ID="SP_ort" TYPE="column" LABEL="Ort"/>
+    <OtherTag ID="SP_strasse" TYPE="column" LABEL="Straße"/>
+    <OtherTag ID="SP_hausnr" TYPE="column" LABEL="Haus-Nr."/>
+    <OtherTag ID="SP_eigentuemer" TYPE="column" LABEL="Eigentümer"/>
+    <OtherTag ID="SP_nachname" TYPE="column" LABEL="Name"/>
+    <OtherTag ID="SP_firma" TYPE="column" LABEL="Firma"/>
+    <OtherTag ID="SP_vorname" TYPE="column" LABEL="Vorname"/>
+    <OtherTag ID="SP_beruf" TYPE="column" LABEL="Stand oder Gewerbe"/>
+    <OtherTag ID="SP_zusatz" TYPE="column" LABEL="Zusatz"/>
+    <OtherTag ID="SP_text" TYPE="column" LABEL="Text"/>
+    <NamedEntityTag ID="ORT_h_0833d9e88d" TYPE="location" LABEL="Obere Mühlenstraße 4, Salzuflen" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Obere Mühlenstraße 4; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.085259,8.747999"/>
+    <NamedEntityTag ID="ORT_h_0d85cb0a4c" TYPE="location" LABEL="Obere Mühlenstraße 5, Salzuflen" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Obere Mühlenstraße 5; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.085286,8.747689"/>
+    <NamedEntityTag ID="ORT_h_1239c0e73b" TYPE="location" LABEL="Untere Mühlenstraße 8, Salzuflen" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Untere Mühlenstraße 8; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.084995,8.746907"/>
+    <NamedEntityTag ID="ORT_h_244b612e2f" TYPE="location" LABEL="Untere Mühlenstraße 10, Salzuflen" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Untere Mühlenstraße 10; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.085053,8.747018"/>
+    <NamedEntityTag ID="ORT_h_25c1a8f752" TYPE="location" LABEL="Obere Mühlenstraße 12, Salzuflen" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Obere Mühlenstraße 12; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.085577,8.748124"/>
+    <NamedEntityTag ID="ORT_h_4af2455cab" TYPE="location" LABEL="Untere Mühlenstraße 14, Salzuflen" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Untere Mühlenstraße 14; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.085213,8.747040"/>
+    <NamedEntityTag ID="ORT_h_56adc579ba" TYPE="location" LABEL="Obere Mühlenstraße 1, Salzuflen" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Obere Mühlenstraße 1; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.085082,8.747683"/>
+    <NamedEntityTag ID="ORT_h_5e57c066c5" TYPE="location" LABEL="Untere Mühlenstraße 16, Salzuflen" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Untere Mühlenstraße 16; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.085279,8.747093"/>
+    <NamedEntityTag ID="ORT_h_5fc9d26c44" TYPE="location" LABEL="Untere Mühlenstraße 6, Salzuflen" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Untere Mühlenstraße 6; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.084921,8.747213"/>
+    <NamedEntityTag ID="ORT_h_6cba8e235c" TYPE="location" LABEL="Mauerstraße 1, Salzuflen" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Mauerstraße 1; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.084262,8.744318"/>
+    <NamedEntityTag ID="ORT_h_71d17b4c9a" TYPE="location" LABEL="Obere Mühlenstraße 13, Salzuflen" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Obere Mühlenstraße 13; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.085554,8.747803"/>
+    <NamedEntityTag ID="ORT_h_71e8b7c98d" TYPE="location" LABEL="Untere Mühlenstraße 18, Salzuflen" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Untere Mühlenstraße 18; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.085371,8.747130"/>
+    <NamedEntityTag ID="ORT_h_73b8d708b2" TYPE="location" LABEL="Obere Mühlenstraße 6, Salzuflen" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Obere Mühlenstraße 6; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.085358,8.748036"/>
+    <NamedEntityTag ID="ORT_h_7b5b2a61ed" TYPE="location" LABEL="Mauerstraße 16, Salzuflen" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Mauerstraße 16; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.084977,8.744846"/>
+    <NamedEntityTag ID="ORT_h_9449d4d98b" TYPE="location" LABEL="Obere Mühlenstraße 11, Salzuflen" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Obere Mühlenstraße 11; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.085492,8.747781"/>
+    <NamedEntityTag ID="ORT_h_ab5cb92ecb" TYPE="location" LABEL="Untere Mühlenstraße 2, Salzuflen" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Untere Mühlenstraße 2; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.084758,8.747010"/>
+    <NamedEntityTag ID="ORT_h_b86fd7e450" TYPE="location" LABEL="Mauerstraße 2, Salzuflen" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Mauerstraße 2; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.084108,8.744542"/>
+    <NamedEntityTag ID="ORT_h_bb1ef9fc06" TYPE="location" LABEL="Mauerstraße 3, Salzuflen" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Mauerstraße 3; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.084325,8.744334"/>
+    <NamedEntityTag ID="ORT_h_d128a10579" TYPE="location" LABEL="Obere Mühlenstraße 10, Salzuflen" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Obere Mühlenstraße 10; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.085485,8.748078"/>
+    <NamedEntityTag ID="ORT_h_dd9132fd92" TYPE="location" LABEL="Untere Mühlenstraße 12, Salzuflen" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Untere Mühlenstraße 12; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.085144,8.747006"/>
+    <NamedEntityTag ID="ORT_h_ea08b1490b" TYPE="location" LABEL="Obere Mühlenstraße 7, Salzuflen" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Obere Mühlenstraße 7; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.085382,8.747717"/>
+    <NamedEntityTag ID="ORT_h_ecbb3359fb" TYPE="location" LABEL="Obere Mühlenstraße 9, Salzuflen" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Obere Mühlenstraße 9; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.085439,8.747761"/>
+    <NamedEntityTag ID="ORT_h_fbb7ade8ab" TYPE="location" LABEL="Mauerstraße 5, Salzuflen" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Mauerstraße 5; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.084389,8.744349"/>
+    <NamedEntityTag ID="ORT_s_03945ac4f8" TYPE="location" LABEL="Mauerstraße, Salzuflen" DESCRIPTION="nur Straße; 1901: Mauerstraße 7; Hausnummer nicht gefunden; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.084613,8.744564"/>
+    <NamedEntityTag ID="ORT_s_0d565c6ae1" TYPE="location" LABEL="Untere Mühlenstraße, Salzuflen" DESCRIPTION="nur Straße; 1901: Untere Mühlenstraße 4; Hausnummer nicht gefunden; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.085449,8.746932"/>
+    <NamedEntityTag ID="ORT_s_155a62bb04" TYPE="location" LABEL="Mauerstraße, Salzuflen" DESCRIPTION="nur Straße; 1901: Mauerstraße 4; Hausnummer nicht gefunden; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.084613,8.744564"/>
+    <NamedEntityTag ID="ORT_s_410bd0669c" TYPE="location" LABEL="Mauerstraße, Salzuflen" DESCRIPTION="nur Straße; 1901: Mauerstraße 6; Hausnummer nicht gefunden; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.084613,8.744564"/>
+    <NamedEntityTag ID="ORT_s_528636ee82" TYPE="location" LABEL="Untere Mühlenstraße, Salzuflen" DESCRIPTION="nur Straße; 1901: Untere Mühlenstraße 11; Hausnummer nicht gefunden; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.085449,8.746932"/>
+    <NamedEntityTag ID="ORT_s_5474b4b41e" TYPE="location" LABEL="Untere Mühlenstraße, Salzuflen" DESCRIPTION="nur Straße; 1901: Untere Mühlenstraße 3; Hausnummer nicht gefunden; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.085449,8.746932"/>
+    <NamedEntityTag ID="ORT_s_5ac1e693bc" TYPE="location" LABEL="Untere Mühlenstraße, Salzuflen" DESCRIPTION="nur Straße; 1901: Untere Mühlenstraße 1; Hausnummer nicht gefunden; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.085449,8.746932"/>
+    <NamedEntityTag ID="ORT_s_750d3c7ecd" TYPE="location" LABEL="Obere Mühlenstraße, Salzuflen" DESCRIPTION="nur Straße; 1901: Obere Mühlenstraße 15; Hausnummer nicht gefunden; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.085326,8.747881"/>
+    <NamedEntityTag ID="ORT_s_9676b0f7ec" TYPE="location" LABEL="Untere Mühlenstraße, Salzuflen" DESCRIPTION="nur Straße; 1901: Untere Mühlenstraße 7; Hausnummer nicht gefunden; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.085449,8.746932"/>
+    <NamedEntityTag ID="ORT_s_a0e23ef41f" TYPE="location" LABEL="Untere Mühlenstraße, Salzuflen" DESCRIPTION="nur Straße; 1901: Untere Mühlenstraße 5; Hausnummer nicht gefunden; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.085449,8.746932"/>
+    <NamedEntityTag ID="ORT_s_a6928c89f3" TYPE="location" LABEL="Mauerstraße, Salzuflen" DESCRIPTION="nur Straße; 1901: Mauerstraße 8; Hausnummer nicht gefunden; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.084613,8.744564"/>
+    <NamedEntityTag ID="ORT_s_b52135252e" TYPE="location" LABEL="Untere Mühlenstraße, Salzuflen" DESCRIPTION="nur Straße; 1901: Untere Mühlenstraße 2a; Hausnummer nicht gefunden; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.085449,8.746932"/>
+    <NamedEntityTag ID="ORT_s_c7bf26a7d3" TYPE="location" LABEL="Obere Mühlenstraße, Salzuflen" DESCRIPTION="nur Straße; 1901: Obere Mühlenstraße 2; Hausnummer nicht gefunden; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.085326,8.747881"/>
+    <NamedEntityTag ID="ORT_s_d7090ef011" TYPE="location" LABEL="Mauerstraße, Salzuflen" DESCRIPTION="nur Straße; 1901: Mauerstraße 9; Hausnummer nicht gefunden; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.084613,8.744564"/>
+    <NamedEntityTag ID="ORT_s_eca547ac2b" TYPE="location" LABEL="Mauerstraße, Salzuflen" DESCRIPTION="nur Straße; 1901: Mauerstraße 10; Hausnummer nicht gefunden; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.084613,8.744564"/>
+    <OtherTag ID="CERTAINTY_HOUSE_LEVEL" TYPE="certainty" LABEL="HOUSE_LEVEL"/>
+    <OtherTag ID="CERTAINTY_STREET_LEVEL" TYPE="certainty" LABEL="STREET_LEVEL"/>
+  </Tags>
+  <Layout>
+    <Page ID="seite_131" PRINTED_IMG_NR="121" PHYSICAL_IMG_NR="131" WIDTH="2315" HEIGHT="3060"
+          ACCURACY="99.7">
+      <PrintSpace HPOS="0" VPOS="0" WIDTH="2315" HEIGHT="3060">
+      <TextBlock ID="eintrag_0" HPOS="239" VPOS="362" WIDTH="491" HEIGHT="46">
+        <TextLine ID="e0_ort" HPOS="239" VPOS="362" WIDTH="1" HEIGHT="46">
+          <String ID="s_e0_ort" CONTENT="Stadt Salzuflen" HPOS="239" VPOS="362" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e0_strasse" HPOS="239" VPOS="362" WIDTH="1" HEIGHT="46">
+          <String ID="s_e0_strasse" CONTENT="Marktstraße" HPOS="239" VPOS="362" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e0_hausnr" HPOS="239" VPOS="362" WIDTH="1" HEIGHT="46">
+          <String ID="s_e0_hausnr" CONTENT="8" HPOS="239" VPOS="362" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e0_nachname" HPOS="239" VPOS="362" WIDTH="329" HEIGHT="46">
+          <String ID="s_e0_nachname" CONTENT="Diekmeier Heinrich" HPOS="239" VPOS="362" WIDTH="329" HEIGHT="46" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e0_vorname" HPOS="582" VPOS="369" WIDTH="148" HEIGHT="39">
+          <String ID="s_e0_vorname" CONTENT="Kontorist." HPOS="582" VPOS="369" WIDTH="148" HEIGHT="39" WC="0.90" TAGREFS="SP_vorname"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_1" HPOS="239" VPOS="399" WIDTH="566" HEIGHT="47">
+        <TextLine ID="e1_ort" HPOS="239" VPOS="399" WIDTH="1" HEIGHT="46">
+          <String ID="s_e1_ort" CONTENT="Stadt Salzuflen" HPOS="239" VPOS="399" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e1_strasse" HPOS="239" VPOS="399" WIDTH="1" HEIGHT="46">
+          <String ID="s_e1_strasse" CONTENT="Marktstraße" HPOS="239" VPOS="399" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e1_hausnr" HPOS="239" VPOS="399" WIDTH="1" HEIGHT="46">
+          <String ID="s_e1_hausnr" CONTENT="8" HPOS="239" VPOS="399" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e1_nachname" HPOS="239" VPOS="399" WIDTH="186" HEIGHT="46">
+          <String ID="s_e1_nachname" CONTENT="Pielemeier" HPOS="239" VPOS="399" WIDTH="186" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e1_vorname" HPOS="440" VPOS="401" WIDTH="150" HEIGHT="44">
+          <String ID="s_e1_vorname" CONTENT="Wilhelm" HPOS="440" VPOS="401" WIDTH="150" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e1_beruf" HPOS="602" VPOS="403" WIDTH="203" HEIGHT="43">
+          <String ID="s_e1_beruf" CONTENT="Bautechniker." HPOS="602" VPOS="403" WIDTH="203" HEIGHT="43" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_2" HPOS="243" VPOS="471" WIDTH="451" HEIGHT="46">
+        <TextLine ID="e2_ort" HPOS="243" VPOS="471" WIDTH="1" HEIGHT="46">
+          <String ID="s_e2_ort" CONTENT="Stadt Salzuflen" HPOS="243" VPOS="471" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e2_strasse" HPOS="243" VPOS="471" WIDTH="1" HEIGHT="46">
+          <String ID="s_e2_strasse" CONTENT="Marktstraße" HPOS="243" VPOS="471" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e2_hausnr" HPOS="243" VPOS="471" WIDTH="1" HEIGHT="46">
+          <String ID="s_e2_hausnr" CONTENT="9" HPOS="243" VPOS="471" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e2_eigentuemer" HPOS="243" VPOS="471" WIDTH="1" HEIGHT="46">
+          <String ID="s_e2_eigentuemer" CONTENT="Conrad Barkhausen, Kaufmann" HPOS="243" VPOS="471" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e2_nachname" HPOS="243" VPOS="471" WIDTH="103" HEIGHT="46">
+          <String ID="s_e2_nachname" CONTENT="Pegel" HPOS="243" VPOS="471" WIDTH="103" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e2_vorname" HPOS="360" VPOS="473" WIDTH="83" HEIGHT="43">
+          <String ID="s_e2_vorname" CONTENT="Fritz" HPOS="360" VPOS="473" WIDTH="83" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e2_beruf" HPOS="456" VPOS="471" WIDTH="238" HEIGHT="45">
+          <String ID="s_e2_beruf" CONTENT="Fabrikarbeiter." HPOS="456" VPOS="471" WIDTH="238" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_3" HPOS="193" VPOS="503" WIDTH="574" HEIGHT="47">
+        <TextLine ID="e3_ort" HPOS="193" VPOS="503" WIDTH="1" HEIGHT="46">
+          <String ID="s_e3_ort" CONTENT="Stadt Salzuflen" HPOS="193" VPOS="503" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e3_strasse" HPOS="193" VPOS="503" WIDTH="1" HEIGHT="46">
+          <String ID="s_e3_strasse" CONTENT="Marktstraße" HPOS="193" VPOS="503" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e3_hausnr" HPOS="193" VPOS="507" WIDTH="19" HEIGHT="42">
+          <String ID="s_e3_hausnr" CONTENT="11" HPOS="193" VPOS="507" WIDTH="19" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e3_nachname" HPOS="242" VPOS="503" WIDTH="109" HEIGHT="46">
+          <String ID="s_e3_nachname" CONTENT="Hanke" HPOS="242" VPOS="503" WIDTH="109" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e3_vorname" HPOS="363" VPOS="507" WIDTH="112" HEIGHT="42">
+          <String ID="s_e3_vorname" CONTENT="Herm." HPOS="363" VPOS="507" WIDTH="112" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e3_beruf" HPOS="484" VPOS="505" WIDTH="283" HEIGHT="45">
+          <String ID="s_e3_beruf" CONTENT="Schlachtermeister." HPOS="484" VPOS="505" WIDTH="283" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_4" HPOS="239" VPOS="543" WIDTH="604" HEIGHT="118">
+        <TextLine ID="e4_ort" HPOS="239" VPOS="543" WIDTH="1" HEIGHT="45">
+          <String ID="s_e4_ort" CONTENT="Stadt Salzuflen" HPOS="239" VPOS="543" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e4_strasse" HPOS="239" VPOS="543" WIDTH="1" HEIGHT="45">
+          <String ID="s_e4_strasse" CONTENT="Marktstraße" HPOS="239" VPOS="543" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e4_hausnr" HPOS="239" VPOS="543" WIDTH="1" HEIGHT="45">
+          <String ID="s_e4_hausnr" CONTENT="11" HPOS="239" VPOS="543" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e4_nachname" HPOS="239" VPOS="543" WIDTH="110" HEIGHT="45">
+          <String ID="s_e4_nachname" CONTENT="Bobe" HPOS="239" VPOS="543" WIDTH="110" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e4_vorname" HPOS="361" VPOS="543" WIDTH="101" HEIGHT="45">
+          <String ID="s_e4_vorname" CONTENT="Fritz" HPOS="361" VPOS="543" WIDTH="101" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e4_beruf" HPOS="477" VPOS="543" WIDTH="213" HEIGHT="44">
+          <String ID="s_e4_beruf" CONTENT="Korbmacher." HPOS="477" VPOS="543" WIDTH="213" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e4_zusatz" HPOS="275" VPOS="621" WIDTH="568" HEIGHT="40">
+          <String ID="s_e4_zusatz" CONTENT="Kinderwagen, Korbsessel, Reisekörbe, Bürstenwaaren, Holzwaaren, Spazierstöcke." HPOS="275" VPOS="621" WIDTH="568" HEIGHT="40" WC="1.00" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_5" HPOS="190" VPOS="650" WIDTH="597" HEIGHT="45">
+        <TextLine ID="e5_ort" HPOS="190" VPOS="650" WIDTH="1" HEIGHT="42">
+          <String ID="s_e5_ort" CONTENT="Stadt Salzuflen" HPOS="190" VPOS="650" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e5_strasse" HPOS="190" VPOS="650" WIDTH="1" HEIGHT="42">
+          <String ID="s_e5_strasse" CONTENT="Marktstraße" HPOS="190" VPOS="650" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e5_hausnr" HPOS="190" VPOS="650" WIDTH="14" HEIGHT="41">
+          <String ID="s_e5_hausnr" CONTENT="12" HPOS="190" VPOS="650" WIDTH="14" HEIGHT="41" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e5_nachname" HPOS="243" VPOS="651" WIDTH="190" HEIGHT="42">
+          <String ID="s_e5_nachname" CONTENT="Wehrmann" HPOS="243" VPOS="651" WIDTH="190" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e5_vorname" HPOS="446" VPOS="655" WIDTH="150" HEIGHT="38">
+          <String ID="s_e5_vorname" CONTENT="Wilhelm" HPOS="446" VPOS="655" WIDTH="150" HEIGHT="38" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e5_beruf" HPOS="610" VPOS="657" WIDTH="177" HEIGHT="38">
+          <String ID="s_e5_beruf" CONTENT="Kaufmann." HPOS="610" VPOS="657" WIDTH="177" HEIGHT="38" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_6" HPOS="191" VPOS="685" WIDTH="520" HEIGHT="43">
+        <TextLine ID="e6_ort" HPOS="191" VPOS="685" WIDTH="1" HEIGHT="43">
+          <String ID="s_e6_ort" CONTENT="Stadt Salzuflen" HPOS="191" VPOS="685" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e6_strasse" HPOS="191" VPOS="685" WIDTH="1" HEIGHT="43">
+          <String ID="s_e6_strasse" CONTENT="Marktstraße" HPOS="191" VPOS="685" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e6_hausnr" HPOS="191" VPOS="689" WIDTH="14" HEIGHT="39">
+          <String ID="s_e6_hausnr" CONTENT="14" HPOS="191" VPOS="689" WIDTH="14" HEIGHT="39" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e6_nachname" HPOS="244" VPOS="690" WIDTH="123" HEIGHT="38">
+          <String ID="s_e6_nachname" CONTENT="Vogler" HPOS="244" VPOS="690" WIDTH="123" HEIGHT="38" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e6_vorname" HPOS="382" VPOS="685" WIDTH="106" HEIGHT="43">
+          <String ID="s_e6_vorname" CONTENT="Louis" HPOS="382" VPOS="685" WIDTH="106" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e6_beruf" HPOS="500" VPOS="685" WIDTH="211" HEIGHT="43">
+          <String ID="s_e6_beruf" CONTENT="Schuhmacher." HPOS="500" VPOS="685" WIDTH="211" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_7" HPOS="190" VPOS="719" WIDTH="544" HEIGHT="47">
+        <TextLine ID="e7_ort" HPOS="190" VPOS="719" WIDTH="1" HEIGHT="47">
+          <String ID="s_e7_ort" CONTENT="Stadt Salzuflen" HPOS="190" VPOS="719" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e7_strasse" HPOS="190" VPOS="719" WIDTH="1" HEIGHT="47">
+          <String ID="s_e7_strasse" CONTENT="Marktstraße" HPOS="190" VPOS="719" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e7_hausnr" HPOS="190" VPOS="719" WIDTH="16" HEIGHT="47">
+          <String ID="s_e7_hausnr" CONTENT="15" HPOS="190" VPOS="719" WIDTH="16" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e7_eigentuemer" HPOS="250" VPOS="719" WIDTH="289" HEIGHT="47">
+          <String ID="s_e7_eigentuemer" CONTENT="Stadt Salzuflen" HPOS="250" VPOS="719" WIDTH="289" HEIGHT="47" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e7_nachname" HPOS="570" VPOS="720" WIDTH="164" HEIGHT="44">
+          <String ID="s_e7_nachname" CONTENT="Rathhaus." HPOS="570" VPOS="720" WIDTH="164" HEIGHT="44" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_8" HPOS="238" VPOS="756" WIDTH="658" HEIGHT="50">
+        <TextLine ID="e8_ort" HPOS="238" VPOS="756" WIDTH="1" HEIGHT="50">
+          <String ID="s_e8_ort" CONTENT="Stadt Salzuflen" HPOS="238" VPOS="756" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e8_strasse" HPOS="238" VPOS="756" WIDTH="1" HEIGHT="50">
+          <String ID="s_e8_strasse" CONTENT="Marktstraße" HPOS="238" VPOS="756" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e8_hausnr" HPOS="238" VPOS="756" WIDTH="1" HEIGHT="50">
+          <String ID="s_e8_hausnr" CONTENT="15" HPOS="238" VPOS="756" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e8_eigentuemer" HPOS="238" VPOS="756" WIDTH="1" HEIGHT="50">
+          <String ID="s_e8_eigentuemer" CONTENT="Stadt Salzuflen" HPOS="238" VPOS="756" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e8_nachname" HPOS="238" VPOS="756" WIDTH="195" HEIGHT="50">
+          <String ID="s_e8_nachname" CONTENT="Magistrat" HPOS="238" VPOS="756" WIDTH="195" HEIGHT="50" WC="0.95" TAGREFS="SP_firma"/>
+        </TextLine>
+        <TextLine ID="e8_vorname" HPOS="451" VPOS="756" WIDTH="260" HEIGHT="50">
+          <String ID="s_e8_vorname" CONTENT="Polizeibureau" HPOS="451" VPOS="756" WIDTH="260" HEIGHT="50" WC="0.90" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e8_beruf" HPOS="726" VPOS="756" WIDTH="170" HEIGHT="50">
+          <String ID="s_e8_beruf" CONTENT="Stadtkasse" HPOS="726" VPOS="756" WIDTH="170" HEIGHT="50" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_9" HPOS="272" VPOS="799" WIDTH="473" HEIGHT="37">
+        <TextLine ID="e9_ort" HPOS="272" VPOS="799" WIDTH="1" HEIGHT="37">
+          <String ID="s_e9_ort" CONTENT="Stadt Salzuflen" HPOS="272" VPOS="799" WIDTH="1" HEIGHT="37" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e9_text" HPOS="272" VPOS="799" WIDTH="473" HEIGHT="37">
+          <String ID="s_e9_text" CONTENT="Stadt-Bauamt, Standesamt." HPOS="272" VPOS="799" WIDTH="473" HEIGHT="37" WC="1.00" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_10" HPOS="241" VPOS="827" WIDTH="652" HEIGHT="88">
+        <TextLine ID="e10_ort" HPOS="241" VPOS="827" WIDTH="1" HEIGHT="51">
+          <String ID="s_e10_ort" CONTENT="Stadt Salzuflen" HPOS="241" VPOS="827" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e10_strasse" HPOS="241" VPOS="827" WIDTH="1" HEIGHT="51">
+          <String ID="s_e10_strasse" CONTENT="Marktstraße" HPOS="241" VPOS="827" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e10_hausnr" HPOS="241" VPOS="827" WIDTH="1" HEIGHT="51">
+          <String ID="s_e10_hausnr" CONTENT="15" HPOS="241" VPOS="827" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e10_eigentuemer" HPOS="241" VPOS="827" WIDTH="1" HEIGHT="51">
+          <String ID="s_e10_eigentuemer" CONTENT="Stadt Salzuflen" HPOS="241" VPOS="827" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e10_nachname" HPOS="241" VPOS="827" WIDTH="154" HEIGHT="46">
+          <String ID="s_e10_nachname" CONTENT="Niemeier" HPOS="241" VPOS="827" WIDTH="154" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e10_vorname" HPOS="412" VPOS="827" WIDTH="148" HEIGHT="46">
+          <String ID="s_e10_vorname" CONTENT="Wilhelm" HPOS="412" VPOS="827" WIDTH="148" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e10_beruf" HPOS="574" VPOS="827" WIDTH="295" HEIGHT="47">
+          <String ID="s_e10_beruf" CONTENT="Gastwirthschaft zum" HPOS="574" VPOS="827" WIDTH="295" HEIGHT="47" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e10_zusatz" HPOS="275" VPOS="864" WIDTH="618" HEIGHT="51">
+          <String ID="s_e10_zusatz" CONTENT="&quot;Rathskeller.&quot; - Fernspr.-Anschl. 5." HPOS="275" VPOS="864" WIDTH="618" HEIGHT="51" WC="1.00" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_11" HPOS="186" VPOS="898" WIDTH="608" HEIGHT="53">
+        <TextLine ID="e11_ort" HPOS="186" VPOS="898" WIDTH="1" HEIGHT="52">
+          <String ID="s_e11_ort" CONTENT="Stadt Salzuflen" HPOS="186" VPOS="898" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e11_strasse" HPOS="186" VPOS="898" WIDTH="1" HEIGHT="52">
+          <String ID="s_e11_strasse" CONTENT="Marktstraße" HPOS="186" VPOS="898" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e11_hausnr" HPOS="186" VPOS="898" WIDTH="20" HEIGHT="49">
+          <String ID="s_e11_hausnr" CONTENT="16" HPOS="186" VPOS="898" WIDTH="20" HEIGHT="49" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e11_nachname" HPOS="243" VPOS="899" WIDTH="135" HEIGHT="50">
+          <String ID="s_e11_nachname" CONTENT="Strehle" HPOS="243" VPOS="899" WIDTH="135" HEIGHT="50" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e11_vorname" HPOS="395" VPOS="900" WIDTH="112" HEIGHT="49">
+          <String ID="s_e11_vorname" CONTENT="Louis" HPOS="395" VPOS="900" WIDTH="112" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e11_beruf" HPOS="521" VPOS="899" WIDTH="273" HEIGHT="52">
+          <String ID="s_e11_beruf" CONTENT="Schlachtermeister." HPOS="521" VPOS="899" WIDTH="273" HEIGHT="52" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_12" HPOS="192" VPOS="938" WIDTH="507" HEIGHT="43">
+        <TextLine ID="e12_ort" HPOS="192" VPOS="938" WIDTH="1" HEIGHT="42">
+          <String ID="s_e12_ort" CONTENT="Stadt Salzuflen" HPOS="192" VPOS="938" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e12_strasse" HPOS="192" VPOS="938" WIDTH="1" HEIGHT="42">
+          <String ID="s_e12_strasse" CONTENT="Marktstraße" HPOS="192" VPOS="938" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e12_hausnr" HPOS="192" VPOS="938" WIDTH="17" HEIGHT="42">
+          <String ID="s_e12_hausnr" CONTENT="17" HPOS="192" VPOS="938" WIDTH="17" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e12_nachname" HPOS="240" VPOS="939" WIDTH="99" HEIGHT="42">
+          <String ID="s_e12_nachname" CONTENT="Kühn" HPOS="240" VPOS="939" WIDTH="99" HEIGHT="42" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e12_vorname" HPOS="350" VPOS="939" WIDTH="167" HEIGHT="41">
+          <String ID="s_e12_vorname" CONTENT="Hermann" HPOS="350" VPOS="939" WIDTH="167" HEIGHT="41" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e12_beruf" HPOS="529" VPOS="942" WIDTH="170" HEIGHT="38">
+          <String ID="s_e12_beruf" CONTENT="Gastwirth." HPOS="529" VPOS="942" WIDTH="170" HEIGHT="38" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_13" HPOS="186" VPOS="970" WIDTH="489" HEIGHT="44">
+        <TextLine ID="e13_ort" HPOS="186" VPOS="970" WIDTH="1" HEIGHT="44">
+          <String ID="s_e13_ort" CONTENT="Stadt Salzuflen" HPOS="186" VPOS="970" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e13_strasse" HPOS="186" VPOS="970" WIDTH="1" HEIGHT="44">
+          <String ID="s_e13_strasse" CONTENT="Marktstraße" HPOS="186" VPOS="970" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e13_hausnr" HPOS="186" VPOS="973" WIDTH="20" HEIGHT="39">
+          <String ID="s_e13_hausnr" CONTENT="18" HPOS="186" VPOS="973" WIDTH="20" HEIGHT="39" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e13_nachname" HPOS="243" VPOS="970" WIDTH="165" HEIGHT="43">
+          <String ID="s_e13_nachname" CONTENT="Tellmann" HPOS="243" VPOS="970" WIDTH="165" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e13_vorname" HPOS="422" VPOS="970" WIDTH="130" HEIGHT="44">
+          <String ID="s_e13_vorname" CONTENT="Ludwig" HPOS="422" VPOS="970" WIDTH="130" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e13_beruf" HPOS="564" VPOS="975" WIDTH="111" HEIGHT="39">
+          <String ID="s_e13_beruf" CONTENT="Bäcker." HPOS="564" VPOS="975" WIDTH="111" HEIGHT="39" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_14" HPOS="238" VPOS="1014" WIDTH="477" HEIGHT="38">
+        <TextLine ID="e14_ort" HPOS="238" VPOS="1014" WIDTH="1" HEIGHT="38">
+          <String ID="s_e14_ort" CONTENT="Stadt Salzuflen" HPOS="238" VPOS="1014" WIDTH="1" HEIGHT="38" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e14_strasse" HPOS="238" VPOS="1014" WIDTH="1" HEIGHT="38">
+          <String ID="s_e14_strasse" CONTENT="Marktstraße" HPOS="238" VPOS="1014" WIDTH="1" HEIGHT="38" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e14_hausnr" HPOS="238" VPOS="1014" WIDTH="1" HEIGHT="38">
+          <String ID="s_e14_hausnr" CONTENT="18" HPOS="238" VPOS="1014" WIDTH="1" HEIGHT="38" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e14_nachname" HPOS="238" VPOS="1014" WIDTH="102" HEIGHT="38">
+          <String ID="s_e14_nachname" CONTENT="Ebert" HPOS="238" VPOS="1014" WIDTH="102" HEIGHT="38" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e14_vorname" HPOS="353" VPOS="1014" WIDTH="90" HEIGHT="38">
+          <String ID="s_e14_vorname" CONTENT="Karl" HPOS="353" VPOS="1014" WIDTH="90" HEIGHT="38" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e14_beruf" HPOS="454" VPOS="1014" WIDTH="261" HEIGHT="38">
+          <String ID="s_e14_beruf" CONTENT="Gerichtssekretär." HPOS="454" VPOS="1014" WIDTH="261" HEIGHT="38" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_15" HPOS="190" VPOS="1042" WIDTH="555" HEIGHT="49">
+        <TextLine ID="e15_ort" HPOS="190" VPOS="1042" WIDTH="1" HEIGHT="46">
+          <String ID="s_e15_ort" CONTENT="Stadt Salzuflen" HPOS="190" VPOS="1042" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e15_strasse" HPOS="190" VPOS="1042" WIDTH="1" HEIGHT="46">
+          <String ID="s_e15_strasse" CONTENT="Marktstraße" HPOS="190" VPOS="1042" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e15_hausnr" HPOS="190" VPOS="1042" WIDTH="16" HEIGHT="43">
+          <String ID="s_e15_hausnr" CONTENT="19" HPOS="190" VPOS="1042" WIDTH="16" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e15_nachname" HPOS="244" VPOS="1043" WIDTH="131" HEIGHT="46">
+          <String ID="s_e15_nachname" CONTENT="Hamlet" HPOS="244" VPOS="1043" WIDTH="131" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e15_vorname" HPOS="388" VPOS="1046" WIDTH="166" HEIGHT="45">
+          <String ID="s_e15_vorname" CONTENT="Hermann" HPOS="388" VPOS="1046" WIDTH="166" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e15_beruf" HPOS="567" VPOS="1048" WIDTH="178" HEIGHT="42">
+          <String ID="s_e15_beruf" CONTENT="Kaufmann." HPOS="567" VPOS="1048" WIDTH="178" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_16" HPOS="183" VPOS="1079" WIDTH="560" HEIGHT="49">
+        <TextLine ID="e16_ort" HPOS="183" VPOS="1079" WIDTH="1" HEIGHT="49">
+          <String ID="s_e16_ort" CONTENT="Stadt Salzuflen" HPOS="183" VPOS="1079" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e16_strasse" HPOS="183" VPOS="1079" WIDTH="1" HEIGHT="49">
+          <String ID="s_e16_strasse" CONTENT="Marktstraße" HPOS="183" VPOS="1079" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e16_hausnr" HPOS="183" VPOS="1079" WIDTH="22" HEIGHT="46">
+          <String ID="s_e16_hausnr" CONTENT="20" HPOS="183" VPOS="1079" WIDTH="22" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e16_nachname" HPOS="244" VPOS="1081" WIDTH="209" HEIGHT="43">
+          <String ID="s_e16_nachname" CONTENT="Gronemeier" HPOS="244" VPOS="1081" WIDTH="209" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e16_vorname" HPOS="469" VPOS="1079" WIDTH="148" HEIGHT="49">
+          <String ID="s_e16_vorname" CONTENT="Heinrich" HPOS="469" VPOS="1079" WIDTH="148" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e16_beruf" HPOS="633" VPOS="1081" WIDTH="110" HEIGHT="44">
+          <String ID="s_e16_beruf" CONTENT="Maler." HPOS="633" VPOS="1081" WIDTH="110" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_17" HPOS="186" VPOS="1115" WIDTH="593" HEIGHT="44">
+        <TextLine ID="e17_ort" HPOS="186" VPOS="1115" WIDTH="1" HEIGHT="44">
+          <String ID="s_e17_ort" CONTENT="Stadt Salzuflen" HPOS="186" VPOS="1115" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e17_strasse" HPOS="186" VPOS="1115" WIDTH="1" HEIGHT="44">
+          <String ID="s_e17_strasse" CONTENT="Marktstraße" HPOS="186" VPOS="1115" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e17_hausnr" HPOS="186" VPOS="1115" WIDTH="22" HEIGHT="44">
+          <String ID="s_e17_hausnr" CONTENT="21" HPOS="186" VPOS="1115" WIDTH="22" HEIGHT="44" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e17_nachname" HPOS="241" VPOS="1115" WIDTH="167" HEIGHT="44">
+          <String ID="s_e17_nachname" CONTENT="Tellmann" HPOS="241" VPOS="1115" WIDTH="167" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e17_vorname" HPOS="421" VPOS="1115" WIDTH="164" HEIGHT="44">
+          <String ID="s_e17_vorname" CONTENT="Hermann" HPOS="421" VPOS="1115" WIDTH="164" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e17_beruf" HPOS="597" VPOS="1123" WIDTH="182" HEIGHT="36">
+          <String ID="s_e17_beruf" CONTENT="Kaufmann." HPOS="597" VPOS="1123" WIDTH="182" HEIGHT="36" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_18" HPOS="183" VPOS="1153" WIDTH="633" HEIGHT="41">
+        <TextLine ID="e18_ort" HPOS="183" VPOS="1153" WIDTH="1" HEIGHT="41">
+          <String ID="s_e18_ort" CONTENT="Stadt Salzuflen" HPOS="183" VPOS="1153" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e18_strasse" HPOS="183" VPOS="1153" WIDTH="1" HEIGHT="41">
+          <String ID="s_e18_strasse" CONTENT="Marktstraße" HPOS="183" VPOS="1153" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e18_hausnr" HPOS="183" VPOS="1153" WIDTH="18" HEIGHT="41">
+          <String ID="s_e18_hausnr" CONTENT="22" HPOS="183" VPOS="1153" WIDTH="18" HEIGHT="41" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e18_nachname" HPOS="240" VPOS="1153" WIDTH="185" HEIGHT="41">
+          <String ID="s_e18_nachname" CONTENT="Ehlebracht" HPOS="240" VPOS="1153" WIDTH="185" HEIGHT="41" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e18_vorname" HPOS="436" VPOS="1155" WIDTH="147" HEIGHT="39">
+          <String ID="s_e18_vorname" CONTENT="Heinrich" HPOS="436" VPOS="1155" WIDTH="147" HEIGHT="39" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e18_beruf" HPOS="597" VPOS="1155" WIDTH="219" HEIGHT="38">
+          <String ID="s_e18_beruf" CONTENT="Bäckermeister." HPOS="597" VPOS="1155" WIDTH="219" HEIGHT="38" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_19" HPOS="181" VPOS="1188" WIDTH="711" HEIGHT="79">
+        <TextLine ID="e19_ort" HPOS="181" VPOS="1188" WIDTH="1" HEIGHT="47">
+          <String ID="s_e19_ort" CONTENT="Stadt Salzuflen" HPOS="181" VPOS="1188" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e19_strasse" HPOS="181" VPOS="1188" WIDTH="1" HEIGHT="47">
+          <String ID="s_e19_strasse" CONTENT="Marktstraße" HPOS="181" VPOS="1188" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e19_hausnr" HPOS="181" VPOS="1188" WIDTH="25" HEIGHT="45">
+          <String ID="s_e19_hausnr" CONTENT="23" HPOS="181" VPOS="1188" WIDTH="25" HEIGHT="45" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e19_nachname" HPOS="242" VPOS="1188" WIDTH="180" HEIGHT="43">
+          <String ID="s_e19_nachname" CONTENT="Bollmeher" HPOS="242" VPOS="1188" WIDTH="180" HEIGHT="43" WC="0.80" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e19_vorname" HPOS="437" VPOS="1189" WIDTH="155" HEIGHT="46">
+          <String ID="s_e19_vorname" CONTENT="Wilhelm" HPOS="437" VPOS="1189" WIDTH="155" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e19_beruf" HPOS="607" VPOS="1189" WIDTH="285" HEIGHT="46">
+          <String ID="s_e19_beruf" CONTENT="Dr., prakt. Arzt." HPOS="607" VPOS="1189" WIDTH="285" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e19_zusatz" HPOS="282" VPOS="1220" WIDTH="609" HEIGHT="47">
+          <String ID="s_e19_zusatz" CONTENT="Sprechst.: Vm. 8- 11, Nm. 1 ½ 2 ½." HPOS="282" VPOS="1220" WIDTH="609" HEIGHT="47" WC="0.85" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_20" HPOS="236" VPOS="1257" WIDTH="639" HEIGHT="87">
+        <TextLine ID="e20_ort" HPOS="236" VPOS="1257" WIDTH="1" HEIGHT="53">
+          <String ID="s_e20_ort" CONTENT="Stadt Salzuflen" HPOS="236" VPOS="1257" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e20_strasse" HPOS="236" VPOS="1257" WIDTH="1" HEIGHT="53">
+          <String ID="s_e20_strasse" CONTENT="Marktstraße" HPOS="236" VPOS="1257" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e20_hausnr" HPOS="236" VPOS="1257" WIDTH="1" HEIGHT="53">
+          <String ID="s_e20_hausnr" CONTENT="23" HPOS="236" VPOS="1257" WIDTH="1" HEIGHT="53" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e20_nachname" HPOS="236" VPOS="1257" WIDTH="118" HEIGHT="53">
+          <String ID="s_e20_nachname" CONTENT="Städt" HPOS="236" VPOS="1257" WIDTH="118" HEIGHT="53" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e20_vorname" HPOS="366" VPOS="1257" WIDTH="197" HEIGHT="51">
+          <String ID="s_e20_vorname" CONTENT="Sparkasse" HPOS="366" VPOS="1257" WIDTH="197" HEIGHT="51" WC="0.90" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e20_beruf" HPOS="577" VPOS="1257" WIDTH="298" HEIGHT="53">
+          <String ID="s_e20_beruf" CONTENT="Fernsprech-Anschluß" HPOS="577" VPOS="1257" WIDTH="298" HEIGHT="53" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e20_zusatz" HPOS="274" VPOS="1296" WIDTH="476" HEIGHT="48">
+          <String ID="s_e20_zusatz" CONTENT="Nr. 7. - Siehe Inserat." HPOS="274" VPOS="1296" WIDTH="476" HEIGHT="48" WC="1.00" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_21" HPOS="183" VPOS="1336" WIDTH="629" HEIGHT="43">
+        <TextLine ID="e21_ort" HPOS="183" VPOS="1336" WIDTH="1" HEIGHT="43">
+          <String ID="s_e21_ort" CONTENT="Stadt Salzuflen" HPOS="183" VPOS="1336" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e21_strasse" HPOS="183" VPOS="1336" WIDTH="1" HEIGHT="43">
+          <String ID="s_e21_strasse" CONTENT="Marktstraße" HPOS="183" VPOS="1336" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e21_hausnr" HPOS="183" VPOS="1336" WIDTH="20" HEIGHT="37">
+          <String ID="s_e21_hausnr" CONTENT="25" HPOS="183" VPOS="1336" WIDTH="20" HEIGHT="37" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e21_nachname" HPOS="239" VPOS="1336" WIDTH="188" HEIGHT="39">
+          <String ID="s_e21_nachname" CONTENT="Uekermann" HPOS="239" VPOS="1336" WIDTH="188" HEIGHT="39" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e21_vorname" HPOS="439" VPOS="1336" WIDTH="144" HEIGHT="41">
+          <String ID="s_e21_vorname" CONTENT="Heinrich" HPOS="439" VPOS="1336" WIDTH="144" HEIGHT="41" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e21_beruf" HPOS="595" VPOS="1336" WIDTH="217" HEIGHT="43">
+          <String ID="s_e21_beruf" CONTENT="Buchdruckerei." HPOS="595" VPOS="1336" WIDTH="217" HEIGHT="43" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_22" HPOS="235" VPOS="1366" WIDTH="491" HEIGHT="46">
+        <TextLine ID="e22_ort" HPOS="235" VPOS="1366" WIDTH="1" HEIGHT="46">
+          <String ID="s_e22_ort" CONTENT="Stadt Salzuflen" HPOS="235" VPOS="1366" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e22_strasse" HPOS="235" VPOS="1366" WIDTH="1" HEIGHT="46">
+          <String ID="s_e22_strasse" CONTENT="Marktstraße" HPOS="235" VPOS="1366" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e22_hausnr" HPOS="235" VPOS="1366" WIDTH="1" HEIGHT="46">
+          <String ID="s_e22_hausnr" CONTENT="25" HPOS="235" VPOS="1366" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e22_nachname" HPOS="235" VPOS="1366" WIDTH="142" HEIGHT="44">
+          <String ID="s_e22_nachname" CONTENT="Boeckers" HPOS="235" VPOS="1366" WIDTH="142" HEIGHT="44" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e22_vorname" HPOS="390" VPOS="1366" WIDTH="130" HEIGHT="45">
+          <String ID="s_e22_vorname" CONTENT="Eduard" HPOS="390" VPOS="1366" WIDTH="130" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e22_beruf" HPOS="532" VPOS="1366" WIDTH="194" HEIGHT="46">
+          <String ID="s_e22_beruf" CONTENT="Amtsrichter." HPOS="532" VPOS="1366" WIDTH="194" HEIGHT="46" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_23" HPOS="234" VPOS="1403" WIDTH="467" HEIGHT="48">
+        <TextLine ID="e23_ort" HPOS="234" VPOS="1403" WIDTH="1" HEIGHT="48">
+          <String ID="s_e23_ort" CONTENT="Stadt Salzuflen" HPOS="234" VPOS="1403" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e23_strasse" HPOS="234" VPOS="1403" WIDTH="1" HEIGHT="48">
+          <String ID="s_e23_strasse" CONTENT="Marktstraße" HPOS="234" VPOS="1403" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e23_hausnr" HPOS="234" VPOS="1403" WIDTH="1" HEIGHT="48">
+          <String ID="s_e23_hausnr" CONTENT="25" HPOS="234" VPOS="1403" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e23_nachname" HPOS="234" VPOS="1403" WIDTH="101" HEIGHT="48">
+          <String ID="s_e23_nachname" CONTENT="Jütte" HPOS="234" VPOS="1403" WIDTH="101" HEIGHT="48" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e23_vorname" HPOS="348" VPOS="1406" WIDTH="162" HEIGHT="44">
+          <String ID="s_e23_vorname" CONTENT="Hermann" HPOS="348" VPOS="1406" WIDTH="162" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e23_beruf" HPOS="523" VPOS="1409" WIDTH="178" HEIGHT="39">
+          <String ID="s_e23_beruf" CONTENT="Kaufmann." HPOS="523" VPOS="1409" WIDTH="178" HEIGHT="39" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_24" HPOS="236" VPOS="1435" WIDTH="579" HEIGHT="86">
+        <TextLine ID="e24_ort" HPOS="236" VPOS="1435" WIDTH="1" HEIGHT="53">
+          <String ID="s_e24_ort" CONTENT="Stadt Salzuflen" HPOS="236" VPOS="1435" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e24_strasse" HPOS="236" VPOS="1435" WIDTH="1" HEIGHT="53">
+          <String ID="s_e24_strasse" CONTENT="Marktstraße" HPOS="236" VPOS="1435" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e24_hausnr" HPOS="236" VPOS="1435" WIDTH="1" HEIGHT="53">
+          <String ID="s_e24_hausnr" CONTENT="25" HPOS="236" VPOS="1435" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e24_nachname" HPOS="236" VPOS="1435" WIDTH="154" HEIGHT="53">
+          <String ID="s_e24_nachname" CONTENT="Siewecke" HPOS="236" VPOS="1435" WIDTH="154" HEIGHT="53" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e24_vorname" HPOS="408" VPOS="1438" WIDTH="94" HEIGHT="49">
+          <String ID="s_e24_vorname" CONTENT="Karl" HPOS="408" VPOS="1438" WIDTH="94" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e24_beruf" HPOS="516" VPOS="1436" WIDTH="179" HEIGHT="51">
+          <String ID="s_e24_beruf" CONTENT="Droguist." HPOS="516" VPOS="1436" WIDTH="179" HEIGHT="51" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e24_zusatz" HPOS="272" VPOS="1472" WIDTH="543" HEIGHT="49">
+          <String ID="s_e24_zusatz" CONTENT="AdlerDroguerie. Siehe Inserat." HPOS="272" VPOS="1472" WIDTH="543" HEIGHT="49" WC="0.99" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_25" HPOS="396" VPOS="1563" WIDTH="1" HEIGHT="60">
+        <TextLine ID="e25_ort" HPOS="396" VPOS="1563" WIDTH="1" HEIGHT="60">
+          <String ID="s_e25_ort" CONTENT="Stadt Salzuflen" HPOS="396" VPOS="1563" WIDTH="1" HEIGHT="60" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_26" TAGREFS="ORT_h_6cba8e235c CERTAINTY_HOUSE_LEVEL" HPOS="205" VPOS="1613" WIDTH="566" HEIGHT="48">
+        <TextLine ID="e26_ort" HPOS="205" VPOS="1613" WIDTH="1" HEIGHT="48">
+          <String ID="s_e26_ort" CONTENT="Stadt Salzuflen" HPOS="205" VPOS="1613" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e26_strasse" HPOS="205" VPOS="1613" WIDTH="1" HEIGHT="48">
+          <String ID="s_e26_strasse" CONTENT="Mauerstraße" HPOS="205" VPOS="1613" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e26_hausnr" HPOS="205" VPOS="1619" WIDTH="0" HEIGHT="42">
+          <String ID="s_e26_hausnr" CONTENT="1" HPOS="205" VPOS="1619" WIDTH="0" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e26_nachname" HPOS="238" VPOS="1619" WIDTH="127" HEIGHT="42">
+          <String ID="s_e26_nachname" CONTENT="Theiler" HPOS="238" VPOS="1619" WIDTH="127" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e26_vorname" HPOS="378" VPOS="1615" WIDTH="143" HEIGHT="46">
+          <String ID="s_e26_vorname" CONTENT="Heinrich" HPOS="378" VPOS="1615" WIDTH="143" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e26_beruf" HPOS="534" VPOS="1613" WIDTH="237" HEIGHT="48">
+          <String ID="s_e26_beruf" CONTENT="Fabrikarbeiter." HPOS="534" VPOS="1613" WIDTH="237" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_27" TAGREFS="ORT_h_6cba8e235c CERTAINTY_HOUSE_LEVEL" HPOS="238" VPOS="1651" WIDTH="579" HEIGHT="47">
+        <TextLine ID="e27_ort" HPOS="238" VPOS="1651" WIDTH="1" HEIGHT="47">
+          <String ID="s_e27_ort" CONTENT="Stadt Salzuflen" HPOS="238" VPOS="1651" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e27_strasse" HPOS="238" VPOS="1651" WIDTH="1" HEIGHT="47">
+          <String ID="s_e27_strasse" CONTENT="Mauerstraße" HPOS="238" VPOS="1651" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e27_hausnr" HPOS="238" VPOS="1651" WIDTH="1" HEIGHT="47">
+          <String ID="s_e27_hausnr" CONTENT="1" HPOS="238" VPOS="1651" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e27_nachname" HPOS="238" VPOS="1652" WIDTH="167" HEIGHT="46">
+          <String ID="s_e27_nachname" CONTENT="Diederich" HPOS="238" VPOS="1652" WIDTH="167" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e27_vorname" HPOS="418" VPOS="1651" WIDTH="148" HEIGHT="47">
+          <String ID="s_e27_vorname" CONTENT="Heinrich" HPOS="418" VPOS="1651" WIDTH="148" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e27_beruf" HPOS="579" VPOS="1651" WIDTH="238" HEIGHT="46">
+          <String ID="s_e27_beruf" CONTENT="Fabrikarbeiter." HPOS="579" VPOS="1651" WIDTH="238" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_28" TAGREFS="ORT_h_6cba8e235c CERTAINTY_HOUSE_LEVEL" HPOS="234" VPOS="1689" WIDTH="500" HEIGHT="46">
+        <TextLine ID="e28_ort" HPOS="234" VPOS="1689" WIDTH="1" HEIGHT="46">
+          <String ID="s_e28_ort" CONTENT="Stadt Salzuflen" HPOS="234" VPOS="1689" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e28_strasse" HPOS="234" VPOS="1689" WIDTH="1" HEIGHT="46">
+          <String ID="s_e28_strasse" CONTENT="Mauerstraße" HPOS="234" VPOS="1689" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e28_hausnr" HPOS="234" VPOS="1689" WIDTH="1" HEIGHT="46">
+          <String ID="s_e28_hausnr" CONTENT="1" HPOS="234" VPOS="1689" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e28_nachname" HPOS="234" VPOS="1689" WIDTH="145" HEIGHT="46">
+          <String ID="s_e28_nachname" CONTENT="Steding" HPOS="234" VPOS="1689" WIDTH="145" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e28_vorname" HPOS="391" VPOS="1689" WIDTH="90" HEIGHT="46">
+          <String ID="s_e28_vorname" CONTENT="Fritz" HPOS="391" VPOS="1689" WIDTH="90" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e28_beruf" HPOS="496" VPOS="1689" WIDTH="238" HEIGHT="46">
+          <String ID="s_e28_beruf" CONTENT="Fabrikarbeiter." HPOS="496" VPOS="1689" WIDTH="238" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_29" TAGREFS="ORT_h_b86fd7e450 CERTAINTY_HOUSE_LEVEL" HPOS="234" VPOS="1770" WIDTH="519" HEIGHT="35">
+        <TextLine ID="e29_ort" HPOS="234" VPOS="1770" WIDTH="1" HEIGHT="35">
+          <String ID="s_e29_ort" CONTENT="Stadt Salzuflen" HPOS="234" VPOS="1770" WIDTH="1" HEIGHT="35" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e29_strasse" HPOS="234" VPOS="1770" WIDTH="1" HEIGHT="35">
+          <String ID="s_e29_strasse" CONTENT="Mauerstraße" HPOS="234" VPOS="1770" WIDTH="1" HEIGHT="35" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e29_hausnr" HPOS="234" VPOS="1770" WIDTH="1" HEIGHT="35">
+          <String ID="s_e29_hausnr" CONTENT="2" HPOS="234" VPOS="1770" WIDTH="1" HEIGHT="35" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e29_eigentuemer" HPOS="234" VPOS="1770" WIDTH="1" HEIGHT="35">
+          <String ID="s_e29_eigentuemer" CONTENT="Kohlenhändler August Seppmann" HPOS="234" VPOS="1770" WIDTH="1" HEIGHT="35" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e29_nachname" HPOS="234" VPOS="1770" WIDTH="130" HEIGHT="34">
+          <String ID="s_e29_nachname" CONTENT="Strunk" HPOS="234" VPOS="1770" WIDTH="130" HEIGHT="34" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e29_vorname" HPOS="378" VPOS="1770" WIDTH="127" HEIGHT="34">
+          <String ID="s_e29_vorname" CONTENT="August" HPOS="378" VPOS="1770" WIDTH="127" HEIGHT="34" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e29_beruf" HPOS="514" VPOS="1770" WIDTH="239" HEIGHT="35">
+          <String ID="s_e29_beruf" CONTENT="Fabrikarbeiter." HPOS="514" VPOS="1770" WIDTH="239" HEIGHT="35" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_30" TAGREFS="ORT_h_b86fd7e450 CERTAINTY_HOUSE_LEVEL" HPOS="234" VPOS="1796" WIDTH="556" HEIGHT="45">
+        <TextLine ID="e30_ort" HPOS="234" VPOS="1796" WIDTH="1" HEIGHT="45">
+          <String ID="s_e30_ort" CONTENT="Stadt Salzuflen" HPOS="234" VPOS="1796" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e30_strasse" HPOS="234" VPOS="1796" WIDTH="1" HEIGHT="45">
+          <String ID="s_e30_strasse" CONTENT="Mauerstraße" HPOS="234" VPOS="1796" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e30_hausnr" HPOS="234" VPOS="1796" WIDTH="1" HEIGHT="45">
+          <String ID="s_e30_hausnr" CONTENT="2" HPOS="234" VPOS="1796" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e30_eigentuemer" HPOS="234" VPOS="1796" WIDTH="1" HEIGHT="45">
+          <String ID="s_e30_eigentuemer" CONTENT="Kohlenhändler August Seppmann" HPOS="234" VPOS="1796" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e30_nachname" HPOS="234" VPOS="1799" WIDTH="138" HEIGHT="42">
+          <String ID="s_e30_nachname" CONTENT="Stoppel" HPOS="234" VPOS="1799" WIDTH="138" HEIGHT="42" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e30_vorname" HPOS="384" VPOS="1796" WIDTH="156" HEIGHT="45">
+          <String ID="s_e30_vorname" CONTENT="Friedrich" HPOS="384" VPOS="1796" WIDTH="156" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e30_beruf" HPOS="552" VPOS="1796" WIDTH="238" HEIGHT="45">
+          <String ID="s_e30_beruf" CONTENT="Fabrikarbeiter." HPOS="552" VPOS="1796" WIDTH="238" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_31" TAGREFS="ORT_h_bb1ef9fc06 CERTAINTY_HOUSE_LEVEL" HPOS="239" VPOS="1867" WIDTH="453" HEIGHT="52">
+        <TextLine ID="e31_ort" HPOS="239" VPOS="1867" WIDTH="1" HEIGHT="52">
+          <String ID="s_e31_ort" CONTENT="Stadt Salzuflen" HPOS="239" VPOS="1867" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e31_strasse" HPOS="239" VPOS="1867" WIDTH="1" HEIGHT="52">
+          <String ID="s_e31_strasse" CONTENT="Mauerstraße" HPOS="239" VPOS="1867" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e31_hausnr" HPOS="239" VPOS="1867" WIDTH="1" HEIGHT="52">
+          <String ID="s_e31_hausnr" CONTENT="3" HPOS="239" VPOS="1867" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e31_eigentuemer" HPOS="239" VPOS="1867" WIDTH="1" HEIGHT="52">
+          <String ID="s_e31_eigentuemer" CONTENT="Stadt Salzuflen, Klein-Kinderschule" HPOS="239" VPOS="1867" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e31_nachname" HPOS="239" VPOS="1868" WIDTH="126" HEIGHT="48">
+          <String ID="s_e31_nachname" CONTENT="Bensiek" HPOS="239" VPOS="1868" WIDTH="126" HEIGHT="48" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e31_vorname" HPOS="379" VPOS="1867" WIDTH="154" HEIGHT="52">
+          <String ID="s_e31_vorname" CONTENT="Johanna" HPOS="379" VPOS="1867" WIDTH="154" HEIGHT="52" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e31_beruf" HPOS="550" VPOS="1876" WIDTH="142" HEIGHT="43">
+          <String ID="s_e31_beruf" CONTENT="Lehrerin." HPOS="550" VPOS="1876" WIDTH="142" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_32" TAGREFS="ORT_s_155a62bb04 CERTAINTY_STREET_LEVEL" HPOS="200" VPOS="1903" WIDTH="453" HEIGHT="47">
+        <TextLine ID="e32_ort" HPOS="200" VPOS="1903" WIDTH="1" HEIGHT="46">
+          <String ID="s_e32_ort" CONTENT="Stadt Salzuflen" HPOS="200" VPOS="1903" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e32_strasse" HPOS="200" VPOS="1903" WIDTH="1" HEIGHT="46">
+          <String ID="s_e32_strasse" CONTENT="Mauerstraße" HPOS="200" VPOS="1903" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e32_hausnr" HPOS="200" VPOS="1907" WIDTH="0" HEIGHT="43">
+          <String ID="s_e32_hausnr" CONTENT="4" HPOS="200" VPOS="1907" WIDTH="0" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e32_nachname" HPOS="235" VPOS="1903" WIDTH="138" HEIGHT="46">
+          <String ID="s_e32_nachname" CONTENT="Stärker" HPOS="235" VPOS="1903" WIDTH="138" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e32_vorname" HPOS="386" VPOS="1904" WIDTH="126" HEIGHT="46">
+          <String ID="s_e32_vorname" CONTENT="Bertha" HPOS="386" VPOS="1904" WIDTH="126" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e32_beruf" HPOS="528" VPOS="1904" WIDTH="125" HEIGHT="46">
+          <String ID="s_e32_beruf" CONTENT="Wittwe." HPOS="528" VPOS="1904" WIDTH="125" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_33" TAGREFS="ORT_s_155a62bb04 CERTAINTY_STREET_LEVEL" HPOS="234" VPOS="1942" WIDTH="539" HEIGHT="50">
+        <TextLine ID="e33_ort" HPOS="234" VPOS="1942" WIDTH="1" HEIGHT="50">
+          <String ID="s_e33_ort" CONTENT="Stadt Salzuflen" HPOS="234" VPOS="1942" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e33_strasse" HPOS="234" VPOS="1942" WIDTH="1" HEIGHT="50">
+          <String ID="s_e33_strasse" CONTENT="Mauerstraße" HPOS="234" VPOS="1942" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e33_hausnr" HPOS="234" VPOS="1942" WIDTH="1" HEIGHT="50">
+          <String ID="s_e33_hausnr" CONTENT="4" HPOS="234" VPOS="1942" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e33_nachname" HPOS="234" VPOS="1942" WIDTH="198" HEIGHT="46">
+          <String ID="s_e33_nachname" CONTENT="Poggemeier" HPOS="234" VPOS="1942" WIDTH="198" HEIGHT="46" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e33_vorname" HPOS="450" VPOS="1942" WIDTH="89" HEIGHT="47">
+          <String ID="s_e33_vorname" CONTENT="Karl" HPOS="450" VPOS="1942" WIDTH="89" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e33_beruf" HPOS="555" VPOS="1942" WIDTH="218" HEIGHT="50">
+          <String ID="s_e33_beruf" CONTENT="Todtengräber." HPOS="555" VPOS="1942" WIDTH="218" HEIGHT="50" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_34" TAGREFS="ORT_h_fbb7ade8ab CERTAINTY_HOUSE_LEVEL" HPOS="198" VPOS="1981" WIDTH="506" HEIGHT="39">
+        <TextLine ID="e34_ort" HPOS="198" VPOS="1981" WIDTH="1" HEIGHT="37">
+          <String ID="s_e34_ort" CONTENT="Stadt Salzuflen" HPOS="198" VPOS="1981" WIDTH="1" HEIGHT="37" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e34_strasse" HPOS="198" VPOS="1981" WIDTH="1" HEIGHT="37">
+          <String ID="s_e34_strasse" CONTENT="Mauerstraße" HPOS="198" VPOS="1981" WIDTH="1" HEIGHT="37" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e34_hausnr" HPOS="198" VPOS="1981" WIDTH="0" HEIGHT="34">
+          <String ID="s_e34_hausnr" CONTENT="5" HPOS="198" VPOS="1981" WIDTH="0" HEIGHT="34" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e34_nachname" HPOS="236" VPOS="1981" WIDTH="162" HEIGHT="36">
+          <String ID="s_e34_nachname" CONTENT="Kopsieker" HPOS="236" VPOS="1981" WIDTH="162" HEIGHT="36" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e34_vorname" HPOS="407" VPOS="1983" WIDTH="109" HEIGHT="36">
+          <String ID="s_e34_vorname" CONTENT="Adolf" HPOS="407" VPOS="1983" WIDTH="109" HEIGHT="36" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e34_beruf" HPOS="526" VPOS="1983" WIDTH="178" HEIGHT="37">
+          <String ID="s_e34_beruf" CONTENT="Kaufmann." HPOS="526" VPOS="1983" WIDTH="178" HEIGHT="37" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_35" TAGREFS="ORT_s_410bd0669c CERTAINTY_STREET_LEVEL" HPOS="234" VPOS="2051" WIDTH="455" HEIGHT="42">
+        <TextLine ID="e35_ort" HPOS="234" VPOS="2051" WIDTH="1" HEIGHT="42">
+          <String ID="s_e35_ort" CONTENT="Stadt Salzuflen" HPOS="234" VPOS="2051" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e35_strasse" HPOS="234" VPOS="2051" WIDTH="1" HEIGHT="42">
+          <String ID="s_e35_strasse" CONTENT="Mauerstraße" HPOS="234" VPOS="2051" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e35_hausnr" HPOS="234" VPOS="2051" WIDTH="1" HEIGHT="42">
+          <String ID="s_e35_hausnr" CONTENT="6" HPOS="234" VPOS="2051" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e35_eigentuemer" HPOS="234" VPOS="2051" WIDTH="1" HEIGHT="42">
+          <String ID="s_e35_eigentuemer" CONTENT="Geschwister Steinmann" HPOS="234" VPOS="2051" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e35_nachname" HPOS="234" VPOS="2051" WIDTH="196" HEIGHT="42">
+          <String ID="s_e35_nachname" CONTENT="Steinmann" HPOS="234" VPOS="2051" WIDTH="196" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e35_vorname" HPOS="445" VPOS="2051" WIDTH="145" HEIGHT="42">
+          <String ID="s_e35_vorname" CONTENT="Pauline" HPOS="445" VPOS="2051" WIDTH="145" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e35_beruf" HPOS="604" VPOS="2051" WIDTH="85" HEIGHT="40">
+          <String ID="s_e35_beruf" CONTENT="Wwe." HPOS="604" VPOS="2051" WIDTH="85" HEIGHT="40" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_36" TAGREFS="ORT_s_410bd0669c CERTAINTY_STREET_LEVEL" HPOS="232" VPOS="2082" WIDTH="593" HEIGHT="47">
+        <TextLine ID="e36_ort" HPOS="232" VPOS="2082" WIDTH="1" HEIGHT="47">
+          <String ID="s_e36_ort" CONTENT="Stadt Salzuflen" HPOS="232" VPOS="2082" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e36_strasse" HPOS="232" VPOS="2082" WIDTH="1" HEIGHT="47">
+          <String ID="s_e36_strasse" CONTENT="Mauerstraße" HPOS="232" VPOS="2082" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e36_hausnr" HPOS="232" VPOS="2082" WIDTH="1" HEIGHT="47">
+          <String ID="s_e36_hausnr" CONTENT="6" HPOS="232" VPOS="2082" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e36_eigentuemer" HPOS="232" VPOS="2082" WIDTH="1" HEIGHT="47">
+          <String ID="s_e36_eigentuemer" CONTENT="Geschwister Steinmann" HPOS="232" VPOS="2082" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e36_nachname" HPOS="232" VPOS="2087" WIDTH="190" HEIGHT="39">
+          <String ID="s_e36_nachname" CONTENT="Seinmann" HPOS="232" VPOS="2087" WIDTH="190" HEIGHT="39" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e36_vorname" HPOS="434" VPOS="2086" WIDTH="109" HEIGHT="42">
+          <String ID="s_e36_vorname" CONTENT="Adolf" HPOS="434" VPOS="2086" WIDTH="109" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e36_beruf" HPOS="556" VPOS="2082" WIDTH="269" HEIGHT="47">
+          <String ID="s_e36_beruf" CONTENT="Cigarrenarbeiter." HPOS="556" VPOS="2082" WIDTH="269" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_37" TAGREFS="ORT_s_03945ac4f8 CERTAINTY_STREET_LEVEL" HPOS="197" VPOS="2118" WIDTH="631" HEIGHT="47">
+        <TextLine ID="e37_ort" HPOS="197" VPOS="2118" WIDTH="1" HEIGHT="47">
+          <String ID="s_e37_ort" CONTENT="Stadt Salzuflen" HPOS="197" VPOS="2118" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e37_strasse" HPOS="197" VPOS="2118" WIDTH="1" HEIGHT="47">
+          <String ID="s_e37_strasse" CONTENT="Mauerstraße" HPOS="197" VPOS="2118" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e37_hausnr" HPOS="197" VPOS="2118" WIDTH="3" HEIGHT="47">
+          <String ID="s_e37_hausnr" CONTENT="7" HPOS="197" VPOS="2118" WIDTH="3" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e37_nachname" HPOS="236" VPOS="2119" WIDTH="212" HEIGHT="46">
+          <String ID="s_e37_nachname" CONTENT="Hillebrenner" HPOS="236" VPOS="2119" WIDTH="212" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e37_vorname" HPOS="462" VPOS="2120" WIDTH="124" HEIGHT="45">
+          <String ID="s_e37_vorname" CONTENT="August" HPOS="462" VPOS="2120" WIDTH="124" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e37_beruf" HPOS="598" VPOS="2120" WIDTH="230" HEIGHT="44">
+          <String ID="s_e37_beruf" CONTENT="Fabrikarbeiter." HPOS="598" VPOS="2120" WIDTH="230" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_38" TAGREFS="ORT_s_03945ac4f8 CERTAINTY_STREET_LEVEL" HPOS="234" VPOS="2154" WIDTH="559" HEIGHT="53">
+        <TextLine ID="e38_ort" HPOS="234" VPOS="2154" WIDTH="1" HEIGHT="52">
+          <String ID="s_e38_ort" CONTENT="Stadt Salzuflen" HPOS="234" VPOS="2154" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e38_strasse" HPOS="234" VPOS="2154" WIDTH="1" HEIGHT="52">
+          <String ID="s_e38_strasse" CONTENT="Mauerstraße" HPOS="234" VPOS="2154" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e38_hausnr" HPOS="234" VPOS="2154" WIDTH="1" HEIGHT="52">
+          <String ID="s_e38_hausnr" CONTENT="7" HPOS="234" VPOS="2154" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e38_nachname" HPOS="234" VPOS="2159" WIDTH="157" HEIGHT="48">
+          <String ID="s_e38_nachname" CONTENT="Schröder" HPOS="234" VPOS="2159" WIDTH="157" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e38_vorname" HPOS="405" VPOS="2160" WIDTH="146" HEIGHT="47">
+          <String ID="s_e38_vorname" CONTENT="Heinrich" HPOS="405" VPOS="2160" WIDTH="146" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e38_beruf" HPOS="565" VPOS="2154" WIDTH="228" HEIGHT="52">
+          <String ID="s_e38_beruf" CONTENT="Fabrikarbeiter." HPOS="565" VPOS="2154" WIDTH="228" HEIGHT="52" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_39" TAGREFS="ORT_s_03945ac4f8 CERTAINTY_STREET_LEVEL" HPOS="233" VPOS="2198" WIDTH="450" HEIGHT="38">
+        <TextLine ID="e39_ort" HPOS="233" VPOS="2198" WIDTH="1" HEIGHT="38">
+          <String ID="s_e39_ort" CONTENT="Stadt Salzuflen" HPOS="233" VPOS="2198" WIDTH="1" HEIGHT="38" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e39_strasse" HPOS="233" VPOS="2198" WIDTH="1" HEIGHT="38">
+          <String ID="s_e39_strasse" CONTENT="Mauerstraße" HPOS="233" VPOS="2198" WIDTH="1" HEIGHT="38" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e39_hausnr" HPOS="233" VPOS="2198" WIDTH="1" HEIGHT="38">
+          <String ID="s_e39_hausnr" CONTENT="7" HPOS="233" VPOS="2198" WIDTH="1" HEIGHT="38" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e39_nachname" HPOS="233" VPOS="2198" WIDTH="176" HEIGHT="38">
+          <String ID="s_e39_nachname" CONTENT="Wehmeier" HPOS="233" VPOS="2198" WIDTH="176" HEIGHT="38" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e39_vorname" HPOS="419" VPOS="2198" WIDTH="160" HEIGHT="38">
+          <String ID="s_e39_vorname" CONTENT="Henriette" HPOS="419" VPOS="2198" WIDTH="160" HEIGHT="38" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e39_beruf" HPOS="595" VPOS="2198" WIDTH="88" HEIGHT="37">
+          <String ID="s_e39_beruf" CONTENT="Wwe." HPOS="595" VPOS="2198" WIDTH="88" HEIGHT="37" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_40" TAGREFS="ORT_s_a6928c89f3 CERTAINTY_STREET_LEVEL" HPOS="201" VPOS="2226" WIDTH="452" HEIGHT="49">
+        <TextLine ID="e40_ort" HPOS="201" VPOS="2226" WIDTH="1" HEIGHT="48">
+          <String ID="s_e40_ort" CONTENT="Stadt Salzuflen" HPOS="201" VPOS="2226" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e40_strasse" HPOS="201" VPOS="2226" WIDTH="1" HEIGHT="48">
+          <String ID="s_e40_strasse" CONTENT="Mauerstraße" HPOS="201" VPOS="2226" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e40_hausnr" HPOS="201" VPOS="2226" WIDTH="0" HEIGHT="42">
+          <String ID="s_e40_hausnr" CONTENT="8" HPOS="201" VPOS="2226" WIDTH="0" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e40_nachname" HPOS="235" VPOS="2230" WIDTH="184" HEIGHT="45">
+          <String ID="s_e40_nachname" CONTENT="Horstmann" HPOS="235" VPOS="2230" WIDTH="184" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e40_vorname" HPOS="437" VPOS="2227" WIDTH="85" HEIGHT="48">
+          <String ID="s_e40_vorname" CONTENT="Karl" HPOS="437" VPOS="2227" WIDTH="85" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e40_beruf" HPOS="535" VPOS="2227" WIDTH="118" HEIGHT="46">
+          <String ID="s_e40_beruf" CONTENT="Sieder." HPOS="535" VPOS="2227" WIDTH="118" HEIGHT="46" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_41" TAGREFS="ORT_s_d7090ef011 CERTAINTY_STREET_LEVEL" HPOS="198" VPOS="2262" WIDTH="555" HEIGHT="47">
+        <TextLine ID="e41_ort" HPOS="198" VPOS="2262" WIDTH="1" HEIGHT="46">
+          <String ID="s_e41_ort" CONTENT="Stadt Salzuflen" HPOS="198" VPOS="2262" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e41_strasse" HPOS="198" VPOS="2262" WIDTH="1" HEIGHT="46">
+          <String ID="s_e41_strasse" CONTENT="Mauerstraße" HPOS="198" VPOS="2262" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e41_hausnr" HPOS="198" VPOS="2267" WIDTH="0" HEIGHT="40">
+          <String ID="s_e41_hausnr" CONTENT="9" HPOS="198" VPOS="2267" WIDTH="0" HEIGHT="40" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e41_nachname" HPOS="256" VPOS="2262" WIDTH="90" HEIGHT="46">
+          <String ID="s_e41_nachname" CONTENT="Berg" HPOS="256" VPOS="2262" WIDTH="90" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e41_vorname" HPOS="358" VPOS="2262" WIDTH="144" HEIGHT="46">
+          <String ID="s_e41_vorname" CONTENT="Heinrich" HPOS="358" VPOS="2262" WIDTH="144" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e41_beruf" HPOS="515" VPOS="2263" WIDTH="238" HEIGHT="46">
+          <String ID="s_e41_beruf" CONTENT="Tischlermeister." HPOS="515" VPOS="2263" WIDTH="238" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_42" TAGREFS="ORT_s_d7090ef011 CERTAINTY_STREET_LEVEL" HPOS="231" VPOS="2298" WIDTH="456" HEIGHT="45">
+        <TextLine ID="e42_ort" HPOS="231" VPOS="2298" WIDTH="1" HEIGHT="45">
+          <String ID="s_e42_ort" CONTENT="Stadt Salzuflen" HPOS="231" VPOS="2298" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e42_strasse" HPOS="231" VPOS="2298" WIDTH="1" HEIGHT="45">
+          <String ID="s_e42_strasse" CONTENT="Mauerstraße" HPOS="231" VPOS="2298" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e42_hausnr" HPOS="231" VPOS="2298" WIDTH="1" HEIGHT="45">
+          <String ID="s_e42_hausnr" CONTENT="9" HPOS="231" VPOS="2298" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e42_nachname" HPOS="231" VPOS="2299" WIDTH="96" HEIGHT="43">
+          <String ID="s_e42_nachname" CONTENT="Berg" HPOS="231" VPOS="2299" WIDTH="96" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e42_vorname" HPOS="342" VPOS="2300" WIDTH="94" HEIGHT="42">
+          <String ID="s_e42_vorname" CONTENT="Karl" HPOS="342" VPOS="2300" WIDTH="94" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e42_beruf" HPOS="448" VPOS="2298" WIDTH="239" HEIGHT="45">
+          <String ID="s_e42_beruf" CONTENT="Tischlermeister." HPOS="448" VPOS="2298" WIDTH="239" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_43" TAGREFS="ORT_s_eca547ac2b CERTAINTY_STREET_LEVEL" HPOS="182" VPOS="2333" WIDTH="653" HEIGHT="45">
+        <TextLine ID="e43_ort" HPOS="182" VPOS="2333" WIDTH="1" HEIGHT="45">
+          <String ID="s_e43_ort" CONTENT="Stadt Salzuflen" HPOS="182" VPOS="2333" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e43_strasse" HPOS="182" VPOS="2333" WIDTH="1" HEIGHT="45">
+          <String ID="s_e43_strasse" CONTENT="Mauerstraße" HPOS="182" VPOS="2333" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e43_hausnr" HPOS="182" VPOS="2333" WIDTH="19" HEIGHT="42">
+          <String ID="s_e43_hausnr" CONTENT="10" HPOS="182" VPOS="2333" WIDTH="19" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e43_nachname" HPOS="236" VPOS="2333" WIDTH="258" HEIGHT="43">
+          <String ID="s_e43_nachname" CONTENT="Schmiedeskamp" HPOS="236" VPOS="2333" WIDTH="258" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e43_vorname" HPOS="505" VPOS="2333" WIDTH="85" HEIGHT="44">
+          <String ID="s_e43_vorname" CONTENT="Fritz" HPOS="505" VPOS="2333" WIDTH="85" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e43_beruf" HPOS="601" VPOS="2333" WIDTH="234" HEIGHT="45">
+          <String ID="s_e43_beruf" CONTENT="Fabrikarbeiter." HPOS="601" VPOS="2333" WIDTH="234" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_44" TAGREFS="ORT_s_eca547ac2b CERTAINTY_STREET_LEVEL" HPOS="231" VPOS="2371" WIDTH="573" HEIGHT="43">
+        <TextLine ID="e44_ort" HPOS="231" VPOS="2371" WIDTH="1" HEIGHT="43">
+          <String ID="s_e44_ort" CONTENT="Stadt Salzuflen" HPOS="231" VPOS="2371" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e44_strasse" HPOS="231" VPOS="2371" WIDTH="1" HEIGHT="43">
+          <String ID="s_e44_strasse" CONTENT="Mauerstraße" HPOS="231" VPOS="2371" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e44_hausnr" HPOS="231" VPOS="2371" WIDTH="1" HEIGHT="43">
+          <String ID="s_e44_hausnr" CONTENT="10" HPOS="231" VPOS="2371" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e44_nachname" HPOS="231" VPOS="2372" WIDTH="126" HEIGHT="42">
+          <String ID="s_e44_nachname" CONTENT="Beiner" HPOS="231" VPOS="2372" WIDTH="126" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e44_vorname" HPOS="370" VPOS="2371" WIDTH="135" HEIGHT="43">
+          <String ID="s_e44_vorname" CONTENT="Amalie" HPOS="370" VPOS="2371" WIDTH="135" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e44_beruf" HPOS="517" VPOS="2371" WIDTH="287" HEIGHT="42">
+          <String ID="s_e44_beruf" CONTENT="Frl., Schneiderin." HPOS="517" VPOS="2371" WIDTH="287" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_45" TAGREFS="ORT_s_eca547ac2b CERTAINTY_STREET_LEVEL" HPOS="235" VPOS="2406" WIDTH="567" HEIGHT="49">
+        <TextLine ID="e45_ort" HPOS="235" VPOS="2406" WIDTH="1" HEIGHT="49">
+          <String ID="s_e45_ort" CONTENT="Stadt Salzuflen" HPOS="235" VPOS="2406" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e45_strasse" HPOS="235" VPOS="2406" WIDTH="1" HEIGHT="49">
+          <String ID="s_e45_strasse" CONTENT="Mauerstraße" HPOS="235" VPOS="2406" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e45_hausnr" HPOS="235" VPOS="2406" WIDTH="1" HEIGHT="49">
+          <String ID="s_e45_hausnr" CONTENT="10" HPOS="235" VPOS="2406" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e45_nachname" HPOS="235" VPOS="2409" WIDTH="186" HEIGHT="42">
+          <String ID="s_e45_nachname" CONTENT="Hagemann" HPOS="235" VPOS="2409" WIDTH="186" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e45_vorname" HPOS="434" VPOS="2406" WIDTH="123" HEIGHT="46">
+          <String ID="s_e45_vorname" CONTENT="Joseph" HPOS="434" VPOS="2406" WIDTH="123" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e45_beruf" HPOS="571" VPOS="2406" WIDTH="231" HEIGHT="49">
+          <String ID="s_e45_beruf" CONTENT="Fabrikarbeiter." HPOS="571" VPOS="2406" WIDTH="231" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_46" TAGREFS="ORT_h_7b5b2a61ed CERTAINTY_HOUSE_LEVEL" HPOS="185" VPOS="2439" WIDTH="595" HEIGHT="54">
+        <TextLine ID="e46_ort" HPOS="185" VPOS="2439" WIDTH="1" HEIGHT="52">
+          <String ID="s_e46_ort" CONTENT="Stadt Salzuflen" HPOS="185" VPOS="2439" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e46_strasse" HPOS="185" VPOS="2439" WIDTH="1" HEIGHT="52">
+          <String ID="s_e46_strasse" CONTENT="Mauerstraße" HPOS="185" VPOS="2439" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e46_hausnr" HPOS="185" VPOS="2443" WIDTH="17" HEIGHT="44">
+          <String ID="s_e46_hausnr" CONTENT="16" HPOS="185" VPOS="2443" WIDTH="17" HEIGHT="44" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e46_nachname" HPOS="238" VPOS="2441" WIDTH="135" HEIGHT="46">
+          <String ID="s_e46_nachname" CONTENT="Stärker" HPOS="238" VPOS="2441" WIDTH="135" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e46_vorname" HPOS="387" VPOS="2439" WIDTH="151" HEIGHT="47">
+          <String ID="s_e46_vorname" CONTENT="Wilhelm" HPOS="387" VPOS="2439" WIDTH="151" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e46_beruf" HPOS="549" VPOS="2441" WIDTH="231" HEIGHT="52">
+          <String ID="s_e46_beruf" CONTENT="Fabrikarbeiter." HPOS="549" VPOS="2441" WIDTH="231" HEIGHT="52" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_47" TAGREFS="ORT_h_7b5b2a61ed CERTAINTY_HOUSE_LEVEL" HPOS="234" VPOS="2477" WIDTH="458" HEIGHT="43">
+        <TextLine ID="e47_ort" HPOS="234" VPOS="2477" WIDTH="1" HEIGHT="43">
+          <String ID="s_e47_ort" CONTENT="Stadt Salzuflen" HPOS="234" VPOS="2477" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e47_strasse" HPOS="234" VPOS="2477" WIDTH="1" HEIGHT="43">
+          <String ID="s_e47_strasse" CONTENT="Mauerstraße" HPOS="234" VPOS="2477" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e47_hausnr" HPOS="234" VPOS="2477" WIDTH="1" HEIGHT="43">
+          <String ID="s_e47_hausnr" CONTENT="16" HPOS="234" VPOS="2477" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e47_nachname" HPOS="234" VPOS="2478" WIDTH="135" HEIGHT="42">
+          <String ID="s_e47_nachname" CONTENT="Stärker" HPOS="234" VPOS="2478" WIDTH="135" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e47_vorname" HPOS="384" VPOS="2477" WIDTH="100" HEIGHT="43">
+          <String ID="s_e47_vorname" CONTENT="Luise" HPOS="384" VPOS="2477" WIDTH="100" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e47_beruf" HPOS="496" VPOS="2477" WIDTH="196" HEIGHT="43">
+          <String ID="s_e47_beruf" CONTENT="Schneiderin." HPOS="496" VPOS="2477" WIDTH="196" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_48" TAGREFS="ORT_h_7b5b2a61ed CERTAINTY_HOUSE_LEVEL" HPOS="234" VPOS="2511" WIDTH="497" HEIGHT="45">
+        <TextLine ID="e48_ort" HPOS="234" VPOS="2511" WIDTH="1" HEIGHT="45">
+          <String ID="s_e48_ort" CONTENT="Stadt Salzuflen" HPOS="234" VPOS="2511" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e48_strasse" HPOS="234" VPOS="2511" WIDTH="1" HEIGHT="45">
+          <String ID="s_e48_strasse" CONTENT="Mauerstraße" HPOS="234" VPOS="2511" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e48_hausnr" HPOS="234" VPOS="2511" WIDTH="1" HEIGHT="45">
+          <String ID="s_e48_hausnr" CONTENT="16" HPOS="234" VPOS="2511" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e48_nachname" HPOS="234" VPOS="2512" WIDTH="136" HEIGHT="43">
+          <String ID="s_e48_nachname" CONTENT="Schäfer" HPOS="234" VPOS="2512" WIDTH="136" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e48_vorname" HPOS="382" VPOS="2511" WIDTH="123" HEIGHT="45">
+          <String ID="s_e48_vorname" CONTENT="August" HPOS="382" VPOS="2511" WIDTH="123" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e48_beruf" HPOS="521" VPOS="2511" WIDTH="210" HEIGHT="45">
+          <String ID="s_e48_beruf" CONTENT="Ziegelmeister." HPOS="521" VPOS="2511" WIDTH="210" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_49" HPOS="244" VPOS="2547" WIDTH="1" HEIGHT="54">
+        <TextLine ID="e49_ort" HPOS="244" VPOS="2547" WIDTH="1" HEIGHT="54">
+          <String ID="s_e49_ort" CONTENT="Stadt Salzuflen" HPOS="244" VPOS="2547" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_50" HPOS="302" VPOS="2623" WIDTH="1" HEIGHT="66">
+        <TextLine ID="e50_ort" HPOS="302" VPOS="2623" WIDTH="1" HEIGHT="66">
+          <String ID="s_e50_ort" CONTENT="Stadt Salzuflen" HPOS="302" VPOS="2623" WIDTH="1" HEIGHT="66" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_51" TAGREFS="ORT_h_56adc579ba CERTAINTY_HOUSE_LEVEL" HPOS="206" VPOS="2677" WIDTH="519" HEIGHT="48">
+        <TextLine ID="e51_ort" HPOS="206" VPOS="2677" WIDTH="1" HEIGHT="48">
+          <String ID="s_e51_ort" CONTENT="Stadt Salzuflen" HPOS="206" VPOS="2677" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e51_strasse" HPOS="206" VPOS="2677" WIDTH="1" HEIGHT="48">
+          <String ID="s_e51_strasse" CONTENT="Obere Mühlenstraße" HPOS="206" VPOS="2677" WIDTH="1" HEIGHT="48" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e51_hausnr" HPOS="206" VPOS="2680" WIDTH="0" HEIGHT="44">
+          <String ID="s_e51_hausnr" CONTENT="1" HPOS="206" VPOS="2680" WIDTH="0" HEIGHT="44" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e51_nachname" HPOS="235" VPOS="2677" WIDTH="196" HEIGHT="48">
+          <String ID="s_e51_nachname" CONTENT="Brinkmann" HPOS="235" VPOS="2677" WIDTH="196" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e51_vorname" HPOS="444" VPOS="2678" WIDTH="86" HEIGHT="47">
+          <String ID="s_e51_vorname" CONTENT="Aug." HPOS="444" VPOS="2678" WIDTH="86" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e51_beruf" HPOS="547" VPOS="2683" WIDTH="178" HEIGHT="42">
+          <String ID="s_e51_beruf" CONTENT="Kaufmann." HPOS="547" VPOS="2683" WIDTH="178" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_52" TAGREFS="ORT_s_c7bf26a7d3 CERTAINTY_STREET_LEVEL" HPOS="234" VPOS="2753" WIDTH="536" HEIGHT="48">
+        <TextLine ID="e52_ort" HPOS="234" VPOS="2753" WIDTH="1" HEIGHT="47">
+          <String ID="s_e52_ort" CONTENT="Stadt Salzuflen" HPOS="234" VPOS="2753" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e52_strasse" HPOS="234" VPOS="2753" WIDTH="1" HEIGHT="47">
+          <String ID="s_e52_strasse" CONTENT="Obere Mühlenstraße" HPOS="234" VPOS="2753" WIDTH="1" HEIGHT="47" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e52_hausnr" HPOS="234" VPOS="2753" WIDTH="1" HEIGHT="47">
+          <String ID="s_e52_hausnr" CONTENT="2" HPOS="234" VPOS="2753" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e52_eigentuemer" HPOS="234" VPOS="2753" WIDTH="1" HEIGHT="47">
+          <String ID="s_e52_eigentuemer" CONTENT="Kfm. Gustav Kellner" HPOS="234" VPOS="2753" WIDTH="1" HEIGHT="47" WC="0.80" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e52_nachname" HPOS="234" VPOS="2753" WIDTH="99" HEIGHT="43">
+          <String ID="s_e52_nachname" CONTENT="Röne" HPOS="234" VPOS="2753" WIDTH="99" HEIGHT="43" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e52_vorname" HPOS="346" VPOS="2754" WIDTH="179" HEIGHT="45">
+          <String ID="s_e52_vorname" CONTENT="Ferdinand" HPOS="346" VPOS="2754" WIDTH="179" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e52_beruf" HPOS="538" VPOS="2754" WIDTH="232" HEIGHT="47">
+          <String ID="s_e52_beruf" CONTENT="Fabrikarbeiter." HPOS="538" VPOS="2754" WIDTH="232" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_53" TAGREFS="ORT_s_c7bf26a7d3 CERTAINTY_STREET_LEVEL" HPOS="234" VPOS="2789" WIDTH="529" HEIGHT="49">
+        <TextLine ID="e53_ort" HPOS="234" VPOS="2789" WIDTH="1" HEIGHT="49">
+          <String ID="s_e53_ort" CONTENT="Stadt Salzuflen" HPOS="234" VPOS="2789" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e53_strasse" HPOS="234" VPOS="2789" WIDTH="1" HEIGHT="49">
+          <String ID="s_e53_strasse" CONTENT="Obere Mühlenstraße" HPOS="234" VPOS="2789" WIDTH="1" HEIGHT="49" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e53_hausnr" HPOS="234" VPOS="2789" WIDTH="1" HEIGHT="49">
+          <String ID="s_e53_hausnr" CONTENT="2" HPOS="234" VPOS="2789" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e53_eigentuemer" HPOS="234" VPOS="2789" WIDTH="1" HEIGHT="49">
+          <String ID="s_e53_eigentuemer" CONTENT="Kfm. Gustav Kellner" HPOS="234" VPOS="2789" WIDTH="1" HEIGHT="49" WC="0.80" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e53_nachname" HPOS="234" VPOS="2789" WIDTH="182" HEIGHT="49">
+          <String ID="s_e53_nachname" CONTENT="Obermeier" HPOS="234" VPOS="2789" WIDTH="182" HEIGHT="49" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e53_vorname" HPOS="430" VPOS="2789" WIDTH="88" HEIGHT="47">
+          <String ID="s_e53_vorname" CONTENT="Aug." HPOS="430" VPOS="2789" WIDTH="88" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e53_beruf" HPOS="531" VPOS="2790" WIDTH="232" HEIGHT="46">
+          <String ID="s_e53_beruf" CONTENT="Fabrikarbeiter." HPOS="531" VPOS="2790" WIDTH="232" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_54" TAGREFS="ORT_s_c7bf26a7d3 CERTAINTY_STREET_LEVEL" HPOS="971" VPOS="367" WIDTH="424" HEIGHT="41">
+        <TextLine ID="e54_ort" HPOS="971" VPOS="367" WIDTH="1" HEIGHT="41">
+          <String ID="s_e54_ort" CONTENT="Stadt Salzuflen" HPOS="971" VPOS="367" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e54_strasse" HPOS="971" VPOS="367" WIDTH="1" HEIGHT="41">
+          <String ID="s_e54_strasse" CONTENT="Obere Mühlenstraße" HPOS="971" VPOS="367" WIDTH="1" HEIGHT="41" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e54_hausnr" HPOS="971" VPOS="367" WIDTH="0" HEIGHT="41">
+          <String ID="s_e54_hausnr" CONTENT="2" HPOS="971" VPOS="367" WIDTH="0" HEIGHT="41" WC="0.50" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e54_nachname" HPOS="1005" VPOS="367" WIDTH="134" HEIGHT="41">
+          <String ID="s_e54_nachname" CONTENT="Richter" HPOS="1005" VPOS="367" WIDTH="134" HEIGHT="41" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e54_vorname" HPOS="1150" VPOS="367" WIDTH="104" HEIGHT="41">
+          <String ID="s_e54_vorname" CONTENT="Ernst" HPOS="1150" VPOS="367" WIDTH="104" HEIGHT="41" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e54_beruf" HPOS="1269" VPOS="367" WIDTH="126" HEIGHT="41">
+          <String ID="s_e54_beruf" CONTENT="Schäfer." HPOS="1269" VPOS="367" WIDTH="126" HEIGHT="41" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_55" TAGREFS="ORT_s_c7bf26a7d3 CERTAINTY_STREET_LEVEL" HPOS="1004" VPOS="401" WIDTH="588" HEIGHT="52">
+        <TextLine ID="e55_ort" HPOS="1004" VPOS="401" WIDTH="1" HEIGHT="50">
+          <String ID="s_e55_ort" CONTENT="Stadt Salzuflen" HPOS="1004" VPOS="401" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e55_strasse" HPOS="1004" VPOS="401" WIDTH="1" HEIGHT="50">
+          <String ID="s_e55_strasse" CONTENT="Obere Mühlenstraße" HPOS="1004" VPOS="401" WIDTH="1" HEIGHT="50" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e55_hausnr" HPOS="1004" VPOS="401" WIDTH="1" HEIGHT="50">
+          <String ID="s_e55_hausnr" CONTENT="2" HPOS="1004" VPOS="401" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e55_nachname" HPOS="1004" VPOS="401" WIDTH="189" HEIGHT="46">
+          <String ID="s_e55_nachname" CONTENT="Meiercordt" HPOS="1004" VPOS="401" WIDTH="189" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e55_vorname" HPOS="1205" VPOS="401" WIDTH="146" HEIGHT="48">
+          <String ID="s_e55_vorname" CONTENT="Heinrich" HPOS="1205" VPOS="401" WIDTH="146" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e55_beruf" HPOS="1368" VPOS="403" WIDTH="224" HEIGHT="50">
+          <String ID="s_e55_beruf" CONTENT="Fabrikarbeiter." HPOS="1368" VPOS="403" WIDTH="224" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_56" TAGREFS="ORT_h_0833d9e88d CERTAINTY_HOUSE_LEVEL" HPOS="965" VPOS="440" WIDTH="553" HEIGHT="45">
+        <TextLine ID="e56_ort" HPOS="965" VPOS="440" WIDTH="1" HEIGHT="40">
+          <String ID="s_e56_ort" CONTENT="Stadt Salzuflen" HPOS="965" VPOS="440" WIDTH="1" HEIGHT="40" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e56_strasse" HPOS="965" VPOS="440" WIDTH="1" HEIGHT="40">
+          <String ID="s_e56_strasse" CONTENT="Obere Mühlenstraße" HPOS="965" VPOS="440" WIDTH="1" HEIGHT="40" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e56_hausnr" HPOS="965" VPOS="440" WIDTH="0" HEIGHT="38">
+          <String ID="s_e56_hausnr" CONTENT="4" HPOS="965" VPOS="440" WIDTH="0" HEIGHT="38" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e56_nachname" HPOS="1002" VPOS="441" WIDTH="175" HEIGHT="40">
+          <String ID="s_e56_nachname" CONTENT="Diekmann" HPOS="1002" VPOS="441" WIDTH="175" HEIGHT="40" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e56_vorname" HPOS="1188" VPOS="443" WIDTH="162" HEIGHT="39">
+          <String ID="s_e56_vorname" CONTENT="Dorothee" HPOS="1188" VPOS="443" WIDTH="162" HEIGHT="39" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e56_beruf" HPOS="1361" VPOS="445" WIDTH="157" HEIGHT="40">
+          <String ID="s_e56_beruf" CONTENT="Hebamme." HPOS="1361" VPOS="445" WIDTH="157" HEIGHT="40" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_57" TAGREFS="ORT_h_0d85cb0a4c CERTAINTY_HOUSE_LEVEL" HPOS="966" VPOS="471" WIDTH="436" HEIGHT="45">
+        <TextLine ID="e57_ort" HPOS="966" VPOS="471" WIDTH="1" HEIGHT="43">
+          <String ID="s_e57_ort" CONTENT="Stadt Salzuflen" HPOS="966" VPOS="471" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e57_strasse" HPOS="966" VPOS="471" WIDTH="1" HEIGHT="43">
+          <String ID="s_e57_strasse" CONTENT="Obere Mühlenstraße" HPOS="966" VPOS="471" WIDTH="1" HEIGHT="43" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e57_hausnr" HPOS="966" VPOS="474" WIDTH="0" HEIGHT="39">
+          <String ID="s_e57_hausnr" CONTENT="5" HPOS="966" VPOS="474" WIDTH="0" HEIGHT="39" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e57_nachname" HPOS="1005" VPOS="471" WIDTH="154" HEIGHT="43">
+          <String ID="s_e57_nachname" CONTENT="Eikmeier" HPOS="1005" VPOS="471" WIDTH="154" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e57_vorname" HPOS="1170" VPOS="472" WIDTH="136" HEIGHT="43">
+          <String ID="s_e57_vorname" CONTENT="Auguste" HPOS="1170" VPOS="472" WIDTH="136" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e57_beruf" HPOS="1318" VPOS="474" WIDTH="84" HEIGHT="42">
+          <String ID="s_e57_beruf" CONTENT="Wwe." HPOS="1318" VPOS="474" WIDTH="84" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_58" TAGREFS="ORT_h_0d85cb0a4c CERTAINTY_HOUSE_LEVEL" HPOS="1004" VPOS="507" WIDTH="564" HEIGHT="49">
+        <TextLine ID="e58_ort" HPOS="1004" VPOS="507" WIDTH="1" HEIGHT="49">
+          <String ID="s_e58_ort" CONTENT="Stadt Salzuflen" HPOS="1004" VPOS="507" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e58_strasse" HPOS="1004" VPOS="507" WIDTH="1" HEIGHT="49">
+          <String ID="s_e58_strasse" CONTENT="Obere Mühlenstraße" HPOS="1004" VPOS="507" WIDTH="1" HEIGHT="49" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e58_hausnr" HPOS="1004" VPOS="507" WIDTH="1" HEIGHT="49">
+          <String ID="s_e58_hausnr" CONTENT="5" HPOS="1004" VPOS="507" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e58_nachname" HPOS="1004" VPOS="508" WIDTH="202" HEIGHT="48">
+          <String ID="s_e58_nachname" CONTENT="Kampmann" HPOS="1004" VPOS="508" WIDTH="202" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e58_vorname" HPOS="1220" VPOS="507" WIDTH="104" HEIGHT="49">
+          <String ID="s_e58_vorname" CONTENT="Wilh." HPOS="1220" VPOS="507" WIDTH="104" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e58_beruf" HPOS="1337" VPOS="509" WIDTH="231" HEIGHT="47">
+          <String ID="s_e58_beruf" CONTENT="Fabrikarbeiter." HPOS="1337" VPOS="509" WIDTH="231" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_59" TAGREFS="ORT_h_0d85cb0a4c CERTAINTY_HOUSE_LEVEL" HPOS="1004" VPOS="544" WIDTH="467" HEIGHT="44">
+        <TextLine ID="e59_ort" HPOS="1004" VPOS="544" WIDTH="1" HEIGHT="44">
+          <String ID="s_e59_ort" CONTENT="Stadt Salzuflen" HPOS="1004" VPOS="544" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e59_strasse" HPOS="1004" VPOS="544" WIDTH="1" HEIGHT="44">
+          <String ID="s_e59_strasse" CONTENT="Obere Mühlenstraße" HPOS="1004" VPOS="544" WIDTH="1" HEIGHT="44" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e59_hausnr" HPOS="1004" VPOS="544" WIDTH="1" HEIGHT="44">
+          <String ID="s_e59_hausnr" CONTENT="5" HPOS="1004" VPOS="544" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e59_nachname" HPOS="1004" VPOS="547" WIDTH="122" HEIGHT="38">
+          <String ID="s_e59_nachname" CONTENT="Schulz" HPOS="1004" VPOS="547" WIDTH="122" HEIGHT="38" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e59_vorname" HPOS="1137" VPOS="545" WIDTH="90" HEIGHT="41">
+          <String ID="s_e59_vorname" CONTENT="Mar" HPOS="1137" VPOS="545" WIDTH="90" HEIGHT="41" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e59_beruf" HPOS="1238" VPOS="544" WIDTH="233" HEIGHT="44">
+          <String ID="s_e59_beruf" CONTENT="Fabrikarbeiter." HPOS="1238" VPOS="544" WIDTH="233" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_60" TAGREFS="ORT_h_0d85cb0a4c CERTAINTY_HOUSE_LEVEL" HPOS="1005" VPOS="580" WIDTH="515" HEIGHT="50">
+        <TextLine ID="e60_ort" HPOS="1005" VPOS="580" WIDTH="1" HEIGHT="50">
+          <String ID="s_e60_ort" CONTENT="Stadt Salzuflen" HPOS="1005" VPOS="580" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e60_strasse" HPOS="1005" VPOS="580" WIDTH="1" HEIGHT="50">
+          <String ID="s_e60_strasse" CONTENT="Obere Mühlenstraße" HPOS="1005" VPOS="580" WIDTH="1" HEIGHT="50" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e60_hausnr" HPOS="1005" VPOS="580" WIDTH="1" HEIGHT="50">
+          <String ID="s_e60_hausnr" CONTENT="5" HPOS="1005" VPOS="580" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e60_nachname" HPOS="1005" VPOS="580" WIDTH="158" HEIGHT="50">
+          <String ID="s_e60_nachname" CONTENT="Wetterau" HPOS="1005" VPOS="580" WIDTH="158" HEIGHT="50" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e60_vorname" HPOS="1177" VPOS="580" WIDTH="98" HEIGHT="49">
+          <String ID="s_e60_vorname" CONTENT="Adolf" HPOS="1177" VPOS="580" WIDTH="98" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e60_beruf" HPOS="1288" VPOS="580" WIDTH="232" HEIGHT="48">
+          <String ID="s_e60_beruf" CONTENT="Fabrikarbeiter." HPOS="1288" VPOS="580" WIDTH="232" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_61" TAGREFS="ORT_h_73b8d708b2 CERTAINTY_HOUSE_LEVEL" HPOS="1005" VPOS="655" WIDTH="469" HEIGHT="46">
+        <TextLine ID="e61_ort" HPOS="1005" VPOS="655" WIDTH="1" HEIGHT="46">
+          <String ID="s_e61_ort" CONTENT="Stadt Salzuflen" HPOS="1005" VPOS="655" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e61_strasse" HPOS="1005" VPOS="655" WIDTH="1" HEIGHT="46">
+          <String ID="s_e61_strasse" CONTENT="Obere Mühlenstraße" HPOS="1005" VPOS="655" WIDTH="1" HEIGHT="46" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e61_hausnr" HPOS="1005" VPOS="655" WIDTH="1" HEIGHT="46">
+          <String ID="s_e61_hausnr" CONTENT="6" HPOS="1005" VPOS="655" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e61_eigentuemer" HPOS="1005" VPOS="655" WIDTH="1" HEIGHT="46">
+          <String ID="s_e61_eigentuemer" CONTENT="Schmidt, Simon, Arbeiter" HPOS="1005" VPOS="655" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e61_nachname" HPOS="1005" VPOS="657" WIDTH="117" HEIGHT="42">
+          <String ID="s_e61_nachname" CONTENT="Schalk" HPOS="1005" VPOS="657" WIDTH="117" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e61_vorname" HPOS="1133" VPOS="655" WIDTH="154" HEIGHT="46">
+          <String ID="s_e61_vorname" CONTENT="Wilhelm" HPOS="1133" VPOS="655" WIDTH="154" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e61_beruf" HPOS="1301" VPOS="655" WIDTH="173" HEIGHT="46">
+          <String ID="s_e61_beruf" CONTENT="Landwirth." HPOS="1301" VPOS="655" WIDTH="173" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_62" TAGREFS="ORT_h_73b8d708b2 CERTAINTY_HOUSE_LEVEL" HPOS="1001" VPOS="694" WIDTH="527" HEIGHT="44">
+        <TextLine ID="e62_ort" HPOS="1001" VPOS="694" WIDTH="1" HEIGHT="42">
+          <String ID="s_e62_ort" CONTENT="Stadt Salzuflen" HPOS="1001" VPOS="694" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e62_strasse" HPOS="1001" VPOS="694" WIDTH="1" HEIGHT="42">
+          <String ID="s_e62_strasse" CONTENT="Obere Mühlenstraße" HPOS="1001" VPOS="694" WIDTH="1" HEIGHT="42" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e62_hausnr" HPOS="1001" VPOS="694" WIDTH="1" HEIGHT="42">
+          <String ID="s_e62_hausnr" CONTENT="6" HPOS="1001" VPOS="694" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e62_eigentuemer" HPOS="1001" VPOS="694" WIDTH="1" HEIGHT="42">
+          <String ID="s_e62_eigentuemer" CONTENT="Schmidt, Simon, Arbeiter" HPOS="1001" VPOS="694" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e62_nachname" HPOS="1001" VPOS="694" WIDTH="221" HEIGHT="42">
+          <String ID="s_e62_nachname" CONTENT="Hollensteiner" HPOS="1001" VPOS="694" WIDTH="221" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e62_vorname" HPOS="1233" VPOS="697" WIDTH="166" HEIGHT="40">
+          <String ID="s_e62_vorname" CONTENT="Hermann" HPOS="1233" VPOS="697" WIDTH="166" HEIGHT="40" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e62_beruf" HPOS="1414" VPOS="702" WIDTH="114" HEIGHT="36">
+          <String ID="s_e62_beruf" CONTENT="Ziegler." HPOS="1414" VPOS="702" WIDTH="114" HEIGHT="36" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_63" TAGREFS="ORT_h_73b8d708b2 CERTAINTY_HOUSE_LEVEL" HPOS="1000" VPOS="727" WIDTH="516" HEIGHT="49">
+        <TextLine ID="e63_ort" HPOS="1000" VPOS="727" WIDTH="1" HEIGHT="46">
+          <String ID="s_e63_ort" CONTENT="Stadt Salzuflen" HPOS="1000" VPOS="727" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e63_strasse" HPOS="1000" VPOS="727" WIDTH="1" HEIGHT="46">
+          <String ID="s_e63_strasse" CONTENT="Obere Mühlenstraße" HPOS="1000" VPOS="727" WIDTH="1" HEIGHT="46" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e63_hausnr" HPOS="1000" VPOS="727" WIDTH="1" HEIGHT="46">
+          <String ID="s_e63_hausnr" CONTENT="6" HPOS="1000" VPOS="727" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e63_eigentuemer" HPOS="1000" VPOS="727" WIDTH="1" HEIGHT="46">
+          <String ID="s_e63_eigentuemer" CONTENT="Schmidt, Simon, Arbeiter" HPOS="1000" VPOS="727" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e63_nachname" HPOS="1000" VPOS="727" WIDTH="138" HEIGHT="46">
+          <String ID="s_e63_nachname" CONTENT="Stoppel" HPOS="1000" VPOS="727" WIDTH="138" HEIGHT="46" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e63_vorname" HPOS="1151" VPOS="729" WIDTH="122" HEIGHT="45">
+          <String ID="s_e63_vorname" CONTENT="Gustav" HPOS="1151" VPOS="729" WIDTH="122" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e63_beruf" HPOS="1286" VPOS="731" WIDTH="230" HEIGHT="45">
+          <String ID="s_e63_beruf" CONTENT="Fabrikarbeiter." HPOS="1286" VPOS="731" WIDTH="230" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_64" TAGREFS="ORT_h_73b8d708b2 CERTAINTY_HOUSE_LEVEL" HPOS="1004" VPOS="765" WIDTH="507" HEIGHT="46">
+        <TextLine ID="e64_ort" HPOS="1004" VPOS="765" WIDTH="1" HEIGHT="44">
+          <String ID="s_e64_ort" CONTENT="Stadt Salzuflen" HPOS="1004" VPOS="765" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e64_strasse" HPOS="1004" VPOS="765" WIDTH="1" HEIGHT="44">
+          <String ID="s_e64_strasse" CONTENT="Obere Mühlenstraße" HPOS="1004" VPOS="765" WIDTH="1" HEIGHT="44" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e64_hausnr" HPOS="1004" VPOS="765" WIDTH="1" HEIGHT="44">
+          <String ID="s_e64_hausnr" CONTENT="6" HPOS="1004" VPOS="765" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e64_eigentuemer" HPOS="1004" VPOS="765" WIDTH="1" HEIGHT="44">
+          <String ID="s_e64_eigentuemer" CONTENT="Schmidt, Simon, Arbeiter" HPOS="1004" VPOS="765" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e64_nachname" HPOS="1004" VPOS="767" WIDTH="128" HEIGHT="44">
+          <String ID="s_e64_nachname" CONTENT="Theiler" HPOS="1004" VPOS="767" WIDTH="128" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e64_vorname" HPOS="1145" VPOS="767" WIDTH="164" HEIGHT="42">
+          <String ID="s_e64_vorname" CONTENT="Hermann" HPOS="1145" VPOS="767" WIDTH="164" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e64_beruf" HPOS="1321" VPOS="765" WIDTH="190" HEIGHT="44">
+          <String ID="s_e64_beruf" CONTENT="Handlanger." HPOS="1321" VPOS="765" WIDTH="190" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_65" TAGREFS="ORT_h_ea08b1490b CERTAINTY_HOUSE_LEVEL" HPOS="1001" VPOS="842" WIDTH="474" HEIGHT="49">
+        <TextLine ID="e65_ort" HPOS="1001" VPOS="842" WIDTH="1" HEIGHT="49">
+          <String ID="s_e65_ort" CONTENT="Stadt Salzuflen" HPOS="1001" VPOS="842" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e65_strasse" HPOS="1001" VPOS="842" WIDTH="1" HEIGHT="49">
+          <String ID="s_e65_strasse" CONTENT="Obere Mühlenstraße" HPOS="1001" VPOS="842" WIDTH="1" HEIGHT="49" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e65_hausnr" HPOS="1001" VPOS="842" WIDTH="1" HEIGHT="49">
+          <String ID="s_e65_hausnr" CONTENT="7" HPOS="1001" VPOS="842" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e65_eigentuemer" HPOS="1001" VPOS="842" WIDTH="1" HEIGHT="49">
+          <String ID="s_e65_eigentuemer" CONTENT="Frodermann, Aug., Fuhrmann" HPOS="1001" VPOS="842" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e65_nachname" HPOS="1001" VPOS="842" WIDTH="205" HEIGHT="49">
+          <String ID="s_e65_nachname" CONTENT="Gronemeier" HPOS="1001" VPOS="842" WIDTH="205" HEIGHT="49" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e65_vorname" HPOS="1218" VPOS="843" WIDTH="126" HEIGHT="47">
+          <String ID="s_e65_vorname" CONTENT="August" HPOS="1218" VPOS="843" WIDTH="126" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e65_beruf" HPOS="1360" VPOS="844" WIDTH="115" HEIGHT="42">
+          <String ID="s_e65_beruf" CONTENT="Ziegler." HPOS="1360" VPOS="844" WIDTH="115" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_66" TAGREFS="ORT_h_ea08b1490b CERTAINTY_HOUSE_LEVEL" HPOS="996" VPOS="874" WIDTH="598" HEIGHT="56">
+        <TextLine ID="e66_ort" HPOS="996" VPOS="874" WIDTH="1" HEIGHT="54">
+          <String ID="s_e66_ort" CONTENT="Stadt Salzuflen" HPOS="996" VPOS="874" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e66_strasse" HPOS="996" VPOS="874" WIDTH="1" HEIGHT="54">
+          <String ID="s_e66_strasse" CONTENT="Obere Mühlenstraße" HPOS="996" VPOS="874" WIDTH="1" HEIGHT="54" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e66_hausnr" HPOS="996" VPOS="874" WIDTH="1" HEIGHT="54">
+          <String ID="s_e66_hausnr" CONTENT="7" HPOS="996" VPOS="874" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e66_eigentuemer" HPOS="996" VPOS="874" WIDTH="1" HEIGHT="54">
+          <String ID="s_e66_eigentuemer" CONTENT="Frodermann, Aug., Fuhrmann" HPOS="996" VPOS="874" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e66_nachname" HPOS="996" VPOS="875" WIDTH="151" HEIGHT="48">
+          <String ID="s_e66_nachname" CONTENT="Overdiek" HPOS="996" VPOS="875" WIDTH="151" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e66_vorname" HPOS="1161" VPOS="874" WIDTH="158" HEIGHT="52">
+          <String ID="s_e66_vorname" CONTENT="Heinrich" HPOS="1161" VPOS="874" WIDTH="158" HEIGHT="52" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e66_beruf" HPOS="1333" VPOS="876" WIDTH="261" HEIGHT="54">
+          <String ID="s_e66_beruf" CONTENT="Schneidermeister" HPOS="1333" VPOS="876" WIDTH="261" HEIGHT="54" WC="0.80" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_67" TAGREFS="ORT_h_ea08b1490b CERTAINTY_HOUSE_LEVEL" HPOS="1002" VPOS="915" WIDTH="468" HEIGHT="42">
+        <TextLine ID="e67_ort" HPOS="1002" VPOS="915" WIDTH="1" HEIGHT="39">
+          <String ID="s_e67_ort" CONTENT="Stadt Salzuflen" HPOS="1002" VPOS="915" WIDTH="1" HEIGHT="39" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e67_strasse" HPOS="1002" VPOS="915" WIDTH="1" HEIGHT="39">
+          <String ID="s_e67_strasse" CONTENT="Obere Mühlenstraße" HPOS="1002" VPOS="915" WIDTH="1" HEIGHT="39" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e67_hausnr" HPOS="1002" VPOS="915" WIDTH="1" HEIGHT="39">
+          <String ID="s_e67_hausnr" CONTENT="7" HPOS="1002" VPOS="915" WIDTH="1" HEIGHT="39" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e67_eigentuemer" HPOS="1002" VPOS="915" WIDTH="1" HEIGHT="39">
+          <String ID="s_e67_eigentuemer" CONTENT="Frodermann, Aug., Fuhrmann" HPOS="1002" VPOS="915" WIDTH="1" HEIGHT="39" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e67_nachname" HPOS="1002" VPOS="915" WIDTH="104" HEIGHT="39">
+          <String ID="s_e67_nachname" CONTENT="Quest" HPOS="1002" VPOS="915" WIDTH="104" HEIGHT="39" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e67_vorname" HPOS="1120" VPOS="917" WIDTH="123" HEIGHT="38">
+          <String ID="s_e67_vorname" CONTENT="August" HPOS="1120" VPOS="917" WIDTH="123" HEIGHT="38" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e67_beruf" HPOS="1257" VPOS="919" WIDTH="213" HEIGHT="38">
+          <String ID="s_e67_beruf" CONTENT="Handarbeiter." HPOS="1257" VPOS="919" WIDTH="213" HEIGHT="38" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_68" TAGREFS="ORT_h_ea08b1490b CERTAINTY_HOUSE_LEVEL" HPOS="964" VPOS="948" WIDTH="518" HEIGHT="84">
+        <TextLine ID="e68_ort" HPOS="964" VPOS="948" WIDTH="1" HEIGHT="48">
+          <String ID="s_e68_ort" CONTENT="Stadt Salzuflen" HPOS="964" VPOS="948" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e68_strasse" HPOS="964" VPOS="948" WIDTH="1" HEIGHT="48">
+          <String ID="s_e68_strasse" CONTENT="Obere Mühlenstraße" HPOS="964" VPOS="948" WIDTH="1" HEIGHT="48" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e68_hausnr" HPOS="964" VPOS="948" WIDTH="1" HEIGHT="48">
+          <String ID="s_e68_hausnr" CONTENT="7" HPOS="964" VPOS="948" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e68_eigentuemer" HPOS="964" VPOS="948" WIDTH="1" HEIGHT="48">
+          <String ID="s_e68_eigentuemer" CONTENT="Frodermann, Aug., Fuhrmann" HPOS="964" VPOS="948" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e68_nachname" HPOS="1001" VPOS="951" WIDTH="97" HEIGHT="40">
+          <String ID="s_e68_nachname" CONTENT="Vogt" HPOS="1001" VPOS="951" WIDTH="97" HEIGHT="40" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e68_vorname" HPOS="1111" VPOS="948" WIDTH="145" HEIGHT="46">
+          <String ID="s_e68_vorname" CONTENT="Heinrich" HPOS="1111" VPOS="948" WIDTH="145" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e68_beruf" HPOS="1272" VPOS="950" WIDTH="210" HEIGHT="48">
+          <String ID="s_e68_beruf" CONTENT="Handarbeiter." HPOS="1272" VPOS="950" WIDTH="210" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e68_zusatz" HPOS="964" VPOS="987" WIDTH="460" HEIGHT="45">
+          <String ID="s_e68_zusatz" CONTENT="s Hecht, Nathan, Schlachter." HPOS="964" VPOS="987" WIDTH="460" HEIGHT="45" WC="0.98" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_69" TAGREFS="ORT_h_ecbb3359fb CERTAINTY_HOUSE_LEVEL" HPOS="965" VPOS="1025" WIDTH="502" HEIGHT="47">
+        <TextLine ID="e69_ort" HPOS="965" VPOS="1025" WIDTH="1" HEIGHT="42">
+          <String ID="s_e69_ort" CONTENT="Stadt Salzuflen" HPOS="965" VPOS="1025" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e69_strasse" HPOS="965" VPOS="1025" WIDTH="1" HEIGHT="42">
+          <String ID="s_e69_strasse" CONTENT="Obere Mühlenstraße" HPOS="965" VPOS="1025" WIDTH="1" HEIGHT="42" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e69_hausnr" HPOS="965" VPOS="1025" WIDTH="0" HEIGHT="40">
+          <String ID="s_e69_hausnr" CONTENT="9" HPOS="965" VPOS="1025" WIDTH="0" HEIGHT="40" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e69_nachname" HPOS="1001" VPOS="1026" WIDTH="165" HEIGHT="42">
+          <String ID="s_e69_nachname" CONTENT="Dedering" HPOS="1001" VPOS="1026" WIDTH="165" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e69_vorname" HPOS="1178" VPOS="1028" WIDTH="146" HEIGHT="42">
+          <String ID="s_e69_vorname" CONTENT="Heinrich" HPOS="1178" VPOS="1028" WIDTH="146" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e69_beruf" HPOS="1340" VPOS="1030" WIDTH="127" HEIGHT="42">
+          <String ID="s_e69_beruf" CONTENT="Maurer." HPOS="1340" VPOS="1030" WIDTH="127" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_70" TAGREFS="ORT_h_ecbb3359fb CERTAINTY_HOUSE_LEVEL" HPOS="1002" VPOS="1060" WIDTH="458" HEIGHT="44">
+        <TextLine ID="e70_ort" HPOS="1002" VPOS="1060" WIDTH="1" HEIGHT="43">
+          <String ID="s_e70_ort" CONTENT="Stadt Salzuflen" HPOS="1002" VPOS="1060" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e70_strasse" HPOS="1002" VPOS="1060" WIDTH="1" HEIGHT="43">
+          <String ID="s_e70_strasse" CONTENT="Obere Mühlenstraße" HPOS="1002" VPOS="1060" WIDTH="1" HEIGHT="43" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e70_hausnr" HPOS="1002" VPOS="1060" WIDTH="1" HEIGHT="43">
+          <String ID="s_e70_hausnr" CONTENT="9" HPOS="1002" VPOS="1060" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e70_nachname" HPOS="1002" VPOS="1061" WIDTH="162" HEIGHT="43">
+          <String ID="s_e70_nachname" CONTENT="Dedering" HPOS="1002" VPOS="1061" WIDTH="162" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e70_vorname" HPOS="1177" VPOS="1061" WIDTH="120" HEIGHT="42">
+          <String ID="s_e70_vorname" CONTENT="August" HPOS="1177" VPOS="1061" WIDTH="120" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e70_beruf" HPOS="1311" VPOS="1060" WIDTH="149" HEIGHT="43">
+          <String ID="s_e70_beruf" CONTENT="Gradirer." HPOS="1311" VPOS="1060" WIDTH="149" HEIGHT="43" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_71" TAGREFS="ORT_h_d128a10579 CERTAINTY_HOUSE_LEVEL" HPOS="952" VPOS="1093" WIDTH="663" HEIGHT="53">
+        <TextLine ID="e71_ort" HPOS="952" VPOS="1093" WIDTH="1" HEIGHT="50">
+          <String ID="s_e71_ort" CONTENT="Stadt Salzuflen" HPOS="952" VPOS="1093" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e71_strasse" HPOS="952" VPOS="1093" WIDTH="1" HEIGHT="50">
+          <String ID="s_e71_strasse" CONTENT="Obere Mühlenstraße" HPOS="952" VPOS="1093" WIDTH="1" HEIGHT="50" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e71_hausnr" HPOS="952" VPOS="1095" WIDTH="14" HEIGHT="45">
+          <String ID="s_e71_hausnr" CONTENT="10" HPOS="952" VPOS="1095" WIDTH="14" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e71_nachname" HPOS="1001" VPOS="1093" WIDTH="219" HEIGHT="50">
+          <String ID="s_e71_nachname" CONTENT="Ebmeier sen." HPOS="1001" VPOS="1093" WIDTH="219" HEIGHT="50" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e71_vorname" HPOS="1233" VPOS="1095" WIDTH="98" HEIGHT="49">
+          <String ID="s_e71_vorname" CONTENT="Ernst" HPOS="1233" VPOS="1095" WIDTH="98" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e71_beruf" HPOS="1345" VPOS="1096" WIDTH="270" HEIGHT="50">
+          <String ID="s_e71_beruf" CONTENT="Cigarrenarbeiter." HPOS="1345" VPOS="1096" WIDTH="270" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_72" TAGREFS="ORT_h_d128a10579 CERTAINTY_HOUSE_LEVEL" HPOS="1001" VPOS="1132" WIDTH="619" HEIGHT="54">
+        <TextLine ID="e72_ort" HPOS="1001" VPOS="1132" WIDTH="1" HEIGHT="54">
+          <String ID="s_e72_ort" CONTENT="Stadt Salzuflen" HPOS="1001" VPOS="1132" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e72_strasse" HPOS="1001" VPOS="1132" WIDTH="1" HEIGHT="54">
+          <String ID="s_e72_strasse" CONTENT="Obere Mühlenstraße" HPOS="1001" VPOS="1132" WIDTH="1" HEIGHT="54" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e72_hausnr" HPOS="1001" VPOS="1132" WIDTH="1" HEIGHT="54">
+          <String ID="s_e72_hausnr" CONTENT="10" HPOS="1001" VPOS="1132" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e72_nachname" HPOS="1001" VPOS="1133" WIDTH="226" HEIGHT="50">
+          <String ID="s_e72_nachname" CONTENT="Ebmeier jun." HPOS="1001" VPOS="1133" WIDTH="226" HEIGHT="50" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e72_vorname" HPOS="1241" VPOS="1132" WIDTH="99" HEIGHT="54">
+          <String ID="s_e72_vorname" CONTENT="Ernst" HPOS="1241" VPOS="1132" WIDTH="99" HEIGHT="54" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e72_beruf" HPOS="1354" VPOS="1134" WIDTH="266" HEIGHT="52">
+          <String ID="s_e72_beruf" CONTENT="Cigarrenarbeiter." HPOS="1354" VPOS="1134" WIDTH="266" HEIGHT="52" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_73" TAGREFS="ORT_h_9449d4d98b CERTAINTY_HOUSE_LEVEL" HPOS="951" VPOS="1167" WIDTH="525" HEIGHT="51">
+        <TextLine ID="e73_ort" HPOS="951" VPOS="1167" WIDTH="1" HEIGHT="49">
+          <String ID="s_e73_ort" CONTENT="Stadt Salzuflen" HPOS="951" VPOS="1167" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e73_strasse" HPOS="951" VPOS="1167" WIDTH="1" HEIGHT="49">
+          <String ID="s_e73_strasse" CONTENT="Obere Mühlenstraße" HPOS="951" VPOS="1167" WIDTH="1" HEIGHT="49" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e73_hausnr" HPOS="951" VPOS="1169" WIDTH="19" HEIGHT="43">
+          <String ID="s_e73_hausnr" CONTENT="11" HPOS="951" VPOS="1169" WIDTH="19" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e73_nachname" HPOS="1002" VPOS="1167" WIDTH="164" HEIGHT="48">
+          <String ID="s_e73_nachname" CONTENT="Brakhage" HPOS="1002" VPOS="1167" WIDTH="164" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e73_vorname" HPOS="1179" VPOS="1167" WIDTH="167" HEIGHT="49">
+          <String ID="s_e73_vorname" CONTENT="Charlotte" HPOS="1179" VPOS="1167" WIDTH="167" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e73_beruf" HPOS="1362" VPOS="1169" WIDTH="114" HEIGHT="49">
+          <String ID="s_e73_beruf" CONTENT="Wittwe." HPOS="1362" VPOS="1169" WIDTH="114" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_74" TAGREFS="ORT_h_9449d4d98b CERTAINTY_HOUSE_LEVEL" HPOS="1001" VPOS="1203" WIDTH="457" HEIGHT="51">
+        <TextLine ID="e74_ort" HPOS="1001" VPOS="1203" WIDTH="1" HEIGHT="51">
+          <String ID="s_e74_ort" CONTENT="Stadt Salzuflen" HPOS="1001" VPOS="1203" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e74_strasse" HPOS="1001" VPOS="1203" WIDTH="1" HEIGHT="51">
+          <String ID="s_e74_strasse" CONTENT="Obere Mühlenstraße" HPOS="1001" VPOS="1203" WIDTH="1" HEIGHT="51" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e74_hausnr" HPOS="1001" VPOS="1203" WIDTH="1" HEIGHT="51">
+          <String ID="s_e74_hausnr" CONTENT="11" HPOS="1001" VPOS="1203" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e74_nachname" HPOS="1001" VPOS="1203" WIDTH="161" HEIGHT="51">
+          <String ID="s_e74_nachname" CONTENT="Brakhage" HPOS="1001" VPOS="1203" WIDTH="161" HEIGHT="51" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e74_vorname" HPOS="1175" VPOS="1203" WIDTH="141" HEIGHT="49">
+          <String ID="s_e74_vorname" CONTENT="Heinrich" HPOS="1175" VPOS="1203" WIDTH="141" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e74_beruf" HPOS="1329" VPOS="1205" WIDTH="129" HEIGHT="46">
+          <String ID="s_e74_beruf" CONTENT="Maurer." HPOS="1329" VPOS="1205" WIDTH="129" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_75" TAGREFS="ORT_h_9449d4d98b CERTAINTY_HOUSE_LEVEL" HPOS="1002" VPOS="1244" WIDTH="474" HEIGHT="45">
+        <TextLine ID="e75_ort" HPOS="1002" VPOS="1244" WIDTH="1" HEIGHT="44">
+          <String ID="s_e75_ort" CONTENT="Stadt Salzuflen" HPOS="1002" VPOS="1244" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e75_strasse" HPOS="1002" VPOS="1244" WIDTH="1" HEIGHT="44">
+          <String ID="s_e75_strasse" CONTENT="Obere Mühlenstraße" HPOS="1002" VPOS="1244" WIDTH="1" HEIGHT="44" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e75_hausnr" HPOS="1002" VPOS="1244" WIDTH="1" HEIGHT="44">
+          <String ID="s_e75_hausnr" CONTENT="11" HPOS="1002" VPOS="1244" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e75_nachname" HPOS="1002" VPOS="1244" WIDTH="191" HEIGHT="44">
+          <String ID="s_e75_nachname" CONTENT="Wortmann" HPOS="1002" VPOS="1244" WIDTH="191" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e75_vorname" HPOS="1205" VPOS="1246" WIDTH="142" HEIGHT="42">
+          <String ID="s_e75_vorname" CONTENT="Auguste" HPOS="1205" VPOS="1246" WIDTH="142" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e75_beruf" HPOS="1357" VPOS="1247" WIDTH="119" HEIGHT="42">
+          <String ID="s_e75_beruf" CONTENT="Wittwe." HPOS="1357" VPOS="1247" WIDTH="119" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_76" TAGREFS="ORT_h_25c1a8f752 CERTAINTY_HOUSE_LEVEL" HPOS="1001" VPOS="1311" WIDTH="451" HEIGHT="46">
+        <TextLine ID="e76_ort" HPOS="1001" VPOS="1311" WIDTH="1" HEIGHT="46">
+          <String ID="s_e76_ort" CONTENT="Stadt Salzuflen" HPOS="1001" VPOS="1311" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e76_strasse" HPOS="1001" VPOS="1311" WIDTH="1" HEIGHT="46">
+          <String ID="s_e76_strasse" CONTENT="Obere Mühlenstraße" HPOS="1001" VPOS="1311" WIDTH="1" HEIGHT="46" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e76_hausnr" HPOS="1001" VPOS="1311" WIDTH="1" HEIGHT="46">
+          <String ID="s_e76_hausnr" CONTENT="12" HPOS="1001" VPOS="1311" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e76_eigentuemer" HPOS="1001" VPOS="1311" WIDTH="1" HEIGHT="46">
+          <String ID="s_e76_eigentuemer" CONTENT="Bäcker Karl Rode&#x27;s Kinder" HPOS="1001" VPOS="1311" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e76_nachname" HPOS="1001" VPOS="1313" WIDTH="86" HEIGHT="43">
+          <String ID="s_e76_nachname" CONTENT="Höke" HPOS="1001" VPOS="1313" WIDTH="86" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e76_vorname" HPOS="1102" VPOS="1313" WIDTH="120" HEIGHT="44">
+          <String ID="s_e76_vorname" CONTENT="Gustav" HPOS="1102" VPOS="1313" WIDTH="120" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e76_beruf" HPOS="1238" VPOS="1311" WIDTH="214" HEIGHT="46">
+          <String ID="s_e76_beruf" CONTENT="Bäckermeister." HPOS="1238" VPOS="1311" WIDTH="214" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_77" TAGREFS="ORT_h_25c1a8f752 CERTAINTY_HOUSE_LEVEL" HPOS="996" VPOS="1351" WIDTH="451" HEIGHT="42">
+        <TextLine ID="e77_ort" HPOS="996" VPOS="1351" WIDTH="1" HEIGHT="42">
+          <String ID="s_e77_ort" CONTENT="Stadt Salzuflen" HPOS="996" VPOS="1351" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e77_strasse" HPOS="996" VPOS="1351" WIDTH="1" HEIGHT="42">
+          <String ID="s_e77_strasse" CONTENT="Obere Mühlenstraße" HPOS="996" VPOS="1351" WIDTH="1" HEIGHT="42" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e77_hausnr" HPOS="996" VPOS="1351" WIDTH="1" HEIGHT="42">
+          <String ID="s_e77_hausnr" CONTENT="12" HPOS="996" VPOS="1351" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e77_eigentuemer" HPOS="996" VPOS="1351" WIDTH="1" HEIGHT="42">
+          <String ID="s_e77_eigentuemer" CONTENT="Bäcker Karl Rode&#x27;s Kinder" HPOS="996" VPOS="1351" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e77_nachname" HPOS="996" VPOS="1351" WIDTH="169" HEIGHT="41">
+          <String ID="s_e77_nachname" CONTENT="Vehmeyer" HPOS="996" VPOS="1351" WIDTH="169" HEIGHT="41" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e77_vorname" HPOS="1178" VPOS="1351" WIDTH="120" HEIGHT="42">
+          <String ID="s_e77_vorname" CONTENT="August" HPOS="1178" VPOS="1351" WIDTH="120" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e77_beruf" HPOS="1309" VPOS="1351" WIDTH="138" HEIGHT="42">
+          <String ID="s_e77_beruf" CONTENT="Arbeiter." HPOS="1309" VPOS="1351" WIDTH="138" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_78" TAGREFS="ORT_h_71d17b4c9a CERTAINTY_HOUSE_LEVEL" HPOS="947" VPOS="1385" WIDTH="459" HEIGHT="51">
+        <TextLine ID="e78_ort" HPOS="947" VPOS="1385" WIDTH="1" HEIGHT="49">
+          <String ID="s_e78_ort" CONTENT="Stadt Salzuflen" HPOS="947" VPOS="1385" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e78_strasse" HPOS="947" VPOS="1385" WIDTH="1" HEIGHT="49">
+          <String ID="s_e78_strasse" CONTENT="Obere Mühlenstraße" HPOS="947" VPOS="1385" WIDTH="1" HEIGHT="49" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e78_hausnr" HPOS="947" VPOS="1385" WIDTH="21" HEIGHT="45">
+          <String ID="s_e78_hausnr" CONTENT="13" HPOS="947" VPOS="1385" WIDTH="21" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e78_nachname" HPOS="1001" VPOS="1385" WIDTH="168" HEIGHT="47">
+          <String ID="s_e78_nachname" CONTENT="Emmerich" HPOS="1001" VPOS="1385" WIDTH="168" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e78_vorname" HPOS="1183" VPOS="1385" WIDTH="124" HEIGHT="49">
+          <String ID="s_e78_vorname" CONTENT="Amalie" HPOS="1183" VPOS="1385" WIDTH="124" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e78_beruf" HPOS="1321" VPOS="1387" WIDTH="85" HEIGHT="49">
+          <String ID="s_e78_beruf" CONTENT="Wwe." HPOS="1321" VPOS="1387" WIDTH="85" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_79" TAGREFS="ORT_h_71d17b4c9a CERTAINTY_HOUSE_LEVEL" HPOS="997" VPOS="1422" WIDTH="435" HEIGHT="47">
+        <TextLine ID="e79_ort" HPOS="997" VPOS="1422" WIDTH="1" HEIGHT="46">
+          <String ID="s_e79_ort" CONTENT="Stadt Salzuflen" HPOS="997" VPOS="1422" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e79_strasse" HPOS="997" VPOS="1422" WIDTH="1" HEIGHT="46">
+          <String ID="s_e79_strasse" CONTENT="Obere Mühlenstraße" HPOS="997" VPOS="1422" WIDTH="1" HEIGHT="46" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e79_hausnr" HPOS="997" VPOS="1422" WIDTH="1" HEIGHT="46">
+          <String ID="s_e79_hausnr" CONTENT="13" HPOS="997" VPOS="1422" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e79_nachname" HPOS="997" VPOS="1422" WIDTH="158" HEIGHT="46">
+          <String ID="s_e79_nachname" CONTENT="Niemeier" HPOS="997" VPOS="1422" WIDTH="158" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e79_vorname" HPOS="1167" VPOS="1423" WIDTH="124" HEIGHT="45">
+          <String ID="s_e79_vorname" CONTENT="August" HPOS="1167" VPOS="1423" WIDTH="124" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e79_beruf" HPOS="1303" VPOS="1426" WIDTH="129" HEIGHT="43">
+          <String ID="s_e79_beruf" CONTENT="Maurer." HPOS="1303" VPOS="1426" WIDTH="129" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_80" TAGREFS="ORT_h_71d17b4c9a CERTAINTY_HOUSE_LEVEL" HPOS="1001" VPOS="1457" WIDTH="413" HEIGHT="52">
+        <TextLine ID="e80_ort" HPOS="1001" VPOS="1457" WIDTH="1" HEIGHT="50">
+          <String ID="s_e80_ort" CONTENT="Stadt Salzuflen" HPOS="1001" VPOS="1457" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e80_strasse" HPOS="1001" VPOS="1457" WIDTH="1" HEIGHT="50">
+          <String ID="s_e80_strasse" CONTENT="Obere Mühlenstraße" HPOS="1001" VPOS="1457" WIDTH="1" HEIGHT="50" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e80_hausnr" HPOS="1001" VPOS="1457" WIDTH="1" HEIGHT="50">
+          <String ID="s_e80_hausnr" CONTENT="13" HPOS="1001" VPOS="1457" WIDTH="1" HEIGHT="50" WC="0.50" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e80_nachname" HPOS="1001" VPOS="1459" WIDTH="154" HEIGHT="50">
+          <String ID="s_e80_nachname" CONTENT="Niemeier" HPOS="1001" VPOS="1459" WIDTH="154" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e80_vorname" HPOS="1169" VPOS="1457" WIDTH="110" HEIGHT="48">
+          <String ID="s_e80_vorname" CONTENT="Louise" HPOS="1169" VPOS="1457" WIDTH="110" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e80_beruf" HPOS="1292" VPOS="1457" WIDTH="122" HEIGHT="46">
+          <String ID="s_e80_beruf" CONTENT="Wittwe." HPOS="1292" VPOS="1457" WIDTH="122" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_81" TAGREFS="ORT_s_750d3c7ecd CERTAINTY_STREET_LEVEL" HPOS="951" VPOS="1493" WIDTH="573" HEIGHT="58">
+        <TextLine ID="e81_ort" HPOS="951" VPOS="1493" WIDTH="1" HEIGHT="58">
+          <String ID="s_e81_ort" CONTENT="Stadt Salzuflen" HPOS="951" VPOS="1493" WIDTH="1" HEIGHT="58" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e81_strasse" HPOS="951" VPOS="1493" WIDTH="1" HEIGHT="58">
+          <String ID="s_e81_strasse" CONTENT="Obere Mühlenstraße" HPOS="951" VPOS="1493" WIDTH="1" HEIGHT="58" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e81_hausnr" HPOS="951" VPOS="1499" WIDTH="15" HEIGHT="48">
+          <String ID="s_e81_hausnr" CONTENT="15" HPOS="951" VPOS="1499" WIDTH="15" HEIGHT="48" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e81_nachname" HPOS="997" VPOS="1496" WIDTH="172" HEIGHT="55">
+          <String ID="s_e81_nachname" CONTENT="Hollmann" HPOS="997" VPOS="1496" WIDTH="172" HEIGHT="55" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e81_vorname" HPOS="1181" VPOS="1495" WIDTH="125" HEIGHT="54">
+          <String ID="s_e81_vorname" CONTENT="Simon" HPOS="1181" VPOS="1495" WIDTH="125" HEIGHT="54" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e81_beruf" HPOS="1318" VPOS="1493" WIDTH="206" HEIGHT="58">
+          <String ID="s_e81_beruf" CONTENT="Schuhmacher." HPOS="1318" VPOS="1493" WIDTH="206" HEIGHT="58" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_82" HPOS="1059" VPOS="1581" WIDTH="1" HEIGHT="56">
+        <TextLine ID="e82_ort" HPOS="1059" VPOS="1581" WIDTH="1" HEIGHT="56">
+          <String ID="s_e82_ort" CONTENT="Stadt Salzuflen" HPOS="1059" VPOS="1581" WIDTH="1" HEIGHT="56" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_83" TAGREFS="ORT_s_5ac1e693bc CERTAINTY_STREET_LEVEL" HPOS="965" VPOS="1635" WIDTH="568" HEIGHT="48">
+        <TextLine ID="e83_ort" HPOS="965" VPOS="1635" WIDTH="1" HEIGHT="48">
+          <String ID="s_e83_ort" CONTENT="Stadt Salzuflen" HPOS="965" VPOS="1635" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e83_strasse" HPOS="965" VPOS="1635" WIDTH="1" HEIGHT="48">
+          <String ID="s_e83_strasse" CONTENT="Untere Mühlenstraße" HPOS="965" VPOS="1635" WIDTH="1" HEIGHT="48" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e83_hausnr" HPOS="965" VPOS="1635" WIDTH="0" HEIGHT="48">
+          <String ID="s_e83_hausnr" CONTENT="1" HPOS="965" VPOS="1635" WIDTH="0" HEIGHT="48" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e83_nachname" HPOS="997" VPOS="1635" WIDTH="213" HEIGHT="48">
+          <String ID="s_e83_nachname" CONTENT="Frodermann" HPOS="997" VPOS="1635" WIDTH="213" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e83_vorname" HPOS="1223" VPOS="1635" WIDTH="121" HEIGHT="48">
+          <String ID="s_e83_vorname" CONTENT="August" HPOS="1223" VPOS="1635" WIDTH="121" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e83_beruf" HPOS="1357" VPOS="1637" WIDTH="176" HEIGHT="46">
+          <String ID="s_e83_beruf" CONTENT="Fuhrmann." HPOS="1357" VPOS="1637" WIDTH="176" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_84" TAGREFS="ORT_s_5ac1e693bc CERTAINTY_STREET_LEVEL" HPOS="1000" VPOS="1675" WIDTH="531" HEIGHT="46">
+        <TextLine ID="e84_ort" HPOS="1000" VPOS="1675" WIDTH="1" HEIGHT="45">
+          <String ID="s_e84_ort" CONTENT="Stadt Salzuflen" HPOS="1000" VPOS="1675" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e84_strasse" HPOS="1000" VPOS="1675" WIDTH="1" HEIGHT="45">
+          <String ID="s_e84_strasse" CONTENT="Untere Mühlenstraße" HPOS="1000" VPOS="1675" WIDTH="1" HEIGHT="45" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e84_hausnr" HPOS="1000" VPOS="1675" WIDTH="1" HEIGHT="45">
+          <String ID="s_e84_hausnr" CONTENT="1" HPOS="1000" VPOS="1675" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e84_nachname" HPOS="1000" VPOS="1676" WIDTH="210" HEIGHT="45">
+          <String ID="s_e84_nachname" CONTENT="Frodermann" HPOS="1000" VPOS="1676" WIDTH="210" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e84_vorname" HPOS="1223" VPOS="1675" WIDTH="90" HEIGHT="44">
+          <String ID="s_e84_vorname" CONTENT="Fritz" HPOS="1223" VPOS="1675" WIDTH="90" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e84_beruf" HPOS="1321" VPOS="1676" WIDTH="210" HEIGHT="43">
+          <String ID="s_e84_beruf" CONTENT="Schuhmacher." HPOS="1321" VPOS="1676" WIDTH="210" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_85" TAGREFS="ORT_h_ab5cb92ecb CERTAINTY_HOUSE_LEVEL" HPOS="959" VPOS="1710" WIDTH="508" HEIGHT="49">
+        <TextLine ID="e85_ort" HPOS="959" VPOS="1710" WIDTH="1" HEIGHT="48">
+          <String ID="s_e85_ort" CONTENT="Stadt Salzuflen" HPOS="959" VPOS="1710" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e85_strasse" HPOS="959" VPOS="1710" WIDTH="1" HEIGHT="48">
+          <String ID="s_e85_strasse" CONTENT="Untere Mühlenstraße" HPOS="959" VPOS="1710" WIDTH="1" HEIGHT="48" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e85_hausnr" HPOS="959" VPOS="1710" WIDTH="0" HEIGHT="42">
+          <String ID="s_e85_hausnr" CONTENT="2" HPOS="959" VPOS="1710" WIDTH="0" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e85_nachname" HPOS="998" VPOS="1711" WIDTH="174" HEIGHT="48">
+          <String ID="s_e85_nachname" CONTENT="Stakelbeck" HPOS="998" VPOS="1711" WIDTH="174" HEIGHT="48" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e85_vorname" HPOS="1185" VPOS="1714" WIDTH="182" HEIGHT="42">
+          <String ID="s_e85_vorname" CONTENT="Florentine" HPOS="1185" VPOS="1714" WIDTH="182" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e85_beruf" HPOS="1381" VPOS="1716" WIDTH="86" HEIGHT="38">
+          <String ID="s_e85_beruf" CONTENT="Wwe." HPOS="1381" VPOS="1716" WIDTH="86" HEIGHT="38" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_86" TAGREFS="ORT_s_b52135252e CERTAINTY_STREET_LEVEL" HPOS="961" VPOS="1746" WIDTH="628" HEIGHT="50">
+        <TextLine ID="e86_ort" HPOS="961" VPOS="1746" WIDTH="1" HEIGHT="50">
+          <String ID="s_e86_ort" CONTENT="Stadt Salzuflen" HPOS="961" VPOS="1746" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e86_strasse" HPOS="961" VPOS="1746" WIDTH="1" HEIGHT="50">
+          <String ID="s_e86_strasse" CONTENT="Untere Mühlenstraße" HPOS="961" VPOS="1746" WIDTH="1" HEIGHT="50" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e86_hausnr" HPOS="961" VPOS="1746" WIDTH="21" HEIGHT="50">
+          <String ID="s_e86_hausnr" CONTENT="2a" HPOS="961" VPOS="1746" WIDTH="21" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e86_nachname" HPOS="1006" VPOS="1746" WIDTH="182" HEIGHT="50">
+          <String ID="s_e86_nachname" CONTENT="Diekmann" HPOS="1006" VPOS="1746" WIDTH="182" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e86_vorname" HPOS="1201" VPOS="1747" WIDTH="141" HEIGHT="46">
+          <String ID="s_e86_vorname" CONTENT="Philipp" HPOS="1201" VPOS="1747" WIDTH="141" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e86_beruf" HPOS="1356" VPOS="1746" WIDTH="233" HEIGHT="46">
+          <String ID="s_e86_beruf" CONTENT="Fabrikarbeiter." HPOS="1356" VPOS="1746" WIDTH="233" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_87" TAGREFS="ORT_s_b52135252e CERTAINTY_STREET_LEVEL" HPOS="998" VPOS="1781" WIDTH="628" HEIGHT="55">
+        <TextLine ID="e87_ort" HPOS="998" VPOS="1781" WIDTH="1" HEIGHT="53">
+          <String ID="s_e87_ort" CONTENT="Stadt Salzuflen" HPOS="998" VPOS="1781" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e87_strasse" HPOS="998" VPOS="1781" WIDTH="1" HEIGHT="53">
+          <String ID="s_e87_strasse" CONTENT="Untere Mühlenstraße" HPOS="998" VPOS="1781" WIDTH="1" HEIGHT="53" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e87_hausnr" HPOS="998" VPOS="1781" WIDTH="1" HEIGHT="53">
+          <String ID="s_e87_hausnr" CONTENT="2a" HPOS="998" VPOS="1781" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e87_nachname" HPOS="998" VPOS="1783" WIDTH="266" HEIGHT="53">
+          <String ID="s_e87_nachname" CONTENT="Schmiedeskamp" HPOS="998" VPOS="1783" WIDTH="266" HEIGHT="53" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e87_vorname" HPOS="1278" VPOS="1781" WIDTH="106" HEIGHT="53">
+          <String ID="s_e87_vorname" CONTENT="Wilh." HPOS="1278" VPOS="1781" WIDTH="106" HEIGHT="53" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e87_beruf" HPOS="1402" VPOS="1782" WIDTH="224" HEIGHT="52">
+          <String ID="s_e87_beruf" CONTENT="Hausschlachter." HPOS="1402" VPOS="1782" WIDTH="224" HEIGHT="52" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_88" TAGREFS="ORT_s_5474b4b41e CERTAINTY_STREET_LEVEL" HPOS="963" VPOS="1824" WIDTH="466" HEIGHT="44">
+        <TextLine ID="e88_ort" HPOS="963" VPOS="1824" WIDTH="1" HEIGHT="41">
+          <String ID="s_e88_ort" CONTENT="Stadt Salzuflen" HPOS="963" VPOS="1824" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e88_strasse" HPOS="963" VPOS="1824" WIDTH="1" HEIGHT="41">
+          <String ID="s_e88_strasse" CONTENT="Untere Mühlenstraße" HPOS="963" VPOS="1824" WIDTH="1" HEIGHT="41" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e88_hausnr" HPOS="963" VPOS="1824" WIDTH="0" HEIGHT="36">
+          <String ID="s_e88_hausnr" CONTENT="3" HPOS="963" VPOS="1824" WIDTH="0" HEIGHT="36" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e88_nachname" HPOS="998" VPOS="1824" WIDTH="131" HEIGHT="38">
+          <String ID="s_e88_nachname" CONTENT="Wöhler" HPOS="998" VPOS="1824" WIDTH="131" HEIGHT="38" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e88_vorname" HPOS="1141" VPOS="1826" WIDTH="145" HEIGHT="39">
+          <String ID="s_e88_vorname" CONTENT="Heinrich" HPOS="1141" VPOS="1826" WIDTH="145" HEIGHT="39" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e88_beruf" HPOS="1299" VPOS="1827" WIDTH="130" HEIGHT="41">
+          <String ID="s_e88_beruf" CONTENT="Maurer." HPOS="1299" VPOS="1827" WIDTH="130" HEIGHT="41" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_89" TAGREFS="ORT_s_0d565c6ae1 CERTAINTY_STREET_LEVEL" HPOS="958" VPOS="1856" WIDTH="631" HEIGHT="49">
+        <TextLine ID="e89_ort" HPOS="958" VPOS="1856" WIDTH="1" HEIGHT="49">
+          <String ID="s_e89_ort" CONTENT="Stadt Salzuflen" HPOS="958" VPOS="1856" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e89_strasse" HPOS="958" VPOS="1856" WIDTH="1" HEIGHT="49">
+          <String ID="s_e89_strasse" CONTENT="Untere Mühlenstraße" HPOS="958" VPOS="1856" WIDTH="1" HEIGHT="49" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e89_hausnr" HPOS="958" VPOS="1860" WIDTH="3" HEIGHT="45">
+          <String ID="s_e89_hausnr" CONTENT="4" HPOS="958" VPOS="1860" WIDTH="3" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e89_nachname" HPOS="998" VPOS="1861" WIDTH="173" HEIGHT="44">
+          <String ID="s_e89_nachname" CONTENT="Hollmann" HPOS="998" VPOS="1861" WIDTH="173" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e89_vorname" HPOS="1181" VPOS="1856" WIDTH="126" HEIGHT="49">
+          <String ID="s_e89_vorname" CONTENT="Simon" HPOS="1181" VPOS="1856" WIDTH="126" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e89_beruf" HPOS="1324" VPOS="1856" WIDTH="265" HEIGHT="48">
+          <String ID="s_e89_beruf" CONTENT="Cigarrenarbeiter." HPOS="1324" VPOS="1856" WIDTH="265" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_90" TAGREFS="ORT_s_a0e23ef41f CERTAINTY_STREET_LEVEL" HPOS="960" VPOS="1899" WIDTH="536" HEIGHT="43">
+        <TextLine ID="e90_ort" HPOS="960" VPOS="1899" WIDTH="1" HEIGHT="43">
+          <String ID="s_e90_ort" CONTENT="Stadt Salzuflen" HPOS="960" VPOS="1899" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e90_strasse" HPOS="960" VPOS="1899" WIDTH="1" HEIGHT="43">
+          <String ID="s_e90_strasse" CONTENT="Untere Mühlenstraße" HPOS="960" VPOS="1899" WIDTH="1" HEIGHT="43" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e90_hausnr" HPOS="960" VPOS="1899" WIDTH="0" HEIGHT="36">
+          <String ID="s_e90_hausnr" CONTENT="5" HPOS="960" VPOS="1899" WIDTH="0" HEIGHT="36" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e90_nachname" HPOS="995" VPOS="1899" WIDTH="162" HEIGHT="38">
+          <String ID="s_e90_nachname" CONTENT="Sudbrake" HPOS="995" VPOS="1899" WIDTH="162" HEIGHT="38" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e90_vorname" HPOS="1169" VPOS="1899" WIDTH="82" HEIGHT="40">
+          <String ID="s_e90_vorname" CONTENT="Fritz" HPOS="1169" VPOS="1899" WIDTH="82" HEIGHT="40" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e90_beruf" HPOS="1262" VPOS="1899" WIDTH="234" HEIGHT="43">
+          <String ID="s_e90_beruf" CONTENT="Fabrikarbeiter." HPOS="1262" VPOS="1899" WIDTH="234" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_91" TAGREFS="ORT_s_a0e23ef41f CERTAINTY_STREET_LEVEL" HPOS="994" VPOS="1927" WIDTH="439" HEIGHT="46">
+        <TextLine ID="e91_ort" HPOS="994" VPOS="1927" WIDTH="1" HEIGHT="45">
+          <String ID="s_e91_ort" CONTENT="Stadt Salzuflen" HPOS="994" VPOS="1927" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e91_strasse" HPOS="994" VPOS="1927" WIDTH="1" HEIGHT="45">
+          <String ID="s_e91_strasse" CONTENT="Untere Mühlenstraße" HPOS="994" VPOS="1927" WIDTH="1" HEIGHT="45" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e91_hausnr" HPOS="994" VPOS="1927" WIDTH="1" HEIGHT="45">
+          <String ID="s_e91_hausnr" CONTENT="5" HPOS="994" VPOS="1927" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e91_nachname" HPOS="994" VPOS="1931" WIDTH="177" HEIGHT="42">
+          <String ID="s_e91_nachname" CONTENT="Siekmann" HPOS="994" VPOS="1931" WIDTH="177" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e91_vorname" HPOS="1183" VPOS="1927" WIDTH="153" HEIGHT="45">
+          <String ID="s_e91_vorname" CONTENT="Johanna" HPOS="1183" VPOS="1927" WIDTH="153" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e91_beruf" HPOS="1350" VPOS="1927" WIDTH="83" HEIGHT="44">
+          <String ID="s_e91_beruf" CONTENT="Wwe." HPOS="1350" VPOS="1927" WIDTH="83" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_92" TAGREFS="ORT_h_5fc9d26c44 CERTAINTY_HOUSE_LEVEL" HPOS="994" VPOS="1998" WIDTH="548" HEIGHT="46">
+        <TextLine ID="e92_ort" HPOS="994" VPOS="1998" WIDTH="1" HEIGHT="46">
+          <String ID="s_e92_ort" CONTENT="Stadt Salzuflen" HPOS="994" VPOS="1998" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e92_strasse" HPOS="994" VPOS="1998" WIDTH="1" HEIGHT="46">
+          <String ID="s_e92_strasse" CONTENT="Untere Mühlenstraße" HPOS="994" VPOS="1998" WIDTH="1" HEIGHT="46" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e92_hausnr" HPOS="994" VPOS="1998" WIDTH="1" HEIGHT="46">
+          <String ID="s_e92_hausnr" CONTENT="6" HPOS="994" VPOS="1998" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e92_eigentuemer" HPOS="994" VPOS="1998" WIDTH="1" HEIGHT="46">
+          <String ID="s_e92_eigentuemer" CONTENT="Wwe. Fr. Bexten" HPOS="994" VPOS="1998" WIDTH="1" HEIGHT="46" WC="0.80" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e92_nachname" HPOS="994" VPOS="1998" WIDTH="171" HEIGHT="46">
+          <String ID="s_e92_nachname" CONTENT="Stakelbeck" HPOS="994" VPOS="1998" WIDTH="171" HEIGHT="46" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e92_vorname" HPOS="1177" VPOS="1999" WIDTH="122" HEIGHT="44">
+          <String ID="s_e92_vorname" CONTENT="August" HPOS="1177" VPOS="1999" WIDTH="122" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e92_beruf" HPOS="1312" VPOS="1999" WIDTH="230" HEIGHT="42">
+          <String ID="s_e92_beruf" CONTENT="Fabrikarbeiter." HPOS="1312" VPOS="1999" WIDTH="230" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_93" TAGREFS="ORT_h_5fc9d26c44 CERTAINTY_HOUSE_LEVEL" HPOS="997" VPOS="2039" WIDTH="498" HEIGHT="42">
+        <TextLine ID="e93_ort" HPOS="997" VPOS="2039" WIDTH="1" HEIGHT="42">
+          <String ID="s_e93_ort" CONTENT="Stadt Salzuflen" HPOS="997" VPOS="2039" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e93_strasse" HPOS="997" VPOS="2039" WIDTH="1" HEIGHT="42">
+          <String ID="s_e93_strasse" CONTENT="Untere Mühlenstraße" HPOS="997" VPOS="2039" WIDTH="1" HEIGHT="42" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e93_hausnr" HPOS="997" VPOS="2039" WIDTH="1" HEIGHT="42">
+          <String ID="s_e93_hausnr" CONTENT="6" HPOS="997" VPOS="2039" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e93_eigentuemer" HPOS="997" VPOS="2039" WIDTH="1" HEIGHT="42">
+          <String ID="s_e93_eigentuemer" CONTENT="Wwe. Fr. Bexten" HPOS="997" VPOS="2039" WIDTH="1" HEIGHT="42" WC="0.80" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e93_nachname" HPOS="997" VPOS="2039" WIDTH="124" HEIGHT="42">
+          <String ID="s_e93_nachname" CONTENT="Timme" HPOS="997" VPOS="2039" WIDTH="124" HEIGHT="42" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e93_vorname" HPOS="1135" VPOS="2040" WIDTH="113" HEIGHT="41">
+          <String ID="s_e93_vorname" CONTENT="Albert" HPOS="1135" VPOS="2040" WIDTH="113" HEIGHT="41" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e93_beruf" HPOS="1259" VPOS="2042" WIDTH="236" HEIGHT="38">
+          <String ID="s_e93_beruf" CONTENT="Fabrikarbeiter." HPOS="1259" VPOS="2042" WIDTH="236" HEIGHT="38" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_94" TAGREFS="ORT_s_9676b0f7ec CERTAINTY_STREET_LEVEL" HPOS="959" VPOS="2071" WIDTH="597" HEIGHT="52">
+        <TextLine ID="e94_ort" HPOS="959" VPOS="2071" WIDTH="1" HEIGHT="47">
+          <String ID="s_e94_ort" CONTENT="Stadt Salzuflen" HPOS="959" VPOS="2071" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e94_strasse" HPOS="959" VPOS="2071" WIDTH="1" HEIGHT="47">
+          <String ID="s_e94_strasse" CONTENT="Untere Mühlenstraße" HPOS="959" VPOS="2071" WIDTH="1" HEIGHT="47" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e94_hausnr" HPOS="959" VPOS="2074" WIDTH="4" HEIGHT="42">
+          <String ID="s_e94_hausnr" CONTENT="7" HPOS="959" VPOS="2074" WIDTH="4" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e94_nachname" HPOS="999" VPOS="2071" WIDTH="152" HEIGHT="47">
+          <String ID="s_e94_nachname" CONTENT="Lehbrink" HPOS="999" VPOS="2071" WIDTH="152" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e94_vorname" HPOS="1165" VPOS="2073" WIDTH="149" HEIGHT="47">
+          <String ID="s_e94_vorname" CONTENT="Heinrich" HPOS="1165" VPOS="2073" WIDTH="149" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e94_beruf" HPOS="1326" VPOS="2076" WIDTH="230" HEIGHT="47">
+          <String ID="s_e94_beruf" CONTENT="Fabrikarbeiter." HPOS="1326" VPOS="2076" WIDTH="230" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_95" TAGREFS="ORT_s_9676b0f7ec CERTAINTY_STREET_LEVEL" HPOS="994" VPOS="2114" WIDTH="470" HEIGHT="46">
+        <TextLine ID="e95_ort" HPOS="994" VPOS="2114" WIDTH="1" HEIGHT="46">
+          <String ID="s_e95_ort" CONTENT="Stadt Salzuflen" HPOS="994" VPOS="2114" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e95_strasse" HPOS="994" VPOS="2114" WIDTH="1" HEIGHT="46">
+          <String ID="s_e95_strasse" CONTENT="Untere Mühlenstraße" HPOS="994" VPOS="2114" WIDTH="1" HEIGHT="46" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e95_hausnr" HPOS="994" VPOS="2114" WIDTH="1" HEIGHT="46">
+          <String ID="s_e95_hausnr" CONTENT="7" HPOS="994" VPOS="2114" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e95_nachname" HPOS="994" VPOS="2114" WIDTH="127" HEIGHT="46">
+          <String ID="s_e95_nachname" CONTENT="Stöcker" HPOS="994" VPOS="2114" WIDTH="127" HEIGHT="46" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e95_vorname" HPOS="1137" VPOS="2115" WIDTH="112" HEIGHT="43">
+          <String ID="s_e95_vorname" CONTENT="Anton" HPOS="1137" VPOS="2115" WIDTH="112" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e95_beruf" HPOS="1261" VPOS="2116" WIDTH="203" HEIGHT="42">
+          <String ID="s_e95_beruf" CONTENT="Wiesenbauer." HPOS="1261" VPOS="2116" WIDTH="203" HEIGHT="42" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_96" TAGREFS="ORT_s_9676b0f7ec CERTAINTY_STREET_LEVEL" HPOS="999" VPOS="2144" WIDTH="509" HEIGHT="52">
+        <TextLine ID="e96_ort" HPOS="999" VPOS="2144" WIDTH="1" HEIGHT="52">
+          <String ID="s_e96_ort" CONTENT="Stadt Salzuflen" HPOS="999" VPOS="2144" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e96_strasse" HPOS="999" VPOS="2144" WIDTH="1" HEIGHT="52">
+          <String ID="s_e96_strasse" CONTENT="Untere Mühlenstraße" HPOS="999" VPOS="2144" WIDTH="1" HEIGHT="52" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e96_hausnr" HPOS="999" VPOS="2144" WIDTH="1" HEIGHT="52">
+          <String ID="s_e96_hausnr" CONTENT="7" HPOS="999" VPOS="2144" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e96_nachname" HPOS="999" VPOS="2146" WIDTH="146" HEIGHT="48">
+          <String ID="s_e96_nachname" CONTENT="Graulich" HPOS="999" VPOS="2146" WIDTH="146" HEIGHT="48" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e96_vorname" HPOS="1160" VPOS="2148" WIDTH="107" HEIGHT="46">
+          <String ID="s_e96_vorname" CONTENT="Franz" HPOS="1160" VPOS="2148" WIDTH="107" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e96_beruf" HPOS="1281" VPOS="2144" WIDTH="227" HEIGHT="52">
+          <String ID="s_e96_beruf" CONTENT="Fabrikarbeiter." HPOS="1281" VPOS="2144" WIDTH="227" HEIGHT="52" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_97" TAGREFS="ORT_h_1239c0e73b CERTAINTY_HOUSE_LEVEL" HPOS="997" VPOS="2219" WIDTH="494" HEIGHT="46">
+        <TextLine ID="e97_ort" HPOS="997" VPOS="2219" WIDTH="1" HEIGHT="46">
+          <String ID="s_e97_ort" CONTENT="Stadt Salzuflen" HPOS="997" VPOS="2219" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e97_strasse" HPOS="997" VPOS="2219" WIDTH="1" HEIGHT="46">
+          <String ID="s_e97_strasse" CONTENT="Untere Mühlenstraße" HPOS="997" VPOS="2219" WIDTH="1" HEIGHT="46" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e97_hausnr" HPOS="997" VPOS="2219" WIDTH="1" HEIGHT="46">
+          <String ID="s_e97_hausnr" CONTENT="8" HPOS="997" VPOS="2219" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e97_eigentuemer" HPOS="997" VPOS="2219" WIDTH="1" HEIGHT="46">
+          <String ID="s_e97_eigentuemer" CONTENT="Herm. Tellmann, Kaufmann." HPOS="997" VPOS="2219" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e97_nachname" HPOS="997" VPOS="2219" WIDTH="133" HEIGHT="46">
+          <String ID="s_e97_nachname" CONTENT="Schäfer" HPOS="997" VPOS="2219" WIDTH="133" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e97_vorname" HPOS="1142" VPOS="2219" WIDTH="98" HEIGHT="45">
+          <String ID="s_e97_vorname" CONTENT="Ferd." HPOS="1142" VPOS="2219" WIDTH="98" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e97_beruf" HPOS="1253" VPOS="2219" WIDTH="238" HEIGHT="46">
+          <String ID="s_e97_beruf" CONTENT="Fabrikarbeiter." HPOS="1253" VPOS="2219" WIDTH="238" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_98" TAGREFS="ORT_h_244b612e2f CERTAINTY_HOUSE_LEVEL" HPOS="998" VPOS="2292" WIDTH="432" HEIGHT="45">
+        <TextLine ID="e98_ort" HPOS="998" VPOS="2292" WIDTH="1" HEIGHT="43">
+          <String ID="s_e98_ort" CONTENT="Stadt Salzuflen" HPOS="998" VPOS="2292" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e98_strasse" HPOS="998" VPOS="2292" WIDTH="1" HEIGHT="43">
+          <String ID="s_e98_strasse" CONTENT="Untere Mühlenstraße" HPOS="998" VPOS="2292" WIDTH="1" HEIGHT="43" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e98_hausnr" HPOS="998" VPOS="2292" WIDTH="1" HEIGHT="43">
+          <String ID="s_e98_hausnr" CONTENT="10" HPOS="998" VPOS="2292" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e98_eigentuemer" HPOS="998" VPOS="2292" WIDTH="1" HEIGHT="43">
+          <String ID="s_e98_eigentuemer" CONTENT="Heinr. Kohring, Zimmermann." HPOS="998" VPOS="2292" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e98_nachname" HPOS="998" VPOS="2292" WIDTH="109" HEIGHT="43">
+          <String ID="s_e98_nachname" CONTENT="Meier" HPOS="998" VPOS="2292" WIDTH="109" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e98_vorname" HPOS="1120" VPOS="2293" WIDTH="154" HEIGHT="43">
+          <String ID="s_e98_vorname" CONTENT="Friedrich" HPOS="1120" VPOS="2293" WIDTH="154" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e98_beruf" HPOS="1290" VPOS="2295" WIDTH="140" HEIGHT="42">
+          <String ID="s_e98_beruf" CONTENT="Aufseher." HPOS="1290" VPOS="2295" WIDTH="140" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_99" TAGREFS="ORT_h_244b612e2f CERTAINTY_HOUSE_LEVEL" HPOS="994" VPOS="2325" WIDTH="469" HEIGHT="50">
+        <TextLine ID="e99_ort" HPOS="994" VPOS="2325" WIDTH="1" HEIGHT="50">
+          <String ID="s_e99_ort" CONTENT="Stadt Salzuflen" HPOS="994" VPOS="2325" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e99_strasse" HPOS="994" VPOS="2325" WIDTH="1" HEIGHT="50">
+          <String ID="s_e99_strasse" CONTENT="Untere Mühlenstraße" HPOS="994" VPOS="2325" WIDTH="1" HEIGHT="50" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e99_hausnr" HPOS="994" VPOS="2325" WIDTH="1" HEIGHT="50">
+          <String ID="s_e99_hausnr" CONTENT="10" HPOS="994" VPOS="2325" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e99_eigentuemer" HPOS="994" VPOS="2325" WIDTH="1" HEIGHT="50">
+          <String ID="s_e99_eigentuemer" CONTENT="Heinr. Kohring, Zimmermann." HPOS="994" VPOS="2325" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e99_nachname" HPOS="994" VPOS="2325" WIDTH="192" HEIGHT="50">
+          <String ID="s_e99_nachname" CONTENT="Redderhase" HPOS="994" VPOS="2325" WIDTH="192" HEIGHT="50" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e99_vorname" HPOS="1200" VPOS="2325" WIDTH="162" HEIGHT="48">
+          <String ID="s_e99_vorname" CONTENT="Charlotte" HPOS="1200" VPOS="2325" WIDTH="162" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e99_beruf" HPOS="1378" VPOS="2326" WIDTH="85" HEIGHT="46">
+          <String ID="s_e99_beruf" CONTENT="Wwe." HPOS="1378" VPOS="2326" WIDTH="85" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_100" TAGREFS="ORT_s_528636ee82 CERTAINTY_STREET_LEVEL" HPOS="946" VPOS="2361" WIDTH="558" HEIGHT="50">
+        <TextLine ID="e100_ort" HPOS="946" VPOS="2361" WIDTH="1" HEIGHT="50">
+          <String ID="s_e100_ort" CONTENT="Stadt Salzuflen" HPOS="946" VPOS="2361" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e100_strasse" HPOS="946" VPOS="2361" WIDTH="1" HEIGHT="50">
+          <String ID="s_e100_strasse" CONTENT="Untere Mühlenstraße" HPOS="946" VPOS="2361" WIDTH="1" HEIGHT="50" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e100_hausnr" HPOS="946" VPOS="2363" WIDTH="21" HEIGHT="45">
+          <String ID="s_e100_hausnr" CONTENT="11" HPOS="946" VPOS="2363" WIDTH="21" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e100_nachname" HPOS="1001" VPOS="2361" WIDTH="141" HEIGHT="48">
+          <String ID="s_e100_nachname" CONTENT="Kohring" HPOS="1001" VPOS="2361" WIDTH="141" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e100_vorname" HPOS="1156" VPOS="2361" WIDTH="113" HEIGHT="49">
+          <String ID="s_e100_vorname" CONTENT="Heinr." HPOS="1156" VPOS="2361" WIDTH="113" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e100_beruf" HPOS="1286" VPOS="2361" WIDTH="218" HEIGHT="50">
+          <String ID="s_e100_beruf" CONTENT="Zimmermann." HPOS="1286" VPOS="2361" WIDTH="218" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_101" TAGREFS="ORT_s_528636ee82 CERTAINTY_STREET_LEVEL" HPOS="994" VPOS="2397" WIDTH="554" HEIGHT="48">
+        <TextLine ID="e101_ort" HPOS="994" VPOS="2397" WIDTH="1" HEIGHT="48">
+          <String ID="s_e101_ort" CONTENT="Stadt Salzuflen" HPOS="994" VPOS="2397" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e101_strasse" HPOS="994" VPOS="2397" WIDTH="1" HEIGHT="48">
+          <String ID="s_e101_strasse" CONTENT="Untere Mühlenstraße" HPOS="994" VPOS="2397" WIDTH="1" HEIGHT="48" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e101_hausnr" HPOS="994" VPOS="2397" WIDTH="1" HEIGHT="48">
+          <String ID="s_e101_hausnr" CONTENT="11" HPOS="994" VPOS="2397" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e101_nachname" HPOS="994" VPOS="2400" WIDTH="166" HEIGHT="42">
+          <String ID="s_e101_nachname" CONTENT="Dedering" HPOS="994" VPOS="2400" WIDTH="166" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e101_vorname" HPOS="1174" VPOS="2398" WIDTH="150" HEIGHT="46">
+          <String ID="s_e101_vorname" CONTENT="Heinrich" HPOS="1174" VPOS="2398" WIDTH="150" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e101_beruf" HPOS="1337" VPOS="2397" WIDTH="211" HEIGHT="48">
+          <String ID="s_e101_beruf" CONTENT="Zimmermann." HPOS="1337" VPOS="2397" WIDTH="211" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_102" TAGREFS="ORT_h_dd9132fd92 CERTAINTY_HOUSE_LEVEL" HPOS="945" VPOS="2432" WIDTH="517" HEIGHT="44">
+        <TextLine ID="e102_ort" HPOS="945" VPOS="2432" WIDTH="1" HEIGHT="43">
+          <String ID="s_e102_ort" CONTENT="Stadt Salzuflen" HPOS="945" VPOS="2432" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e102_strasse" HPOS="945" VPOS="2432" WIDTH="1" HEIGHT="43">
+          <String ID="s_e102_strasse" CONTENT="Untere Mühlenstraße" HPOS="945" VPOS="2432" WIDTH="1" HEIGHT="43" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e102_hausnr" HPOS="945" VPOS="2433" WIDTH="15" HEIGHT="42">
+          <String ID="s_e102_hausnr" CONTENT="12" HPOS="945" VPOS="2433" WIDTH="15" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e102_nachname" HPOS="998" VPOS="2434" WIDTH="162" HEIGHT="42">
+          <String ID="s_e102_nachname" CONTENT="Klemann" HPOS="998" VPOS="2434" WIDTH="162" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e102_vorname" HPOS="1174" VPOS="2432" WIDTH="130" HEIGHT="43">
+          <String ID="s_e102_vorname" CONTENT="Gustav" HPOS="1174" VPOS="2432" WIDTH="130" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e102_beruf" HPOS="1316" VPOS="2432" WIDTH="146" HEIGHT="43">
+          <String ID="s_e102_beruf" CONTENT="Schlosser." HPOS="1316" VPOS="2432" WIDTH="146" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_103" TAGREFS="ORT_h_dd9132fd92 CERTAINTY_HOUSE_LEVEL" HPOS="999" VPOS="2466" WIDTH="407" HEIGHT="46">
+        <TextLine ID="e103_ort" HPOS="999" VPOS="2466" WIDTH="1" HEIGHT="46">
+          <String ID="s_e103_ort" CONTENT="Stadt Salzuflen" HPOS="999" VPOS="2466" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e103_strasse" HPOS="999" VPOS="2466" WIDTH="1" HEIGHT="46">
+          <String ID="s_e103_strasse" CONTENT="Untere Mühlenstraße" HPOS="999" VPOS="2466" WIDTH="1" HEIGHT="46" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e103_hausnr" HPOS="999" VPOS="2466" WIDTH="1" HEIGHT="46">
+          <String ID="s_e103_hausnr" CONTENT="12" HPOS="999" VPOS="2466" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e103_nachname" HPOS="999" VPOS="2467" WIDTH="110" HEIGHT="45">
+          <String ID="s_e103_nachname" CONTENT="Deppe" HPOS="999" VPOS="2467" WIDTH="110" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e103_vorname" HPOS="1124" VPOS="2466" WIDTH="110" HEIGHT="46">
+          <String ID="s_e103_vorname" CONTENT="Marie" HPOS="1124" VPOS="2466" WIDTH="110" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e103_beruf" HPOS="1249" VPOS="2467" WIDTH="157" HEIGHT="42">
+          <String ID="s_e103_beruf" CONTENT="Badefrau." HPOS="1249" VPOS="2467" WIDTH="157" HEIGHT="42" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_104" TAGREFS="ORT_h_dd9132fd92 CERTAINTY_HOUSE_LEVEL" HPOS="997" VPOS="2503" WIDTH="550" HEIGHT="46">
+        <TextLine ID="e104_ort" HPOS="997" VPOS="2503" WIDTH="1" HEIGHT="45">
+          <String ID="s_e104_ort" CONTENT="Stadt Salzuflen" HPOS="997" VPOS="2503" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e104_strasse" HPOS="997" VPOS="2503" WIDTH="1" HEIGHT="45">
+          <String ID="s_e104_strasse" CONTENT="Untere Mühlenstraße" HPOS="997" VPOS="2503" WIDTH="1" HEIGHT="45" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e104_hausnr" HPOS="997" VPOS="2503" WIDTH="1" HEIGHT="45">
+          <String ID="s_e104_hausnr" CONTENT="12" HPOS="997" VPOS="2503" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e104_nachname" HPOS="997" VPOS="2503" WIDTH="146" HEIGHT="45">
+          <String ID="s_e104_nachname" CONTENT="Kohring" HPOS="997" VPOS="2503" WIDTH="146" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e104_vorname" HPOS="1155" VPOS="2505" WIDTH="146" HEIGHT="43">
+          <String ID="s_e104_vorname" CONTENT="Heinrich" HPOS="1155" VPOS="2505" WIDTH="146" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e104_beruf" HPOS="1313" VPOS="2507" WIDTH="234" HEIGHT="42">
+          <String ID="s_e104_beruf" CONTENT="Fabrikarbeiter." HPOS="1313" VPOS="2507" WIDTH="234" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_105" TAGREFS="ORT_h_dd9132fd92 CERTAINTY_HOUSE_LEVEL" HPOS="999" VPOS="2541" WIDTH="554" HEIGHT="50">
+        <TextLine ID="e105_ort" HPOS="999" VPOS="2541" WIDTH="1" HEIGHT="50">
+          <String ID="s_e105_ort" CONTENT="Stadt Salzuflen" HPOS="999" VPOS="2541" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e105_strasse" HPOS="999" VPOS="2541" WIDTH="1" HEIGHT="50">
+          <String ID="s_e105_strasse" CONTENT="Untere Mühlenstraße" HPOS="999" VPOS="2541" WIDTH="1" HEIGHT="50" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e105_hausnr" HPOS="999" VPOS="2541" WIDTH="1" HEIGHT="50">
+          <String ID="s_e105_hausnr" CONTENT="12" HPOS="999" VPOS="2541" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e105_nachname" HPOS="999" VPOS="2541" WIDTH="110" HEIGHT="50">
+          <String ID="s_e105_nachname" CONTENT="Pauck" HPOS="999" VPOS="2541" WIDTH="110" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e105_vorname" HPOS="1122" VPOS="2541" WIDTH="151" HEIGHT="49">
+          <String ID="s_e105_vorname" CONTENT="Theodor" HPOS="1122" VPOS="2541" WIDTH="151" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e105_beruf" HPOS="1287" VPOS="2541" WIDTH="266" HEIGHT="47">
+          <String ID="s_e105_beruf" CONTENT="Cigarrenarbeiter." HPOS="1287" VPOS="2541" WIDTH="266" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_106" TAGREFS="ORT_h_dd9132fd92 CERTAINTY_HOUSE_LEVEL" HPOS="1000" VPOS="2574" WIDTH="538" HEIGHT="54">
+        <TextLine ID="e106_ort" HPOS="1000" VPOS="2574" WIDTH="1" HEIGHT="53">
+          <String ID="s_e106_ort" CONTENT="Stadt Salzuflen" HPOS="1000" VPOS="2574" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e106_strasse" HPOS="1000" VPOS="2574" WIDTH="1" HEIGHT="53">
+          <String ID="s_e106_strasse" CONTENT="Untere Mühlenstraße" HPOS="1000" VPOS="2574" WIDTH="1" HEIGHT="53" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e106_hausnr" HPOS="1000" VPOS="2574" WIDTH="1" HEIGHT="53">
+          <String ID="s_e106_hausnr" CONTENT="12" HPOS="1000" VPOS="2574" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e106_nachname" HPOS="1000" VPOS="2575" WIDTH="174" HEIGHT="53">
+          <String ID="s_e106_nachname" CONTENT="Sturhahn" HPOS="1000" VPOS="2575" WIDTH="174" HEIGHT="53" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e106_vorname" HPOS="1192" VPOS="2575" WIDTH="104" HEIGHT="52">
+          <String ID="s_e106_vorname" CONTENT="Ernst" HPOS="1192" VPOS="2575" WIDTH="104" HEIGHT="52" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e106_beruf" HPOS="1310" VPOS="2574" WIDTH="228" HEIGHT="53">
+          <String ID="s_e106_beruf" CONTENT="Fabrikarbeiter." HPOS="1310" VPOS="2574" WIDTH="228" HEIGHT="53" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_107" TAGREFS="ORT_h_4af2455cab CERTAINTY_HOUSE_LEVEL" HPOS="946" VPOS="2610" WIDTH="461" HEIGHT="49">
+        <TextLine ID="e107_ort" HPOS="946" VPOS="2610" WIDTH="1" HEIGHT="49">
+          <String ID="s_e107_ort" CONTENT="Stadt Salzuflen" HPOS="946" VPOS="2610" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e107_strasse" HPOS="946" VPOS="2610" WIDTH="1" HEIGHT="49">
+          <String ID="s_e107_strasse" CONTENT="Untere Mühlenstraße" HPOS="946" VPOS="2610" WIDTH="1" HEIGHT="49" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e107_hausnr" HPOS="946" VPOS="2611" WIDTH="20" HEIGHT="45">
+          <String ID="s_e107_hausnr" CONTENT="14" HPOS="946" VPOS="2611" WIDTH="20" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e107_nachname" HPOS="1000" VPOS="2614" WIDTH="135" HEIGHT="43">
+          <String ID="s_e107_nachname" CONTENT="Reitner" HPOS="1000" VPOS="2614" WIDTH="135" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e107_vorname" HPOS="1149" VPOS="2610" WIDTH="125" HEIGHT="48">
+          <String ID="s_e107_vorname" CONTENT="August" HPOS="1149" VPOS="2610" WIDTH="125" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e107_beruf" HPOS="1284" VPOS="2610" WIDTH="123" HEIGHT="49">
+          <String ID="s_e107_beruf" CONTENT="Sattler." HPOS="1284" VPOS="2610" WIDTH="123" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_108" TAGREFS="ORT_h_4af2455cab CERTAINTY_HOUSE_LEVEL" HPOS="998" VPOS="2647" WIDTH="448" HEIGHT="49">
+        <TextLine ID="e108_ort" HPOS="998" VPOS="2647" WIDTH="1" HEIGHT="45">
+          <String ID="s_e108_ort" CONTENT="Stadt Salzuflen" HPOS="998" VPOS="2647" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e108_strasse" HPOS="998" VPOS="2647" WIDTH="1" HEIGHT="45">
+          <String ID="s_e108_strasse" CONTENT="Untere Mühlenstraße" HPOS="998" VPOS="2647" WIDTH="1" HEIGHT="45" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e108_hausnr" HPOS="998" VPOS="2647" WIDTH="1" HEIGHT="45">
+          <String ID="s_e108_hausnr" CONTENT="14" HPOS="998" VPOS="2647" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e108_nachname" HPOS="998" VPOS="2651" WIDTH="94" HEIGHT="45">
+          <String ID="s_e108_nachname" CONTENT="Hüls" HPOS="998" VPOS="2651" WIDTH="94" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e108_vorname" HPOS="1105" VPOS="2649" WIDTH="105" HEIGHT="45">
+          <String ID="s_e108_vorname" CONTENT="Adolf" HPOS="1105" VPOS="2649" WIDTH="105" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e108_beruf" HPOS="1222" VPOS="2647" WIDTH="224" HEIGHT="45">
+          <String ID="s_e108_beruf" CONTENT="Zimmermann." HPOS="1222" VPOS="2647" WIDTH="224" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_109" TAGREFS="ORT_h_4af2455cab CERTAINTY_HOUSE_LEVEL" HPOS="997" VPOS="2684" WIDTH="450" HEIGHT="44">
+        <TextLine ID="e109_ort" HPOS="997" VPOS="2684" WIDTH="1" HEIGHT="44">
+          <String ID="s_e109_ort" CONTENT="Stadt Salzuflen" HPOS="997" VPOS="2684" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e109_strasse" HPOS="997" VPOS="2684" WIDTH="1" HEIGHT="44">
+          <String ID="s_e109_strasse" CONTENT="Untere Mühlenstraße" HPOS="997" VPOS="2684" WIDTH="1" HEIGHT="44" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e109_hausnr" HPOS="997" VPOS="2684" WIDTH="1" HEIGHT="44">
+          <String ID="s_e109_hausnr" CONTENT="14" HPOS="997" VPOS="2684" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e109_nachname" HPOS="997" VPOS="2687" WIDTH="107" HEIGHT="40">
+          <String ID="s_e109_nachname" CONTENT="Loges" HPOS="997" VPOS="2687" WIDTH="107" HEIGHT="40" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e109_vorname" HPOS="1116" VPOS="2687" WIDTH="126" HEIGHT="40">
+          <String ID="s_e109_vorname" CONTENT="August" HPOS="1116" VPOS="2687" WIDTH="126" HEIGHT="40" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e109_beruf" HPOS="1253" VPOS="2684" WIDTH="194" HEIGHT="44">
+          <String ID="s_e109_beruf" CONTENT="Stellmacher." HPOS="1253" VPOS="2684" WIDTH="194" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_110" TAGREFS="ORT_h_5e57c066c5 CERTAINTY_HOUSE_LEVEL" HPOS="948" VPOS="2726" WIDTH="671" HEIGHT="45">
+        <TextLine ID="e110_ort" HPOS="948" VPOS="2726" WIDTH="1" HEIGHT="45">
+          <String ID="s_e110_ort" CONTENT="Stadt Salzuflen" HPOS="948" VPOS="2726" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e110_strasse" HPOS="948" VPOS="2726" WIDTH="1" HEIGHT="45">
+          <String ID="s_e110_strasse" CONTENT="Untere Mühlenstraße" HPOS="948" VPOS="2726" WIDTH="1" HEIGHT="45" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e110_hausnr" HPOS="948" VPOS="2726" WIDTH="15" HEIGHT="38">
+          <String ID="s_e110_hausnr" CONTENT="16" HPOS="948" VPOS="2726" WIDTH="15" HEIGHT="38" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e110_nachname" HPOS="1000" VPOS="2726" WIDTH="265" HEIGHT="41">
+          <String ID="s_e110_nachname" CONTENT="Schmiedeskamp" HPOS="1000" VPOS="2726" WIDTH="265" HEIGHT="41" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e110_vorname" HPOS="1277" VPOS="2726" WIDTH="110" HEIGHT="42">
+          <String ID="s_e110_vorname" CONTENT="Wilh." HPOS="1277" VPOS="2726" WIDTH="110" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e110_beruf" HPOS="1401" VPOS="2726" WIDTH="218" HEIGHT="45">
+          <String ID="s_e110_beruf" CONTENT="Zimmermann." HPOS="1401" VPOS="2726" WIDTH="218" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_111" TAGREFS="ORT_h_71e8b7c98d CERTAINTY_HOUSE_LEVEL" HPOS="943" VPOS="2755" WIDTH="480" HEIGHT="52">
+        <TextLine ID="e111_ort" HPOS="943" VPOS="2755" WIDTH="1" HEIGHT="50">
+          <String ID="s_e111_ort" CONTENT="Stadt Salzuflen" HPOS="943" VPOS="2755" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e111_strasse" HPOS="943" VPOS="2755" WIDTH="1" HEIGHT="50">
+          <String ID="s_e111_strasse" CONTENT="Untere Mühlenstraße" HPOS="943" VPOS="2755" WIDTH="1" HEIGHT="50" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e111_hausnr" HPOS="943" VPOS="2760" WIDTH="18" HEIGHT="43">
+          <String ID="s_e111_hausnr" CONTENT="18" HPOS="943" VPOS="2760" WIDTH="18" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e111_nachname" HPOS="1000" VPOS="2757" WIDTH="99" HEIGHT="50">
+          <String ID="s_e111_nachname" CONTENT="Kühn" HPOS="1000" VPOS="2757" WIDTH="99" HEIGHT="50" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e111_vorname" HPOS="1113" VPOS="2755" WIDTH="124" HEIGHT="50">
+          <String ID="s_e111_vorname" CONTENT="Gustav" HPOS="1113" VPOS="2755" WIDTH="124" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e111_beruf" HPOS="1254" VPOS="2755" WIDTH="169" HEIGHT="50">
+          <String ID="s_e111_beruf" CONTENT="Fuhrmann." HPOS="1254" VPOS="2755" WIDTH="169" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_112" TAGREFS="ORT_h_71e8b7c98d CERTAINTY_HOUSE_LEVEL" HPOS="992" VPOS="2791" WIDTH="430" HEIGHT="48">
+        <TextLine ID="e112_ort" HPOS="992" VPOS="2791" WIDTH="1" HEIGHT="47">
+          <String ID="s_e112_ort" CONTENT="Stadt Salzuflen" HPOS="992" VPOS="2791" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e112_strasse" HPOS="992" VPOS="2791" WIDTH="1" HEIGHT="47">
+          <String ID="s_e112_strasse" CONTENT="Untere Mühlenstraße" HPOS="992" VPOS="2791" WIDTH="1" HEIGHT="47" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e112_hausnr" HPOS="992" VPOS="2791" WIDTH="1" HEIGHT="47">
+          <String ID="s_e112_hausnr" CONTENT="18" HPOS="992" VPOS="2791" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e112_nachname" HPOS="992" VPOS="2792" WIDTH="186" HEIGHT="47">
+          <String ID="s_e112_nachname" CONTENT="Obermeier" HPOS="992" VPOS="2792" WIDTH="186" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e112_vorname" HPOS="1191" VPOS="2791" WIDTH="85" HEIGHT="46">
+          <String ID="s_e112_vorname" CONTENT="Levi" HPOS="1191" VPOS="2791" WIDTH="85" HEIGHT="46" WC="0.90" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e112_beruf" HPOS="1289" VPOS="2791" WIDTH="133" HEIGHT="46">
+          <String ID="s_e112_beruf" CONTENT="Händler." HPOS="1289" VPOS="2791" WIDTH="133" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      </PrintSpace>
+    </Page>
+  </Layout>
+</alto>

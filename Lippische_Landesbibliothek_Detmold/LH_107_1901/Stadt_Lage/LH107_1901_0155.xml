@@ -1,0 +1,2437 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alto xmlns="http://www.loc.gov/standards/alto/ns-v4#"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v4# http://www.loc.gov/standards/alto/v4/alto-4-2.xsd">
+  <Description>
+    <MeasurementUnit>pixel</MeasurementUnit>
+    <sourceImageInformation>
+      <fileName>https://s2w.hbz-nrw.de/download/webcache/0/985071</fileName>
+    </sourceImageInformation>
+    <Processing ID="P1">
+      <processingCategory>contentGeneration</processingCategory>
+      <processingAgency>Nils Lüpke</processingAgency>
+      <processingStepDescription>Satzspiegel automatisch erkannt, Fraktur durch Kraken gelesen (hausliste), Korrektur gegen den Band</processingStepDescription>
+      <processingStepSettings>Engine: Kraken (austriannewspapers)</processingStepSettings>
+      <processingSoftware>
+        <softwareCreator>Nils Lüpke</softwareCreator>
+        <softwareName>ahnenforschung-owl.nilsluepke.de</softwareName>
+        <softwareVersion>Kraken</softwareVersion>
+        <applicationDescription>ahnenforschung-owl.nilsluepke.de</applicationDescription>
+      </processingSoftware>
+    </Processing>
+  </Description>
+  <Tags>
+    <OtherTag ID="SP_ort" TYPE="column" LABEL="Ort"/>
+    <OtherTag ID="SP_strasse" TYPE="column" LABEL="Straße"/>
+    <OtherTag ID="SP_hausnr" TYPE="column" LABEL="Haus-Nr."/>
+    <OtherTag ID="SP_eigentuemer" TYPE="column" LABEL="Eigentümer"/>
+    <OtherTag ID="SP_nachname" TYPE="column" LABEL="Name"/>
+    <OtherTag ID="SP_vorname" TYPE="column" LABEL="Vorname"/>
+    <OtherTag ID="SP_beruf" TYPE="column" LABEL="Stand oder Gewerbe"/>
+    <OtherTag ID="SP_zusatz" TYPE="column" LABEL="Zusatz"/>
+    <NamedEntityTag ID="ORT_h_066206a0c0" TYPE="location" LABEL="Mühlenstraße 3, Lage" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Mühlenstraße 3; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.987323,8.801386"/>
+    <NamedEntityTag ID="ORT_h_0abcfd1be4" TYPE="location" LABEL="Paulinenstraße 15, Lage" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Paulinenstraße 15; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.991944,8.798531"/>
+    <NamedEntityTag ID="ORT_h_0fe53fd30d" TYPE="location" LABEL="Paulinenstraße 4, Lage" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Paulinenstraße 4; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.992628,8.796126"/>
+    <NamedEntityTag ID="ORT_h_12805eae14" TYPE="location" LABEL="Mühlenstraße 20, Lage" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Mühlenstraße 20; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.987928,8.802045"/>
+    <NamedEntityTag ID="ORT_h_1b513aee1a" TYPE="location" LABEL="Mühlenstraße 15, Lage" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Mühlenstraße 15; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.987845,8.801668"/>
+    <NamedEntityTag ID="ORT_h_2fbc7792e0" TYPE="location" LABEL="Paulinenstraße 13, Lage" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Paulinenstraße 13; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.992353,8.797431"/>
+    <NamedEntityTag ID="ORT_h_3dfccee990" TYPE="location" LABEL="Paulinenstraße 3, Lage" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Paulinenstraße 3; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.992773,8.796519"/>
+    <NamedEntityTag ID="ORT_h_4209c0d778" TYPE="location" LABEL="Mühlenstraße 19, Lage" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Mühlenstraße 19; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.987993,8.801761"/>
+    <NamedEntityTag ID="ORT_h_4afcf865ff" TYPE="location" LABEL="Mühlenstraße 9, Lage" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Mühlenstraße 9; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.987558,8.801528"/>
+    <NamedEntityTag ID="ORT_h_59860c0b23" TYPE="location" LABEL="Paulinenstraße 11, Lage" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Paulinenstraße 11; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.992442,8.797308"/>
+    <NamedEntityTag ID="ORT_h_5a817b87a0" TYPE="location" LABEL="Paulinenstraße 14, Lage" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Paulinenstraße 14; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.992297,8.796996"/>
+    <NamedEntityTag ID="ORT_h_61b6cec85b" TYPE="location" LABEL="Paulinenstraße 6, Lage" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Paulinenstraße 6; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.992556,8.796406"/>
+    <NamedEntityTag ID="ORT_h_634dc281fc" TYPE="location" LABEL="Paulinenstraße 16, Lage" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Paulinenstraße 16; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.992177,8.797280"/>
+    <NamedEntityTag ID="ORT_h_6ec37fd139" TYPE="location" LABEL="Meierstraße 7, Lage" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Meierstraße 7; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.991935,8.794256"/>
+    <NamedEntityTag ID="ORT_h_71d0c3accc" TYPE="location" LABEL="Paulinenstraße 10, Lage" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Paulinenstraße 10; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.992429,8.796701"/>
+    <NamedEntityTag ID="ORT_h_7d69edd0d3" TYPE="location" LABEL="Paulinenstraße 12, Lage" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Paulinenstraße 12; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.992224,8.796744"/>
+    <NamedEntityTag ID="ORT_h_aca468511b" TYPE="location" LABEL="Mühlenstraße 11, Lage" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Mühlenstraße 11; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.987684,8.801573"/>
+    <NamedEntityTag ID="ORT_h_d5db282c76" TYPE="location" LABEL="Paulinenstraße 9, Lage" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Paulinenstraße 9; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.992519,8.797108"/>
+    <NamedEntityTag ID="ORT_h_d8592c94cd" TYPE="location" LABEL="Ottenhauser Straße 9, Lage" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Ottenhauserstraße 9; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.982761,8.805830"/>
+    <NamedEntityTag ID="ORT_h_d9517563eb" TYPE="location" LABEL="Ottenhauser Straße 11, Lage" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Ottenhauserstraße 11; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.982553,8.805663"/>
+    <NamedEntityTag ID="ORT_h_edc8fb6c91" TYPE="location" LABEL="Paulinenstraße 8, Lage" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Paulinenstraße 8; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.992463,8.796621"/>
+    <NamedEntityTag ID="ORT_h_f95b6e915d" TYPE="location" LABEL="Mühlenstraße 13, Lage" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Mühlenstraße 13; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.987738,8.801608"/>
+    <NamedEntityTag ID="ORT_h_faafa9216d" TYPE="location" LABEL="Paulinenstraße 7, Lage" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Paulinenstraße 7; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.992594,8.796897"/>
+    <NamedEntityTag ID="ORT_s_033a18bb69" TYPE="location" LABEL="Ohrser Straße, Lage" DESCRIPTION="nur Straße; 1901: Ohrserstraße 8; Hausnummer nicht gefunden; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.995563,8.747474"/>
+    <NamedEntityTag ID="ORT_s_1dd8cae003" TYPE="location" LABEL="Paulinenstraße, Lage" DESCRIPTION="nur Straße; 1901: Paulinenstraße 2; Hausnummer nicht gefunden; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.992462,8.796907"/>
+    <NamedEntityTag ID="ORT_s_1e45e81712" TYPE="location" LABEL="Meierstraße, Lage" DESCRIPTION="nur Straße; 1901: Meierstraße 12; Hausnummer nicht gefunden; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.991868,8.793829"/>
+    <NamedEntityTag ID="ORT_s_3075be870c" TYPE="location" LABEL="Paulinenstraße, Lage" DESCRIPTION="nur Straße; 1901: Paulinenstraße 1; Hausnummer nicht gefunden; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.992462,8.796907"/>
+    <NamedEntityTag ID="ORT_s_58cfb8efe5" TYPE="location" LABEL="Ohrser Straße, Lage" DESCRIPTION="nur Straße; 1901: Ohrserstraße 5; Hausnummer nicht gefunden; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.995563,8.747474"/>
+    <NamedEntityTag ID="ORT_s_7371c6ba53" TYPE="location" LABEL="Ohrser Straße, Lage" DESCRIPTION="nur Straße; 1901: Ohrserstraße 15; Hausnummer nicht gefunden; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.995563,8.747474"/>
+    <NamedEntityTag ID="ORT_s_7b1b7f32a2" TYPE="location" LABEL="Meierstraße, Lage" DESCRIPTION="nur Straße; 1901: Meierstraße 14; Hausnummer nicht gefunden; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.991868,8.793829"/>
+    <NamedEntityTag ID="ORT_s_7d2daee265" TYPE="location" LABEL="Paulinenstraße, Lage" DESCRIPTION="nur Straße; 1901: Paulinenstraße 5; Hausnummer nicht gefunden; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.992462,8.796907"/>
+    <NamedEntityTag ID="ORT_s_97a317b903" TYPE="location" LABEL="Meierstraße, Lage" DESCRIPTION="nur Straße; 1901: Meierstraße 9; Hausnummer nicht gefunden; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.991868,8.793829"/>
+    <NamedEntityTag ID="ORT_s_a34305b8e9" TYPE="location" LABEL="Ohrser Straße, Lage" DESCRIPTION="nur Straße; 1901: Ohrserstraße 1; Hausnummer nicht gefunden; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.995563,8.747474"/>
+    <NamedEntityTag ID="ORT_s_c9ec67c7c6" TYPE="location" LABEL="Ohrser Straße, Lage" DESCRIPTION="nur Straße; 1901: Ohrserstraße 3; Hausnummer nicht gefunden; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.995563,8.747474"/>
+    <NamedEntityTag ID="ORT_s_d22c4bb942" TYPE="location" LABEL="Meierstraße, Lage" DESCRIPTION="nur Straße; 1901: Meierstraße 10; Hausnummer nicht gefunden; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.991868,8.793829"/>
+    <NamedEntityTag ID="ORT_s_f78eb8ca86" TYPE="location" LABEL="Ohrser Straße, Lage" DESCRIPTION="nur Straße; 1901: Ohrserstraße 6; Hausnummer nicht gefunden; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.995563,8.747474"/>
+    <OtherTag ID="CERTAINTY_HOUSE_LEVEL" TYPE="certainty" LABEL="HOUSE_LEVEL"/>
+    <OtherTag ID="CERTAINTY_STREET_LEVEL" TYPE="certainty" LABEL="STREET_LEVEL"/>
+  </Tags>
+  <Layout>
+    <Page ID="seite_155" PRINTED_IMG_NR="145" PHYSICAL_IMG_NR="155" WIDTH="2315" HEIGHT="3060"
+          ACCURACY="97.7">
+      <PrintSpace HPOS="0" VPOS="0" WIDTH="2315" HEIGHT="3060">
+      <TextBlock ID="eintrag_0" TAGREFS="ORT_h_6ec37fd139 CERTAINTY_HOUSE_LEVEL" HPOS="216" VPOS="336" WIDTH="598" HEIGHT="66">
+        <TextLine ID="e0_ort" HPOS="216" VPOS="336" WIDTH="1" HEIGHT="58">
+          <String ID="s_e0_ort" CONTENT="Stadt Lage" HPOS="216" VPOS="336" WIDTH="1" HEIGHT="58" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e0_strasse" HPOS="216" VPOS="336" WIDTH="1" HEIGHT="58">
+          <String ID="s_e0_strasse" CONTENT="Meierstraße" HPOS="216" VPOS="336" WIDTH="1" HEIGHT="58" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e0_hausnr" HPOS="216" VPOS="336" WIDTH="3" HEIGHT="47">
+          <String ID="s_e0_hausnr" CONTENT="7" HPOS="216" VPOS="336" WIDTH="3" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e0_nachname" HPOS="242" VPOS="336" WIDTH="153" HEIGHT="58">
+          <String ID="s_e0_nachname" CONTENT="Schlüter" HPOS="242" VPOS="336" WIDTH="153" HEIGHT="58" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e0_vorname" HPOS="408" VPOS="342" WIDTH="128" HEIGHT="57">
+          <String ID="s_e0_vorname" CONTENT="Gustav" HPOS="408" VPOS="342" WIDTH="128" HEIGHT="57" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e0_beruf" HPOS="552" VPOS="348" WIDTH="262" HEIGHT="54">
+          <String ID="s_e0_beruf" CONTENT="Schneidermeister." HPOS="552" VPOS="348" WIDTH="262" HEIGHT="54" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_1" TAGREFS="ORT_h_6ec37fd139 CERTAINTY_HOUSE_LEVEL" HPOS="212" VPOS="372" WIDTH="479" HEIGHT="66">
+        <TextLine ID="e1_ort" HPOS="212" VPOS="372" WIDTH="1" HEIGHT="50">
+          <String ID="s_e1_ort" CONTENT="Stadt Lage" HPOS="212" VPOS="372" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e1_strasse" HPOS="212" VPOS="372" WIDTH="1" HEIGHT="50">
+          <String ID="s_e1_strasse" CONTENT="Meierstraße" HPOS="212" VPOS="372" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e1_hausnr" HPOS="212" VPOS="372" WIDTH="7" HEIGHT="44">
+          <String ID="s_e1_hausnr" CONTENT="7" HPOS="212" VPOS="372" WIDTH="7" HEIGHT="44" WC="0.50" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e1_nachname" HPOS="244" VPOS="380" WIDTH="148" HEIGHT="47">
+          <String ID="s_e1_nachname" CONTENT="Stöppler" HPOS="244" VPOS="380" WIDTH="148" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e1_vorname" HPOS="404" VPOS="386" WIDTH="155" HEIGHT="50">
+          <String ID="s_e1_vorname" CONTENT="Friedrich" HPOS="404" VPOS="386" WIDTH="155" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e1_beruf" HPOS="570" VPOS="392" WIDTH="121" HEIGHT="46">
+          <String ID="s_e1_beruf" CONTENT="Ziegler." HPOS="570" VPOS="392" WIDTH="121" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_2" TAGREFS="ORT_s_97a317b903 CERTAINTY_STREET_LEVEL" HPOS="210" VPOS="409" WIDTH="472" HEIGHT="63">
+        <TextLine ID="e2_ort" HPOS="210" VPOS="409" WIDTH="1" HEIGHT="56">
+          <String ID="s_e2_ort" CONTENT="Stadt Lage" HPOS="210" VPOS="409" WIDTH="1" HEIGHT="56" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e2_strasse" HPOS="210" VPOS="409" WIDTH="1" HEIGHT="56">
+          <String ID="s_e2_strasse" CONTENT="Meierstraße" HPOS="210" VPOS="409" WIDTH="1" HEIGHT="56" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e2_hausnr" HPOS="210" VPOS="409" WIDTH="3" HEIGHT="44">
+          <String ID="s_e2_hausnr" CONTENT="9" HPOS="210" VPOS="409" WIDTH="3" HEIGHT="44" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e2_nachname" HPOS="243" VPOS="413" WIDTH="124" HEIGHT="53">
+          <String ID="s_e2_nachname" CONTENT="Schlink" HPOS="243" VPOS="413" WIDTH="124" HEIGHT="53" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e2_vorname" HPOS="383" VPOS="416" WIDTH="145" HEIGHT="56">
+          <String ID="s_e2_vorname" CONTENT="Wilhelm" HPOS="383" VPOS="416" WIDTH="145" HEIGHT="56" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e2_beruf" HPOS="542" VPOS="425" WIDTH="140" HEIGHT="47">
+          <String ID="s_e2_beruf" CONTENT="Arbeiter." HPOS="542" VPOS="425" WIDTH="140" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_3" TAGREFS="ORT_s_97a317b903 CERTAINTY_STREET_LEVEL" HPOS="243" VPOS="452" WIDTH="543" HEIGHT="61">
+        <TextLine ID="e3_ort" HPOS="243" VPOS="452" WIDTH="1" HEIGHT="55">
+          <String ID="s_e3_ort" CONTENT="Stadt Lage" HPOS="243" VPOS="452" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e3_strasse" HPOS="243" VPOS="452" WIDTH="1" HEIGHT="55">
+          <String ID="s_e3_strasse" CONTENT="Meierstraße" HPOS="243" VPOS="452" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e3_hausnr" HPOS="243" VPOS="452" WIDTH="1" HEIGHT="55">
+          <String ID="s_e3_hausnr" CONTENT="9" HPOS="243" VPOS="452" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e3_nachname" HPOS="243" VPOS="452" WIDTH="141" HEIGHT="50">
+          <String ID="s_e3_nachname" CONTENT="Gröppel" HPOS="243" VPOS="452" WIDTH="141" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e3_vorname" HPOS="398" VPOS="460" WIDTH="118" HEIGHT="49">
+          <String ID="s_e3_vorname" CONTENT="Albert" HPOS="398" VPOS="460" WIDTH="118" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e3_beruf" HPOS="528" VPOS="458" WIDTH="258" HEIGHT="55">
+          <String ID="s_e3_beruf" CONTENT="Cigarrenmacher." HPOS="528" VPOS="458" WIDTH="258" HEIGHT="55" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_4" TAGREFS="ORT_s_d22c4bb942 CERTAINTY_STREET_LEVEL" HPOS="196" VPOS="483" WIDTH="430" HEIGHT="62">
+        <TextLine ID="e4_ort" HPOS="196" VPOS="483" WIDTH="1" HEIGHT="50">
+          <String ID="s_e4_ort" CONTENT="Stadt Lage" HPOS="196" VPOS="483" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e4_strasse" HPOS="196" VPOS="483" WIDTH="1" HEIGHT="50">
+          <String ID="s_e4_strasse" CONTENT="Meierstraße" HPOS="196" VPOS="483" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e4_hausnr" HPOS="196" VPOS="483" WIDTH="17" HEIGHT="48">
+          <String ID="s_e4_hausnr" CONTENT="10" HPOS="196" VPOS="483" WIDTH="17" HEIGHT="48" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e4_nachname" HPOS="241" VPOS="487" WIDTH="99" HEIGHT="48">
+          <String ID="s_e4_nachname" CONTENT="Dierk" HPOS="241" VPOS="487" WIDTH="99" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e4_vorname" HPOS="353" VPOS="490" WIDTH="141" HEIGHT="50">
+          <String ID="s_e4_vorname" CONTENT="Heinrich" HPOS="353" VPOS="490" WIDTH="141" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e4_beruf" HPOS="509" VPOS="495" WIDTH="117" HEIGHT="50">
+          <String ID="s_e4_beruf" CONTENT="Ziegler." HPOS="509" VPOS="495" WIDTH="117" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_5" TAGREFS="ORT_s_d22c4bb942 CERTAINTY_STREET_LEVEL" HPOS="245" VPOS="524" WIDTH="489" HEIGHT="54">
+        <TextLine ID="e5_ort" HPOS="245" VPOS="524" WIDTH="1" HEIGHT="46">
+          <String ID="s_e5_ort" CONTENT="Stadt Lage" HPOS="245" VPOS="524" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e5_strasse" HPOS="245" VPOS="524" WIDTH="1" HEIGHT="46">
+          <String ID="s_e5_strasse" CONTENT="Meierstraße" HPOS="245" VPOS="524" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e5_hausnr" HPOS="245" VPOS="524" WIDTH="1" HEIGHT="46">
+          <String ID="s_e5_hausnr" CONTENT="10" HPOS="245" VPOS="524" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e5_nachname" HPOS="245" VPOS="524" WIDTH="106" HEIGHT="45">
+          <String ID="s_e5_nachname" CONTENT="Meier" HPOS="245" VPOS="524" WIDTH="106" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e5_vorname" HPOS="362" VPOS="528" WIDTH="150" HEIGHT="46">
+          <String ID="s_e5_vorname" CONTENT="Johanne" HPOS="362" VPOS="528" WIDTH="150" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e5_beruf" HPOS="526" VPOS="533" WIDTH="208" HEIGHT="45">
+          <String ID="s_e5_beruf" CONTENT="Handelsfrau." HPOS="526" VPOS="533" WIDTH="208" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_6" TAGREFS="ORT_s_d22c4bb942 CERTAINTY_STREET_LEVEL" HPOS="242" VPOS="560" WIDTH="427" HEIGHT="58">
+        <TextLine ID="e6_ort" HPOS="242" VPOS="560" WIDTH="1" HEIGHT="49">
+          <String ID="s_e6_ort" CONTENT="Stadt Lage" HPOS="242" VPOS="560" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e6_strasse" HPOS="242" VPOS="560" WIDTH="1" HEIGHT="49">
+          <String ID="s_e6_strasse" CONTENT="Meierstraße" HPOS="242" VPOS="560" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e6_hausnr" HPOS="242" VPOS="560" WIDTH="1" HEIGHT="49">
+          <String ID="s_e6_hausnr" CONTENT="10" HPOS="242" VPOS="560" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e6_nachname" HPOS="242" VPOS="560" WIDTH="142" HEIGHT="49">
+          <String ID="s_e6_nachname" CONTENT="Stocksiek" HPOS="242" VPOS="560" WIDTH="142" HEIGHT="49" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e6_vorname" HPOS="396" VPOS="571" WIDTH="142" HEIGHT="44">
+          <String ID="s_e6_vorname" CONTENT="Heinrich" HPOS="396" VPOS="571" WIDTH="142" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e6_beruf" HPOS="553" VPOS="572" WIDTH="116" HEIGHT="46">
+          <String ID="s_e6_beruf" CONTENT="Ziegler." HPOS="553" VPOS="572" WIDTH="116" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_7" TAGREFS="ORT_s_1e45e81712 CERTAINTY_STREET_LEVEL" HPOS="194" VPOS="584" WIDTH="472" HEIGHT="68">
+        <TextLine ID="e7_ort" HPOS="194" VPOS="584" WIDTH="1" HEIGHT="51">
+          <String ID="s_e7_ort" CONTENT="Stadt Lage" HPOS="194" VPOS="584" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e7_strasse" HPOS="194" VPOS="584" WIDTH="1" HEIGHT="51">
+          <String ID="s_e7_strasse" CONTENT="Meierstraße" HPOS="194" VPOS="584" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e7_hausnr" HPOS="194" VPOS="584" WIDTH="19" HEIGHT="51">
+          <String ID="s_e7_hausnr" CONTENT="12" HPOS="194" VPOS="584" WIDTH="19" HEIGHT="51" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e7_nachname" HPOS="244" VPOS="596" WIDTH="114" HEIGHT="50">
+          <String ID="s_e7_nachname" CONTENT="Pieper" HPOS="244" VPOS="596" WIDTH="114" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e7_vorname" HPOS="369" VPOS="604" WIDTH="163" HEIGHT="48">
+          <String ID="s_e7_vorname" CONTENT="Hermann" HPOS="369" VPOS="604" WIDTH="163" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e7_beruf" HPOS="544" VPOS="606" WIDTH="122" HEIGHT="46">
+          <String ID="s_e7_beruf" CONTENT="Ziegler." HPOS="544" VPOS="606" WIDTH="122" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_8" TAGREFS="ORT_s_1e45e81712 CERTAINTY_STREET_LEVEL" HPOS="241" VPOS="632" WIDTH="376" HEIGHT="58">
+        <TextLine ID="e8_ort" HPOS="241" VPOS="632" WIDTH="1" HEIGHT="55">
+          <String ID="s_e8_ort" CONTENT="Stadt Lage" HPOS="241" VPOS="632" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e8_strasse" HPOS="241" VPOS="632" WIDTH="1" HEIGHT="55">
+          <String ID="s_e8_strasse" CONTENT="Meierstraße" HPOS="241" VPOS="632" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e8_hausnr" HPOS="241" VPOS="632" WIDTH="1" HEIGHT="55">
+          <String ID="s_e8_hausnr" CONTENT="12" HPOS="241" VPOS="632" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e8_nachname" HPOS="241" VPOS="632" WIDTH="90" HEIGHT="50">
+          <String ID="s_e8_nachname" CONTENT="Vogt" HPOS="241" VPOS="632" WIDTH="90" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e8_vorname" HPOS="340" VPOS="635" WIDTH="142" HEIGHT="55">
+          <String ID="s_e8_vorname" CONTENT="Heinrich" HPOS="340" VPOS="635" WIDTH="142" HEIGHT="55" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e8_beruf" HPOS="498" VPOS="640" WIDTH="119" HEIGHT="49">
+          <String ID="s_e8_beruf" CONTENT="Ziegler." HPOS="498" VPOS="640" WIDTH="119" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_9" TAGREFS="ORT_s_7b1b7f32a2 CERTAINTY_STREET_LEVEL" HPOS="193" VPOS="666" WIDTH="621" HEIGHT="64">
+        <TextLine ID="e9_ort" HPOS="193" VPOS="666" WIDTH="1" HEIGHT="54">
+          <String ID="s_e9_ort" CONTENT="Stadt Lage" HPOS="193" VPOS="666" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e9_strasse" HPOS="193" VPOS="666" WIDTH="1" HEIGHT="54">
+          <String ID="s_e9_strasse" CONTENT="Meierstraße" HPOS="193" VPOS="666" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e9_hausnr" HPOS="193" VPOS="666" WIDTH="18" HEIGHT="47">
+          <String ID="s_e9_hausnr" CONTENT="14" HPOS="193" VPOS="666" WIDTH="18" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e9_nachname" HPOS="244" VPOS="671" WIDTH="228" HEIGHT="54">
+          <String ID="s_e9_nachname" CONTENT="Grünnemann" HPOS="244" VPOS="671" WIDTH="228" HEIGHT="54" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e9_vorname" HPOS="485" VPOS="677" WIDTH="105" HEIGHT="53">
+          <String ID="s_e9_vorname" CONTENT="Adelf" HPOS="485" VPOS="677" WIDTH="105" HEIGHT="53" WC="0.90" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e9_beruf" HPOS="603" VPOS="676" WIDTH="211" HEIGHT="54">
+          <String ID="s_e9_beruf" CONTENT="Malermeister." HPOS="603" VPOS="676" WIDTH="211" HEIGHT="54" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_10" HPOS="385" VPOS="760" WIDTH="1" HEIGHT="66">
+        <TextLine ID="e10_ort" HPOS="385" VPOS="760" WIDTH="1" HEIGHT="66">
+          <String ID="s_e10_ort" CONTENT="Stadt Lage" HPOS="385" VPOS="760" WIDTH="1" HEIGHT="66" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_11" TAGREFS="ORT_h_066206a0c0 CERTAINTY_HOUSE_LEVEL" HPOS="204" VPOS="808" WIDTH="435" HEIGHT="62">
+        <TextLine ID="e11_ort" HPOS="204" VPOS="808" WIDTH="1" HEIGHT="58">
+          <String ID="s_e11_ort" CONTENT="Stadt Lage" HPOS="204" VPOS="808" WIDTH="1" HEIGHT="58" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e11_strasse" HPOS="204" VPOS="808" WIDTH="1" HEIGHT="58">
+          <String ID="s_e11_strasse" CONTENT="Mühlenstraße" HPOS="204" VPOS="808" WIDTH="1" HEIGHT="58" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e11_hausnr" HPOS="204" VPOS="808" WIDTH="3" HEIGHT="47">
+          <String ID="s_e11_hausnr" CONTENT="3" HPOS="204" VPOS="808" WIDTH="3" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e11_nachname" HPOS="240" VPOS="808" WIDTH="108" HEIGHT="53">
+          <String ID="s_e11_nachname" CONTENT="Kanne" HPOS="240" VPOS="808" WIDTH="108" HEIGHT="53" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e11_vorname" HPOS="361" VPOS="809" WIDTH="138" HEIGHT="58">
+          <String ID="s_e11_vorname" CONTENT="Heinrich" HPOS="361" VPOS="809" WIDTH="138" HEIGHT="58" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e11_beruf" HPOS="519" VPOS="814" WIDTH="120" HEIGHT="56">
+          <String ID="s_e11_beruf" CONTENT="Ziegler." HPOS="519" VPOS="814" WIDTH="120" HEIGHT="56" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_12" TAGREFS="ORT_h_066206a0c0 CERTAINTY_HOUSE_LEVEL" HPOS="242" VPOS="845" WIDTH="520" HEIGHT="55">
+        <TextLine ID="e12_ort" HPOS="242" VPOS="845" WIDTH="1" HEIGHT="49">
+          <String ID="s_e12_ort" CONTENT="Stadt Lage" HPOS="242" VPOS="845" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e12_strasse" HPOS="242" VPOS="845" WIDTH="1" HEIGHT="49">
+          <String ID="s_e12_strasse" CONTENT="Mühlenstraße" HPOS="242" VPOS="845" WIDTH="1" HEIGHT="49" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e12_hausnr" HPOS="242" VPOS="845" WIDTH="1" HEIGHT="49">
+          <String ID="s_e12_hausnr" CONTENT="3" HPOS="242" VPOS="845" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e12_nachname" HPOS="242" VPOS="845" WIDTH="115" HEIGHT="49">
+          <String ID="s_e12_nachname" CONTENT="Kanne" HPOS="242" VPOS="845" WIDTH="115" HEIGHT="49" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e12_vorname" HPOS="372" VPOS="849" WIDTH="161" HEIGHT="48">
+          <String ID="s_e12_vorname" CONTENT="Christian" HPOS="372" VPOS="849" WIDTH="161" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e12_beruf" HPOS="548" VPOS="854" WIDTH="214" HEIGHT="46">
+          <String ID="s_e12_beruf" CONTENT="Ziegelmeister." HPOS="548" VPOS="854" WIDTH="214" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_13" TAGREFS="ORT_h_066206a0c0 CERTAINTY_HOUSE_LEVEL" HPOS="240" VPOS="884" WIDTH="430" HEIGHT="58">
+        <TextLine ID="e13_ort" HPOS="240" VPOS="884" WIDTH="1" HEIGHT="51">
+          <String ID="s_e13_ort" CONTENT="Stadt Lage" HPOS="240" VPOS="884" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e13_strasse" HPOS="240" VPOS="884" WIDTH="1" HEIGHT="51">
+          <String ID="s_e13_strasse" CONTENT="Mühlenstraße" HPOS="240" VPOS="884" WIDTH="1" HEIGHT="51" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e13_hausnr" HPOS="240" VPOS="884" WIDTH="1" HEIGHT="51">
+          <String ID="s_e13_hausnr" CONTENT="3" HPOS="240" VPOS="884" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e13_nachname" HPOS="240" VPOS="884" WIDTH="144" HEIGHT="49">
+          <String ID="s_e13_nachname" CONTENT="Lehbrink" HPOS="240" VPOS="884" WIDTH="144" HEIGHT="49" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e13_vorname" HPOS="396" VPOS="889" WIDTH="141" HEIGHT="51">
+          <String ID="s_e13_vorname" CONTENT="Heinrich" HPOS="396" VPOS="889" WIDTH="141" HEIGHT="51" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e13_beruf" HPOS="552" VPOS="896" WIDTH="118" HEIGHT="46">
+          <String ID="s_e13_beruf" CONTENT="Ziegler." HPOS="552" VPOS="896" WIDTH="118" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_14" TAGREFS="ORT_h_066206a0c0 CERTAINTY_HOUSE_LEVEL" HPOS="238" VPOS="918" WIDTH="566" HEIGHT="64">
+        <TextLine ID="e14_ort" HPOS="238" VPOS="918" WIDTH="1" HEIGHT="54">
+          <String ID="s_e14_ort" CONTENT="Stadt Lage" HPOS="238" VPOS="918" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e14_strasse" HPOS="238" VPOS="918" WIDTH="1" HEIGHT="54">
+          <String ID="s_e14_strasse" CONTENT="Mühlenstraße" HPOS="238" VPOS="918" WIDTH="1" HEIGHT="54" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e14_hausnr" HPOS="238" VPOS="918" WIDTH="1" HEIGHT="54">
+          <String ID="s_e14_hausnr" CONTENT="3" HPOS="238" VPOS="918" WIDTH="1" HEIGHT="54" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e14_nachname" HPOS="238" VPOS="918" WIDTH="179" HEIGHT="54">
+          <String ID="s_e14_nachname" CONTENT="Esselmann" HPOS="238" VPOS="918" WIDTH="179" HEIGHT="54" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e14_vorname" HPOS="434" VPOS="924" WIDTH="147" HEIGHT="52">
+          <String ID="s_e14_vorname" CONTENT="Gottlieb" HPOS="434" VPOS="924" WIDTH="147" HEIGHT="52" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e14_beruf" HPOS="594" VPOS="928" WIDTH="210" HEIGHT="54">
+          <String ID="s_e14_beruf" CONTENT="Ziegelmeister." HPOS="594" VPOS="928" WIDTH="210" HEIGHT="54" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_15" TAGREFS="ORT_h_066206a0c0 CERTAINTY_HOUSE_LEVEL" HPOS="240" VPOS="955" WIDTH="356" HEIGHT="56">
+        <TextLine ID="e15_ort" HPOS="240" VPOS="955" WIDTH="1" HEIGHT="51">
+          <String ID="s_e15_ort" CONTENT="Stadt Lage" HPOS="240" VPOS="955" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e15_strasse" HPOS="240" VPOS="955" WIDTH="1" HEIGHT="51">
+          <String ID="s_e15_strasse" CONTENT="Mühlenstraße" HPOS="240" VPOS="955" WIDTH="1" HEIGHT="51" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e15_hausnr" HPOS="240" VPOS="955" WIDTH="1" HEIGHT="51">
+          <String ID="s_e15_hausnr" CONTENT="3" HPOS="240" VPOS="955" WIDTH="1" HEIGHT="51" WC="0.50" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e15_nachname" HPOS="240" VPOS="955" WIDTH="81" HEIGHT="49">
+          <String ID="s_e15_nachname" CONTENT="Siek" HPOS="240" VPOS="955" WIDTH="81" HEIGHT="49" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e15_vorname" HPOS="332" VPOS="960" WIDTH="134" HEIGHT="51">
+          <String ID="s_e15_vorname" CONTENT="Ludwig" HPOS="332" VPOS="960" WIDTH="134" HEIGHT="51" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e15_beruf" HPOS="478" VPOS="966" WIDTH="118" HEIGHT="45">
+          <String ID="s_e15_beruf" CONTENT="Ziegler." HPOS="478" VPOS="966" WIDTH="118" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_16" TAGREFS="ORT_h_066206a0c0 CERTAINTY_HOUSE_LEVEL" HPOS="236" VPOS="992" WIDTH="473" HEIGHT="61">
+        <TextLine ID="e16_ort" HPOS="236" VPOS="992" WIDTH="1" HEIGHT="54">
+          <String ID="s_e16_ort" CONTENT="Stadt Lage" HPOS="236" VPOS="992" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e16_strasse" HPOS="236" VPOS="992" WIDTH="1" HEIGHT="54">
+          <String ID="s_e16_strasse" CONTENT="Mühlenstraße" HPOS="236" VPOS="992" WIDTH="1" HEIGHT="54" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e16_hausnr" HPOS="236" VPOS="992" WIDTH="1" HEIGHT="54">
+          <String ID="s_e16_hausnr" CONTENT="3" HPOS="236" VPOS="992" WIDTH="1" HEIGHT="54" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e16_nachname" HPOS="236" VPOS="992" WIDTH="182" HEIGHT="54">
+          <String ID="s_e16_nachname" CONTENT="Molkenbur" HPOS="236" VPOS="992" WIDTH="182" HEIGHT="54" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e16_vorname" HPOS="430" VPOS="998" WIDTH="147" HEIGHT="50">
+          <String ID="s_e16_vorname" CONTENT="Wilhelm" HPOS="430" VPOS="998" WIDTH="147" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e16_beruf" HPOS="593" VPOS="1003" WIDTH="116" HEIGHT="50">
+          <String ID="s_e16_beruf" CONTENT="Ziegler." HPOS="593" VPOS="1003" WIDTH="116" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_17" TAGREFS="ORT_h_4afcf865ff CERTAINTY_HOUSE_LEVEL" HPOS="204" VPOS="1024" WIDTH="382" HEIGHT="60">
+        <TextLine ID="e17_ort" HPOS="204" VPOS="1024" WIDTH="1" HEIGHT="54">
+          <String ID="s_e17_ort" CONTENT="Stadt Lage" HPOS="204" VPOS="1024" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e17_strasse" HPOS="204" VPOS="1024" WIDTH="1" HEIGHT="54">
+          <String ID="s_e17_strasse" CONTENT="Mühlenstraße" HPOS="204" VPOS="1024" WIDTH="1" HEIGHT="54" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e17_hausnr" HPOS="204" VPOS="1024" WIDTH="3" HEIGHT="44">
+          <String ID="s_e17_hausnr" CONTENT="9" HPOS="204" VPOS="1024" WIDTH="3" HEIGHT="44" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e17_nachname" HPOS="236" VPOS="1025" WIDTH="119" HEIGHT="54">
+          <String ID="s_e17_nachname" CONTENT="Reuter" HPOS="236" VPOS="1025" WIDTH="119" HEIGHT="54" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e17_vorname" HPOS="368" VPOS="1030" WIDTH="85" HEIGHT="54">
+          <String ID="s_e17_vorname" CONTENT="Fritz" HPOS="368" VPOS="1030" WIDTH="85" HEIGHT="54" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e17_beruf" HPOS="469" VPOS="1033" WIDTH="117" HEIGHT="50">
+          <String ID="s_e17_beruf" CONTENT="Ziegler." HPOS="469" VPOS="1033" WIDTH="117" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_18" TAGREFS="ORT_h_4afcf865ff CERTAINTY_HOUSE_LEVEL" HPOS="239" VPOS="1067" WIDTH="351" HEIGHT="51">
+        <TextLine ID="e18_ort" HPOS="239" VPOS="1067" WIDTH="1" HEIGHT="50">
+          <String ID="s_e18_ort" CONTENT="Stadt Lage" HPOS="239" VPOS="1067" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e18_strasse" HPOS="239" VPOS="1067" WIDTH="1" HEIGHT="50">
+          <String ID="s_e18_strasse" CONTENT="Mühlenstraße" HPOS="239" VPOS="1067" WIDTH="1" HEIGHT="50" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e18_hausnr" HPOS="239" VPOS="1067" WIDTH="1" HEIGHT="50">
+          <String ID="s_e18_hausnr" CONTENT="9" HPOS="239" VPOS="1067" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e18_nachname" HPOS="239" VPOS="1067" WIDTH="122" HEIGHT="50">
+          <String ID="s_e18_nachname" CONTENT="Krohne" HPOS="239" VPOS="1067" WIDTH="122" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e18_vorname" HPOS="372" VPOS="1072" WIDTH="86" HEIGHT="46">
+          <String ID="s_e18_vorname" CONTENT="Fritz" HPOS="372" VPOS="1072" WIDTH="86" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e18_beruf" HPOS="469" VPOS="1076" WIDTH="121" HEIGHT="42">
+          <String ID="s_e18_beruf" CONTENT="Ziegler." HPOS="469" VPOS="1076" WIDTH="121" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_19" TAGREFS="ORT_h_4afcf865ff CERTAINTY_HOUSE_LEVEL" HPOS="238" VPOS="1103" WIDTH="371" HEIGHT="58">
+        <TextLine ID="e19_ort" HPOS="238" VPOS="1103" WIDTH="1" HEIGHT="51">
+          <String ID="s_e19_ort" CONTENT="Stadt Lage" HPOS="238" VPOS="1103" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e19_strasse" HPOS="238" VPOS="1103" WIDTH="1" HEIGHT="51">
+          <String ID="s_e19_strasse" CONTENT="Mühlenstraße" HPOS="238" VPOS="1103" WIDTH="1" HEIGHT="51" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e19_hausnr" HPOS="238" VPOS="1103" WIDTH="1" HEIGHT="51">
+          <String ID="s_e19_hausnr" CONTENT="9" HPOS="238" VPOS="1103" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e19_nachname" HPOS="238" VPOS="1103" WIDTH="125" HEIGHT="51">
+          <String ID="s_e19_nachname" CONTENT="Krüger" HPOS="238" VPOS="1103" WIDTH="125" HEIGHT="51" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e19_vorname" HPOS="374" VPOS="1108" WIDTH="98" HEIGHT="50">
+          <String ID="s_e19_vorname" CONTENT="Ernst" HPOS="374" VPOS="1108" WIDTH="98" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e19_beruf" HPOS="484" VPOS="1112" WIDTH="125" HEIGHT="49">
+          <String ID="s_e19_beruf" CONTENT="Ziegler." HPOS="484" VPOS="1112" WIDTH="125" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_20" TAGREFS="ORT_h_aca468511b CERTAINTY_HOUSE_LEVEL" HPOS="192" VPOS="1133" WIDTH="470" HEIGHT="61">
+        <TextLine ID="e20_ort" HPOS="192" VPOS="1133" WIDTH="1" HEIGHT="55">
+          <String ID="s_e20_ort" CONTENT="Stadt Lage" HPOS="192" VPOS="1133" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e20_strasse" HPOS="192" VPOS="1133" WIDTH="1" HEIGHT="55">
+          <String ID="s_e20_strasse" CONTENT="Mühlenstraße" HPOS="192" VPOS="1133" WIDTH="1" HEIGHT="55" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e20_hausnr" HPOS="192" VPOS="1133" WIDTH="18" HEIGHT="45">
+          <String ID="s_e20_hausnr" CONTENT="11" HPOS="192" VPOS="1133" WIDTH="18" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e20_nachname" HPOS="237" VPOS="1136" WIDTH="193" HEIGHT="55">
+          <String ID="s_e20_nachname" CONTENT="Linnemann" HPOS="237" VPOS="1136" WIDTH="193" HEIGHT="55" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e20_vorname" HPOS="443" VPOS="1142" WIDTH="85" HEIGHT="52">
+          <String ID="s_e20_vorname" CONTENT="Fritz" HPOS="443" VPOS="1142" WIDTH="85" HEIGHT="52" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e20_beruf" HPOS="544" VPOS="1146" WIDTH="118" HEIGHT="46">
+          <String ID="s_e20_beruf" CONTENT="Ziegler." HPOS="544" VPOS="1146" WIDTH="118" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_21" TAGREFS="ORT_h_aca468511b CERTAINTY_HOUSE_LEVEL" HPOS="236" VPOS="1173" WIDTH="463" HEIGHT="55">
+        <TextLine ID="e21_ort" HPOS="236" VPOS="1173" WIDTH="1" HEIGHT="53">
+          <String ID="s_e21_ort" CONTENT="Stadt Lage" HPOS="236" VPOS="1173" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e21_strasse" HPOS="236" VPOS="1173" WIDTH="1" HEIGHT="53">
+          <String ID="s_e21_strasse" CONTENT="Mühlenstraße" HPOS="236" VPOS="1173" WIDTH="1" HEIGHT="53" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e21_hausnr" HPOS="236" VPOS="1173" WIDTH="1" HEIGHT="53">
+          <String ID="s_e21_hausnr" CONTENT="11" HPOS="236" VPOS="1173" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e21_nachname" HPOS="236" VPOS="1173" WIDTH="155" HEIGHT="53">
+          <String ID="s_e21_nachname" CONTENT="Barthold" HPOS="236" VPOS="1173" WIDTH="155" HEIGHT="53" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e21_vorname" HPOS="404" VPOS="1181" WIDTH="142" HEIGHT="46">
+          <String ID="s_e21_vorname" CONTENT="Heinrich" HPOS="404" VPOS="1181" WIDTH="142" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e21_beruf" HPOS="558" VPOS="1180" WIDTH="141" HEIGHT="48">
+          <String ID="s_e21_beruf" CONTENT="Arbeiter." HPOS="558" VPOS="1180" WIDTH="141" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_22" TAGREFS="ORT_h_f95b6e915d CERTAINTY_HOUSE_LEVEL" HPOS="186" VPOS="1197" WIDTH="543" HEIGHT="71">
+        <TextLine ID="e22_ort" HPOS="186" VPOS="1197" WIDTH="1" HEIGHT="60">
+          <String ID="s_e22_ort" CONTENT="Stadt Lage" HPOS="186" VPOS="1197" WIDTH="1" HEIGHT="60" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e22_strasse" HPOS="186" VPOS="1197" WIDTH="1" HEIGHT="60">
+          <String ID="s_e22_strasse" CONTENT="Mühlenstraße" HPOS="186" VPOS="1197" WIDTH="1" HEIGHT="60" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e22_hausnr" HPOS="186" VPOS="1197" WIDTH="24" HEIGHT="60">
+          <String ID="s_e22_hausnr" CONTENT="13" HPOS="186" VPOS="1197" WIDTH="24" HEIGHT="60" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e22_nachname" HPOS="239" VPOS="1216" WIDTH="184" HEIGHT="50">
+          <String ID="s_e22_nachname" CONTENT="Multhaupt" HPOS="239" VPOS="1216" WIDTH="184" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e22_vorname" HPOS="440" VPOS="1216" WIDTH="154" HEIGHT="51">
+          <String ID="s_e22_vorname" CONTENT="Wilhelm" HPOS="440" VPOS="1216" WIDTH="154" HEIGHT="51" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e22_beruf" HPOS="612" VPOS="1218" WIDTH="117" HEIGHT="50">
+          <String ID="s_e22_beruf" CONTENT="Ziegler." HPOS="612" VPOS="1218" WIDTH="117" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_23" TAGREFS="ORT_h_f95b6e915d CERTAINTY_HOUSE_LEVEL" HPOS="234" VPOS="1245" WIDTH="582" HEIGHT="61">
+        <TextLine ID="e23_ort" HPOS="234" VPOS="1245" WIDTH="1" HEIGHT="51">
+          <String ID="s_e23_ort" CONTENT="Stadt Lage" HPOS="234" VPOS="1245" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e23_strasse" HPOS="234" VPOS="1245" WIDTH="1" HEIGHT="51">
+          <String ID="s_e23_strasse" CONTENT="Mühlenstraße" HPOS="234" VPOS="1245" WIDTH="1" HEIGHT="51" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e23_hausnr" HPOS="234" VPOS="1245" WIDTH="1" HEIGHT="51">
+          <String ID="s_e23_hausnr" CONTENT="13" HPOS="234" VPOS="1245" WIDTH="1" HEIGHT="51" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e23_nachname" HPOS="234" VPOS="1245" WIDTH="170" HEIGHT="50">
+          <String ID="s_e23_nachname" CONTENT="Beckmann" HPOS="234" VPOS="1245" WIDTH="170" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e23_vorname" HPOS="420" VPOS="1249" WIDTH="156" HEIGHT="51">
+          <String ID="s_e23_vorname" CONTENT="Friedrich" HPOS="420" VPOS="1249" WIDTH="156" HEIGHT="51" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e23_beruf" HPOS="588" VPOS="1255" WIDTH="228" HEIGHT="51">
+          <String ID="s_e23_beruf" CONTENT="Zimmermann." HPOS="588" VPOS="1255" WIDTH="228" HEIGHT="51" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_24" TAGREFS="ORT_h_1b513aee1a CERTAINTY_HOUSE_LEVEL" HPOS="236" VPOS="1286" WIDTH="509" HEIGHT="54">
+        <TextLine ID="e24_ort" HPOS="236" VPOS="1286" WIDTH="1" HEIGHT="48">
+          <String ID="s_e24_ort" CONTENT="Stadt Lage" HPOS="236" VPOS="1286" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e24_strasse" HPOS="236" VPOS="1286" WIDTH="1" HEIGHT="48">
+          <String ID="s_e24_strasse" CONTENT="Mühlenstraße" HPOS="236" VPOS="1286" WIDTH="1" HEIGHT="48" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e24_hausnr" HPOS="236" VPOS="1286" WIDTH="1" HEIGHT="48">
+          <String ID="s_e24_hausnr" CONTENT="15" HPOS="236" VPOS="1286" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e24_nachname" HPOS="236" VPOS="1286" WIDTH="221" HEIGHT="48">
+          <String ID="s_e24_nachname" CONTENT="Hempelmann" HPOS="236" VPOS="1286" WIDTH="221" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e24_vorname" HPOS="472" VPOS="1292" WIDTH="137" HEIGHT="45">
+          <String ID="s_e24_vorname" CONTENT="Dietrich" HPOS="472" VPOS="1292" WIDTH="137" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e24_beruf" HPOS="623" VPOS="1296" WIDTH="122" HEIGHT="44">
+          <String ID="s_e24_beruf" CONTENT="Ziegler." HPOS="623" VPOS="1296" WIDTH="122" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_25" TAGREFS="ORT_h_1b513aee1a CERTAINTY_HOUSE_LEVEL" HPOS="232" VPOS="1318" WIDTH="596" HEIGHT="58">
+        <TextLine ID="e25_ort" HPOS="232" VPOS="1318" WIDTH="1" HEIGHT="54">
+          <String ID="s_e25_ort" CONTENT="Stadt Lage" HPOS="232" VPOS="1318" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e25_strasse" HPOS="232" VPOS="1318" WIDTH="1" HEIGHT="54">
+          <String ID="s_e25_strasse" CONTENT="Mühlenstraße" HPOS="232" VPOS="1318" WIDTH="1" HEIGHT="54" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e25_hausnr" HPOS="232" VPOS="1318" WIDTH="1" HEIGHT="54">
+          <String ID="s_e25_hausnr" CONTENT="15" HPOS="232" VPOS="1318" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e25_nachname" HPOS="232" VPOS="1318" WIDTH="167" HEIGHT="54">
+          <String ID="s_e25_nachname" CONTENT="Neumann" HPOS="232" VPOS="1318" WIDTH="167" HEIGHT="54" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e25_vorname" HPOS="412" VPOS="1323" WIDTH="154" HEIGHT="53">
+          <String ID="s_e25_vorname" CONTENT="Wilhelm" HPOS="412" VPOS="1323" WIDTH="154" HEIGHT="53" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e25_beruf" HPOS="579" VPOS="1329" WIDTH="249" HEIGHT="46">
+          <String ID="s_e25_beruf" CONTENT="Brunnenbohrer." HPOS="579" VPOS="1329" WIDTH="249" HEIGHT="46" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_26" TAGREFS="ORT_h_1b513aee1a CERTAINTY_HOUSE_LEVEL" HPOS="234" VPOS="1357" WIDTH="434" HEIGHT="53">
+        <TextLine ID="e26_ort" HPOS="234" VPOS="1357" WIDTH="1" HEIGHT="47">
+          <String ID="s_e26_ort" CONTENT="Stadt Lage" HPOS="234" VPOS="1357" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e26_strasse" HPOS="234" VPOS="1357" WIDTH="1" HEIGHT="47">
+          <String ID="s_e26_strasse" CONTENT="Mühlenstraße" HPOS="234" VPOS="1357" WIDTH="1" HEIGHT="47" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e26_hausnr" HPOS="234" VPOS="1357" WIDTH="1" HEIGHT="47">
+          <String ID="s_e26_hausnr" CONTENT="15" HPOS="234" VPOS="1357" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e26_nachname" HPOS="234" VPOS="1357" WIDTH="174" HEIGHT="46">
+          <String ID="s_e26_nachname" CONTENT="Wallbaum" HPOS="234" VPOS="1357" WIDTH="174" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e26_vorname" HPOS="419" VPOS="1360" WIDTH="151" HEIGHT="47">
+          <String ID="s_e26_vorname" CONTENT="Johanne" HPOS="419" VPOS="1360" WIDTH="151" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e26_beruf" HPOS="583" VPOS="1366" WIDTH="85" HEIGHT="44">
+          <String ID="s_e26_beruf" CONTENT="Wwe." HPOS="583" VPOS="1366" WIDTH="85" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_27" TAGREFS="ORT_h_1b513aee1a CERTAINTY_HOUSE_LEVEL" HPOS="460" VPOS="1396" WIDTH="369" HEIGHT="68">
+        <TextLine ID="e27_ort" HPOS="460" VPOS="1396" WIDTH="1" HEIGHT="65">
+          <String ID="s_e27_ort" CONTENT="Stadt Lage" HPOS="460" VPOS="1396" WIDTH="1" HEIGHT="65" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e27_strasse" HPOS="460" VPOS="1396" WIDTH="1" HEIGHT="65">
+          <String ID="s_e27_strasse" CONTENT="Mühlenstraße" HPOS="460" VPOS="1396" WIDTH="1" HEIGHT="65" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e27_hausnr" HPOS="460" VPOS="1396" WIDTH="1" HEIGHT="65">
+          <String ID="s_e27_hausnr" CONTENT="15" HPOS="460" VPOS="1396" WIDTH="1" HEIGHT="65" WC="1.00" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e27_nachname" HPOS="460" VPOS="1396" WIDTH="1" HEIGHT="65">
+          <String ID="s_e27_nachname" CONTENT="17 18 Wedegärtner" HPOS="460" VPOS="1396" WIDTH="1" HEIGHT="65" WC="0.70" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e27_vorname" HPOS="460" VPOS="1396" WIDTH="146" HEIGHT="58">
+          <String ID="s_e27_vorname" CONTENT="Wilhelm" HPOS="460" VPOS="1396" WIDTH="146" HEIGHT="58" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e27_beruf" HPOS="621" VPOS="1399" WIDTH="208" HEIGHT="65">
+          <String ID="s_e27_beruf" CONTENT="Ziegelmeister." HPOS="621" VPOS="1399" WIDTH="208" HEIGHT="65" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_28" TAGREFS="ORT_h_1b513aee1a CERTAINTY_HOUSE_LEVEL" HPOS="232" VPOS="1427" WIDTH="326" HEIGHT="57">
+        <TextLine ID="e28_ort" HPOS="232" VPOS="1427" WIDTH="1" HEIGHT="51">
+          <String ID="s_e28_ort" CONTENT="Stadt Lage" HPOS="232" VPOS="1427" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e28_strasse" HPOS="232" VPOS="1427" WIDTH="1" HEIGHT="51">
+          <String ID="s_e28_strasse" CONTENT="Mühlenstraße" HPOS="232" VPOS="1427" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e28_hausnr" HPOS="232" VPOS="1427" WIDTH="1" HEIGHT="51">
+          <String ID="s_e28_hausnr" CONTENT="15" HPOS="232" VPOS="1427" WIDTH="1" HEIGHT="51" WC="0.50" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e28_nachname" HPOS="232" VPOS="1427" WIDTH="98" HEIGHT="50">
+          <String ID="s_e28_nachname" CONTENT="Neese" HPOS="232" VPOS="1427" WIDTH="98" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e28_vorname" HPOS="344" VPOS="1430" WIDTH="82" HEIGHT="51">
+          <String ID="s_e28_vorname" CONTENT="Fritz" HPOS="344" VPOS="1430" WIDTH="82" HEIGHT="51" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e28_beruf" HPOS="444" VPOS="1433" WIDTH="114" HEIGHT="51">
+          <String ID="s_e28_beruf" CONTENT="Ziegler." HPOS="444" VPOS="1433" WIDTH="114" HEIGHT="51" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_29" TAGREFS="ORT_h_4209c0d778 CERTAINTY_HOUSE_LEVEL" HPOS="233" VPOS="1463" WIDTH="481" HEIGHT="63">
+        <TextLine ID="e29_ort" HPOS="233" VPOS="1463" WIDTH="1" HEIGHT="57">
+          <String ID="s_e29_ort" CONTENT="Stadt Lage" HPOS="233" VPOS="1463" WIDTH="1" HEIGHT="57" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e29_strasse" HPOS="233" VPOS="1463" WIDTH="1" HEIGHT="57">
+          <String ID="s_e29_strasse" CONTENT="Mühlenstraße" HPOS="233" VPOS="1463" WIDTH="1" HEIGHT="57" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e29_hausnr" HPOS="233" VPOS="1463" WIDTH="1" HEIGHT="57">
+          <String ID="s_e29_hausnr" CONTENT="19" HPOS="233" VPOS="1463" WIDTH="1" HEIGHT="57" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e29_nachname" HPOS="233" VPOS="1463" WIDTH="190" HEIGHT="57">
+          <String ID="s_e29_nachname" CONTENT="Hausstätter" HPOS="233" VPOS="1463" WIDTH="190" HEIGHT="57" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e29_vorname" HPOS="437" VPOS="1469" WIDTH="142" HEIGHT="54">
+          <String ID="s_e29_vorname" CONTENT="Heinrich" HPOS="437" VPOS="1469" WIDTH="142" HEIGHT="54" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e29_beruf" HPOS="596" VPOS="1472" WIDTH="118" HEIGHT="54">
+          <String ID="s_e29_beruf" CONTENT="Ziegler." HPOS="596" VPOS="1472" WIDTH="118" HEIGHT="54" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_30" TAGREFS="ORT_h_12805eae14 CERTAINTY_HOUSE_LEVEL" HPOS="232" VPOS="1536" WIDTH="502" HEIGHT="57">
+        <TextLine ID="e30_ort" HPOS="232" VPOS="1536" WIDTH="1" HEIGHT="53">
+          <String ID="s_e30_ort" CONTENT="Stadt Lage" HPOS="232" VPOS="1536" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e30_strasse" HPOS="232" VPOS="1536" WIDTH="1" HEIGHT="53">
+          <String ID="s_e30_strasse" CONTENT="Mühlenstraße" HPOS="232" VPOS="1536" WIDTH="1" HEIGHT="53" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e30_hausnr" HPOS="232" VPOS="1536" WIDTH="1" HEIGHT="53">
+          <String ID="s_e30_hausnr" CONTENT="20" HPOS="232" VPOS="1536" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e30_eigentuemer" HPOS="232" VPOS="1536" WIDTH="1" HEIGHT="53">
+          <String ID="s_e30_eigentuemer" CONTENT="Hermann F. lke" HPOS="232" VPOS="1536" WIDTH="1" HEIGHT="53" WC="0.60" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e30_nachname" HPOS="232" VPOS="1536" WIDTH="219" HEIGHT="53">
+          <String ID="s_e30_nachname" CONTENT="Jakobskrüger" HPOS="232" VPOS="1536" WIDTH="219" HEIGHT="53" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e30_vorname" HPOS="464" VPOS="1541" WIDTH="147" HEIGHT="50">
+          <String ID="s_e30_vorname" CONTENT="Heinrich" HPOS="464" VPOS="1541" WIDTH="147" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e30_beruf" HPOS="625" VPOS="1542" WIDTH="109" HEIGHT="51">
+          <String ID="s_e30_beruf" CONTENT="Knecht." HPOS="625" VPOS="1542" WIDTH="109" HEIGHT="51" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_31" TAGREFS="ORT_h_12805eae14 CERTAINTY_HOUSE_LEVEL" HPOS="232" VPOS="1575" WIDTH="430" HEIGHT="54">
+        <TextLine ID="e31_ort" HPOS="232" VPOS="1575" WIDTH="1" HEIGHT="51">
+          <String ID="s_e31_ort" CONTENT="Stadt Lage" HPOS="232" VPOS="1575" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e31_strasse" HPOS="232" VPOS="1575" WIDTH="1" HEIGHT="51">
+          <String ID="s_e31_strasse" CONTENT="Mühlenstraße" HPOS="232" VPOS="1575" WIDTH="1" HEIGHT="51" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e31_hausnr" HPOS="232" VPOS="1575" WIDTH="1" HEIGHT="51">
+          <String ID="s_e31_hausnr" CONTENT="20" HPOS="232" VPOS="1575" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e31_eigentuemer" HPOS="232" VPOS="1575" WIDTH="1" HEIGHT="51">
+          <String ID="s_e31_eigentuemer" CONTENT="Hermann F. lke" HPOS="232" VPOS="1575" WIDTH="1" HEIGHT="51" WC="0.60" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e31_nachname" HPOS="232" VPOS="1575" WIDTH="118" HEIGHT="51">
+          <String ID="s_e31_nachname" CONTENT="Kenter" HPOS="232" VPOS="1575" WIDTH="118" HEIGHT="51" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e31_vorname" HPOS="364" VPOS="1576" WIDTH="158" HEIGHT="51">
+          <String ID="s_e31_vorname" CONTENT="Friedrich" HPOS="364" VPOS="1576" WIDTH="158" HEIGHT="51" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e31_beruf" HPOS="533" VPOS="1582" WIDTH="129" HEIGHT="47">
+          <String ID="s_e31_beruf" CONTENT="Tischler." HPOS="533" VPOS="1582" WIDTH="129" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_32" TAGREFS="ORT_h_12805eae14 CERTAINTY_HOUSE_LEVEL" HPOS="227" VPOS="1610" WIDTH="418" HEIGHT="52">
+        <TextLine ID="e32_ort" HPOS="227" VPOS="1610" WIDTH="1" HEIGHT="52">
+          <String ID="s_e32_ort" CONTENT="Stadt Lage" HPOS="227" VPOS="1610" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e32_strasse" HPOS="227" VPOS="1610" WIDTH="1" HEIGHT="52">
+          <String ID="s_e32_strasse" CONTENT="Mühlenstraße" HPOS="227" VPOS="1610" WIDTH="1" HEIGHT="52" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e32_hausnr" HPOS="227" VPOS="1610" WIDTH="1" HEIGHT="52">
+          <String ID="s_e32_hausnr" CONTENT="20" HPOS="227" VPOS="1610" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e32_eigentuemer" HPOS="227" VPOS="1610" WIDTH="1" HEIGHT="52">
+          <String ID="s_e32_eigentuemer" CONTENT="Hermann F. lke" HPOS="227" VPOS="1610" WIDTH="1" HEIGHT="52" WC="0.60" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e32_nachname" HPOS="227" VPOS="1610" WIDTH="183" HEIGHT="52">
+          <String ID="s_e32_nachname" CONTENT="Steinkamp" HPOS="227" VPOS="1610" WIDTH="183" HEIGHT="52" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e32_vorname" HPOS="423" VPOS="1617" WIDTH="124" HEIGHT="44">
+          <String ID="s_e32_vorname" CONTENT="Minna" HPOS="423" VPOS="1617" WIDTH="124" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e32_beruf" HPOS="560" VPOS="1618" WIDTH="85" HEIGHT="42">
+          <String ID="s_e32_beruf" CONTENT="Wwe." HPOS="560" VPOS="1618" WIDTH="85" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_33" TAGREFS="ORT_h_4209c0d778 CERTAINTY_HOUSE_LEVEL" HPOS="180" VPOS="1637" WIDTH="539" HEIGHT="65">
+        <TextLine ID="e33_ort" HPOS="180" VPOS="1637" WIDTH="1" HEIGHT="57">
+          <String ID="s_e33_ort" CONTENT="Stadt Lage" HPOS="180" VPOS="1637" WIDTH="1" HEIGHT="57" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e33_strasse" HPOS="180" VPOS="1637" WIDTH="1" HEIGHT="57">
+          <String ID="s_e33_strasse" CONTENT="Mühlenstraße" HPOS="180" VPOS="1637" WIDTH="1" HEIGHT="57" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e33_hausnr" HPOS="180" VPOS="1637" WIDTH="22" HEIGHT="57">
+          <String ID="s_e33_hausnr" CONTENT="19" HPOS="180" VPOS="1637" WIDTH="22" HEIGHT="57" WC="0.40" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e33_nachname" HPOS="233" VPOS="1648" WIDTH="196" HEIGHT="54">
+          <String ID="s_e33_nachname" CONTENT="Lammering" HPOS="233" VPOS="1648" WIDTH="196" HEIGHT="54" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e33_vorname" HPOS="443" VPOS="1656" WIDTH="163" HEIGHT="46">
+          <String ID="s_e33_vorname" CONTENT="Hermann" HPOS="443" VPOS="1656" WIDTH="163" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e33_beruf" HPOS="620" VPOS="1655" WIDTH="99" HEIGHT="46">
+          <String ID="s_e33_beruf" CONTENT="Agent." HPOS="620" VPOS="1655" WIDTH="99" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_34" TAGREFS="ORT_h_4209c0d778 CERTAINTY_HOUSE_LEVEL" HPOS="232" VPOS="1681" WIDTH="409" HEIGHT="62">
+        <TextLine ID="e34_ort" HPOS="232" VPOS="1681" WIDTH="1" HEIGHT="55">
+          <String ID="s_e34_ort" CONTENT="Stadt Lage" HPOS="232" VPOS="1681" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e34_strasse" HPOS="232" VPOS="1681" WIDTH="1" HEIGHT="55">
+          <String ID="s_e34_strasse" CONTENT="Mühlenstraße" HPOS="232" VPOS="1681" WIDTH="1" HEIGHT="55" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e34_hausnr" HPOS="232" VPOS="1681" WIDTH="1" HEIGHT="55">
+          <String ID="s_e34_hausnr" CONTENT="19" HPOS="232" VPOS="1681" WIDTH="1" HEIGHT="55" WC="0.40" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e34_nachname" HPOS="232" VPOS="1681" WIDTH="108" HEIGHT="55">
+          <String ID="s_e34_nachname" CONTENT="Fillies" HPOS="232" VPOS="1681" WIDTH="108" HEIGHT="55" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e34_vorname" HPOS="354" VPOS="1686" WIDTH="153" HEIGHT="54">
+          <String ID="s_e34_vorname" CONTENT="Friedrich" HPOS="354" VPOS="1686" WIDTH="153" HEIGHT="54" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e34_beruf" HPOS="520" VPOS="1692" WIDTH="121" HEIGHT="51">
+          <String ID="s_e34_beruf" CONTENT="Ziegler." HPOS="520" VPOS="1692" WIDTH="121" HEIGHT="51" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_35" HPOS="405" VPOS="1776" WIDTH="1" HEIGHT="64">
+        <TextLine ID="e35_ort" HPOS="405" VPOS="1776" WIDTH="1" HEIGHT="64">
+          <String ID="s_e35_ort" CONTENT="Stadt Lage" HPOS="405" VPOS="1776" WIDTH="1" HEIGHT="64" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_36" HPOS="226" VPOS="1858" WIDTH="441" HEIGHT="62">
+        <TextLine ID="e36_ort" HPOS="226" VPOS="1858" WIDTH="1" HEIGHT="58">
+          <String ID="s_e36_ort" CONTENT="Stadt Lage" HPOS="226" VPOS="1858" WIDTH="1" HEIGHT="58" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e36_strasse" HPOS="226" VPOS="1858" WIDTH="1" HEIGHT="58">
+          <String ID="s_e36_strasse" CONTENT="Nordstraße" HPOS="226" VPOS="1858" WIDTH="1" HEIGHT="58" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e36_hausnr" HPOS="226" VPOS="1858" WIDTH="1" HEIGHT="58">
+          <String ID="s_e36_hausnr" CONTENT="5" HPOS="226" VPOS="1858" WIDTH="1" HEIGHT="58" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e36_eigentuemer" HPOS="226" VPOS="1858" WIDTH="1" HEIGHT="58">
+          <String ID="s_e36_eigentuemer" CONTENT="Friedrich Grund." HPOS="226" VPOS="1858" WIDTH="1" HEIGHT="58" WC="0.60" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e36_nachname" HPOS="226" VPOS="1858" WIDTH="210" HEIGHT="58">
+          <String ID="s_e36_nachname" CONTENT="Grundmann" HPOS="226" VPOS="1858" WIDTH="210" HEIGHT="58" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e36_vorname" HPOS="445" VPOS="1872" WIDTH="124" HEIGHT="46">
+          <String ID="s_e36_vorname" CONTENT="Sophie" HPOS="445" VPOS="1872" WIDTH="124" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e36_beruf" HPOS="582" VPOS="1872" WIDTH="85" HEIGHT="48">
+          <String ID="s_e36_beruf" CONTENT="Wwe." HPOS="582" VPOS="1872" WIDTH="85" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_37" HPOS="227" VPOS="1896" WIDTH="363" HEIGHT="57">
+        <TextLine ID="e37_ort" HPOS="227" VPOS="1896" WIDTH="1" HEIGHT="54">
+          <String ID="s_e37_ort" CONTENT="Stadt Lage" HPOS="227" VPOS="1896" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e37_strasse" HPOS="227" VPOS="1896" WIDTH="1" HEIGHT="54">
+          <String ID="s_e37_strasse" CONTENT="Nordstraße" HPOS="227" VPOS="1896" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e37_hausnr" HPOS="227" VPOS="1896" WIDTH="1" HEIGHT="54">
+          <String ID="s_e37_hausnr" CONTENT="5" HPOS="227" VPOS="1896" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e37_eigentuemer" HPOS="227" VPOS="1896" WIDTH="1" HEIGHT="54">
+          <String ID="s_e37_eigentuemer" CONTENT="Friedrich Grund." HPOS="227" VPOS="1896" WIDTH="1" HEIGHT="54" WC="0.60" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e37_nachname" HPOS="227" VPOS="1896" WIDTH="147" HEIGHT="54">
+          <String ID="s_e37_nachname" CONTENT="Schröder" HPOS="227" VPOS="1896" WIDTH="147" HEIGHT="54" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e37_vorname" HPOS="387" VPOS="1903" WIDTH="81" HEIGHT="50">
+          <String ID="s_e37_vorname" CONTENT="Fritz" HPOS="387" VPOS="1903" WIDTH="81" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e37_beruf" HPOS="480" VPOS="1904" WIDTH="110" HEIGHT="47">
+          <String ID="s_e37_beruf" CONTENT="Weber." HPOS="480" VPOS="1904" WIDTH="110" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_38" HPOS="229" VPOS="1934" WIDTH="438" HEIGHT="64">
+        <TextLine ID="e38_ort" HPOS="229" VPOS="1934" WIDTH="1" HEIGHT="59">
+          <String ID="s_e38_ort" CONTENT="Stadt Lage" HPOS="229" VPOS="1934" WIDTH="1" HEIGHT="59" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e38_strasse" HPOS="229" VPOS="1934" WIDTH="1" HEIGHT="59">
+          <String ID="s_e38_strasse" CONTENT="Nordstraße" HPOS="229" VPOS="1934" WIDTH="1" HEIGHT="59" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e38_hausnr" HPOS="229" VPOS="1934" WIDTH="1" HEIGHT="59">
+          <String ID="s_e38_hausnr" CONTENT="5" HPOS="229" VPOS="1934" WIDTH="1" HEIGHT="59" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e38_eigentuemer" HPOS="229" VPOS="1934" WIDTH="1" HEIGHT="59">
+          <String ID="s_e38_eigentuemer" CONTENT="Friedrich Grund." HPOS="229" VPOS="1934" WIDTH="1" HEIGHT="59" WC="0.60" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e38_nachname" HPOS="229" VPOS="1934" WIDTH="105" HEIGHT="56">
+          <String ID="s_e38_nachname" CONTENT="Sprick" HPOS="229" VPOS="1934" WIDTH="105" HEIGHT="56" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e38_vorname" HPOS="349" VPOS="1939" WIDTH="86" HEIGHT="58">
+          <String ID="s_e38_vorname" CONTENT="Fritz" HPOS="349" VPOS="1939" WIDTH="86" HEIGHT="58" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e38_beruf" HPOS="454" VPOS="1939" WIDTH="213" HEIGHT="59">
+          <String ID="s_e38_beruf" CONTENT="Ziegelmeister." HPOS="454" VPOS="1939" WIDTH="213" HEIGHT="59" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_39" HPOS="388" VPOS="2016" WIDTH="1" HEIGHT="63">
+        <TextLine ID="e39_ort" HPOS="388" VPOS="2016" WIDTH="1" HEIGHT="63">
+          <String ID="s_e39_ort" CONTENT="Stadt Lage" HPOS="388" VPOS="2016" WIDTH="1" HEIGHT="63" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_40" HPOS="197" VPOS="2066" WIDTH="517" HEIGHT="60">
+        <TextLine ID="e40_ort" HPOS="197" VPOS="2066" WIDTH="1" HEIGHT="58">
+          <String ID="s_e40_ort" CONTENT="Stadt Lage" HPOS="197" VPOS="2066" WIDTH="1" HEIGHT="58" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e40_strasse" HPOS="197" VPOS="2066" WIDTH="1" HEIGHT="58">
+          <String ID="s_e40_strasse" CONTENT="Obernstraße" HPOS="197" VPOS="2066" WIDTH="1" HEIGHT="58" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e40_hausnr" HPOS="197" VPOS="2070" WIDTH="4" HEIGHT="45">
+          <String ID="s_e40_hausnr" CONTENT="1" HPOS="197" VPOS="2070" WIDTH="4" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e40_nachname" HPOS="224" VPOS="2066" WIDTH="99" HEIGHT="55">
+          <String ID="s_e40_nachname" CONTENT="Höfer" HPOS="224" VPOS="2066" WIDTH="99" HEIGHT="55" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e40_vorname" HPOS="339" VPOS="2068" WIDTH="149" HEIGHT="57">
+          <String ID="s_e40_vorname" CONTENT="Wilhelm" HPOS="339" VPOS="2068" WIDTH="149" HEIGHT="57" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e40_beruf" HPOS="503" VPOS="2068" WIDTH="211" HEIGHT="58">
+          <String ID="s_e40_beruf" CONTENT="Ziegelmeister." HPOS="503" VPOS="2068" WIDTH="211" HEIGHT="58" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_41" HPOS="227" VPOS="2109" WIDTH="471" HEIGHT="50">
+        <TextLine ID="e41_ort" HPOS="227" VPOS="2109" WIDTH="1" HEIGHT="50">
+          <String ID="s_e41_ort" CONTENT="Stadt Lage" HPOS="227" VPOS="2109" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e41_strasse" HPOS="227" VPOS="2109" WIDTH="1" HEIGHT="50">
+          <String ID="s_e41_strasse" CONTENT="Obernstraße" HPOS="227" VPOS="2109" WIDTH="1" HEIGHT="50" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e41_hausnr" HPOS="227" VPOS="2109" WIDTH="1" HEIGHT="50">
+          <String ID="s_e41_hausnr" CONTENT="1" HPOS="227" VPOS="2109" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e41_nachname" HPOS="227" VPOS="2109" WIDTH="157" HEIGHT="50">
+          <String ID="s_e41_nachname" CONTENT="Brakhage" HPOS="227" VPOS="2109" WIDTH="157" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e41_vorname" HPOS="397" VPOS="2109" WIDTH="86" HEIGHT="50">
+          <String ID="s_e41_vorname" CONTENT="Karl" HPOS="397" VPOS="2109" WIDTH="86" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e41_beruf" HPOS="496" VPOS="2111" WIDTH="202" HEIGHT="47">
+          <String ID="s_e41_beruf" CONTENT="Postanwärier" HPOS="496" VPOS="2111" WIDTH="202" HEIGHT="47" WC="0.80" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_42" HPOS="225" VPOS="2142" WIDTH="435" HEIGHT="55">
+        <TextLine ID="e42_ort" HPOS="225" VPOS="2142" WIDTH="1" HEIGHT="53">
+          <String ID="s_e42_ort" CONTENT="Stadt Lage" HPOS="225" VPOS="2142" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e42_strasse" HPOS="225" VPOS="2142" WIDTH="1" HEIGHT="53">
+          <String ID="s_e42_strasse" CONTENT="Obernstraße" HPOS="225" VPOS="2142" WIDTH="1" HEIGHT="53" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e42_hausnr" HPOS="225" VPOS="2142" WIDTH="1" HEIGHT="53">
+          <String ID="s_e42_hausnr" CONTENT="1" HPOS="225" VPOS="2142" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e42_nachname" HPOS="225" VPOS="2142" WIDTH="93" HEIGHT="48">
+          <String ID="s_e42_nachname" CONTENT="Röhr" HPOS="225" VPOS="2142" WIDTH="93" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e42_vorname" HPOS="332" VPOS="2144" WIDTH="153" HEIGHT="53">
+          <String ID="s_e42_vorname" CONTENT="Wilhelm" HPOS="332" VPOS="2144" WIDTH="153" HEIGHT="53" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e42_beruf" HPOS="498" VPOS="2147" WIDTH="162" HEIGHT="49">
+          <String ID="s_e42_beruf" CONTENT="Reisender." HPOS="498" VPOS="2147" WIDTH="162" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_43" HPOS="226" VPOS="2180" WIDTH="455" HEIGHT="56">
+        <TextLine ID="e43_ort" HPOS="226" VPOS="2180" WIDTH="1" HEIGHT="52">
+          <String ID="s_e43_ort" CONTENT="Stadt Lage" HPOS="226" VPOS="2180" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e43_strasse" HPOS="226" VPOS="2180" WIDTH="1" HEIGHT="52">
+          <String ID="s_e43_strasse" CONTENT="Obernstraße" HPOS="226" VPOS="2180" WIDTH="1" HEIGHT="52" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e43_hausnr" HPOS="226" VPOS="2180" WIDTH="1" HEIGHT="52">
+          <String ID="s_e43_hausnr" CONTENT="3" HPOS="226" VPOS="2180" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e43_nachname" HPOS="226" VPOS="2180" WIDTH="87" HEIGHT="48">
+          <String ID="s_e43_nachname" CONTENT="Wolf" HPOS="226" VPOS="2180" WIDTH="87" HEIGHT="48" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e43_vorname" HPOS="325" VPOS="2183" WIDTH="124" HEIGHT="48">
+          <String ID="s_e43_vorname" CONTENT="August" HPOS="325" VPOS="2183" WIDTH="124" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e43_beruf" HPOS="463" VPOS="2184" WIDTH="218" HEIGHT="52">
+          <String ID="s_e43_beruf" CONTENT="Cigarrenfabr." HPOS="463" VPOS="2184" WIDTH="218" HEIGHT="52" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_44" HPOS="194" VPOS="2208" WIDTH="372" HEIGHT="61">
+        <TextLine ID="e44_ort" HPOS="194" VPOS="2208" WIDTH="1" HEIGHT="54">
+          <String ID="s_e44_ort" CONTENT="Stadt Lage" HPOS="194" VPOS="2208" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e44_strasse" HPOS="194" VPOS="2208" WIDTH="1" HEIGHT="54">
+          <String ID="s_e44_strasse" CONTENT="Obernstraße" HPOS="194" VPOS="2208" WIDTH="1" HEIGHT="54" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e44_hausnr" HPOS="194" VPOS="2208" WIDTH="0" HEIGHT="44">
+          <String ID="s_e44_hausnr" CONTENT="4" HPOS="194" VPOS="2208" WIDTH="0" HEIGHT="44" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e44_nachname" HPOS="227" VPOS="2215" WIDTH="105" HEIGHT="54">
+          <String ID="s_e44_nachname" CONTENT="Böltke" HPOS="227" VPOS="2215" WIDTH="105" HEIGHT="54" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e44_vorname" HPOS="344" VPOS="2221" WIDTH="123" HEIGHT="47">
+          <String ID="s_e44_vorname" CONTENT="Minna" HPOS="344" VPOS="2221" WIDTH="123" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e44_beruf" HPOS="480" VPOS="2223" WIDTH="86" HEIGHT="44">
+          <String ID="s_e44_beruf" CONTENT="Wwe." HPOS="480" VPOS="2223" WIDTH="86" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_45" HPOS="192" VPOS="2251" WIDTH="444" HEIGHT="55">
+        <TextLine ID="e45_ort" HPOS="192" VPOS="2251" WIDTH="1" HEIGHT="50">
+          <String ID="s_e45_ort" CONTENT="Stadt Lage" HPOS="192" VPOS="2251" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e45_strasse" HPOS="192" VPOS="2251" WIDTH="1" HEIGHT="50">
+          <String ID="s_e45_strasse" CONTENT="Obernstraße" HPOS="192" VPOS="2251" WIDTH="1" HEIGHT="50" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e45_hausnr" HPOS="192" VPOS="2251" WIDTH="2" HEIGHT="42">
+          <String ID="s_e45_hausnr" CONTENT="5" HPOS="192" VPOS="2251" WIDTH="2" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e45_nachname" HPOS="223" VPOS="2255" WIDTH="114" HEIGHT="48">
+          <String ID="s_e45_nachname" CONTENT="Kanne" HPOS="223" VPOS="2255" WIDTH="114" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e45_vorname" HPOS="349" VPOS="2256" WIDTH="147" HEIGHT="50">
+          <String ID="s_e45_vorname" CONTENT="Wilhelm" HPOS="349" VPOS="2256" WIDTH="147" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e45_beruf" HPOS="510" VPOS="2256" WIDTH="126" HEIGHT="49">
+          <String ID="s_e45_beruf" CONTENT="Ziegler." HPOS="510" VPOS="2256" WIDTH="126" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_46" HPOS="226" VPOS="2292" WIDTH="424" HEIGHT="50">
+        <TextLine ID="e46_ort" HPOS="226" VPOS="2292" WIDTH="1" HEIGHT="50">
+          <String ID="s_e46_ort" CONTENT="Stadt Lage" HPOS="226" VPOS="2292" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e46_strasse" HPOS="226" VPOS="2292" WIDTH="1" HEIGHT="50">
+          <String ID="s_e46_strasse" CONTENT="Obernstraße" HPOS="226" VPOS="2292" WIDTH="1" HEIGHT="50" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e46_hausnr" HPOS="226" VPOS="2292" WIDTH="1" HEIGHT="50">
+          <String ID="s_e46_hausnr" CONTENT="5" HPOS="226" VPOS="2292" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e46_nachname" HPOS="226" VPOS="2292" WIDTH="178" HEIGHT="50">
+          <String ID="s_e46_nachname" CONTENT="Kronshage" HPOS="226" VPOS="2292" WIDTH="178" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e46_vorname" HPOS="419" VPOS="2297" WIDTH="101" HEIGHT="44">
+          <String ID="s_e46_vorname" CONTENT="Adolf" HPOS="419" VPOS="2297" WIDTH="101" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e46_beruf" HPOS="532" VPOS="2300" WIDTH="118" HEIGHT="40">
+          <String ID="s_e46_beruf" CONTENT="Ziegler." HPOS="532" VPOS="2300" WIDTH="118" HEIGHT="40" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_47" HPOS="226" VPOS="2325" WIDTH="467" HEIGHT="55">
+        <TextLine ID="e47_ort" HPOS="226" VPOS="2325" WIDTH="1" HEIGHT="54">
+          <String ID="s_e47_ort" CONTENT="Stadt Lage" HPOS="226" VPOS="2325" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e47_strasse" HPOS="226" VPOS="2325" WIDTH="1" HEIGHT="54">
+          <String ID="s_e47_strasse" CONTENT="Obernstraße" HPOS="226" VPOS="2325" WIDTH="1" HEIGHT="54" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e47_hausnr" HPOS="226" VPOS="2325" WIDTH="1" HEIGHT="54">
+          <String ID="s_e47_hausnr" CONTENT="5" HPOS="226" VPOS="2325" WIDTH="1" HEIGHT="54" WC="0.50" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e47_nachname" HPOS="226" VPOS="2325" WIDTH="92" HEIGHT="51">
+          <String ID="s_e47_nachname" CONTENT="Jung" HPOS="226" VPOS="2325" WIDTH="92" HEIGHT="51" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e47_vorname" HPOS="332" VPOS="2326" WIDTH="126" HEIGHT="54">
+          <String ID="s_e47_vorname" CONTENT="Gustav" HPOS="332" VPOS="2326" WIDTH="126" HEIGHT="54" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e47_beruf" HPOS="473" VPOS="2328" WIDTH="220" HEIGHT="52">
+          <String ID="s_e47_beruf" CONTENT="Weichensteller." HPOS="473" VPOS="2328" WIDTH="220" HEIGHT="52" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_48" HPOS="224" VPOS="2362" WIDTH="431" HEIGHT="49">
+        <TextLine ID="e48_ort" HPOS="224" VPOS="2362" WIDTH="1" HEIGHT="46">
+          <String ID="s_e48_ort" CONTENT="Stadt Lage" HPOS="224" VPOS="2362" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e48_strasse" HPOS="224" VPOS="2362" WIDTH="1" HEIGHT="46">
+          <String ID="s_e48_strasse" CONTENT="Obernstraße" HPOS="224" VPOS="2362" WIDTH="1" HEIGHT="46" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e48_hausnr" HPOS="224" VPOS="2362" WIDTH="1" HEIGHT="46">
+          <String ID="s_e48_hausnr" CONTENT="5" HPOS="224" VPOS="2362" WIDTH="1" HEIGHT="46" WC="0.50" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e48_nachname" HPOS="224" VPOS="2362" WIDTH="162" HEIGHT="46">
+          <String ID="s_e48_nachname" CONTENT="Beckmann" HPOS="224" VPOS="2362" WIDTH="162" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e48_vorname" HPOS="401" VPOS="2364" WIDTH="120" HEIGHT="45">
+          <String ID="s_e48_vorname" CONTENT="August" HPOS="401" VPOS="2364" WIDTH="120" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e48_beruf" HPOS="536" VPOS="2366" WIDTH="119" HEIGHT="45">
+          <String ID="s_e48_beruf" CONTENT="Ziegler." HPOS="536" VPOS="2366" WIDTH="119" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_49" HPOS="225" VPOS="2399" WIDTH="389" HEIGHT="56">
+        <TextLine ID="e49_ort" HPOS="225" VPOS="2399" WIDTH="1" HEIGHT="54">
+          <String ID="s_e49_ort" CONTENT="Stadt Lage" HPOS="225" VPOS="2399" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e49_strasse" HPOS="225" VPOS="2399" WIDTH="1" HEIGHT="54">
+          <String ID="s_e49_strasse" CONTENT="Obernstraße" HPOS="225" VPOS="2399" WIDTH="1" HEIGHT="54" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e49_hausnr" HPOS="225" VPOS="2399" WIDTH="1" HEIGHT="54">
+          <String ID="s_e49_hausnr" CONTENT="5" HPOS="225" VPOS="2399" WIDTH="1" HEIGHT="54" WC="0.50" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e49_nachname" HPOS="225" VPOS="2399" WIDTH="88" HEIGHT="49">
+          <String ID="s_e49_nachname" CONTENT="Hupe" HPOS="225" VPOS="2399" WIDTH="88" HEIGHT="49" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e49_vorname" HPOS="327" VPOS="2399" WIDTH="150" HEIGHT="54">
+          <String ID="s_e49_vorname" CONTENT="Friedrich" HPOS="327" VPOS="2399" WIDTH="150" HEIGHT="54" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e49_beruf" HPOS="495" VPOS="2406" WIDTH="119" HEIGHT="49">
+          <String ID="s_e49_beruf" CONTENT="Ziegler." HPOS="495" VPOS="2406" WIDTH="119" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_50" HPOS="221" VPOS="2436" WIDTH="451" HEIGHT="54">
+        <TextLine ID="e50_ort" HPOS="221" VPOS="2436" WIDTH="1" HEIGHT="52">
+          <String ID="s_e50_ort" CONTENT="Stadt Lage" HPOS="221" VPOS="2436" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e50_strasse" HPOS="221" VPOS="2436" WIDTH="1" HEIGHT="52">
+          <String ID="s_e50_strasse" CONTENT="Obernstraße" HPOS="221" VPOS="2436" WIDTH="1" HEIGHT="52" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e50_hausnr" HPOS="221" VPOS="2436" WIDTH="1" HEIGHT="52">
+          <String ID="s_e50_hausnr" CONTENT="8" HPOS="221" VPOS="2436" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e50_nachname" HPOS="221" VPOS="2436" WIDTH="170" HEIGHT="52">
+          <String ID="s_e50_nachname" CONTENT="Lüttmann" HPOS="221" VPOS="2436" WIDTH="170" HEIGHT="52" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e50_vorname" HPOS="404" VPOS="2440" WIDTH="144" HEIGHT="50">
+          <String ID="s_e50_vorname" CONTENT="Wilhelm" HPOS="404" VPOS="2440" WIDTH="144" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e50_beruf" HPOS="562" VPOS="2442" WIDTH="110" HEIGHT="46">
+          <String ID="s_e50_beruf" CONTENT="Maler." HPOS="562" VPOS="2442" WIDTH="110" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_51" HPOS="223" VPOS="2468" WIDTH="457" HEIGHT="52">
+        <TextLine ID="e51_ort" HPOS="223" VPOS="2468" WIDTH="1" HEIGHT="52">
+          <String ID="s_e51_ort" CONTENT="Stadt Lage" HPOS="223" VPOS="2468" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e51_strasse" HPOS="223" VPOS="2468" WIDTH="1" HEIGHT="52">
+          <String ID="s_e51_strasse" CONTENT="Obernstraße" HPOS="223" VPOS="2468" WIDTH="1" HEIGHT="52" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e51_hausnr" HPOS="223" VPOS="2468" WIDTH="1" HEIGHT="52">
+          <String ID="s_e51_hausnr" CONTENT="8" HPOS="223" VPOS="2468" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e51_nachname" HPOS="223" VPOS="2468" WIDTH="150" HEIGHT="52">
+          <String ID="s_e51_nachname" CONTENT="Niemeier" HPOS="223" VPOS="2468" WIDTH="150" HEIGHT="52" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e51_vorname" HPOS="389" VPOS="2473" WIDTH="110" HEIGHT="47">
+          <String ID="s_e51_vorname" CONTENT="Louise" HPOS="389" VPOS="2473" WIDTH="110" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e51_beruf" HPOS="512" VPOS="2474" WIDTH="168" HEIGHT="46">
+          <String ID="s_e51_beruf" CONTENT="Arbeiterin." HPOS="512" VPOS="2474" WIDTH="168" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_52" HPOS="220" VPOS="2509" WIDTH="425" HEIGHT="55">
+        <TextLine ID="e52_ort" HPOS="220" VPOS="2509" WIDTH="1" HEIGHT="53">
+          <String ID="s_e52_ort" CONTENT="Stadt Lage" HPOS="220" VPOS="2509" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e52_strasse" HPOS="220" VPOS="2509" WIDTH="1" HEIGHT="53">
+          <String ID="s_e52_strasse" CONTENT="Obernstraße" HPOS="220" VPOS="2509" WIDTH="1" HEIGHT="53" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e52_hausnr" HPOS="220" VPOS="2509" WIDTH="1" HEIGHT="53">
+          <String ID="s_e52_hausnr" CONTENT="8" HPOS="220" VPOS="2509" WIDTH="1" HEIGHT="53" WC="0.50" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e52_nachname" HPOS="220" VPOS="2509" WIDTH="174" HEIGHT="52">
+          <String ID="s_e52_nachname" CONTENT="Heuwinkel" HPOS="220" VPOS="2509" WIDTH="174" HEIGHT="52" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e52_vorname" HPOS="409" VPOS="2509" WIDTH="100" HEIGHT="53">
+          <String ID="s_e52_vorname" CONTENT="Adolf" HPOS="409" VPOS="2509" WIDTH="100" HEIGHT="53" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e52_beruf" HPOS="524" VPOS="2511" WIDTH="121" HEIGHT="53">
+          <String ID="s_e52_beruf" CONTENT="Ziegler." HPOS="524" VPOS="2511" WIDTH="121" HEIGHT="53" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_53" HPOS="176" VPOS="2528" WIDTH="438" HEIGHT="72">
+        <TextLine ID="e53_ort" HPOS="176" VPOS="2528" WIDTH="1" HEIGHT="59">
+          <String ID="s_e53_ort" CONTENT="Stadt Lage" HPOS="176" VPOS="2528" WIDTH="1" HEIGHT="59" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e53_strasse" HPOS="176" VPOS="2528" WIDTH="1" HEIGHT="59">
+          <String ID="s_e53_strasse" CONTENT="Obernstraße" HPOS="176" VPOS="2528" WIDTH="1" HEIGHT="59" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e53_hausnr" HPOS="176" VPOS="2528" WIDTH="20" HEIGHT="59">
+          <String ID="s_e53_hausnr" CONTENT="0" HPOS="176" VPOS="2528" WIDTH="20" HEIGHT="59" WC="0.50" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e53_nachname" HPOS="220" VPOS="2544" WIDTH="142" HEIGHT="52">
+          <String ID="s_e53_nachname" CONTENT="Warweg" HPOS="220" VPOS="2544" WIDTH="142" HEIGHT="52" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e53_vorname" HPOS="376" VPOS="2546" WIDTH="102" HEIGHT="52">
+          <String ID="s_e53_vorname" CONTENT="Adolf" HPOS="376" VPOS="2546" WIDTH="102" HEIGHT="52" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e53_beruf" HPOS="492" VPOS="2548" WIDTH="122" HEIGHT="52">
+          <String ID="s_e53_beruf" CONTENT="Ziegler." HPOS="492" VPOS="2548" WIDTH="122" HEIGHT="52" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_54" HPOS="220" VPOS="2580" WIDTH="415" HEIGHT="57">
+        <TextLine ID="e54_ort" HPOS="220" VPOS="2580" WIDTH="1" HEIGHT="53">
+          <String ID="s_e54_ort" CONTENT="Stadt Lage" HPOS="220" VPOS="2580" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e54_strasse" HPOS="220" VPOS="2580" WIDTH="1" HEIGHT="53">
+          <String ID="s_e54_strasse" CONTENT="Obernstraße" HPOS="220" VPOS="2580" WIDTH="1" HEIGHT="53" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e54_hausnr" HPOS="220" VPOS="2580" WIDTH="1" HEIGHT="53">
+          <String ID="s_e54_hausnr" CONTENT="0" HPOS="220" VPOS="2580" WIDTH="1" HEIGHT="53" WC="0.50" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e54_nachname" HPOS="220" VPOS="2580" WIDTH="179" HEIGHT="53">
+          <String ID="s_e54_nachname" CONTENT="Riesenberg" HPOS="220" VPOS="2580" WIDTH="179" HEIGHT="53" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e54_vorname" HPOS="414" VPOS="2583" WIDTH="84" HEIGHT="51">
+          <String ID="s_e54_vorname" CONTENT="Karl" HPOS="414" VPOS="2583" WIDTH="84" HEIGHT="51" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e54_beruf" HPOS="516" VPOS="2584" WIDTH="119" HEIGHT="53">
+          <String ID="s_e54_beruf" CONTENT="Ziegler." HPOS="516" VPOS="2584" WIDTH="119" HEIGHT="53" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_55" HPOS="224" VPOS="2617" WIDTH="435" HEIGHT="55">
+        <TextLine ID="e55_ort" HPOS="224" VPOS="2617" WIDTH="1" HEIGHT="52">
+          <String ID="s_e55_ort" CONTENT="Stadt Lage" HPOS="224" VPOS="2617" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e55_strasse" HPOS="224" VPOS="2617" WIDTH="1" HEIGHT="52">
+          <String ID="s_e55_strasse" CONTENT="Obernstraße" HPOS="224" VPOS="2617" WIDTH="1" HEIGHT="52" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e55_hausnr" HPOS="224" VPOS="2617" WIDTH="1" HEIGHT="52">
+          <String ID="s_e55_hausnr" CONTENT="0" HPOS="224" VPOS="2617" WIDTH="1" HEIGHT="52" WC="0.50" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e55_nachname" HPOS="224" VPOS="2617" WIDTH="188" HEIGHT="49">
+          <String ID="s_e55_nachname" CONTENT="Linneweber" HPOS="224" VPOS="2617" WIDTH="188" HEIGHT="49" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e55_vorname" HPOS="427" VPOS="2620" WIDTH="95" HEIGHT="50">
+          <String ID="s_e55_vorname" CONTENT="Adolf" HPOS="427" VPOS="2620" WIDTH="95" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e55_beruf" HPOS="540" VPOS="2620" WIDTH="119" HEIGHT="52">
+          <String ID="s_e55_beruf" CONTENT="Ziegler." HPOS="540" VPOS="2620" WIDTH="119" HEIGHT="52" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_56" HPOS="220" VPOS="2651" WIDTH="468" HEIGHT="60">
+        <TextLine ID="e56_ort" HPOS="220" VPOS="2651" WIDTH="1" HEIGHT="56">
+          <String ID="s_e56_ort" CONTENT="Stadt Lage" HPOS="220" VPOS="2651" WIDTH="1" HEIGHT="56" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e56_strasse" HPOS="220" VPOS="2651" WIDTH="1" HEIGHT="56">
+          <String ID="s_e56_strasse" CONTENT="Obernstraße" HPOS="220" VPOS="2651" WIDTH="1" HEIGHT="56" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e56_hausnr" HPOS="220" VPOS="2651" WIDTH="1" HEIGHT="56">
+          <String ID="s_e56_hausnr" CONTENT="0" HPOS="220" VPOS="2651" WIDTH="1" HEIGHT="56" WC="0.50" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e56_nachname" HPOS="220" VPOS="2651" WIDTH="175" HEIGHT="56">
+          <String ID="s_e56_nachname" CONTENT="Kesperling" HPOS="220" VPOS="2651" WIDTH="175" HEIGHT="56" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e56_vorname" HPOS="406" VPOS="2657" WIDTH="147" HEIGHT="49">
+          <String ID="s_e56_vorname" CONTENT="Wilhelm" HPOS="406" VPOS="2657" WIDTH="147" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e56_beruf" HPOS="568" VPOS="2657" WIDTH="120" HEIGHT="54">
+          <String ID="s_e56_beruf" CONTENT="Ziegler." HPOS="568" VPOS="2657" WIDTH="120" HEIGHT="54" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_57" HPOS="221" VPOS="2687" WIDTH="503" HEIGHT="61">
+        <TextLine ID="e57_ort" HPOS="221" VPOS="2687" WIDTH="1" HEIGHT="52">
+          <String ID="s_e57_ort" CONTENT="Stadt Lage" HPOS="221" VPOS="2687" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e57_strasse" HPOS="221" VPOS="2687" WIDTH="1" HEIGHT="52">
+          <String ID="s_e57_strasse" CONTENT="Obernstraße" HPOS="221" VPOS="2687" WIDTH="1" HEIGHT="52" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e57_hausnr" HPOS="221" VPOS="2687" WIDTH="1" HEIGHT="52">
+          <String ID="s_e57_hausnr" CONTENT="0" HPOS="221" VPOS="2687" WIDTH="1" HEIGHT="52" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e57_nachname" HPOS="221" VPOS="2687" WIDTH="119" HEIGHT="50">
+          <String ID="s_e57_nachname" CONTENT="Möller" HPOS="221" VPOS="2687" WIDTH="119" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e57_vorname" HPOS="353" VPOS="2694" WIDTH="143" HEIGHT="48">
+          <String ID="s_e57_vorname" CONTENT="Heinrich" HPOS="353" VPOS="2694" WIDTH="143" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e57_beruf" HPOS="513" VPOS="2696" WIDTH="211" HEIGHT="52">
+          <String ID="s_e57_beruf" CONTENT="Wochtmeister." HPOS="513" VPOS="2696" WIDTH="211" HEIGHT="52" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_58" HPOS="220" VPOS="2728" WIDTH="478" HEIGHT="55">
+        <TextLine ID="e58_ort" HPOS="220" VPOS="2728" WIDTH="1" HEIGHT="51">
+          <String ID="s_e58_ort" CONTENT="Stadt Lage" HPOS="220" VPOS="2728" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e58_strasse" HPOS="220" VPOS="2728" WIDTH="1" HEIGHT="51">
+          <String ID="s_e58_strasse" CONTENT="Obernstraße" HPOS="220" VPOS="2728" WIDTH="1" HEIGHT="51" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e58_hausnr" HPOS="220" VPOS="2728" WIDTH="1" HEIGHT="51">
+          <String ID="s_e58_hausnr" CONTENT="0" HPOS="220" VPOS="2728" WIDTH="1" HEIGHT="51" WC="0.50" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e58_nachname" HPOS="220" VPOS="2728" WIDTH="178" HEIGHT="50">
+          <String ID="s_e58_nachname" CONTENT="Kronshage" HPOS="220" VPOS="2728" WIDTH="178" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e58_vorname" HPOS="412" VPOS="2732" WIDTH="151" HEIGHT="51">
+          <String ID="s_e58_vorname" CONTENT="Wilhelm" HPOS="412" VPOS="2732" WIDTH="151" HEIGHT="51" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e58_beruf" HPOS="576" VPOS="2731" WIDTH="122" HEIGHT="50">
+          <String ID="s_e58_beruf" CONTENT="Ziegler." HPOS="576" VPOS="2731" WIDTH="122" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_59" HPOS="221" VPOS="2763" WIDTH="506" HEIGHT="59">
+        <TextLine ID="e59_ort" HPOS="221" VPOS="2763" WIDTH="1" HEIGHT="53">
+          <String ID="s_e59_ort" CONTENT="Stadt Lage" HPOS="221" VPOS="2763" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e59_strasse" HPOS="221" VPOS="2763" WIDTH="1" HEIGHT="53">
+          <String ID="s_e59_strasse" CONTENT="Obernstraße" HPOS="221" VPOS="2763" WIDTH="1" HEIGHT="53" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e59_hausnr" HPOS="221" VPOS="2763" WIDTH="1" HEIGHT="53">
+          <String ID="s_e59_hausnr" CONTENT="0" HPOS="221" VPOS="2763" WIDTH="1" HEIGHT="53" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e59_nachname" HPOS="221" VPOS="2763" WIDTH="195" HEIGHT="53">
+          <String ID="s_e59_nachname" CONTENT="Viehmeister" HPOS="221" VPOS="2763" WIDTH="195" HEIGHT="53" WC="0.85" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e59_vorname" HPOS="430" VPOS="2770" WIDTH="163" HEIGHT="48">
+          <String ID="s_e59_vorname" CONTENT="Hermann" HPOS="430" VPOS="2770" WIDTH="163" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e59_beruf" HPOS="610" VPOS="2770" WIDTH="117" HEIGHT="52">
+          <String ID="s_e59_beruf" CONTENT="Ziegler." HPOS="610" VPOS="2770" WIDTH="117" HEIGHT="52" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_60" HPOS="217" VPOS="2796" WIDTH="333" HEIGHT="60">
+        <TextLine ID="e60_ort" HPOS="217" VPOS="2796" WIDTH="1" HEIGHT="54">
+          <String ID="s_e60_ort" CONTENT="Stadt Lage" HPOS="217" VPOS="2796" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e60_strasse" HPOS="217" VPOS="2796" WIDTH="1" HEIGHT="54">
+          <String ID="s_e60_strasse" CONTENT="Obernstraße" HPOS="217" VPOS="2796" WIDTH="1" HEIGHT="54" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e60_hausnr" HPOS="217" VPOS="2796" WIDTH="1" HEIGHT="54">
+          <String ID="s_e60_hausnr" CONTENT="0" HPOS="217" VPOS="2796" WIDTH="1" HEIGHT="54" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e60_nachname" HPOS="217" VPOS="2796" WIDTH="113" HEIGHT="54">
+          <String ID="s_e60_nachname" CONTENT="Althof" HPOS="217" VPOS="2796" WIDTH="113" HEIGHT="54" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e60_vorname" HPOS="337" VPOS="2805" WIDTH="141" HEIGHT="50">
+          <String ID="s_e60_vorname" CONTENT="Pauline" HPOS="337" VPOS="2805" WIDTH="141" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e60_beruf" HPOS="490" VPOS="2805" WIDTH="60" HEIGHT="51">
+          <String ID="s_e60_beruf" CONTENT="Frl." HPOS="490" VPOS="2805" WIDTH="60" HEIGHT="51" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_61" HPOS="960" VPOS="365" WIDTH="481" HEIGHT="59">
+        <TextLine ID="e61_ort" HPOS="960" VPOS="365" WIDTH="1" HEIGHT="51">
+          <String ID="s_e61_ort" CONTENT="Stadt Lage" HPOS="960" VPOS="365" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e61_strasse" HPOS="960" VPOS="365" WIDTH="1" HEIGHT="51">
+          <String ID="s_e61_strasse" CONTENT="Obernstraße" HPOS="960" VPOS="365" WIDTH="1" HEIGHT="51" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e61_hausnr" HPOS="960" VPOS="365" WIDTH="14" HEIGHT="42">
+          <String ID="s_e61_hausnr" CONTENT="18" HPOS="960" VPOS="365" WIDTH="14" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e61_nachname" HPOS="1011" VPOS="365" WIDTH="202" HEIGHT="50">
+          <String ID="s_e61_nachname" CONTENT="Gronemeier" HPOS="1011" VPOS="365" WIDTH="202" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e61_vorname" HPOS="1224" VPOS="371" WIDTH="85" HEIGHT="50">
+          <String ID="s_e61_vorname" CONTENT="Fritz" HPOS="1224" VPOS="371" WIDTH="85" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e61_beruf" HPOS="1324" VPOS="373" WIDTH="117" HEIGHT="51">
+          <String ID="s_e61_beruf" CONTENT="Ziegler." HPOS="1324" VPOS="373" WIDTH="117" HEIGHT="51" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_62" HPOS="1012" VPOS="403" WIDTH="462" HEIGHT="56">
+        <TextLine ID="e62_ort" HPOS="1012" VPOS="403" WIDTH="1" HEIGHT="50">
+          <String ID="s_e62_ort" CONTENT="Stadt Lage" HPOS="1012" VPOS="403" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e62_strasse" HPOS="1012" VPOS="403" WIDTH="1" HEIGHT="50">
+          <String ID="s_e62_strasse" CONTENT="Obernstraße" HPOS="1012" VPOS="403" WIDTH="1" HEIGHT="50" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e62_hausnr" HPOS="1012" VPOS="403" WIDTH="1" HEIGHT="50">
+          <String ID="s_e62_hausnr" CONTENT="18" HPOS="1012" VPOS="403" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e62_nachname" HPOS="1012" VPOS="403" WIDTH="172" HEIGHT="50">
+          <String ID="s_e62_nachname" CONTENT="Meßmann" HPOS="1012" VPOS="403" WIDTH="172" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e62_vorname" HPOS="1197" VPOS="409" WIDTH="134" HEIGHT="47">
+          <String ID="s_e62_vorname" CONTENT="Auguste" HPOS="1197" VPOS="409" WIDTH="134" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e62_beruf" HPOS="1342" VPOS="414" WIDTH="132" HEIGHT="45">
+          <String ID="s_e62_beruf" CONTENT="Näherin." HPOS="1342" VPOS="414" WIDTH="132" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_63" HPOS="1005" VPOS="440" WIDTH="432" HEIGHT="49">
+        <TextLine ID="e63_ort" HPOS="1005" VPOS="440" WIDTH="1" HEIGHT="45">
+          <String ID="s_e63_ort" CONTENT="Stadt Lage" HPOS="1005" VPOS="440" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e63_strasse" HPOS="1005" VPOS="440" WIDTH="1" HEIGHT="45">
+          <String ID="s_e63_strasse" CONTENT="Obernstraße" HPOS="1005" VPOS="440" WIDTH="1" HEIGHT="45" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e63_hausnr" HPOS="1005" VPOS="440" WIDTH="1" HEIGHT="45">
+          <String ID="s_e63_hausnr" CONTENT="18" HPOS="1005" VPOS="440" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e63_nachname" HPOS="1005" VPOS="440" WIDTH="174" HEIGHT="44">
+          <String ID="s_e63_nachname" CONTENT="Siekmann" HPOS="1005" VPOS="440" WIDTH="174" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e63_vorname" HPOS="1190" VPOS="443" WIDTH="151" HEIGHT="45">
+          <String ID="s_e63_vorname" CONTENT="Johanne" HPOS="1190" VPOS="443" WIDTH="151" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e63_beruf" HPOS="1352" VPOS="444" WIDTH="85" HEIGHT="45">
+          <String ID="s_e63_beruf" CONTENT="Wwe." HPOS="1352" VPOS="444" WIDTH="85" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_64" HPOS="1083" VPOS="532" WIDTH="1" HEIGHT="66">
+        <TextLine ID="e64_ort" HPOS="1083" VPOS="532" WIDTH="1" HEIGHT="66">
+          <String ID="s_e64_ort" CONTENT="Stadt Lage" HPOS="1083" VPOS="532" WIDTH="1" HEIGHT="66" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_65" HPOS="967" VPOS="583" WIDTH="531" HEIGHT="64">
+        <TextLine ID="e65_ort" HPOS="967" VPOS="583" WIDTH="1" HEIGHT="57">
+          <String ID="s_e65_ort" CONTENT="Stadt Lage" HPOS="967" VPOS="583" WIDTH="1" HEIGHT="57" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e65_strasse" HPOS="967" VPOS="583" WIDTH="1" HEIGHT="57">
+          <String ID="s_e65_strasse" CONTENT="Oerlinghauserstraße" HPOS="967" VPOS="583" WIDTH="1" HEIGHT="57" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e65_hausnr" HPOS="967" VPOS="583" WIDTH="1" HEIGHT="57">
+          <String ID="s_e65_hausnr" CONTENT="8" HPOS="967" VPOS="583" WIDTH="1" HEIGHT="57" WC="0.55" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e65_nachname" HPOS="967" VPOS="583" WIDTH="190" HEIGHT="54">
+          <String ID="s_e65_nachname" CONTENT="Vieregge" HPOS="967" VPOS="583" WIDTH="190" HEIGHT="54" WC="0.85" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e65_vorname" HPOS="1169" VPOS="585" WIDTH="102" HEIGHT="56">
+          <String ID="s_e65_vorname" CONTENT="Adolf" HPOS="1169" VPOS="585" WIDTH="102" HEIGHT="56" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e65_beruf" HPOS="1284" VPOS="590" WIDTH="214" HEIGHT="57">
+          <String ID="s_e65_beruf" CONTENT="Ziegelmeister." HPOS="1284" VPOS="590" WIDTH="214" HEIGHT="57" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_66" HPOS="1006" VPOS="624" WIDTH="368" HEIGHT="52">
+        <TextLine ID="e66_ort" HPOS="1006" VPOS="624" WIDTH="1" HEIGHT="51">
+          <String ID="s_e66_ort" CONTENT="Stadt Lage" HPOS="1006" VPOS="624" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e66_strasse" HPOS="1006" VPOS="624" WIDTH="1" HEIGHT="51">
+          <String ID="s_e66_strasse" CONTENT="Oerlinghauserstraße" HPOS="1006" VPOS="624" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e66_hausnr" HPOS="1006" VPOS="624" WIDTH="1" HEIGHT="51">
+          <String ID="s_e66_hausnr" CONTENT="8" HPOS="1006" VPOS="624" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e66_nachname" HPOS="1006" VPOS="624" WIDTH="103" HEIGHT="50">
+          <String ID="s_e66_nachname" CONTENT="Meier" HPOS="1006" VPOS="624" WIDTH="103" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e66_vorname" HPOS="1122" VPOS="625" WIDTH="117" HEIGHT="51">
+          <String ID="s_e66_vorname" CONTENT="August" HPOS="1122" VPOS="625" WIDTH="117" HEIGHT="51" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e66_beruf" HPOS="1256" VPOS="630" WIDTH="118" HEIGHT="45">
+          <String ID="s_e66_beruf" CONTENT="Ziegler." HPOS="1256" VPOS="630" WIDTH="118" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_67" HPOS="968" VPOS="658" WIDTH="548" HEIGHT="56">
+        <TextLine ID="e67_ort" HPOS="968" VPOS="658" WIDTH="1" HEIGHT="54">
+          <String ID="s_e67_ort" CONTENT="Stadt Lage" HPOS="968" VPOS="658" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e67_strasse" HPOS="968" VPOS="658" WIDTH="1" HEIGHT="54">
+          <String ID="s_e67_strasse" CONTENT="Oerlinghauserstraße" HPOS="968" VPOS="658" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e67_hausnr" HPOS="968" VPOS="663" WIDTH="1" HEIGHT="40">
+          <String ID="s_e67_hausnr" CONTENT="9" HPOS="968" VPOS="663" WIDTH="1" HEIGHT="40" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e67_nachname" HPOS="1004" VPOS="658" WIDTH="112" HEIGHT="54">
+          <String ID="s_e67_nachname" CONTENT="Stücke" HPOS="1004" VPOS="658" WIDTH="112" HEIGHT="54" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e67_vorname" HPOS="1128" VPOS="664" WIDTH="161" HEIGHT="49">
+          <String ID="s_e67_vorname" CONTENT="Hermann" HPOS="1128" VPOS="664" WIDTH="161" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e67_beruf" HPOS="1306" VPOS="666" WIDTH="210" HEIGHT="48">
+          <String ID="s_e67_beruf" CONTENT="Ziegelmeister." HPOS="1306" VPOS="666" WIDTH="210" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_68" HPOS="1004" VPOS="698" WIDTH="377" HEIGHT="56">
+        <TextLine ID="e68_ort" HPOS="1004" VPOS="698" WIDTH="1" HEIGHT="54">
+          <String ID="s_e68_ort" CONTENT="Stadt Lage" HPOS="1004" VPOS="698" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e68_strasse" HPOS="1004" VPOS="698" WIDTH="1" HEIGHT="54">
+          <String ID="s_e68_strasse" CONTENT="Oerlinghauserstraße" HPOS="1004" VPOS="698" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e68_hausnr" HPOS="1004" VPOS="698" WIDTH="1" HEIGHT="54">
+          <String ID="s_e68_hausnr" CONTENT="9" HPOS="1004" VPOS="698" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e68_nachname" HPOS="1004" VPOS="698" WIDTH="106" HEIGHT="53">
+          <String ID="s_e68_nachname" CONTENT="Hilker" HPOS="1004" VPOS="698" WIDTH="106" HEIGHT="53" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e68_vorname" HPOS="1124" VPOS="699" WIDTH="121" HEIGHT="54">
+          <String ID="s_e68_vorname" CONTENT="Simon" HPOS="1124" VPOS="699" WIDTH="121" HEIGHT="54" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e68_beruf" HPOS="1262" VPOS="700" WIDTH="119" HEIGHT="54">
+          <String ID="s_e68_beruf" CONTENT="Ziegler." HPOS="1262" VPOS="700" WIDTH="119" HEIGHT="54" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_69" HPOS="1161" VPOS="762" WIDTH="1" HEIGHT="62">
+        <TextLine ID="e69_ort" HPOS="1161" VPOS="762" WIDTH="1" HEIGHT="62">
+          <String ID="s_e69_ort" CONTENT="Stadt Lage" HPOS="1161" VPOS="762" WIDTH="1" HEIGHT="62" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_70" TAGREFS="ORT_s_a34305b8e9 CERTAINTY_STREET_LEVEL" HPOS="971" VPOS="808" WIDTH="403" HEIGHT="58">
+        <TextLine ID="e70_ort" HPOS="971" VPOS="808" WIDTH="1" HEIGHT="54">
+          <String ID="s_e70_ort" CONTENT="Stadt Lage" HPOS="971" VPOS="808" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e70_strasse" HPOS="971" VPOS="808" WIDTH="1" HEIGHT="54">
+          <String ID="s_e70_strasse" CONTENT="Ohrserstraße" HPOS="971" VPOS="808" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e70_hausnr" HPOS="971" VPOS="812" WIDTH="1" HEIGHT="42">
+          <String ID="s_e70_hausnr" CONTENT="1" HPOS="971" VPOS="812" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e70_nachname" HPOS="1004" VPOS="808" WIDTH="137" HEIGHT="54">
+          <String ID="s_e70_nachname" CONTENT="Niehage" HPOS="1004" VPOS="808" WIDTH="137" HEIGHT="54" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e70_vorname" HPOS="1156" VPOS="811" WIDTH="82" HEIGHT="53">
+          <String ID="s_e70_vorname" CONTENT="Fritz" HPOS="1156" VPOS="811" WIDTH="82" HEIGHT="53" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e70_beruf" HPOS="1256" VPOS="812" WIDTH="118" HEIGHT="54">
+          <String ID="s_e70_beruf" CONTENT="Ziegler." HPOS="1256" VPOS="812" WIDTH="118" HEIGHT="54" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_71" TAGREFS="ORT_s_a34305b8e9 CERTAINTY_STREET_LEVEL" HPOS="1001" VPOS="848" WIDTH="415" HEIGHT="54">
+        <TextLine ID="e71_ort" HPOS="1001" VPOS="848" WIDTH="1" HEIGHT="54">
+          <String ID="s_e71_ort" CONTENT="Stadt Lage" HPOS="1001" VPOS="848" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e71_strasse" HPOS="1001" VPOS="848" WIDTH="1" HEIGHT="54">
+          <String ID="s_e71_strasse" CONTENT="Ohrserstraße" HPOS="1001" VPOS="848" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e71_hausnr" HPOS="1001" VPOS="848" WIDTH="1" HEIGHT="54">
+          <String ID="s_e71_hausnr" CONTENT="1" HPOS="1001" VPOS="848" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e71_nachname" HPOS="1001" VPOS="848" WIDTH="166" HEIGHT="54">
+          <String ID="s_e71_nachname" CONTENT="Holländer" HPOS="1001" VPOS="848" WIDTH="166" HEIGHT="54" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e71_vorname" HPOS="1181" VPOS="853" WIDTH="98" HEIGHT="48">
+          <String ID="s_e71_vorname" CONTENT="Adolf" HPOS="1181" VPOS="853" WIDTH="98" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e71_beruf" HPOS="1294" VPOS="852" WIDTH="122" HEIGHT="49">
+          <String ID="s_e71_beruf" CONTENT="Ziegler." HPOS="1294" VPOS="852" WIDTH="122" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_72" TAGREFS="ORT_s_c9ec67c7c6 CERTAINTY_STREET_LEVEL" HPOS="968" VPOS="885" WIDTH="411" HEIGHT="49">
+        <TextLine ID="e72_ort" HPOS="968" VPOS="885" WIDTH="1" HEIGHT="44">
+          <String ID="s_e72_ort" CONTENT="Stadt Lage" HPOS="968" VPOS="885" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e72_strasse" HPOS="968" VPOS="885" WIDTH="1" HEIGHT="44">
+          <String ID="s_e72_strasse" CONTENT="Ohrserstraße" HPOS="968" VPOS="885" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e72_hausnr" HPOS="968" VPOS="885" WIDTH="0" HEIGHT="41">
+          <String ID="s_e72_hausnr" CONTENT="3" HPOS="968" VPOS="885" WIDTH="0" HEIGHT="41" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e72_nachname" HPOS="1002" VPOS="890" WIDTH="119" HEIGHT="44">
+          <String ID="s_e72_nachname" CONTENT="Düwel" HPOS="1002" VPOS="890" WIDTH="119" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e72_vorname" HPOS="1135" VPOS="890" WIDTH="144" HEIGHT="43">
+          <String ID="s_e72_vorname" CONTENT="Johanne" HPOS="1135" VPOS="890" WIDTH="144" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e72_beruf" HPOS="1292" VPOS="890" WIDTH="87" HEIGHT="42">
+          <String ID="s_e72_beruf" CONTENT="Wwe." HPOS="1292" VPOS="890" WIDTH="87" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_73" TAGREFS="ORT_s_58cfb8efe5 CERTAINTY_STREET_LEVEL" HPOS="966" VPOS="917" WIDTH="632" HEIGHT="64">
+        <TextLine ID="e73_ort" HPOS="966" VPOS="917" WIDTH="1" HEIGHT="54">
+          <String ID="s_e73_ort" CONTENT="Stadt Lage" HPOS="966" VPOS="917" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e73_strasse" HPOS="966" VPOS="917" WIDTH="1" HEIGHT="54">
+          <String ID="s_e73_strasse" CONTENT="Ohrserstraße" HPOS="966" VPOS="917" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e73_hausnr" HPOS="966" VPOS="924" WIDTH="1" HEIGHT="38">
+          <String ID="s_e73_hausnr" CONTENT="5" HPOS="966" VPOS="924" WIDTH="1" HEIGHT="38" WC="0.85" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e73_nachname" HPOS="1001" VPOS="917" WIDTH="242" HEIGHT="54">
+          <String ID="s_e73_nachname" CONTENT="Hammerschlag" HPOS="1001" VPOS="917" WIDTH="242" HEIGHT="54" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e73_vorname" HPOS="1260" VPOS="923" WIDTH="160" HEIGHT="54">
+          <String ID="s_e73_vorname" CONTENT="Abraham" HPOS="1260" VPOS="923" WIDTH="160" HEIGHT="54" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e73_beruf" HPOS="1432" VPOS="927" WIDTH="166" HEIGHT="54">
+          <String ID="s_e73_beruf" CONTENT="Schlachter." HPOS="1432" VPOS="927" WIDTH="166" HEIGHT="54" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_74" TAGREFS="ORT_s_f78eb8ca86 CERTAINTY_STREET_LEVEL" HPOS="964" VPOS="956" WIDTH="526" HEIGHT="55">
+        <TextLine ID="e74_ort" HPOS="964" VPOS="956" WIDTH="1" HEIGHT="52">
+          <String ID="s_e74_ort" CONTENT="Stadt Lage" HPOS="964" VPOS="956" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e74_strasse" HPOS="964" VPOS="956" WIDTH="1" HEIGHT="52">
+          <String ID="s_e74_strasse" CONTENT="Ohrserstraße" HPOS="964" VPOS="956" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e74_hausnr" HPOS="964" VPOS="961" WIDTH="1" HEIGHT="44">
+          <String ID="s_e74_hausnr" CONTENT="6" HPOS="964" VPOS="961" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e74_nachname" HPOS="1002" VPOS="956" WIDTH="154" HEIGHT="52">
+          <String ID="s_e74_nachname" CONTENT="Garnjost" HPOS="1002" VPOS="956" WIDTH="154" HEIGHT="52" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e74_vorname" HPOS="1172" VPOS="958" WIDTH="143" HEIGHT="52">
+          <String ID="s_e74_vorname" CONTENT="Heinrich" HPOS="1172" VPOS="958" WIDTH="143" HEIGHT="52" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e74_beruf" HPOS="1328" VPOS="961" WIDTH="162" HEIGHT="50">
+          <String ID="s_e74_beruf" CONTENT="Schneider." HPOS="1328" VPOS="961" WIDTH="162" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_75" TAGREFS="ORT_s_f78eb8ca86 CERTAINTY_STREET_LEVEL" HPOS="1000" VPOS="996" WIDTH="518" HEIGHT="52">
+        <TextLine ID="e75_ort" HPOS="1000" VPOS="996" WIDTH="1" HEIGHT="52">
+          <String ID="s_e75_ort" CONTENT="Stadt Lage" HPOS="1000" VPOS="996" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e75_strasse" HPOS="1000" VPOS="996" WIDTH="1" HEIGHT="52">
+          <String ID="s_e75_strasse" CONTENT="Ohrserstraße" HPOS="1000" VPOS="996" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e75_hausnr" HPOS="1000" VPOS="996" WIDTH="1" HEIGHT="52">
+          <String ID="s_e75_hausnr" CONTENT="6" HPOS="1000" VPOS="996" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e75_nachname" HPOS="1000" VPOS="996" WIDTH="114" HEIGHT="45">
+          <String ID="s_e75_nachname" CONTENT="Kaiser" HPOS="1000" VPOS="996" WIDTH="114" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e75_vorname" HPOS="1128" VPOS="996" WIDTH="89" HEIGHT="48">
+          <String ID="s_e75_vorname" CONTENT="Karl" HPOS="1128" VPOS="996" WIDTH="89" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e75_beruf" HPOS="1228" VPOS="996" WIDTH="290" HEIGHT="52">
+          <String ID="s_e75_beruf" CONTENT="Gerichtsvollzicher." HPOS="1228" VPOS="996" WIDTH="290" HEIGHT="52" WC="0.50" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_76" TAGREFS="ORT_s_033a18bb69 CERTAINTY_STREET_LEVEL" HPOS="964" VPOS="1028" WIDTH="621" HEIGHT="61">
+        <TextLine ID="e76_ort" HPOS="964" VPOS="1028" WIDTH="1" HEIGHT="57">
+          <String ID="s_e76_ort" CONTENT="Stadt Lage" HPOS="964" VPOS="1028" WIDTH="1" HEIGHT="57" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e76_strasse" HPOS="964" VPOS="1028" WIDTH="1" HEIGHT="57">
+          <String ID="s_e76_strasse" CONTENT="Ohrserstraße" HPOS="964" VPOS="1028" WIDTH="1" HEIGHT="57" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e76_hausnr" HPOS="964" VPOS="1032" WIDTH="1" HEIGHT="40">
+          <String ID="s_e76_hausnr" CONTENT="8" HPOS="964" VPOS="1032" WIDTH="1" HEIGHT="40" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e76_nachname" HPOS="1001" VPOS="1028" WIDTH="168" HEIGHT="50">
+          <String ID="s_e76_nachname" CONTENT="Pollmann" HPOS="1001" VPOS="1028" WIDTH="168" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e76_vorname" HPOS="1182" VPOS="1030" WIDTH="117" HEIGHT="52">
+          <String ID="s_e76_vorname" CONTENT="August" HPOS="1182" VPOS="1030" WIDTH="117" HEIGHT="52" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e76_beruf" HPOS="1316" VPOS="1032" WIDTH="269" HEIGHT="57">
+          <String ID="s_e76_beruf" CONTENT="Ziegler, Händler." HPOS="1316" VPOS="1032" WIDTH="269" HEIGHT="57" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_77" TAGREFS="ORT_s_7371c6ba53 CERTAINTY_STREET_LEVEL" HPOS="950" VPOS="1069" WIDTH="489" HEIGHT="47">
+        <TextLine ID="e77_ort" HPOS="950" VPOS="1069" WIDTH="1" HEIGHT="41">
+          <String ID="s_e77_ort" CONTENT="Stadt Lage" HPOS="950" VPOS="1069" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e77_strasse" HPOS="950" VPOS="1069" WIDTH="1" HEIGHT="41">
+          <String ID="s_e77_strasse" CONTENT="Ohrserstraße" HPOS="950" VPOS="1069" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e77_hausnr" HPOS="950" VPOS="1069" WIDTH="14" HEIGHT="38">
+          <String ID="s_e77_hausnr" CONTENT="15" HPOS="950" VPOS="1069" WIDTH="14" HEIGHT="38" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e77_nachname" HPOS="999" VPOS="1070" WIDTH="165" HEIGHT="41">
+          <String ID="s_e77_nachname" CONTENT="Wilhelmi" HPOS="999" VPOS="1070" WIDTH="165" HEIGHT="41" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e77_vorname" HPOS="1176" VPOS="1074" WIDTH="88" HEIGHT="38">
+          <String ID="s_e77_vorname" CONTENT="Fritz" HPOS="1176" VPOS="1074" WIDTH="88" HEIGHT="38" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e77_beruf" HPOS="1276" VPOS="1076" WIDTH="163" HEIGHT="40">
+          <String ID="s_e77_beruf" CONTENT="Zimmerei." HPOS="1276" VPOS="1076" WIDTH="163" HEIGHT="40" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_78" TAGREFS="ORT_s_7371c6ba53 CERTAINTY_STREET_LEVEL" HPOS="1000" VPOS="1101" WIDTH="380" HEIGHT="59">
+        <TextLine ID="e78_ort" HPOS="1000" VPOS="1101" WIDTH="1" HEIGHT="56">
+          <String ID="s_e78_ort" CONTENT="Stadt Lage" HPOS="1000" VPOS="1101" WIDTH="1" HEIGHT="56" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e78_strasse" HPOS="1000" VPOS="1101" WIDTH="1" HEIGHT="56">
+          <String ID="s_e78_strasse" CONTENT="Ohrserstraße" HPOS="1000" VPOS="1101" WIDTH="1" HEIGHT="56" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e78_hausnr" HPOS="1000" VPOS="1101" WIDTH="1" HEIGHT="56">
+          <String ID="s_e78_hausnr" CONTENT="15" HPOS="1000" VPOS="1101" WIDTH="1" HEIGHT="56" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e78_nachname" HPOS="1000" VPOS="1101" WIDTH="145" HEIGHT="55">
+          <String ID="s_e78_nachname" CONTENT="Schlüter" HPOS="1000" VPOS="1101" WIDTH="145" HEIGHT="55" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e78_vorname" HPOS="1159" VPOS="1103" WIDTH="86" HEIGHT="54">
+          <String ID="s_e78_vorname" CONTENT="Fritz" HPOS="1159" VPOS="1103" WIDTH="86" HEIGHT="54" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e78_beruf" HPOS="1259" VPOS="1104" WIDTH="121" HEIGHT="56">
+          <String ID="s_e78_beruf" CONTENT="Ziegler." HPOS="1259" VPOS="1104" WIDTH="121" HEIGHT="56" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_79" HPOS="1097" VPOS="1153" WIDTH="1" HEIGHT="65">
+        <TextLine ID="e79_ort" HPOS="1097" VPOS="1153" WIDTH="1" HEIGHT="65">
+          <String ID="s_e79_ort" CONTENT="Stadt Lage" HPOS="1097" VPOS="1153" WIDTH="1" HEIGHT="65" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_80" TAGREFS="ORT_h_d8592c94cd CERTAINTY_HOUSE_LEVEL" HPOS="964" VPOS="1204" WIDTH="544" HEIGHT="58">
+        <TextLine ID="e80_ort" HPOS="964" VPOS="1204" WIDTH="1" HEIGHT="56">
+          <String ID="s_e80_ort" CONTENT="Stadt Lage" HPOS="964" VPOS="1204" WIDTH="1" HEIGHT="56" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e80_strasse" HPOS="964" VPOS="1204" WIDTH="1" HEIGHT="56">
+          <String ID="s_e80_strasse" CONTENT="Ottenhauserstraße" HPOS="964" VPOS="1204" WIDTH="1" HEIGHT="56" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e80_hausnr" HPOS="964" VPOS="1204" WIDTH="0" HEIGHT="50">
+          <String ID="s_e80_hausnr" CONTENT="9" HPOS="964" VPOS="1204" WIDTH="0" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e80_nachname" HPOS="997" VPOS="1204" WIDTH="122" HEIGHT="50">
+          <String ID="s_e80_nachname" CONTENT="Hebrok" HPOS="997" VPOS="1204" WIDTH="122" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e80_vorname" HPOS="1134" VPOS="1204" WIDTH="143" HEIGHT="51">
+          <String ID="s_e80_vorname" CONTENT="Heinrich" HPOS="1134" VPOS="1204" WIDTH="143" HEIGHT="51" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e80_beruf" HPOS="1292" VPOS="1206" WIDTH="216" HEIGHT="56">
+          <String ID="s_e80_beruf" CONTENT="Ziegelmeister." HPOS="1292" VPOS="1206" WIDTH="216" HEIGHT="56" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_81" TAGREFS="ORT_h_d8592c94cd CERTAINTY_HOUSE_LEVEL" HPOS="999" VPOS="1252" WIDTH="418" HEIGHT="45">
+        <TextLine ID="e81_ort" HPOS="999" VPOS="1252" WIDTH="1" HEIGHT="45">
+          <String ID="s_e81_ort" CONTENT="Stadt Lage" HPOS="999" VPOS="1252" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e81_strasse" HPOS="999" VPOS="1252" WIDTH="1" HEIGHT="45">
+          <String ID="s_e81_strasse" CONTENT="Ottenhauserstraße" HPOS="999" VPOS="1252" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e81_hausnr" HPOS="999" VPOS="1252" WIDTH="1" HEIGHT="45">
+          <String ID="s_e81_hausnr" CONTENT="9" HPOS="999" VPOS="1252" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e81_nachname" HPOS="999" VPOS="1252" WIDTH="117" HEIGHT="45">
+          <String ID="s_e81_nachname" CONTENT="Hebrok" HPOS="999" VPOS="1252" WIDTH="117" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e81_vorname" HPOS="1128" VPOS="1253" WIDTH="153" HEIGHT="42">
+          <String ID="s_e81_vorname" CONTENT="Friedrich" HPOS="1128" VPOS="1253" WIDTH="153" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e81_beruf" HPOS="1296" VPOS="1254" WIDTH="121" HEIGHT="39">
+          <String ID="s_e81_beruf" CONTENT="Ziegler." HPOS="1296" VPOS="1254" WIDTH="121" HEIGHT="39" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_82" TAGREFS="ORT_h_d9517563eb CERTAINTY_HOUSE_LEVEL" HPOS="948" VPOS="1282" WIDTH="626" HEIGHT="82">
+        <TextLine ID="e82_ort" HPOS="948" VPOS="1282" WIDTH="1" HEIGHT="48">
+          <String ID="s_e82_ort" CONTENT="Stadt Lage" HPOS="948" VPOS="1282" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e82_strasse" HPOS="948" VPOS="1282" WIDTH="1" HEIGHT="48">
+          <String ID="s_e82_strasse" CONTENT="Ottenhauserstraße" HPOS="948" VPOS="1282" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e82_hausnr" HPOS="948" VPOS="1284" WIDTH="19" HEIGHT="46">
+          <String ID="s_e82_hausnr" CONTENT="11" HPOS="948" VPOS="1284" WIDTH="19" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e82_nachname" HPOS="1002" VPOS="1285" WIDTH="141" HEIGHT="45">
+          <String ID="s_e82_nachname" CONTENT="Drawe" HPOS="1002" VPOS="1285" WIDTH="141" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e82_vorname" HPOS="1159" VPOS="1282" WIDTH="164" HEIGHT="48">
+          <String ID="s_e82_vorname" CONTENT="Gottlieb" HPOS="1159" VPOS="1282" WIDTH="164" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e82_beruf" HPOS="1339" VPOS="1283" WIDTH="235" HEIGHT="48">
+          <String ID="s_e82_beruf" CONTENT="Ziegeleibesitzer." HPOS="1339" VPOS="1283" WIDTH="235" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e82_zusatz" HPOS="1032" VPOS="1323" WIDTH="456" HEIGHT="41">
+          <String ID="s_e82_zusatz" CONTENT="Fernsprech-Anschluß Nr. 19." HPOS="1032" VPOS="1323" WIDTH="456" HEIGHT="41" WC="1.00" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_83" TAGREFS="ORT_h_d9517563eb CERTAINTY_HOUSE_LEVEL" HPOS="997" VPOS="1352" WIDTH="451" HEIGHT="58">
+        <TextLine ID="e83_ort" HPOS="997" VPOS="1352" WIDTH="1" HEIGHT="58">
+          <String ID="s_e83_ort" CONTENT="Stadt Lage" HPOS="997" VPOS="1352" WIDTH="1" HEIGHT="58" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e83_strasse" HPOS="997" VPOS="1352" WIDTH="1" HEIGHT="58">
+          <String ID="s_e83_strasse" CONTENT="Ottenhauserstraße" HPOS="997" VPOS="1352" WIDTH="1" HEIGHT="58" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e83_hausnr" HPOS="997" VPOS="1352" WIDTH="1" HEIGHT="58">
+          <String ID="s_e83_hausnr" CONTENT="11" HPOS="997" VPOS="1352" WIDTH="1" HEIGHT="58" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e83_nachname" HPOS="997" VPOS="1352" WIDTH="99" HEIGHT="53">
+          <String ID="s_e83_nachname" CONTENT="Mesch" HPOS="997" VPOS="1352" WIDTH="99" HEIGHT="53" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e83_vorname" HPOS="1112" VPOS="1354" WIDTH="99" HEIGHT="55">
+          <String ID="s_e83_vorname" CONTENT="Adolf" HPOS="1112" VPOS="1354" WIDTH="99" HEIGHT="55" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e83_beruf" HPOS="1227" VPOS="1352" WIDTH="221" HEIGHT="58">
+          <String ID="s_e83_beruf" CONTENT="Ziegelmeister." HPOS="1227" VPOS="1352" WIDTH="221" HEIGHT="58" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_84" HPOS="1132" VPOS="1405" WIDTH="1" HEIGHT="61">
+        <TextLine ID="e84_ort" HPOS="1132" VPOS="1405" WIDTH="1" HEIGHT="61">
+          <String ID="s_e84_ort" CONTENT="Stadt Lage" HPOS="1132" VPOS="1405" WIDTH="1" HEIGHT="61" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_85" TAGREFS="ORT_s_3075be870c CERTAINTY_STREET_LEVEL" HPOS="964" VPOS="1458" WIDTH="611" HEIGHT="56">
+        <TextLine ID="e85_ort" HPOS="964" VPOS="1458" WIDTH="1" HEIGHT="56">
+          <String ID="s_e85_ort" CONTENT="Stadt Lage" HPOS="964" VPOS="1458" WIDTH="1" HEIGHT="56" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e85_strasse" HPOS="964" VPOS="1458" WIDTH="1" HEIGHT="56">
+          <String ID="s_e85_strasse" CONTENT="Paulinenstraße" HPOS="964" VPOS="1458" WIDTH="1" HEIGHT="56" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e85_hausnr" HPOS="964" VPOS="1461" WIDTH="0" HEIGHT="47">
+          <String ID="s_e85_hausnr" CONTENT="1" HPOS="964" VPOS="1461" WIDTH="0" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e85_nachname" HPOS="997" VPOS="1458" WIDTH="181" HEIGHT="50">
+          <String ID="s_e85_nachname" CONTENT="Hündersen" HPOS="997" VPOS="1458" WIDTH="181" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e85_vorname" HPOS="1193" VPOS="1458" WIDTH="122" HEIGHT="56">
+          <String ID="s_e85_vorname" CONTENT="August" HPOS="1193" VPOS="1458" WIDTH="122" HEIGHT="56" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e85_beruf" HPOS="1333" VPOS="1460" WIDTH="242" HEIGHT="54">
+          <String ID="s_e85_beruf" CONTENT="Maurermeister." HPOS="1333" VPOS="1460" WIDTH="242" HEIGHT="54" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_86" TAGREFS="ORT_s_3075be870c CERTAINTY_STREET_LEVEL" HPOS="996" VPOS="1497" WIDTH="400" HEIGHT="45">
+        <TextLine ID="e86_ort" HPOS="996" VPOS="1497" WIDTH="1" HEIGHT="44">
+          <String ID="s_e86_ort" CONTENT="Stadt Lage" HPOS="996" VPOS="1497" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e86_strasse" HPOS="996" VPOS="1497" WIDTH="1" HEIGHT="44">
+          <String ID="s_e86_strasse" CONTENT="Paulinenstraße" HPOS="996" VPOS="1497" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e86_hausnr" HPOS="996" VPOS="1497" WIDTH="1" HEIGHT="44">
+          <String ID="s_e86_hausnr" CONTENT="1" HPOS="996" VPOS="1497" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e86_nachname" HPOS="996" VPOS="1497" WIDTH="199" HEIGHT="44">
+          <String ID="s_e86_nachname" CONTENT="Lückermann" HPOS="996" VPOS="1497" WIDTH="199" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e86_vorname" HPOS="1207" VPOS="1500" WIDTH="112" HEIGHT="41">
+          <String ID="s_e86_vorname" CONTENT="Marie" HPOS="1207" VPOS="1500" WIDTH="112" HEIGHT="41" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e86_beruf" HPOS="1331" VPOS="1499" WIDTH="65" HEIGHT="43">
+          <String ID="s_e86_beruf" CONTENT="Frl." HPOS="1331" VPOS="1499" WIDTH="65" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_87" TAGREFS="ORT_s_1dd8cae003 CERTAINTY_STREET_LEVEL" HPOS="959" VPOS="1534" WIDTH="653" HEIGHT="46">
+        <TextLine ID="e87_ort" HPOS="959" VPOS="1534" WIDTH="1" HEIGHT="46">
+          <String ID="s_e87_ort" CONTENT="Stadt Lage" HPOS="959" VPOS="1534" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e87_strasse" HPOS="959" VPOS="1534" WIDTH="1" HEIGHT="46">
+          <String ID="s_e87_strasse" CONTENT="Paulinenstraße" HPOS="959" VPOS="1534" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e87_hausnr" HPOS="959" VPOS="1534" WIDTH="0" HEIGHT="46">
+          <String ID="s_e87_hausnr" CONTENT="2" HPOS="959" VPOS="1534" WIDTH="0" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e87_nachname" HPOS="992" VPOS="1534" WIDTH="196" HEIGHT="46">
+          <String ID="s_e87_nachname" CONTENT="Kampmeier" HPOS="992" VPOS="1534" WIDTH="196" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e87_vorname" HPOS="1200" VPOS="1536" WIDTH="165" HEIGHT="44">
+          <String ID="s_e87_vorname" CONTENT="Hermann" HPOS="1200" VPOS="1536" WIDTH="165" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e87_beruf" HPOS="1378" VPOS="1538" WIDTH="234" HEIGHT="42">
+          <String ID="s_e87_beruf" CONTENT="Tischlermeister." HPOS="1378" VPOS="1538" WIDTH="234" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_88" TAGREFS="ORT_h_3dfccee990 CERTAINTY_HOUSE_LEVEL" HPOS="956" VPOS="1569" WIDTH="459" HEIGHT="47">
+        <TextLine ID="e88_ort" HPOS="956" VPOS="1569" WIDTH="1" HEIGHT="46">
+          <String ID="s_e88_ort" CONTENT="Stadt Lage" HPOS="956" VPOS="1569" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e88_strasse" HPOS="956" VPOS="1569" WIDTH="1" HEIGHT="46">
+          <String ID="s_e88_strasse" CONTENT="Paulinenstraße" HPOS="956" VPOS="1569" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e88_hausnr" HPOS="956" VPOS="1569" WIDTH="0" HEIGHT="42">
+          <String ID="s_e88_hausnr" CONTENT="3" HPOS="956" VPOS="1569" WIDTH="0" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e88_nachname" HPOS="993" VPOS="1571" WIDTH="134" HEIGHT="42">
+          <String ID="s_e88_nachname" CONTENT="Schäfer" HPOS="993" VPOS="1571" WIDTH="134" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e88_vorname" HPOS="1138" VPOS="1569" WIDTH="142" HEIGHT="45">
+          <String ID="s_e88_vorname" CONTENT="Heinrich" HPOS="1138" VPOS="1569" WIDTH="142" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e88_beruf" HPOS="1294" VPOS="1570" WIDTH="121" HEIGHT="46">
+          <String ID="s_e88_beruf" CONTENT="Ziegler." HPOS="1294" VPOS="1570" WIDTH="121" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_89" TAGREFS="ORT_h_3dfccee990 CERTAINTY_HOUSE_LEVEL" HPOS="992" VPOS="1607" WIDTH="459" HEIGHT="46">
+        <TextLine ID="e89_ort" HPOS="992" VPOS="1607" WIDTH="1" HEIGHT="46">
+          <String ID="s_e89_ort" CONTENT="Stadt Lage" HPOS="992" VPOS="1607" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e89_strasse" HPOS="992" VPOS="1607" WIDTH="1" HEIGHT="46">
+          <String ID="s_e89_strasse" CONTENT="Paulinenstraße" HPOS="992" VPOS="1607" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e89_hausnr" HPOS="992" VPOS="1607" WIDTH="1" HEIGHT="46">
+          <String ID="s_e89_hausnr" CONTENT="3" HPOS="992" VPOS="1607" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e89_nachname" HPOS="992" VPOS="1607" WIDTH="130" HEIGHT="46">
+          <String ID="s_e89_nachname" CONTENT="Flentje" HPOS="992" VPOS="1607" WIDTH="130" HEIGHT="46" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e89_vorname" HPOS="1135" VPOS="1609" WIDTH="151" HEIGHT="43">
+          <String ID="s_e89_vorname" CONTENT="Friedrich" HPOS="1135" VPOS="1609" WIDTH="151" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e89_beruf" HPOS="1301" VPOS="1612" WIDTH="150" HEIGHT="40">
+          <String ID="s_e89_beruf" CONTENT="Invalide." HPOS="1301" VPOS="1612" WIDTH="150" HEIGHT="40" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_90" TAGREFS="ORT_h_3dfccee990 CERTAINTY_HOUSE_LEVEL" HPOS="992" VPOS="1643" WIDTH="463" HEIGHT="49">
+        <TextLine ID="e90_ort" HPOS="992" VPOS="1643" WIDTH="1" HEIGHT="48">
+          <String ID="s_e90_ort" CONTENT="Stadt Lage" HPOS="992" VPOS="1643" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e90_strasse" HPOS="992" VPOS="1643" WIDTH="1" HEIGHT="48">
+          <String ID="s_e90_strasse" CONTENT="Paulinenstraße" HPOS="992" VPOS="1643" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e90_hausnr" HPOS="992" VPOS="1643" WIDTH="1" HEIGHT="48">
+          <String ID="s_e90_hausnr" CONTENT="3" HPOS="992" VPOS="1643" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e90_nachname" HPOS="992" VPOS="1644" WIDTH="151" HEIGHT="48">
+          <String ID="s_e90_nachname" CONTENT="Wiebusch" HPOS="992" VPOS="1644" WIDTH="151" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e90_vorname" HPOS="1160" VPOS="1643" WIDTH="192" HEIGHT="47">
+          <String ID="s_e90_vorname" CONTENT="Wilhelmine" HPOS="1160" VPOS="1643" WIDTH="192" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e90_beruf" HPOS="1368" VPOS="1648" WIDTH="87" HEIGHT="39">
+          <String ID="s_e90_beruf" CONTENT="Wwe." HPOS="1368" VPOS="1648" WIDTH="87" HEIGHT="39" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_91" TAGREFS="ORT_h_0fe53fd30d CERTAINTY_HOUSE_LEVEL" HPOS="955" VPOS="1681" WIDTH="547" HEIGHT="46">
+        <TextLine ID="e91_ort" HPOS="955" VPOS="1681" WIDTH="1" HEIGHT="46">
+          <String ID="s_e91_ort" CONTENT="Stadt Lage" HPOS="955" VPOS="1681" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e91_strasse" HPOS="955" VPOS="1681" WIDTH="1" HEIGHT="46">
+          <String ID="s_e91_strasse" CONTENT="Paulinenstraße" HPOS="955" VPOS="1681" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e91_hausnr" HPOS="955" VPOS="1681" WIDTH="0" HEIGHT="46">
+          <String ID="s_e91_hausnr" CONTENT="4" HPOS="955" VPOS="1681" WIDTH="0" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e91_nachname" HPOS="992" VPOS="1682" WIDTH="214" HEIGHT="45">
+          <String ID="s_e91_nachname" CONTENT="Silbermann" HPOS="992" VPOS="1682" WIDTH="214" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e91_vorname" HPOS="1218" VPOS="1684" WIDTH="146" HEIGHT="43">
+          <String ID="s_e91_vorname" CONTENT="Heinrich" HPOS="1218" VPOS="1684" WIDTH="146" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e91_beruf" HPOS="1380" VPOS="1685" WIDTH="122" HEIGHT="42">
+          <String ID="s_e91_beruf" CONTENT="Ziegler." HPOS="1380" VPOS="1685" WIDTH="122" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_92" TAGREFS="ORT_h_0fe53fd30d CERTAINTY_HOUSE_LEVEL" HPOS="991" VPOS="1714" WIDTH="488" HEIGHT="56">
+        <TextLine ID="e92_ort" HPOS="991" VPOS="1714" WIDTH="1" HEIGHT="55">
+          <String ID="s_e92_ort" CONTENT="Stadt Lage" HPOS="991" VPOS="1714" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e92_strasse" HPOS="991" VPOS="1714" WIDTH="1" HEIGHT="55">
+          <String ID="s_e92_strasse" CONTENT="Paulinenstraße" HPOS="991" VPOS="1714" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e92_hausnr" HPOS="991" VPOS="1714" WIDTH="1" HEIGHT="55">
+          <String ID="s_e92_hausnr" CONTENT="4" HPOS="991" VPOS="1714" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e92_nachname" HPOS="991" VPOS="1716" WIDTH="104" HEIGHT="50">
+          <String ID="s_e92_nachname" CONTENT="Meier" HPOS="991" VPOS="1716" WIDTH="104" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e92_vorname" HPOS="1111" VPOS="1716" WIDTH="138" HEIGHT="54">
+          <String ID="s_e92_vorname" CONTENT="Heinrich" HPOS="1111" VPOS="1716" WIDTH="138" HEIGHT="54" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e92_beruf" HPOS="1264" VPOS="1714" WIDTH="215" HEIGHT="55">
+          <String ID="s_e92_beruf" CONTENT="Postschaffner." HPOS="1264" VPOS="1714" WIDTH="215" HEIGHT="55" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_93" TAGREFS="ORT_h_0fe53fd30d CERTAINTY_HOUSE_LEVEL" HPOS="992" VPOS="1751" WIDTH="376" HEIGHT="46">
+        <TextLine ID="e93_ort" HPOS="992" VPOS="1751" WIDTH="1" HEIGHT="46">
+          <String ID="s_e93_ort" CONTENT="Stadt Lage" HPOS="992" VPOS="1751" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e93_strasse" HPOS="992" VPOS="1751" WIDTH="1" HEIGHT="46">
+          <String ID="s_e93_strasse" CONTENT="Paulinenstraße" HPOS="992" VPOS="1751" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e93_hausnr" HPOS="992" VPOS="1751" WIDTH="1" HEIGHT="46">
+          <String ID="s_e93_hausnr" CONTENT="4" HPOS="992" VPOS="1751" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e93_nachname" HPOS="992" VPOS="1753" WIDTH="84" HEIGHT="44">
+          <String ID="s_e93_nachname" CONTENT="Metz" HPOS="992" VPOS="1753" WIDTH="84" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e93_vorname" HPOS="1092" VPOS="1751" WIDTH="150" HEIGHT="46">
+          <String ID="s_e93_vorname" CONTENT="Wilhelm" HPOS="1092" VPOS="1751" WIDTH="150" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e93_beruf" HPOS="1254" VPOS="1752" WIDTH="114" HEIGHT="45">
+          <String ID="s_e93_beruf" CONTENT="Knecht." HPOS="1254" VPOS="1752" WIDTH="114" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_94" TAGREFS="ORT_s_7d2daee265 CERTAINTY_STREET_LEVEL" HPOS="954" VPOS="1786" WIDTH="665" HEIGHT="58">
+        <TextLine ID="e94_ort" HPOS="954" VPOS="1786" WIDTH="1" HEIGHT="54">
+          <String ID="s_e94_ort" CONTENT="Stadt Lage" HPOS="954" VPOS="1786" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e94_strasse" HPOS="954" VPOS="1786" WIDTH="1" HEIGHT="54">
+          <String ID="s_e94_strasse" CONTENT="Paulinenstraße" HPOS="954" VPOS="1786" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e94_hausnr" HPOS="954" VPOS="1786" WIDTH="0" HEIGHT="46">
+          <String ID="s_e94_hausnr" CONTENT="5" HPOS="954" VPOS="1786" WIDTH="0" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e94_nachname" HPOS="991" VPOS="1787" WIDTH="198" HEIGHT="54">
+          <String ID="s_e94_nachname" CONTENT="Ridderbusch" HPOS="991" VPOS="1787" WIDTH="198" HEIGHT="54" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e94_vorname" HPOS="1204" VPOS="1789" WIDTH="154" HEIGHT="53">
+          <String ID="s_e94_vorname" CONTENT="Friedrich" HPOS="1204" VPOS="1789" WIDTH="154" HEIGHT="53" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e94_beruf" HPOS="1377" VPOS="1792" WIDTH="242" HEIGHT="52">
+          <String ID="s_e94_beruf" CONTENT="Zimmermeister." HPOS="1377" VPOS="1792" WIDTH="242" HEIGHT="52" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_95" TAGREFS="ORT_s_7d2daee265 CERTAINTY_STREET_LEVEL" HPOS="992" VPOS="1824" WIDTH="330" HEIGHT="51">
+        <TextLine ID="e95_ort" HPOS="992" VPOS="1824" WIDTH="1" HEIGHT="51">
+          <String ID="s_e95_ort" CONTENT="Stadt Lage" HPOS="992" VPOS="1824" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e95_strasse" HPOS="992" VPOS="1824" WIDTH="1" HEIGHT="51">
+          <String ID="s_e95_strasse" CONTENT="Paulinenstraße" HPOS="992" VPOS="1824" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e95_hausnr" HPOS="992" VPOS="1824" WIDTH="1" HEIGHT="51">
+          <String ID="s_e95_hausnr" CONTENT="5" HPOS="992" VPOS="1824" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e95_nachname" HPOS="992" VPOS="1824" WIDTH="134" HEIGHT="50">
+          <String ID="s_e95_nachname" CONTENT="Schäfer" HPOS="992" VPOS="1824" WIDTH="134" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e95_vorname" HPOS="1139" VPOS="1824" WIDTH="106" HEIGHT="51">
+          <String ID="s_e95_vorname" CONTENT="Louise" HPOS="1139" VPOS="1824" WIDTH="106" HEIGHT="51" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e95_beruf" HPOS="1259" VPOS="1825" WIDTH="63" HEIGHT="46">
+          <String ID="s_e95_beruf" CONTENT="Frl." HPOS="1259" VPOS="1825" WIDTH="63" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_96" TAGREFS="ORT_h_61b6cec85b CERTAINTY_HOUSE_LEVEL" HPOS="954" VPOS="1864" WIDTH="527" HEIGHT="46">
+        <TextLine ID="e96_ort" HPOS="954" VPOS="1864" WIDTH="1" HEIGHT="45">
+          <String ID="s_e96_ort" CONTENT="Stadt Lage" HPOS="954" VPOS="1864" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e96_strasse" HPOS="954" VPOS="1864" WIDTH="1" HEIGHT="45">
+          <String ID="s_e96_strasse" CONTENT="Paulinenstraße" HPOS="954" VPOS="1864" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e96_hausnr" HPOS="954" VPOS="1864" WIDTH="0" HEIGHT="44">
+          <String ID="s_e96_hausnr" CONTENT="6" HPOS="954" VPOS="1864" WIDTH="0" HEIGHT="44" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e96_nachname" HPOS="990" VPOS="1864" WIDTH="182" HEIGHT="45">
+          <String ID="s_e96_nachname" CONTENT="Soormann" HPOS="990" VPOS="1864" WIDTH="182" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e96_vorname" HPOS="1187" VPOS="1866" WIDTH="191" HEIGHT="44">
+          <String ID="s_e96_vorname" CONTENT="Wilhelmine" HPOS="1187" VPOS="1866" WIDTH="191" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e96_beruf" HPOS="1393" VPOS="1868" WIDTH="88" HEIGHT="42">
+          <String ID="s_e96_beruf" CONTENT="Wwe." HPOS="1393" VPOS="1868" WIDTH="88" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_97" TAGREFS="ORT_h_61b6cec85b CERTAINTY_HOUSE_LEVEL" HPOS="988" VPOS="1900" WIDTH="503" HEIGHT="44">
+        <TextLine ID="e97_ort" HPOS="988" VPOS="1900" WIDTH="1" HEIGHT="44">
+          <String ID="s_e97_ort" CONTENT="Stadt Lage" HPOS="988" VPOS="1900" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e97_strasse" HPOS="988" VPOS="1900" WIDTH="1" HEIGHT="44">
+          <String ID="s_e97_strasse" CONTENT="Paulinenstraße" HPOS="988" VPOS="1900" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e97_hausnr" HPOS="988" VPOS="1900" WIDTH="1" HEIGHT="44">
+          <String ID="s_e97_hausnr" CONTENT="6" HPOS="988" VPOS="1900" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e97_nachname" HPOS="988" VPOS="1900" WIDTH="189" HEIGHT="43">
+          <String ID="s_e97_nachname" CONTENT="Soormann" HPOS="988" VPOS="1900" WIDTH="189" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e97_vorname" HPOS="1189" VPOS="1900" WIDTH="168" HEIGHT="43">
+          <String ID="s_e97_vorname" CONTENT="Hermann" HPOS="1189" VPOS="1900" WIDTH="168" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e97_beruf" HPOS="1369" VPOS="1900" WIDTH="122" HEIGHT="44">
+          <String ID="s_e97_beruf" CONTENT="Ziegler." HPOS="1369" VPOS="1900" WIDTH="122" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_98" TAGREFS="ORT_h_61b6cec85b CERTAINTY_HOUSE_LEVEL" HPOS="991" VPOS="1933" WIDTH="405" HEIGHT="44">
+        <TextLine ID="e98_ort" HPOS="991" VPOS="1933" WIDTH="1" HEIGHT="44">
+          <String ID="s_e98_ort" CONTENT="Stadt Lage" HPOS="991" VPOS="1933" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e98_strasse" HPOS="991" VPOS="1933" WIDTH="1" HEIGHT="44">
+          <String ID="s_e98_strasse" CONTENT="Paulinenstraße" HPOS="991" VPOS="1933" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e98_hausnr" HPOS="991" VPOS="1933" WIDTH="1" HEIGHT="44">
+          <String ID="s_e98_hausnr" CONTENT="6" HPOS="991" VPOS="1933" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e98_nachname" HPOS="991" VPOS="1934" WIDTH="131" HEIGHT="43">
+          <String ID="s_e98_nachname" CONTENT="Redeker" HPOS="991" VPOS="1934" WIDTH="131" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e98_vorname" HPOS="1134" VPOS="1933" WIDTH="120" HEIGHT="44">
+          <String ID="s_e98_vorname" CONTENT="August" HPOS="1134" VPOS="1933" WIDTH="120" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e98_beruf" HPOS="1269" VPOS="1933" WIDTH="127" HEIGHT="44">
+          <String ID="s_e98_beruf" CONTENT="Ziegler." HPOS="1269" VPOS="1933" WIDTH="127" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_99" TAGREFS="ORT_h_faafa9216d CERTAINTY_HOUSE_LEVEL" HPOS="952" VPOS="1967" WIDTH="696" HEIGHT="54">
+        <TextLine ID="e99_ort" HPOS="952" VPOS="1967" WIDTH="1" HEIGHT="54">
+          <String ID="s_e99_ort" CONTENT="Stadt Lage" HPOS="952" VPOS="1967" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e99_strasse" HPOS="952" VPOS="1967" WIDTH="1" HEIGHT="54">
+          <String ID="s_e99_strasse" CONTENT="Paulinenstraße" HPOS="952" VPOS="1967" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e99_hausnr" HPOS="952" VPOS="1968" WIDTH="4" HEIGHT="45">
+          <String ID="s_e99_hausnr" CONTENT="7" HPOS="952" VPOS="1968" WIDTH="4" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e99_nachname" HPOS="988" VPOS="1968" WIDTH="123" HEIGHT="51">
+          <String ID="s_e99_nachname" CONTENT="Müller" HPOS="988" VPOS="1968" WIDTH="123" HEIGHT="51" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e99_vorname" HPOS="1126" VPOS="1972" WIDTH="87" HEIGHT="46">
+          <String ID="s_e99_vorname" CONTENT="Karl" HPOS="1126" VPOS="1972" WIDTH="87" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e99_beruf" HPOS="1228" VPOS="1967" WIDTH="420" HEIGHT="54">
+          <String ID="s_e99_beruf" CONTENT="Bezirks-Schornsteinfgrmst." HPOS="1228" VPOS="1967" WIDTH="420" HEIGHT="54" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_100" TAGREFS="ORT_h_edc8fb6c91 CERTAINTY_HOUSE_LEVEL" HPOS="954" VPOS="2005" WIDTH="546" HEIGHT="46">
+        <TextLine ID="e100_ort" HPOS="954" VPOS="2005" WIDTH="1" HEIGHT="46">
+          <String ID="s_e100_ort" CONTENT="Stadt Lage" HPOS="954" VPOS="2005" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e100_strasse" HPOS="954" VPOS="2005" WIDTH="1" HEIGHT="46">
+          <String ID="s_e100_strasse" CONTENT="Paulinenstraße" HPOS="954" VPOS="2005" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e100_hausnr" HPOS="954" VPOS="2009" WIDTH="0" HEIGHT="40">
+          <String ID="s_e100_hausnr" CONTENT="8" HPOS="954" VPOS="2009" WIDTH="0" HEIGHT="40" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e100_nachname" HPOS="991" VPOS="2010" WIDTH="211" HEIGHT="40">
+          <String ID="s_e100_nachname" CONTENT="Stegelmann" HPOS="991" VPOS="2010" WIDTH="211" HEIGHT="40" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e100_vorname" HPOS="1218" VPOS="2005" WIDTH="146" HEIGHT="46">
+          <String ID="s_e100_vorname" CONTENT="Gottlieb" HPOS="1218" VPOS="2005" WIDTH="146" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e100_beruf" HPOS="1380" VPOS="2005" WIDTH="120" HEIGHT="46">
+          <String ID="s_e100_beruf" CONTENT="Ziegler." HPOS="1380" VPOS="2005" WIDTH="120" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_101" TAGREFS="ORT_h_d5db282c76 CERTAINTY_HOUSE_LEVEL" HPOS="952" VPOS="2039" WIDTH="498" HEIGHT="48">
+        <TextLine ID="e101_ort" HPOS="952" VPOS="2039" WIDTH="1" HEIGHT="46">
+          <String ID="s_e101_ort" CONTENT="Stadt Lage" HPOS="952" VPOS="2039" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e101_strasse" HPOS="952" VPOS="2039" WIDTH="1" HEIGHT="46">
+          <String ID="s_e101_strasse" CONTENT="Paulinenstraße" HPOS="952" VPOS="2039" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e101_hausnr" HPOS="952" VPOS="2044" WIDTH="0" HEIGHT="41">
+          <String ID="s_e101_hausnr" CONTENT="9" HPOS="952" VPOS="2044" WIDTH="0" HEIGHT="41" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e101_nachname" HPOS="989" VPOS="2039" WIDTH="183" HEIGHT="46">
+          <String ID="s_e101_nachname" CONTENT="Meerkötter" HPOS="989" VPOS="2039" WIDTH="183" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e101_vorname" HPOS="1188" VPOS="2040" WIDTH="161" HEIGHT="46">
+          <String ID="s_e101_vorname" CONTENT="Charlotte" HPOS="1188" VPOS="2040" WIDTH="161" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e101_beruf" HPOS="1364" VPOS="2043" WIDTH="86" HEIGHT="44">
+          <String ID="s_e101_beruf" CONTENT="Wwe." HPOS="1364" VPOS="2043" WIDTH="86" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_102" TAGREFS="ORT_h_d5db282c76 CERTAINTY_HOUSE_LEVEL" HPOS="989" VPOS="2079" WIDTH="545" HEIGHT="48">
+        <TextLine ID="e102_ort" HPOS="989" VPOS="2079" WIDTH="1" HEIGHT="48">
+          <String ID="s_e102_ort" CONTENT="Stadt Lage" HPOS="989" VPOS="2079" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e102_strasse" HPOS="989" VPOS="2079" WIDTH="1" HEIGHT="48">
+          <String ID="s_e102_strasse" CONTENT="Paulinenstraße" HPOS="989" VPOS="2079" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e102_hausnr" HPOS="989" VPOS="2079" WIDTH="1" HEIGHT="48">
+          <String ID="s_e102_hausnr" CONTENT="9" HPOS="989" VPOS="2079" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e102_nachname" HPOS="989" VPOS="2080" WIDTH="136" HEIGHT="47">
+          <String ID="s_e102_nachname" CONTENT="Freitag" HPOS="989" VPOS="2080" WIDTH="136" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e102_vorname" HPOS="1138" VPOS="2079" WIDTH="160" HEIGHT="48">
+          <String ID="s_e102_vorname" CONTENT="Friedrich" HPOS="1138" VPOS="2079" WIDTH="160" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e102_beruf" HPOS="1312" VPOS="2079" WIDTH="222" HEIGHT="46">
+          <String ID="s_e102_beruf" CONTENT="Maurerpolier." HPOS="1312" VPOS="2079" WIDTH="222" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_103" TAGREFS="ORT_h_d5db282c76 CERTAINTY_HOUSE_LEVEL" HPOS="988" VPOS="2116" WIDTH="508" HEIGHT="46">
+        <TextLine ID="e103_ort" HPOS="988" VPOS="2116" WIDTH="1" HEIGHT="46">
+          <String ID="s_e103_ort" CONTENT="Stadt Lage" HPOS="988" VPOS="2116" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e103_strasse" HPOS="988" VPOS="2116" WIDTH="1" HEIGHT="46">
+          <String ID="s_e103_strasse" CONTENT="Paulinenstraße" HPOS="988" VPOS="2116" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e103_hausnr" HPOS="988" VPOS="2116" WIDTH="1" HEIGHT="46">
+          <String ID="s_e103_hausnr" CONTENT="9" HPOS="988" VPOS="2116" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e103_nachname" HPOS="988" VPOS="2116" WIDTH="159" HEIGHT="46">
+          <String ID="s_e103_nachname" CONTENT="Jochheim" HPOS="988" VPOS="2116" WIDTH="159" HEIGHT="46" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e103_vorname" HPOS="1159" VPOS="2119" WIDTH="131" HEIGHT="43">
+          <String ID="s_e103_vorname" CONTENT="Johann" HPOS="1159" VPOS="2119" WIDTH="131" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e103_beruf" HPOS="1302" VPOS="2121" WIDTH="194" HEIGHT="41">
+          <String ID="s_e103_beruf" CONTENT="Briefträger." HPOS="1302" VPOS="2121" WIDTH="194" HEIGHT="41" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_104" TAGREFS="ORT_h_71d0c3accc CERTAINTY_HOUSE_LEVEL" HPOS="934" VPOS="2149" WIDTH="492" HEIGHT="47">
+        <TextLine ID="e104_ort" HPOS="934" VPOS="2149" WIDTH="1" HEIGHT="44">
+          <String ID="s_e104_ort" CONTENT="Stadt Lage" HPOS="934" VPOS="2149" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e104_strasse" HPOS="934" VPOS="2149" WIDTH="1" HEIGHT="44">
+          <String ID="s_e104_strasse" CONTENT="Paulinenstraße" HPOS="934" VPOS="2149" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e104_hausnr" HPOS="934" VPOS="2149" WIDTH="21" HEIGHT="43">
+          <String ID="s_e104_hausnr" CONTENT="10" HPOS="934" VPOS="2149" WIDTH="21" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e104_nachname" HPOS="991" VPOS="2151" WIDTH="168" HEIGHT="43">
+          <String ID="s_e104_nachname" CONTENT="Kleimann" HPOS="991" VPOS="2151" WIDTH="168" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e104_vorname" HPOS="1173" VPOS="2152" WIDTH="150" HEIGHT="43">
+          <String ID="s_e104_vorname" CONTENT="Johanne" HPOS="1173" VPOS="2152" WIDTH="150" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e104_beruf" HPOS="1335" VPOS="2152" WIDTH="91" HEIGHT="44">
+          <String ID="s_e104_beruf" CONTENT="Wwe." HPOS="1335" VPOS="2152" WIDTH="91" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_105" TAGREFS="ORT_h_71d0c3accc CERTAINTY_HOUSE_LEVEL" HPOS="988" VPOS="2188" WIDTH="458" HEIGHT="44">
+        <TextLine ID="e105_ort" HPOS="988" VPOS="2188" WIDTH="1" HEIGHT="43">
+          <String ID="s_e105_ort" CONTENT="Stadt Lage" HPOS="988" VPOS="2188" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e105_strasse" HPOS="988" VPOS="2188" WIDTH="1" HEIGHT="43">
+          <String ID="s_e105_strasse" CONTENT="Paulinenstraße" HPOS="988" VPOS="2188" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e105_hausnr" HPOS="988" VPOS="2188" WIDTH="1" HEIGHT="43">
+          <String ID="s_e105_hausnr" CONTENT="10" HPOS="988" VPOS="2188" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e105_nachname" HPOS="988" VPOS="2188" WIDTH="170" HEIGHT="43">
+          <String ID="s_e105_nachname" CONTENT="Kleimann" HPOS="988" VPOS="2188" WIDTH="170" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e105_vorname" HPOS="1170" VPOS="2188" WIDTH="142" HEIGHT="43">
+          <String ID="s_e105_vorname" CONTENT="Heinrich" HPOS="1170" VPOS="2188" WIDTH="142" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e105_beruf" HPOS="1326" VPOS="2193" WIDTH="120" HEIGHT="39">
+          <String ID="s_e105_beruf" CONTENT="Ziegler." HPOS="1326" VPOS="2193" WIDTH="120" HEIGHT="39" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_106" TAGREFS="ORT_h_59860c0b23 CERTAINTY_HOUSE_LEVEL" HPOS="934" VPOS="2220" WIDTH="574" HEIGHT="49">
+        <TextLine ID="e106_ort" HPOS="934" VPOS="2220" WIDTH="1" HEIGHT="46">
+          <String ID="s_e106_ort" CONTENT="Stadt Lage" HPOS="934" VPOS="2220" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e106_strasse" HPOS="934" VPOS="2220" WIDTH="1" HEIGHT="46">
+          <String ID="s_e106_strasse" CONTENT="Paulinenstraße" HPOS="934" VPOS="2220" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e106_hausnr" HPOS="934" VPOS="2222" WIDTH="24" HEIGHT="41">
+          <String ID="s_e106_hausnr" CONTENT="11" HPOS="934" VPOS="2222" WIDTH="24" HEIGHT="41" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e106_nachname" HPOS="991" VPOS="2220" WIDTH="135" HEIGHT="44">
+          <String ID="s_e106_nachname" CONTENT="Walter" HPOS="991" VPOS="2220" WIDTH="135" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e106_vorname" HPOS="1138" VPOS="2223" WIDTH="96" HEIGHT="43">
+          <String ID="s_e106_vorname" CONTENT="Karl" HPOS="1138" VPOS="2223" WIDTH="96" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e106_beruf" HPOS="1246" VPOS="2223" WIDTH="262" HEIGHT="46">
+          <String ID="s_e106_beruf" CONTENT="Schmiedemeister." HPOS="1246" VPOS="2223" WIDTH="262" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_107" TAGREFS="ORT_h_59860c0b23 CERTAINTY_HOUSE_LEVEL" HPOS="985" VPOS="2256" WIDTH="586" HEIGHT="50">
+        <TextLine ID="e107_ort" HPOS="985" VPOS="2256" WIDTH="1" HEIGHT="50">
+          <String ID="s_e107_ort" CONTENT="Stadt Lage" HPOS="985" VPOS="2256" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e107_strasse" HPOS="985" VPOS="2256" WIDTH="1" HEIGHT="50">
+          <String ID="s_e107_strasse" CONTENT="Paulinenstraße" HPOS="985" VPOS="2256" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e107_hausnr" HPOS="985" VPOS="2256" WIDTH="1" HEIGHT="50">
+          <String ID="s_e107_hausnr" CONTENT="11" HPOS="985" VPOS="2256" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e107_nachname" HPOS="985" VPOS="2256" WIDTH="140" HEIGHT="50">
+          <String ID="s_e107_nachname" CONTENT="Niebuhr" HPOS="985" VPOS="2256" WIDTH="140" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e107_vorname" HPOS="1142" VPOS="2257" WIDTH="146" HEIGHT="48">
+          <String ID="s_e107_vorname" CONTENT="Wilhelm" HPOS="1142" VPOS="2257" WIDTH="146" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e107_beruf" HPOS="1301" VPOS="2259" WIDTH="270" HEIGHT="46">
+          <String ID="s_e107_beruf" CONTENT="Schneidermeister." HPOS="1301" VPOS="2259" WIDTH="270" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_108" TAGREFS="ORT_h_7d69edd0d3 CERTAINTY_HOUSE_LEVEL" HPOS="938" VPOS="2296" WIDTH="575" HEIGHT="54">
+        <TextLine ID="e108_ort" HPOS="938" VPOS="2296" WIDTH="1" HEIGHT="54">
+          <String ID="s_e108_ort" CONTENT="Stadt Lage" HPOS="938" VPOS="2296" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e108_strasse" HPOS="938" VPOS="2296" WIDTH="1" HEIGHT="54">
+          <String ID="s_e108_strasse" CONTENT="Paulinenstraße" HPOS="938" VPOS="2296" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e108_hausnr" HPOS="938" VPOS="2296" WIDTH="14" HEIGHT="43">
+          <String ID="s_e108_hausnr" CONTENT="12" HPOS="938" VPOS="2296" WIDTH="14" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e108_nachname" HPOS="988" VPOS="2296" WIDTH="215" HEIGHT="50">
+          <String ID="s_e108_nachname" CONTENT="Strothmann" HPOS="988" VPOS="2296" WIDTH="215" HEIGHT="50" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e108_vorname" HPOS="1220" VPOS="2296" WIDTH="145" HEIGHT="54">
+          <String ID="s_e108_vorname" CONTENT="Heinrich" HPOS="1220" VPOS="2296" WIDTH="145" HEIGHT="54" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e108_beruf" HPOS="1380" VPOS="2296" WIDTH="133" HEIGHT="52">
+          <String ID="s_e108_beruf" CONTENT="Händler." HPOS="1380" VPOS="2296" WIDTH="133" HEIGHT="52" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_109" TAGREFS="ORT_h_7d69edd0d3 CERTAINTY_HOUSE_LEVEL" HPOS="985" VPOS="2333" WIDTH="311" HEIGHT="46">
+        <TextLine ID="e109_ort" HPOS="985" VPOS="2333" WIDTH="1" HEIGHT="45">
+          <String ID="s_e109_ort" CONTENT="Stadt Lage" HPOS="985" VPOS="2333" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e109_strasse" HPOS="985" VPOS="2333" WIDTH="1" HEIGHT="45">
+          <String ID="s_e109_strasse" CONTENT="Paulinenstraße" HPOS="985" VPOS="2333" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e109_hausnr" HPOS="985" VPOS="2333" WIDTH="1" HEIGHT="45">
+          <String ID="s_e109_hausnr" CONTENT="12" HPOS="985" VPOS="2333" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e109_nachname" HPOS="985" VPOS="2334" WIDTH="79" HEIGHT="45">
+          <String ID="s_e109_nachname" CONTENT="Hey" HPOS="985" VPOS="2334" WIDTH="79" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e109_vorname" HPOS="1077" VPOS="2333" WIDTH="118" HEIGHT="44">
+          <String ID="s_e109_vorname" CONTENT="Marie" HPOS="1077" VPOS="2333" WIDTH="118" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e109_beruf" HPOS="1208" VPOS="2337" WIDTH="88" HEIGHT="38">
+          <String ID="s_e109_beruf" CONTENT="Wwe." HPOS="1208" VPOS="2337" WIDTH="88" HEIGHT="38" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_110" TAGREFS="ORT_h_7d69edd0d3 CERTAINTY_HOUSE_LEVEL" HPOS="986" VPOS="2364" WIDTH="484" HEIGHT="50">
+        <TextLine ID="e110_ort" HPOS="986" VPOS="2364" WIDTH="1" HEIGHT="50">
+          <String ID="s_e110_ort" CONTENT="Stadt Lage" HPOS="986" VPOS="2364" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e110_strasse" HPOS="986" VPOS="2364" WIDTH="1" HEIGHT="50">
+          <String ID="s_e110_strasse" CONTENT="Paulinenstraße" HPOS="986" VPOS="2364" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e110_hausnr" HPOS="986" VPOS="2364" WIDTH="1" HEIGHT="50">
+          <String ID="s_e110_hausnr" CONTENT="12" HPOS="986" VPOS="2364" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e110_nachname" HPOS="986" VPOS="2368" WIDTH="178" HEIGHT="46">
+          <String ID="s_e110_nachname" CONTENT="Hündersen" HPOS="986" VPOS="2368" WIDTH="178" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e110_vorname" HPOS="1178" VPOS="2365" WIDTH="138" HEIGHT="49">
+          <String ID="s_e110_vorname" CONTENT="Heinrich" HPOS="1178" VPOS="2365" WIDTH="138" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e110_beruf" HPOS="1329" VPOS="2364" WIDTH="141" HEIGHT="50">
+          <String ID="s_e110_beruf" CONTENT="Arbeiter." HPOS="1329" VPOS="2364" WIDTH="141" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_111" TAGREFS="ORT_h_7d69edd0d3 CERTAINTY_HOUSE_LEVEL" HPOS="984" VPOS="2407" WIDTH="483" HEIGHT="50">
+        <TextLine ID="e111_ort" HPOS="984" VPOS="2407" WIDTH="1" HEIGHT="50">
+          <String ID="s_e111_ort" CONTENT="Stadt Lage" HPOS="984" VPOS="2407" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e111_strasse" HPOS="984" VPOS="2407" WIDTH="1" HEIGHT="50">
+          <String ID="s_e111_strasse" CONTENT="Paulinenstraße" HPOS="984" VPOS="2407" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e111_hausnr" HPOS="984" VPOS="2407" WIDTH="1" HEIGHT="50">
+          <String ID="s_e111_hausnr" CONTENT="12" HPOS="984" VPOS="2407" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e111_nachname" HPOS="984" VPOS="2407" WIDTH="131" HEIGHT="50">
+          <String ID="s_e111_nachname" CONTENT="Verges" HPOS="984" VPOS="2407" WIDTH="131" HEIGHT="50" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e111_vorname" HPOS="1133" VPOS="2408" WIDTH="110" HEIGHT="46">
+          <String ID="s_e111_vorname" CONTENT="Louis" HPOS="1133" VPOS="2408" WIDTH="110" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e111_beruf" HPOS="1257" VPOS="2410" WIDTH="210" HEIGHT="46">
+          <String ID="s_e111_beruf" CONTENT="Stuhlmacher." HPOS="1257" VPOS="2410" WIDTH="210" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_112" TAGREFS="ORT_h_2fbc7792e0 CERTAINTY_HOUSE_LEVEL" HPOS="935" VPOS="2439" WIDTH="426" HEIGHT="45">
+        <TextLine ID="e112_ort" HPOS="935" VPOS="2439" WIDTH="1" HEIGHT="43">
+          <String ID="s_e112_ort" CONTENT="Stadt Lage" HPOS="935" VPOS="2439" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e112_strasse" HPOS="935" VPOS="2439" WIDTH="1" HEIGHT="43">
+          <String ID="s_e112_strasse" CONTENT="Paulinenstraße" HPOS="935" VPOS="2439" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e112_hausnr" HPOS="935" VPOS="2442" WIDTH="15" HEIGHT="39">
+          <String ID="s_e112_hausnr" CONTENT="13" HPOS="935" VPOS="2442" WIDTH="15" HEIGHT="39" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e112_nachname" HPOS="985" VPOS="2439" WIDTH="91" HEIGHT="43">
+          <String ID="s_e112_nachname" CONTENT="Plaß" HPOS="985" VPOS="2439" WIDTH="91" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e112_vorname" HPOS="1088" VPOS="2440" WIDTH="124" HEIGHT="43">
+          <String ID="s_e112_vorname" CONTENT="Simon" HPOS="1088" VPOS="2440" WIDTH="124" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e112_beruf" HPOS="1223" VPOS="2442" WIDTH="138" HEIGHT="42">
+          <String ID="s_e112_beruf" CONTENT="Maurer." HPOS="1223" VPOS="2442" WIDTH="138" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_113" TAGREFS="ORT_h_2fbc7792e0 CERTAINTY_HOUSE_LEVEL" HPOS="985" VPOS="2477" WIDTH="448" HEIGHT="43">
+        <TextLine ID="e113_ort" HPOS="985" VPOS="2477" WIDTH="1" HEIGHT="43">
+          <String ID="s_e113_ort" CONTENT="Stadt Lage" HPOS="985" VPOS="2477" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e113_strasse" HPOS="985" VPOS="2477" WIDTH="1" HEIGHT="43">
+          <String ID="s_e113_strasse" CONTENT="Paulinenstraße" HPOS="985" VPOS="2477" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e113_hausnr" HPOS="985" VPOS="2477" WIDTH="1" HEIGHT="43">
+          <String ID="s_e113_hausnr" CONTENT="13" HPOS="985" VPOS="2477" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e113_nachname" HPOS="985" VPOS="2478" WIDTH="190" HEIGHT="42">
+          <String ID="s_e113_nachname" CONTENT="Kriskowsky" HPOS="985" VPOS="2478" WIDTH="190" HEIGHT="42" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e113_vorname" HPOS="1187" VPOS="2477" WIDTH="113" HEIGHT="43">
+          <String ID="s_e113_vorname" CONTENT="Anton" HPOS="1187" VPOS="2477" WIDTH="113" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e113_beruf" HPOS="1314" VPOS="2485" WIDTH="119" HEIGHT="35">
+          <String ID="s_e113_beruf" CONTENT="Ziegler." HPOS="1314" VPOS="2485" WIDTH="119" HEIGHT="35" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_114" TAGREFS="ORT_h_2fbc7792e0 CERTAINTY_HOUSE_LEVEL" HPOS="984" VPOS="2512" WIDTH="449" HEIGHT="49">
+        <TextLine ID="e114_ort" HPOS="984" VPOS="2512" WIDTH="1" HEIGHT="47">
+          <String ID="s_e114_ort" CONTENT="Stadt Lage" HPOS="984" VPOS="2512" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e114_strasse" HPOS="984" VPOS="2512" WIDTH="1" HEIGHT="47">
+          <String ID="s_e114_strasse" CONTENT="Paulinenstraße" HPOS="984" VPOS="2512" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e114_hausnr" HPOS="984" VPOS="2512" WIDTH="1" HEIGHT="47">
+          <String ID="s_e114_hausnr" CONTENT="13" HPOS="984" VPOS="2512" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e114_nachname" HPOS="984" VPOS="2516" WIDTH="150" HEIGHT="42">
+          <String ID="s_e114_nachname" CONTENT="Schlüter" HPOS="984" VPOS="2516" WIDTH="150" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e114_vorname" HPOS="1147" VPOS="2512" WIDTH="150" HEIGHT="47">
+          <String ID="s_e114_vorname" CONTENT="Wilhelm" HPOS="1147" VPOS="2512" WIDTH="150" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e114_beruf" HPOS="1312" VPOS="2515" WIDTH="121" HEIGHT="46">
+          <String ID="s_e114_beruf" CONTENT="Ziegler." HPOS="1312" VPOS="2515" WIDTH="121" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_115" TAGREFS="ORT_h_5a817b87a0 CERTAINTY_HOUSE_LEVEL" HPOS="936" VPOS="2548" WIDTH="584" HEIGHT="46">
+        <TextLine ID="e115_ort" HPOS="936" VPOS="2548" WIDTH="1" HEIGHT="45">
+          <String ID="s_e115_ort" CONTENT="Stadt Lage" HPOS="936" VPOS="2548" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e115_strasse" HPOS="936" VPOS="2548" WIDTH="1" HEIGHT="45">
+          <String ID="s_e115_strasse" CONTENT="Paulinenstraße" HPOS="936" VPOS="2548" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e115_hausnr" HPOS="936" VPOS="2549" WIDTH="15" HEIGHT="45">
+          <String ID="s_e115_hausnr" CONTENT="14" HPOS="936" VPOS="2549" WIDTH="15" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e115_nachname" HPOS="984" VPOS="2552" WIDTH="125" HEIGHT="42">
+          <String ID="s_e115_nachname" CONTENT="Winter" HPOS="984" VPOS="2552" WIDTH="125" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e115_vorname" HPOS="1121" VPOS="2550" WIDTH="140" HEIGHT="43">
+          <String ID="s_e115_vorname" CONTENT="Heinrich" HPOS="1121" VPOS="2550" WIDTH="140" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e115_beruf" HPOS="1274" VPOS="2548" WIDTH="246" HEIGHT="45">
+          <String ID="s_e115_beruf" CONTENT="Zimmermeister." HPOS="1274" VPOS="2548" WIDTH="246" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_116" TAGREFS="ORT_h_0abcfd1be4 CERTAINTY_HOUSE_LEVEL" HPOS="936" VPOS="2588" WIDTH="581" HEIGHT="49">
+        <TextLine ID="e116_ort" HPOS="936" VPOS="2588" WIDTH="1" HEIGHT="46">
+          <String ID="s_e116_ort" CONTENT="Stadt Lage" HPOS="936" VPOS="2588" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e116_strasse" HPOS="936" VPOS="2588" WIDTH="1" HEIGHT="46">
+          <String ID="s_e116_strasse" CONTENT="Paulinenstraße" HPOS="936" VPOS="2588" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e116_hausnr" HPOS="936" VPOS="2588" WIDTH="14" HEIGHT="43">
+          <String ID="s_e116_hausnr" CONTENT="15" HPOS="936" VPOS="2588" WIDTH="14" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e116_nachname" HPOS="987" VPOS="2588" WIDTH="182" HEIGHT="46">
+          <String ID="s_e116_nachname" CONTENT="Meierrieks" HPOS="987" VPOS="2588" WIDTH="182" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e116_vorname" HPOS="1182" VPOS="2590" WIDTH="103" HEIGHT="45">
+          <String ID="s_e116_vorname" CONTENT="Louis" HPOS="1182" VPOS="2590" WIDTH="103" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e116_beruf" HPOS="1299" VPOS="2591" WIDTH="218" HEIGHT="46">
+          <String ID="s_e116_beruf" CONTENT="Bahnarbeiter." HPOS="1299" VPOS="2591" WIDTH="218" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_117" TAGREFS="ORT_h_0abcfd1be4 CERTAINTY_HOUSE_LEVEL" HPOS="986" VPOS="2623" WIDTH="376" HEIGHT="46">
+        <TextLine ID="e117_ort" HPOS="986" VPOS="2623" WIDTH="1" HEIGHT="45">
+          <String ID="s_e117_ort" CONTENT="Stadt Lage" HPOS="986" VPOS="2623" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e117_strasse" HPOS="986" VPOS="2623" WIDTH="1" HEIGHT="45">
+          <String ID="s_e117_strasse" CONTENT="Paulinenstraße" HPOS="986" VPOS="2623" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e117_hausnr" HPOS="986" VPOS="2623" WIDTH="1" HEIGHT="45">
+          <String ID="s_e117_hausnr" CONTENT="15" HPOS="986" VPOS="2623" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e117_nachname" HPOS="986" VPOS="2624" WIDTH="107" HEIGHT="45">
+          <String ID="s_e117_nachname" CONTENT="Bahle" HPOS="986" VPOS="2624" WIDTH="107" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e117_vorname" HPOS="1106" VPOS="2624" WIDTH="122" HEIGHT="44">
+          <String ID="s_e117_vorname" CONTENT="August" HPOS="1106" VPOS="2624" WIDTH="122" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e117_beruf" HPOS="1244" VPOS="2623" WIDTH="118" HEIGHT="44">
+          <String ID="s_e117_beruf" CONTENT="Ziegler." HPOS="1244" VPOS="2623" WIDTH="118" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_118" TAGREFS="ORT_h_0abcfd1be4 CERTAINTY_HOUSE_LEVEL" HPOS="986" VPOS="2660" WIDTH="333" HEIGHT="45">
+        <TextLine ID="e118_ort" HPOS="986" VPOS="2660" WIDTH="1" HEIGHT="44">
+          <String ID="s_e118_ort" CONTENT="Stadt Lage" HPOS="986" VPOS="2660" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e118_strasse" HPOS="986" VPOS="2660" WIDTH="1" HEIGHT="44">
+          <String ID="s_e118_strasse" CONTENT="Paulinenstraße" HPOS="986" VPOS="2660" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e118_hausnr" HPOS="986" VPOS="2660" WIDTH="1" HEIGHT="44">
+          <String ID="s_e118_hausnr" CONTENT="15" HPOS="986" VPOS="2660" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e118_nachname" HPOS="986" VPOS="2660" WIDTH="82" HEIGHT="43">
+          <String ID="s_e118_nachname" CONTENT="Pott" HPOS="986" VPOS="2660" WIDTH="82" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e118_vorname" HPOS="1080" VPOS="2660" WIDTH="101" HEIGHT="44">
+          <String ID="s_e118_vorname" CONTENT="Louis" HPOS="1080" VPOS="2660" WIDTH="101" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e118_beruf" HPOS="1196" VPOS="2667" WIDTH="123" HEIGHT="38">
+          <String ID="s_e118_beruf" CONTENT="Ziegler." HPOS="1196" VPOS="2667" WIDTH="123" HEIGHT="38" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_119" TAGREFS="ORT_h_0abcfd1be4 CERTAINTY_HOUSE_LEVEL" HPOS="986" VPOS="2701" WIDTH="353" HEIGHT="43">
+        <TextLine ID="e119_ort" HPOS="986" VPOS="2701" WIDTH="1" HEIGHT="43">
+          <String ID="s_e119_ort" CONTENT="Stadt Lage" HPOS="986" VPOS="2701" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e119_strasse" HPOS="986" VPOS="2701" WIDTH="1" HEIGHT="43">
+          <String ID="s_e119_strasse" CONTENT="Paulinenstraße" HPOS="986" VPOS="2701" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e119_hausnr" HPOS="986" VPOS="2701" WIDTH="1" HEIGHT="43">
+          <String ID="s_e119_hausnr" CONTENT="15" HPOS="986" VPOS="2701" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e119_nachname" HPOS="986" VPOS="2701" WIDTH="82" HEIGHT="43">
+          <String ID="s_e119_nachname" CONTENT="Pott" HPOS="986" VPOS="2701" WIDTH="82" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e119_vorname" HPOS="1080" VPOS="2701" WIDTH="123" HEIGHT="42">
+          <String ID="s_e119_vorname" CONTENT="Simon" HPOS="1080" VPOS="2701" WIDTH="123" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e119_beruf" HPOS="1216" VPOS="2701" WIDTH="123" HEIGHT="42">
+          <String ID="s_e119_beruf" CONTENT="Ziegler." HPOS="1216" VPOS="2701" WIDTH="123" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_120" TAGREFS="ORT_h_634dc281fc CERTAINTY_HOUSE_LEVEL" HPOS="936" VPOS="2731" WIDTH="635" HEIGHT="82">
+        <TextLine ID="e120_ort" HPOS="936" VPOS="2731" WIDTH="1" HEIGHT="49">
+          <String ID="s_e120_ort" CONTENT="Stadt Lage" HPOS="936" VPOS="2731" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e120_strasse" HPOS="936" VPOS="2731" WIDTH="1" HEIGHT="49">
+          <String ID="s_e120_strasse" CONTENT="Paulinenstraße" HPOS="936" VPOS="2731" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e120_hausnr" HPOS="936" VPOS="2732" WIDTH="20" HEIGHT="47">
+          <String ID="s_e120_hausnr" CONTENT="16" HPOS="936" VPOS="2732" WIDTH="20" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e120_nachname" HPOS="992" VPOS="2732" WIDTH="170" HEIGHT="48">
+          <String ID="s_e120_nachname" CONTENT="Borsdorf" HPOS="992" VPOS="2732" WIDTH="170" HEIGHT="48" WC="0.80" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e120_vorname" HPOS="1178" VPOS="2732" WIDTH="98" HEIGHT="47">
+          <String ID="s_e120_vorname" CONTENT="Otto" HPOS="1178" VPOS="2732" WIDTH="98" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e120_beruf" HPOS="1289" VPOS="2731" WIDTH="282" HEIGHT="49">
+          <String ID="s_e120_beruf" CONTENT="Schlachtermeister." HPOS="1289" VPOS="2731" WIDTH="282" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e120_zusatz" HPOS="1018" VPOS="2770" WIDTH="296" HEIGHT="43">
+          <String ID="s_e120_zusatz" CONTENT="Siehe Inserat." HPOS="1018" VPOS="2770" WIDTH="296" HEIGHT="43" WC="0.95" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_121" TAGREFS="ORT_h_634dc281fc CERTAINTY_HOUSE_LEVEL" HPOS="985" VPOS="2800" WIDTH="498" HEIGHT="58">
+        <TextLine ID="e121_ort" HPOS="985" VPOS="2800" WIDTH="1" HEIGHT="58">
+          <String ID="s_e121_ort" CONTENT="Stadt Lage" HPOS="985" VPOS="2800" WIDTH="1" HEIGHT="58" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e121_strasse" HPOS="985" VPOS="2800" WIDTH="1" HEIGHT="58">
+          <String ID="s_e121_strasse" CONTENT="Paulinenstraße" HPOS="985" VPOS="2800" WIDTH="1" HEIGHT="58" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e121_hausnr" HPOS="985" VPOS="2800" WIDTH="1" HEIGHT="58">
+          <String ID="s_e121_hausnr" CONTENT="16" HPOS="985" VPOS="2800" WIDTH="1" HEIGHT="58" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e121_nachname" HPOS="985" VPOS="2804" WIDTH="200" HEIGHT="51">
+          <String ID="s_e121_nachname" CONTENT="Gronemeier" HPOS="985" VPOS="2804" WIDTH="200" HEIGHT="51" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e121_vorname" HPOS="1200" VPOS="2804" WIDTH="149" HEIGHT="53">
+          <String ID="s_e121_vorname" CONTENT="Friedrich" HPOS="1200" VPOS="2804" WIDTH="149" HEIGHT="53" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e121_beruf" HPOS="1368" VPOS="2800" WIDTH="115" HEIGHT="58">
+          <String ID="s_e121_beruf" CONTENT="Ziegler." HPOS="1368" VPOS="2800" WIDTH="115" HEIGHT="58" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      </PrintSpace>
+    </Page>
+  </Layout>
+</alto>

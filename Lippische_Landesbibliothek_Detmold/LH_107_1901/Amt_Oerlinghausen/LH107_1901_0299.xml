@@ -1,0 +1,1937 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alto xmlns="http://www.loc.gov/standards/alto/ns-v4#"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v4# http://www.loc.gov/standards/alto/v4/alto-4-2.xsd">
+  <Description>
+    <MeasurementUnit>pixel</MeasurementUnit>
+    <sourceImageInformation>
+      <fileName>https://s2w.hbz-nrw.de/download/webcache/0/985219</fileName>
+    </sourceImageInformation>
+    <Processing ID="P1">
+      <processingCategory>contentGeneration</processingCategory>
+      <processingAgency>Nils Lüpke</processingAgency>
+      <processingStepDescription>Satzspiegel automatisch erkannt, Fraktur durch Kraken gelesen (text), Korrektur gegen den Band</processingStepDescription>
+      <processingStepSettings>Engine: Kraken (austriannewspapers)</processingStepSettings>
+      <processingSoftware>
+        <softwareCreator>Nils Lüpke</softwareCreator>
+        <softwareName>ahnenforschung-owl.nilsluepke.de</softwareName>
+        <softwareVersion>Kraken</softwareVersion>
+        <applicationDescription>ahnenforschung-owl.nilsluepke.de</applicationDescription>
+      </processingSoftware>
+    </Processing>
+  </Description>
+  <Tags>
+    <OtherTag ID="SP_ort" TYPE="column" LABEL="Ort"/>
+    <OtherTag ID="SP_gemeinde" TYPE="column" LABEL="Gemeinde"/>
+    <OtherTag ID="SP_hausnr" TYPE="column" LABEL="Haus-Nr."/>
+    <OtherTag ID="SP_ortsteil" TYPE="column" LABEL="Ortsteil"/>
+    <OtherTag ID="SP_nachname" TYPE="column" LABEL="Name"/>
+    <OtherTag ID="SP_vorname" TYPE="column" LABEL="Vorname"/>
+    <OtherTag ID="SP_beruf" TYPE="column" LABEL="Stand oder Gewerbe"/>
+    <OtherTag ID="SP_zusatz" TYPE="column" LABEL="Zusatz"/>
+    <OtherTag ID="SP_text" TYPE="column" LABEL="Text"/>
+  </Tags>
+  <Layout>
+    <Page ID="seite_299" PRINTED_IMG_NR="289" PHYSICAL_IMG_NR="299" WIDTH="2315" HEIGHT="3060"
+          ACCURACY="99.5">
+      <PrintSpace HPOS="0" VPOS="0" WIDTH="2315" HEIGHT="3060">
+      <TextBlock ID="eintrag_0" HPOS="217" VPOS="348" WIDTH="671" HEIGHT="91">
+        <TextLine ID="e0_ort" HPOS="217" VPOS="348" WIDTH="1" HEIGHT="46">
+          <String ID="s_e0_ort" CONTENT="Amt Oerlinghausen" HPOS="217" VPOS="348" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e0_gemeinde" HPOS="217" VPOS="348" WIDTH="1" HEIGHT="46">
+          <String ID="s_e0_gemeinde" CONTENT="Rittergut Nieder-Barkhausen" HPOS="217" VPOS="348" WIDTH="1" HEIGHT="46" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e0_hausnr" HPOS="217" VPOS="348" WIDTH="6" HEIGHT="42">
+          <String ID="s_e0_hausnr" CONTENT="3" HPOS="217" VPOS="348" WIDTH="6" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e0_nachname" HPOS="251" VPOS="354" WIDTH="181" HEIGHT="43">
+          <String ID="s_e0_nachname" CONTENT="Wehmeier" HPOS="251" VPOS="354" WIDTH="181" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e0_vorname" HPOS="446" VPOS="356" WIDTH="111" HEIGHT="43">
+          <String ID="s_e0_vorname" CONTENT="Wilh." HPOS="446" VPOS="356" WIDTH="111" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e0_beruf" HPOS="570" VPOS="358" WIDTH="318" HEIGHT="46">
+          <String ID="s_e0_beruf" CONTENT="Schmiedemstr., Vertreter" HPOS="570" VPOS="358" WIDTH="318" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e0_zusatz" HPOS="275" VPOS="394" WIDTH="529" HEIGHT="45">
+          <String ID="s_e0_zusatz" CONTENT="der Lipp. Landes-Zeitung." HPOS="275" VPOS="394" WIDTH="529" HEIGHT="45" WC="0.95" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_1" HPOS="221" VPOS="417" WIDTH="417" HEIGHT="57">
+        <TextLine ID="e1_ort" HPOS="221" VPOS="417" WIDTH="1" HEIGHT="46">
+          <String ID="s_e1_ort" CONTENT="Amt Oerlinghausen" HPOS="221" VPOS="417" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e1_gemeinde" HPOS="221" VPOS="417" WIDTH="1" HEIGHT="46">
+          <String ID="s_e1_gemeinde" CONTENT="Rittergut Nieder-Barkhausen" HPOS="221" VPOS="417" WIDTH="1" HEIGHT="46" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e1_hausnr" HPOS="221" VPOS="417" WIDTH="6" HEIGHT="40">
+          <String ID="s_e1_hausnr" CONTENT="1" HPOS="221" VPOS="417" WIDTH="6" HEIGHT="40" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e1_nachname" HPOS="251" VPOS="426" WIDTH="159" HEIGHT="46">
+          <String ID="s_e1_nachname" CONTENT="Bollhöfer" HPOS="251" VPOS="426" WIDTH="159" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e1_vorname" HPOS="421" VPOS="432" WIDTH="88" HEIGHT="39">
+          <String ID="s_e1_vorname" CONTENT="Karl" HPOS="421" VPOS="432" WIDTH="88" HEIGHT="39" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e1_beruf" HPOS="521" VPOS="431" WIDTH="117" HEIGHT="43">
+          <String ID="s_e1_beruf" CONTENT="Müller." HPOS="521" VPOS="431" WIDTH="117" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_2" HPOS="251" VPOS="464" WIDTH="433" HEIGHT="52">
+        <TextLine ID="e2_ort" HPOS="251" VPOS="464" WIDTH="1" HEIGHT="46">
+          <String ID="s_e2_ort" CONTENT="Amt Oerlinghausen" HPOS="251" VPOS="464" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e2_gemeinde" HPOS="251" VPOS="464" WIDTH="1" HEIGHT="46">
+          <String ID="s_e2_gemeinde" CONTENT="Rittergut Nieder-Barkhausen" HPOS="251" VPOS="464" WIDTH="1" HEIGHT="46" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e2_hausnr" HPOS="251" VPOS="464" WIDTH="1" HEIGHT="46">
+          <String ID="s_e2_hausnr" CONTENT="1" HPOS="251" VPOS="464" WIDTH="1" HEIGHT="46" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e2_nachname" HPOS="251" VPOS="464" WIDTH="168" HEIGHT="46">
+          <String ID="s_e2_nachname" CONTENT="Welschlau" HPOS="251" VPOS="464" WIDTH="168" HEIGHT="46" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e2_vorname" HPOS="434" VPOS="468" WIDTH="121" HEIGHT="45">
+          <String ID="s_e2_vorname" CONTENT="August" HPOS="434" VPOS="468" WIDTH="121" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e2_beruf" HPOS="571" VPOS="471" WIDTH="113" HEIGHT="45">
+          <String ID="s_e2_beruf" CONTENT="Ziegler." HPOS="571" VPOS="471" WIDTH="113" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_3" HPOS="245" VPOS="500" WIDTH="356" HEIGHT="52">
+        <TextLine ID="e3_ort" HPOS="245" VPOS="500" WIDTH="1" HEIGHT="46">
+          <String ID="s_e3_ort" CONTENT="Amt Oerlinghausen" HPOS="245" VPOS="500" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e3_gemeinde" HPOS="245" VPOS="500" WIDTH="1" HEIGHT="46">
+          <String ID="s_e3_gemeinde" CONTENT="Rittergut Nieder-Barkhausen" HPOS="245" VPOS="500" WIDTH="1" HEIGHT="46" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e3_hausnr" HPOS="245" VPOS="500" WIDTH="1" HEIGHT="46">
+          <String ID="s_e3_hausnr" CONTENT="1" HPOS="245" VPOS="500" WIDTH="1" HEIGHT="46" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e3_nachname" HPOS="245" VPOS="500" WIDTH="107" HEIGHT="46">
+          <String ID="s_e3_nachname" CONTENT="Berke" HPOS="245" VPOS="500" WIDTH="107" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e3_vorname" HPOS="363" VPOS="506" WIDTH="106" HEIGHT="42">
+          <String ID="s_e3_vorname" CONTENT="Adolf" HPOS="363" VPOS="506" WIDTH="106" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e3_beruf" HPOS="481" VPOS="508" WIDTH="120" HEIGHT="44">
+          <String ID="s_e3_beruf" CONTENT="Ziegler." HPOS="481" VPOS="508" WIDTH="120" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_4" HPOS="247" VPOS="540" WIDTH="516" HEIGHT="49">
+        <TextLine ID="e4_ort" HPOS="247" VPOS="540" WIDTH="1" HEIGHT="45">
+          <String ID="s_e4_ort" CONTENT="Amt Oerlinghausen" HPOS="247" VPOS="540" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e4_gemeinde" HPOS="247" VPOS="540" WIDTH="1" HEIGHT="45">
+          <String ID="s_e4_gemeinde" CONTENT="Rittergut Nieder-Barkhausen" HPOS="247" VPOS="540" WIDTH="1" HEIGHT="45" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e4_hausnr" HPOS="247" VPOS="540" WIDTH="1" HEIGHT="45">
+          <String ID="s_e4_hausnr" CONTENT="1" HPOS="247" VPOS="540" WIDTH="1" HEIGHT="45" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e4_nachname" HPOS="247" VPOS="540" WIDTH="219" HEIGHT="45">
+          <String ID="s_e4_nachname" CONTENT="Ottensmann" HPOS="247" VPOS="540" WIDTH="219" HEIGHT="45" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e4_vorname" HPOS="477" VPOS="544" WIDTH="94" HEIGHT="42">
+          <String ID="s_e4_vorname" CONTENT="Karl" HPOS="477" VPOS="544" WIDTH="94" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e4_beruf" HPOS="585" VPOS="545" WIDTH="178" HEIGHT="44">
+          <String ID="s_e4_beruf" CONTENT="Tagelöhner." HPOS="585" VPOS="545" WIDTH="178" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_5" HPOS="251" VPOS="576" WIDTH="440" HEIGHT="48">
+        <TextLine ID="e5_ort" HPOS="251" VPOS="576" WIDTH="1" HEIGHT="42">
+          <String ID="s_e5_ort" CONTENT="Amt Oerlinghausen" HPOS="251" VPOS="576" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e5_gemeinde" HPOS="251" VPOS="576" WIDTH="1" HEIGHT="42">
+          <String ID="s_e5_gemeinde" CONTENT="Rittergut Nieder-Barkhausen" HPOS="251" VPOS="576" WIDTH="1" HEIGHT="42" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e5_hausnr" HPOS="251" VPOS="576" WIDTH="1" HEIGHT="42">
+          <String ID="s_e5_hausnr" CONTENT="1" HPOS="251" VPOS="576" WIDTH="1" HEIGHT="42" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e5_nachname" HPOS="251" VPOS="576" WIDTH="83" HEIGHT="39">
+          <String ID="s_e5_nachname" CONTENT="Pott" HPOS="251" VPOS="576" WIDTH="83" HEIGHT="39" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e5_vorname" HPOS="348" VPOS="578" WIDTH="127" HEIGHT="42">
+          <String ID="s_e5_vorname" CONTENT="Gustav" HPOS="348" VPOS="578" WIDTH="127" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e5_beruf" HPOS="483" VPOS="582" WIDTH="208" HEIGHT="42">
+          <String ID="s_e5_beruf" CONTENT="Schuhmacher." HPOS="483" VPOS="582" WIDTH="208" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_6" HPOS="249" VPOS="612" WIDTH="385" HEIGHT="49">
+        <TextLine ID="e6_ort" HPOS="249" VPOS="612" WIDTH="1" HEIGHT="45">
+          <String ID="s_e6_ort" CONTENT="Amt Oerlinghausen" HPOS="249" VPOS="612" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e6_gemeinde" HPOS="249" VPOS="612" WIDTH="1" HEIGHT="45">
+          <String ID="s_e6_gemeinde" CONTENT="Rittergut Nieder-Barkhausen" HPOS="249" VPOS="612" WIDTH="1" HEIGHT="45" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e6_hausnr" HPOS="249" VPOS="612" WIDTH="1" HEIGHT="45">
+          <String ID="s_e6_hausnr" CONTENT="1" HPOS="249" VPOS="612" WIDTH="1" HEIGHT="45" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e6_nachname" HPOS="249" VPOS="612" WIDTH="154" HEIGHT="45">
+          <String ID="s_e6_nachname" CONTENT="Schröder" HPOS="249" VPOS="612" WIDTH="154" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e6_vorname" HPOS="415" VPOS="617" WIDTH="90" HEIGHT="39">
+          <String ID="s_e6_vorname" CONTENT="Karl" HPOS="415" VPOS="617" WIDTH="90" HEIGHT="39" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e6_beruf" HPOS="519" VPOS="617" WIDTH="115" HEIGHT="44">
+          <String ID="s_e6_beruf" CONTENT="Ziegler." HPOS="519" VPOS="617" WIDTH="115" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_7" HPOS="247" VPOS="650" WIDTH="481" HEIGHT="48">
+        <TextLine ID="e7_ort" HPOS="247" VPOS="650" WIDTH="1" HEIGHT="43">
+          <String ID="s_e7_ort" CONTENT="Amt Oerlinghausen" HPOS="247" VPOS="650" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e7_gemeinde" HPOS="247" VPOS="650" WIDTH="1" HEIGHT="43">
+          <String ID="s_e7_gemeinde" CONTENT="Rittergut Nieder-Barkhausen" HPOS="247" VPOS="650" WIDTH="1" HEIGHT="43" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e7_hausnr" HPOS="247" VPOS="650" WIDTH="1" HEIGHT="43">
+          <String ID="s_e7_hausnr" CONTENT="1" HPOS="247" VPOS="650" WIDTH="1" HEIGHT="43" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e7_nachname" HPOS="247" VPOS="650" WIDTH="155" HEIGHT="43">
+          <String ID="s_e7_nachname" CONTENT="Schröder" HPOS="247" VPOS="650" WIDTH="155" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e7_vorname" HPOS="420" VPOS="652" WIDTH="153" HEIGHT="42">
+          <String ID="s_e7_vorname" CONTENT="Wilhelm" HPOS="420" VPOS="652" WIDTH="153" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e7_beruf" HPOS="585" VPOS="655" WIDTH="143" HEIGHT="43">
+          <String ID="s_e7_beruf" CONTENT="Invalide." HPOS="585" VPOS="655" WIDTH="143" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_8" HPOS="249" VPOS="688" WIDTH="435" HEIGHT="47">
+        <TextLine ID="e8_ort" HPOS="249" VPOS="688" WIDTH="1" HEIGHT="42">
+          <String ID="s_e8_ort" CONTENT="Amt Oerlinghausen" HPOS="249" VPOS="688" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e8_gemeinde" HPOS="249" VPOS="688" WIDTH="1" HEIGHT="42">
+          <String ID="s_e8_gemeinde" CONTENT="Rittergut Nieder-Barkhausen" HPOS="249" VPOS="688" WIDTH="1" HEIGHT="42" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e8_hausnr" HPOS="249" VPOS="688" WIDTH="1" HEIGHT="42">
+          <String ID="s_e8_hausnr" CONTENT="1" HPOS="249" VPOS="688" WIDTH="1" HEIGHT="42" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e8_nachname" HPOS="249" VPOS="688" WIDTH="123" HEIGHT="42">
+          <String ID="s_e8_nachname" CONTENT="Blanke" HPOS="249" VPOS="688" WIDTH="123" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e8_vorname" HPOS="386" VPOS="691" WIDTH="150" HEIGHT="41">
+          <String ID="s_e8_vorname" CONTENT="Wilhelm" HPOS="386" VPOS="691" WIDTH="150" HEIGHT="41" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e8_beruf" HPOS="551" VPOS="693" WIDTH="133" HEIGHT="42">
+          <String ID="s_e8_beruf" CONTENT="Kutscher." HPOS="551" VPOS="693" WIDTH="133" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_9" HPOS="248" VPOS="725" WIDTH="516" HEIGHT="49">
+        <TextLine ID="e9_ort" HPOS="248" VPOS="725" WIDTH="1" HEIGHT="44">
+          <String ID="s_e9_ort" CONTENT="Amt Oerlinghausen" HPOS="248" VPOS="725" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e9_gemeinde" HPOS="248" VPOS="725" WIDTH="1" HEIGHT="44">
+          <String ID="s_e9_gemeinde" CONTENT="Rittergut Nieder-Barkhausen" HPOS="248" VPOS="725" WIDTH="1" HEIGHT="44" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e9_hausnr" HPOS="248" VPOS="725" WIDTH="1" HEIGHT="44">
+          <String ID="s_e9_hausnr" CONTENT="1" HPOS="248" VPOS="725" WIDTH="1" HEIGHT="44" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e9_nachname" HPOS="248" VPOS="725" WIDTH="157" HEIGHT="43">
+          <String ID="s_e9_nachname" CONTENT="Schröder" HPOS="248" VPOS="725" WIDTH="157" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e9_vorname" HPOS="418" VPOS="728" WIDTH="127" HEIGHT="44">
+          <String ID="s_e9_vorname" CONTENT="August" HPOS="418" VPOS="728" WIDTH="127" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e9_beruf" HPOS="560" VPOS="730" WIDTH="204" HEIGHT="44">
+          <String ID="s_e9_beruf" CONTENT="Ziegelmeister." HPOS="560" VPOS="730" WIDTH="204" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_10" HPOS="244" VPOS="761" WIDTH="415" HEIGHT="47">
+        <TextLine ID="e10_ort" HPOS="244" VPOS="761" WIDTH="1" HEIGHT="44">
+          <String ID="s_e10_ort" CONTENT="Amt Oerlinghausen" HPOS="244" VPOS="761" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e10_gemeinde" HPOS="244" VPOS="761" WIDTH="1" HEIGHT="44">
+          <String ID="s_e10_gemeinde" CONTENT="Rittergut Nieder-Barkhausen" HPOS="244" VPOS="761" WIDTH="1" HEIGHT="44" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e10_hausnr" HPOS="244" VPOS="761" WIDTH="1" HEIGHT="44">
+          <String ID="s_e10_hausnr" CONTENT="1" HPOS="244" VPOS="761" WIDTH="1" HEIGHT="44" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e10_nachname" HPOS="244" VPOS="761" WIDTH="116" HEIGHT="44">
+          <String ID="s_e10_nachname" CONTENT="Budde" HPOS="244" VPOS="761" WIDTH="116" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e10_vorname" HPOS="374" VPOS="764" WIDTH="89" HEIGHT="43">
+          <String ID="s_e10_vorname" CONTENT="Fritz" HPOS="374" VPOS="764" WIDTH="89" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e10_beruf" HPOS="477" VPOS="766" WIDTH="182" HEIGHT="42">
+          <String ID="s_e10_beruf" CONTENT="Tagelöhner." HPOS="477" VPOS="766" WIDTH="182" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_11" HPOS="248" VPOS="800" WIDTH="455" HEIGHT="48">
+        <TextLine ID="e11_ort" HPOS="248" VPOS="800" WIDTH="1" HEIGHT="45">
+          <String ID="s_e11_ort" CONTENT="Amt Oerlinghausen" HPOS="248" VPOS="800" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e11_gemeinde" HPOS="248" VPOS="800" WIDTH="1" HEIGHT="45">
+          <String ID="s_e11_gemeinde" CONTENT="Rittergut Nieder-Barkhausen" HPOS="248" VPOS="800" WIDTH="1" HEIGHT="45" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e11_hausnr" HPOS="248" VPOS="800" WIDTH="1" HEIGHT="45">
+          <String ID="s_e11_hausnr" CONTENT="1" HPOS="248" VPOS="800" WIDTH="1" HEIGHT="45" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e11_nachname" HPOS="248" VPOS="800" WIDTH="165" HEIGHT="45">
+          <String ID="s_e11_nachname" CONTENT="Siebrasse" HPOS="248" VPOS="800" WIDTH="165" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e11_vorname" HPOS="427" VPOS="804" WIDTH="150" HEIGHT="43">
+          <String ID="s_e11_vorname" CONTENT="Heinrich" HPOS="427" VPOS="804" WIDTH="150" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e11_beruf" HPOS="589" VPOS="805" WIDTH="114" HEIGHT="43">
+          <String ID="s_e11_beruf" CONTENT="Ziegler." HPOS="589" VPOS="805" WIDTH="114" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_12" HPOS="243" VPOS="838" WIDTH="399" HEIGHT="47">
+        <TextLine ID="e12_ort" HPOS="243" VPOS="838" WIDTH="1" HEIGHT="42">
+          <String ID="s_e12_ort" CONTENT="Amt Oerlinghausen" HPOS="243" VPOS="838" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e12_gemeinde" HPOS="243" VPOS="838" WIDTH="1" HEIGHT="42">
+          <String ID="s_e12_gemeinde" CONTENT="Rittergut Nieder-Barkhausen" HPOS="243" VPOS="838" WIDTH="1" HEIGHT="42" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e12_hausnr" HPOS="243" VPOS="838" WIDTH="1" HEIGHT="42">
+          <String ID="s_e12_hausnr" CONTENT="1" HPOS="243" VPOS="838" WIDTH="1" HEIGHT="42" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e12_nachname" HPOS="243" VPOS="838" WIDTH="102" HEIGHT="38">
+          <String ID="s_e12_nachname" CONTENT="Korte" HPOS="243" VPOS="838" WIDTH="102" HEIGHT="38" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e12_vorname" HPOS="357" VPOS="841" WIDTH="154" HEIGHT="41">
+          <String ID="s_e12_vorname" CONTENT="Wilhelm" HPOS="357" VPOS="841" WIDTH="154" HEIGHT="41" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e12_beruf" HPOS="525" VPOS="843" WIDTH="117" HEIGHT="42">
+          <String ID="s_e12_beruf" CONTENT="Ziegler." HPOS="525" VPOS="843" WIDTH="117" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_13" HPOS="199" VPOS="866" WIDTH="589" HEIGHT="59">
+        <TextLine ID="e13_ort" HPOS="199" VPOS="866" WIDTH="1" HEIGHT="44">
+          <String ID="s_e13_ort" CONTENT="Amt Oerlinghausen" HPOS="199" VPOS="866" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e13_gemeinde" HPOS="199" VPOS="866" WIDTH="1" HEIGHT="44">
+          <String ID="s_e13_gemeinde" CONTENT="Rittergut Nieder-Barkhausen" HPOS="199" VPOS="866" WIDTH="1" HEIGHT="44" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e13_hausnr" HPOS="199" VPOS="866" WIDTH="15" HEIGHT="39">
+          <String ID="s_e13_hausnr" CONTENT="10" HPOS="199" VPOS="866" WIDTH="15" HEIGHT="39" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e13_nachname" HPOS="246" VPOS="877" WIDTH="169" HEIGHT="42">
+          <String ID="s_e13_nachname" CONTENT="Lammert" HPOS="246" VPOS="877" WIDTH="169" HEIGHT="42" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e13_vorname" HPOS="425" VPOS="880" WIDTH="171" HEIGHT="42">
+          <String ID="s_e13_vorname" CONTENT="Hermann" HPOS="425" VPOS="880" WIDTH="171" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e13_beruf" HPOS="607" VPOS="881" WIDTH="181" HEIGHT="44">
+          <String ID="s_e13_beruf" CONTENT="Tagelöhner." HPOS="607" VPOS="881" WIDTH="181" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_14" HPOS="242" VPOS="912" WIDTH="401" HEIGHT="47">
+        <TextLine ID="e14_ort" HPOS="242" VPOS="912" WIDTH="1" HEIGHT="45">
+          <String ID="s_e14_ort" CONTENT="Amt Oerlinghausen" HPOS="242" VPOS="912" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e14_gemeinde" HPOS="242" VPOS="912" WIDTH="1" HEIGHT="45">
+          <String ID="s_e14_gemeinde" CONTENT="Rittergut Nieder-Barkhausen" HPOS="242" VPOS="912" WIDTH="1" HEIGHT="45" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e14_hausnr" HPOS="242" VPOS="912" WIDTH="1" HEIGHT="45">
+          <String ID="s_e14_hausnr" CONTENT="10" HPOS="242" VPOS="912" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e14_nachname" HPOS="242" VPOS="912" WIDTH="110" HEIGHT="42">
+          <String ID="s_e14_nachname" CONTENT="Büker" HPOS="242" VPOS="912" WIDTH="110" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e14_vorname" HPOS="361" VPOS="915" WIDTH="89" HEIGHT="42">
+          <String ID="s_e14_vorname" CONTENT="Fritz" HPOS="361" VPOS="915" WIDTH="89" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e14_beruf" HPOS="465" VPOS="914" WIDTH="178" HEIGHT="45">
+          <String ID="s_e14_beruf" CONTENT="Tagelöhner." HPOS="465" VPOS="914" WIDTH="178" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_15" HPOS="216" VPOS="941" WIDTH="423" HEIGHT="55">
+        <TextLine ID="e15_ort" HPOS="216" VPOS="941" WIDTH="1" HEIGHT="43">
+          <String ID="s_e15_ort" CONTENT="Amt Oerlinghausen" HPOS="216" VPOS="941" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e15_gemeinde" HPOS="216" VPOS="941" WIDTH="1" HEIGHT="43">
+          <String ID="s_e15_gemeinde" CONTENT="Rittergut Nieder-Barkhausen" HPOS="216" VPOS="941" WIDTH="1" HEIGHT="43" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e15_hausnr" HPOS="216" VPOS="941" WIDTH="4" HEIGHT="38">
+          <String ID="s_e15_hausnr" CONTENT="1" HPOS="216" VPOS="941" WIDTH="4" HEIGHT="38" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e15_nachname" HPOS="245" VPOS="948" WIDTH="92" HEIGHT="43">
+          <String ID="s_e15_nachname" CONTENT="Vogt" HPOS="245" VPOS="948" WIDTH="92" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e15_vorname" HPOS="350" VPOS="951" WIDTH="154" HEIGHT="43">
+          <String ID="s_e15_vorname" CONTENT="Wilhelm" HPOS="350" VPOS="951" WIDTH="154" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e15_beruf" HPOS="517" VPOS="954" WIDTH="122" HEIGHT="42">
+          <String ID="s_e15_beruf" CONTENT="Pächter" HPOS="517" VPOS="954" WIDTH="122" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_16" HPOS="241" VPOS="986" WIDTH="361" HEIGHT="48">
+        <TextLine ID="e16_ort" HPOS="241" VPOS="986" WIDTH="1" HEIGHT="46">
+          <String ID="s_e16_ort" CONTENT="Amt Oerlinghausen" HPOS="241" VPOS="986" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e16_gemeinde" HPOS="241" VPOS="986" WIDTH="1" HEIGHT="46">
+          <String ID="s_e16_gemeinde" CONTENT="Rittergut Nieder-Barkhausen" HPOS="241" VPOS="986" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e16_hausnr" HPOS="241" VPOS="986" WIDTH="1" HEIGHT="46">
+          <String ID="s_e16_hausnr" CONTENT="1" HPOS="241" VPOS="986" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e16_nachname" HPOS="241" VPOS="986" WIDTH="87" HEIGHT="43">
+          <String ID="s_e16_nachname" CONTENT="Koch" HPOS="241" VPOS="986" WIDTH="87" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e16_vorname" HPOS="341" VPOS="987" WIDTH="123" HEIGHT="46">
+          <String ID="s_e16_vorname" CONTENT="August" HPOS="341" VPOS="987" WIDTH="123" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e16_beruf" HPOS="477" VPOS="989" WIDTH="125" HEIGHT="45">
+          <String ID="s_e16_beruf" CONTENT="Pächter." HPOS="477" VPOS="989" WIDTH="125" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_17" HPOS="197" VPOS="1016" WIDTH="552" HEIGHT="59">
+        <TextLine ID="e17_ort" HPOS="197" VPOS="1016" WIDTH="1" HEIGHT="46">
+          <String ID="s_e17_ort" CONTENT="Amt Oerlinghausen" HPOS="197" VPOS="1016" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e17_gemeinde" HPOS="197" VPOS="1016" WIDTH="1" HEIGHT="46">
+          <String ID="s_e17_gemeinde" CONTENT="Rittergut Nieder-Barkhausen" HPOS="197" VPOS="1016" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e17_hausnr" HPOS="197" VPOS="1016" WIDTH="18" HEIGHT="42">
+          <String ID="s_e17_hausnr" CONTENT="12" HPOS="197" VPOS="1016" WIDTH="18" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e17_nachname" HPOS="246" VPOS="1023" WIDTH="221" HEIGHT="46">
+          <String ID="s_e17_nachname" CONTENT="Heistermann" HPOS="246" VPOS="1023" WIDTH="221" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e17_vorname" HPOS="481" VPOS="1028" WIDTH="142" HEIGHT="45">
+          <String ID="s_e17_vorname" CONTENT="Philipp" HPOS="481" VPOS="1028" WIDTH="142" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e17_beruf" HPOS="637" VPOS="1031" WIDTH="112" HEIGHT="44">
+          <String ID="s_e17_beruf" CONTENT="Ziegler." HPOS="637" VPOS="1031" WIDTH="112" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_18" HPOS="243" VPOS="1062" WIDTH="448" HEIGHT="49">
+        <TextLine ID="e18_ort" HPOS="243" VPOS="1062" WIDTH="1" HEIGHT="45">
+          <String ID="s_e18_ort" CONTENT="Amt Oerlinghausen" HPOS="243" VPOS="1062" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e18_gemeinde" HPOS="243" VPOS="1062" WIDTH="1" HEIGHT="45">
+          <String ID="s_e18_gemeinde" CONTENT="Rittergut Nieder-Barkhausen" HPOS="243" VPOS="1062" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e18_hausnr" HPOS="243" VPOS="1062" WIDTH="1" HEIGHT="45">
+          <String ID="s_e18_hausnr" CONTENT="12" HPOS="243" VPOS="1062" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e18_nachname" HPOS="243" VPOS="1062" WIDTH="148" HEIGHT="44">
+          <String ID="s_e18_nachname" CONTENT="Erfkamp" HPOS="243" VPOS="1062" WIDTH="148" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e18_vorname" HPOS="405" VPOS="1065" WIDTH="156" HEIGHT="45">
+          <String ID="s_e18_vorname" CONTENT="Friedrich" HPOS="405" VPOS="1065" WIDTH="156" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e18_beruf" HPOS="575" VPOS="1068" WIDTH="116" HEIGHT="43">
+          <String ID="s_e18_beruf" CONTENT="Ziegler." HPOS="575" VPOS="1068" WIDTH="116" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_19" HPOS="199" VPOS="1088" WIDTH="656" HEIGHT="63">
+        <TextLine ID="e19_ort" HPOS="199" VPOS="1088" WIDTH="1" HEIGHT="46">
+          <String ID="s_e19_ort" CONTENT="Amt Oerlinghausen" HPOS="199" VPOS="1088" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e19_gemeinde" HPOS="199" VPOS="1088" WIDTH="1" HEIGHT="46">
+          <String ID="s_e19_gemeinde" CONTENT="Rittergut Nieder-Barkhausen" HPOS="199" VPOS="1088" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e19_hausnr" HPOS="199" VPOS="1088" WIDTH="14" HEIGHT="42">
+          <String ID="s_e19_hausnr" CONTENT="8" HPOS="199" VPOS="1088" WIDTH="14" HEIGHT="42" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e19_ortsteil" HPOS="253" VPOS="1098" WIDTH="184" HEIGHT="46">
+          <String ID="s_e19_ortsteil" CONTENT="Kindsgrab" HPOS="253" VPOS="1098" WIDTH="184" HEIGHT="46" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e19_nachname" HPOS="473" VPOS="1102" WIDTH="146" HEIGHT="46">
+          <String ID="s_e19_nachname" CONTENT="Sieweke" HPOS="473" VPOS="1102" WIDTH="146" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e19_vorname" HPOS="634" VPOS="1104" WIDTH="87" HEIGHT="45">
+          <String ID="s_e19_vorname" CONTENT="Fritz" HPOS="634" VPOS="1104" WIDTH="87" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e19_beruf" HPOS="737" VPOS="1105" WIDTH="118" HEIGHT="46">
+          <String ID="s_e19_beruf" CONTENT="Pächter." HPOS="737" VPOS="1105" WIDTH="118" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_20" HPOS="240" VPOS="1135" WIDTH="412" HEIGHT="49">
+        <TextLine ID="e20_ort" HPOS="240" VPOS="1135" WIDTH="1" HEIGHT="44">
+          <String ID="s_e20_ort" CONTENT="Amt Oerlinghausen" HPOS="240" VPOS="1135" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e20_gemeinde" HPOS="240" VPOS="1135" WIDTH="1" HEIGHT="44">
+          <String ID="s_e20_gemeinde" CONTENT="Rittergut Nieder-Barkhausen" HPOS="240" VPOS="1135" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e20_hausnr" HPOS="240" VPOS="1135" WIDTH="1" HEIGHT="44">
+          <String ID="s_e20_hausnr" CONTENT="8" HPOS="240" VPOS="1135" WIDTH="1" HEIGHT="44" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e20_ortsteil" HPOS="240" VPOS="1135" WIDTH="1" HEIGHT="44">
+          <String ID="s_e20_ortsteil" CONTENT="Kindsgrab" HPOS="240" VPOS="1135" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e20_nachname" HPOS="240" VPOS="1135" WIDTH="181" HEIGHT="44">
+          <String ID="s_e20_nachname" CONTENT="Kindsgrab" HPOS="240" VPOS="1135" WIDTH="181" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e20_vorname" HPOS="435" VPOS="1141" WIDTH="92" HEIGHT="40">
+          <String ID="s_e20_vorname" CONTENT="Karl" HPOS="435" VPOS="1141" WIDTH="92" HEIGHT="40" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e20_beruf" HPOS="538" VPOS="1140" WIDTH="114" HEIGHT="44">
+          <String ID="s_e20_beruf" CONTENT="Ziegler." HPOS="538" VPOS="1140" WIDTH="114" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_21" HPOS="241" VPOS="1172" WIDTH="336" HEIGHT="48">
+        <TextLine ID="e21_ort" HPOS="241" VPOS="1172" WIDTH="1" HEIGHT="44">
+          <String ID="s_e21_ort" CONTENT="Amt Oerlinghausen" HPOS="241" VPOS="1172" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e21_gemeinde" HPOS="241" VPOS="1172" WIDTH="1" HEIGHT="44">
+          <String ID="s_e21_gemeinde" CONTENT="Rittergut Nieder-Barkhausen" HPOS="241" VPOS="1172" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e21_hausnr" HPOS="241" VPOS="1172" WIDTH="1" HEIGHT="44">
+          <String ID="s_e21_hausnr" CONTENT="8" HPOS="241" VPOS="1172" WIDTH="1" HEIGHT="44" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e21_ortsteil" HPOS="241" VPOS="1172" WIDTH="1" HEIGHT="44">
+          <String ID="s_e21_ortsteil" CONTENT="Kindsgrab" HPOS="241" VPOS="1172" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e21_nachname" HPOS="241" VPOS="1172" WIDTH="110" HEIGHT="44">
+          <String ID="s_e21_nachname" CONTENT="Köster" HPOS="241" VPOS="1172" WIDTH="110" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e21_vorname" HPOS="362" VPOS="1173" WIDTH="90" HEIGHT="44">
+          <String ID="s_e21_vorname" CONTENT="Fritz" HPOS="362" VPOS="1173" WIDTH="90" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e21_beruf" HPOS="463" VPOS="1176" WIDTH="114" HEIGHT="44">
+          <String ID="s_e21_beruf" CONTENT="Ziegler." HPOS="463" VPOS="1176" WIDTH="114" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_22" HPOS="212" VPOS="1204" WIDTH="340" HEIGHT="52">
+        <TextLine ID="e22_ort" HPOS="212" VPOS="1204" WIDTH="1" HEIGHT="43">
+          <String ID="s_e22_ort" CONTENT="Amt Oerlinghausen" HPOS="212" VPOS="1204" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e22_gemeinde" HPOS="212" VPOS="1204" WIDTH="1" HEIGHT="43">
+          <String ID="s_e22_gemeinde" CONTENT="Rittergut Nieder-Barkhausen" HPOS="212" VPOS="1204" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e22_hausnr" HPOS="212" VPOS="1204" WIDTH="4" HEIGHT="35">
+          <String ID="s_e22_hausnr" CONTENT="4" HPOS="212" VPOS="1204" WIDTH="4" HEIGHT="35" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e22_nachname" HPOS="245" VPOS="1211" WIDTH="92" HEIGHT="42">
+          <String ID="s_e22_nachname" CONTENT="Vogt" HPOS="245" VPOS="1211" WIDTH="92" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e22_vorname" HPOS="347" VPOS="1213" WIDTH="107" HEIGHT="43">
+          <String ID="s_e22_vorname" CONTENT="Adolf" HPOS="347" VPOS="1213" WIDTH="107" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e22_beruf" HPOS="466" VPOS="1218" WIDTH="86" HEIGHT="38">
+          <String ID="s_e22_beruf" CONTENT="Wwe." HPOS="466" VPOS="1218" WIDTH="86" HEIGHT="38" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_23" HPOS="241" VPOS="1248" WIDTH="481" HEIGHT="46">
+        <TextLine ID="e23_ort" HPOS="241" VPOS="1248" WIDTH="1" HEIGHT="42">
+          <String ID="s_e23_ort" CONTENT="Amt Oerlinghausen" HPOS="241" VPOS="1248" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e23_gemeinde" HPOS="241" VPOS="1248" WIDTH="1" HEIGHT="42">
+          <String ID="s_e23_gemeinde" CONTENT="Rittergut Nieder-Barkhausen" HPOS="241" VPOS="1248" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e23_hausnr" HPOS="241" VPOS="1248" WIDTH="1" HEIGHT="42">
+          <String ID="s_e23_hausnr" CONTENT="4" HPOS="241" VPOS="1248" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e23_nachname" HPOS="241" VPOS="1248" WIDTH="115" HEIGHT="41">
+          <String ID="s_e23_nachname" CONTENT="Budde" HPOS="241" VPOS="1248" WIDTH="115" HEIGHT="41" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e23_vorname" HPOS="368" VPOS="1252" WIDTH="157" HEIGHT="42">
+          <String ID="s_e23_vorname" CONTENT="Wilhelm" HPOS="368" VPOS="1252" WIDTH="157" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e23_beruf" HPOS="536" VPOS="1252" WIDTH="186" HEIGHT="42">
+          <String ID="s_e23_beruf" CONTENT="Milchfahrer." HPOS="536" VPOS="1252" WIDTH="186" HEIGHT="42" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_24" HPOS="245" VPOS="1284" WIDTH="448" HEIGHT="53">
+        <TextLine ID="e24_ort" HPOS="245" VPOS="1284" WIDTH="1" HEIGHT="50">
+          <String ID="s_e24_ort" CONTENT="Amt Oerlinghausen" HPOS="245" VPOS="1284" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e24_gemeinde" HPOS="245" VPOS="1284" WIDTH="1" HEIGHT="50">
+          <String ID="s_e24_gemeinde" CONTENT="Rittergut Nieder-Barkhausen" HPOS="245" VPOS="1284" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e24_hausnr" HPOS="245" VPOS="1284" WIDTH="1" HEIGHT="50">
+          <String ID="s_e24_hausnr" CONTENT="1" HPOS="245" VPOS="1284" WIDTH="1" HEIGHT="50" WC="0.50" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e24_nachname" HPOS="245" VPOS="1284" WIDTH="155" HEIGHT="50">
+          <String ID="s_e24_nachname" CONTENT="Heitland" HPOS="245" VPOS="1284" WIDTH="155" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e24_vorname" HPOS="412" VPOS="1288" WIDTH="151" HEIGHT="48">
+          <String ID="s_e24_vorname" CONTENT="Heinrich" HPOS="412" VPOS="1288" WIDTH="151" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e24_beruf" HPOS="581" VPOS="1290" WIDTH="112" HEIGHT="47">
+          <String ID="s_e24_beruf" CONTENT="Ziegler." HPOS="581" VPOS="1290" WIDTH="112" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_25" HPOS="962" VPOS="366" WIDTH="508" HEIGHT="47">
+        <TextLine ID="e25_ort" HPOS="962" VPOS="366" WIDTH="1" HEIGHT="43">
+          <String ID="s_e25_ort" CONTENT="Amt Oerlinghausen" HPOS="962" VPOS="366" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e25_gemeinde" HPOS="962" VPOS="366" WIDTH="1" HEIGHT="43">
+          <String ID="s_e25_gemeinde" CONTENT="Rittergut Nieder-Barkhausen" HPOS="962" VPOS="366" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e25_hausnr" HPOS="962" VPOS="366" WIDTH="19" HEIGHT="38">
+          <String ID="s_e25_hausnr" CONTENT="16" HPOS="962" VPOS="366" WIDTH="19" HEIGHT="38" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e25_nachname" HPOS="1016" VPOS="366" WIDTH="161" HEIGHT="41">
+          <String ID="s_e25_nachname" CONTENT="Schröder" HPOS="1016" VPOS="366" WIDTH="161" HEIGHT="41" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e25_vorname" HPOS="1189" VPOS="367" WIDTH="155" HEIGHT="42">
+          <String ID="s_e25_vorname" CONTENT="Wilhelm" HPOS="1189" VPOS="367" WIDTH="155" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e25_beruf" HPOS="1356" VPOS="370" WIDTH="114" HEIGHT="43">
+          <String ID="s_e25_beruf" CONTENT="Ziegler." HPOS="1356" VPOS="370" WIDTH="114" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_26" HPOS="963" VPOS="403" WIDTH="470" HEIGHT="45">
+        <TextLine ID="e26_ort" HPOS="963" VPOS="403" WIDTH="1" HEIGHT="43">
+          <String ID="s_e26_ort" CONTENT="Amt Oerlinghausen" HPOS="963" VPOS="403" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e26_gemeinde" HPOS="963" VPOS="403" WIDTH="1" HEIGHT="43">
+          <String ID="s_e26_gemeinde" CONTENT="Rittergut Nieder-Barkhausen" HPOS="963" VPOS="403" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e26_hausnr" HPOS="963" VPOS="403" WIDTH="20" HEIGHT="34">
+          <String ID="s_e26_hausnr" CONTENT="17" HPOS="963" VPOS="403" WIDTH="20" HEIGHT="34" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e26_nachname" HPOS="1015" VPOS="403" WIDTH="147" HEIGHT="42">
+          <String ID="s_e26_nachname" CONTENT="Keßpohl" HPOS="1015" VPOS="403" WIDTH="147" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e26_vorname" HPOS="1176" VPOS="404" WIDTH="128" HEIGHT="43">
+          <String ID="s_e26_vorname" CONTENT="August" HPOS="1176" VPOS="404" WIDTH="128" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e26_beruf" HPOS="1315" VPOS="406" WIDTH="118" HEIGHT="42">
+          <String ID="s_e26_beruf" CONTENT="Ziegler." HPOS="1315" VPOS="406" WIDTH="118" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_27" HPOS="1012" VPOS="440" WIDTH="471" HEIGHT="46">
+        <TextLine ID="e27_ort" HPOS="1012" VPOS="440" WIDTH="1" HEIGHT="41">
+          <String ID="s_e27_ort" CONTENT="Amt Oerlinghausen" HPOS="1012" VPOS="440" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e27_gemeinde" HPOS="1012" VPOS="440" WIDTH="1" HEIGHT="41">
+          <String ID="s_e27_gemeinde" CONTENT="Rittergut Nieder-Barkhausen" HPOS="1012" VPOS="440" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e27_hausnr" HPOS="1012" VPOS="440" WIDTH="1" HEIGHT="41">
+          <String ID="s_e27_hausnr" CONTENT="17" HPOS="1012" VPOS="440" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e27_nachname" HPOS="1012" VPOS="440" WIDTH="182" HEIGHT="41">
+          <String ID="s_e27_nachname" CONTENT="Hennerkes" HPOS="1012" VPOS="440" WIDTH="182" HEIGHT="41" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e27_vorname" HPOS="1206" VPOS="442" WIDTH="144" HEIGHT="41">
+          <String ID="s_e27_vorname" CONTENT="Johann" HPOS="1206" VPOS="442" WIDTH="144" HEIGHT="41" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e27_beruf" HPOS="1361" VPOS="445" WIDTH="122" HEIGHT="41">
+          <String ID="s_e27_beruf" CONTENT="Schäfer." HPOS="1361" VPOS="445" WIDTH="122" HEIGHT="41" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_28" HPOS="1009" VPOS="476" WIDTH="421" HEIGHT="46">
+        <TextLine ID="e28_ort" HPOS="1009" VPOS="476" WIDTH="1" HEIGHT="43">
+          <String ID="s_e28_ort" CONTENT="Amt Oerlinghausen" HPOS="1009" VPOS="476" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e28_gemeinde" HPOS="1009" VPOS="476" WIDTH="1" HEIGHT="43">
+          <String ID="s_e28_gemeinde" CONTENT="Rittergut Nieder-Barkhausen" HPOS="1009" VPOS="476" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e28_hausnr" HPOS="1009" VPOS="476" WIDTH="1" HEIGHT="43">
+          <String ID="s_e28_hausnr" CONTENT="17" HPOS="1009" VPOS="476" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e28_nachname" HPOS="1009" VPOS="476" WIDTH="192" HEIGHT="43">
+          <String ID="s_e28_nachname" CONTENT="Rottschäfer" HPOS="1009" VPOS="476" WIDTH="192" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e28_vorname" HPOS="1213" VPOS="480" WIDTH="91" HEIGHT="41">
+          <String ID="s_e28_vorname" CONTENT="Karl" HPOS="1213" VPOS="480" WIDTH="91" HEIGHT="41" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e28_beruf" HPOS="1316" VPOS="480" WIDTH="114" HEIGHT="42">
+          <String ID="s_e28_beruf" CONTENT="Ziegler." HPOS="1316" VPOS="480" WIDTH="114" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_29" HPOS="963" VPOS="513" WIDTH="525" HEIGHT="49">
+        <TextLine ID="e29_ort" HPOS="963" VPOS="513" WIDTH="1" HEIGHT="42">
+          <String ID="s_e29_ort" CONTENT="Amt Oerlinghausen" HPOS="963" VPOS="513" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e29_gemeinde" HPOS="963" VPOS="513" WIDTH="1" HEIGHT="42">
+          <String ID="s_e29_gemeinde" CONTENT="Rittergut Nieder-Barkhausen" HPOS="963" VPOS="513" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e29_hausnr" HPOS="963" VPOS="513" WIDTH="18" HEIGHT="40">
+          <String ID="s_e29_hausnr" CONTENT="18" HPOS="963" VPOS="513" WIDTH="18" HEIGHT="40" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e29_nachname" HPOS="1016" VPOS="517" WIDTH="194" HEIGHT="40">
+          <String ID="s_e29_nachname" CONTENT="Koppmann" HPOS="1016" VPOS="517" WIDTH="194" HEIGHT="40" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e29_vorname" HPOS="1223" VPOS="518" WIDTH="110" HEIGHT="42">
+          <String ID="s_e29_vorname" CONTENT="Adolf" HPOS="1223" VPOS="518" WIDTH="110" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e29_beruf" HPOS="1347" VPOS="520" WIDTH="141" HEIGHT="42">
+          <String ID="s_e29_beruf" CONTENT="Invalide." HPOS="1347" VPOS="520" WIDTH="141" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_30" HPOS="962" VPOS="551" WIDTH="513" HEIGHT="47">
+        <TextLine ID="e30_ort" HPOS="962" VPOS="551" WIDTH="1" HEIGHT="43">
+          <String ID="s_e30_ort" CONTENT="Amt Oerlinghausen" HPOS="962" VPOS="551" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e30_gemeinde" HPOS="962" VPOS="551" WIDTH="1" HEIGHT="43">
+          <String ID="s_e30_gemeinde" CONTENT="Rittergut Nieder-Barkhausen" HPOS="962" VPOS="551" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e30_hausnr" HPOS="962" VPOS="551" WIDTH="18" HEIGHT="39">
+          <String ID="s_e30_hausnr" CONTENT="19" HPOS="962" VPOS="551" WIDTH="18" HEIGHT="39" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e30_nachname" HPOS="1015" VPOS="551" WIDTH="109" HEIGHT="43">
+          <String ID="s_e30_nachname" CONTENT="Wind" HPOS="1015" VPOS="551" WIDTH="109" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e30_vorname" HPOS="1134" VPOS="553" WIDTH="148" HEIGHT="42">
+          <String ID="s_e30_vorname" CONTENT="Heinrich" HPOS="1134" VPOS="553" WIDTH="148" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e30_beruf" HPOS="1295" VPOS="556" WIDTH="180" HEIGHT="42">
+          <String ID="s_e30_beruf" CONTENT="Tagelöhner." HPOS="1295" VPOS="556" WIDTH="180" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_31" HPOS="957" VPOS="588" WIDTH="545" HEIGHT="49">
+        <TextLine ID="e31_ort" HPOS="957" VPOS="588" WIDTH="1" HEIGHT="44">
+          <String ID="s_e31_ort" CONTENT="Amt Oerlinghausen" HPOS="957" VPOS="588" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e31_gemeinde" HPOS="957" VPOS="588" WIDTH="1" HEIGHT="44">
+          <String ID="s_e31_gemeinde" CONTENT="Rittergut Nieder-Barkhausen" HPOS="957" VPOS="588" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e31_hausnr" HPOS="957" VPOS="588" WIDTH="21" HEIGHT="37">
+          <String ID="s_e31_hausnr" CONTENT="20" HPOS="957" VPOS="588" WIDTH="21" HEIGHT="37" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e31_nachname" HPOS="1011" VPOS="589" WIDTH="107" HEIGHT="42">
+          <String ID="s_e31_nachname" CONTENT="Ober" HPOS="1011" VPOS="589" WIDTH="107" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e31_vorname" HPOS="1130" VPOS="592" WIDTH="154" HEIGHT="42">
+          <String ID="s_e31_vorname" CONTENT="Heinrich" HPOS="1130" VPOS="592" WIDTH="154" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e31_beruf" HPOS="1298" VPOS="593" WIDTH="204" HEIGHT="44">
+          <String ID="s_e31_beruf" CONTENT="Ziegelmeister." HPOS="1298" VPOS="593" WIDTH="204" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_32" HPOS="957" VPOS="627" WIDTH="378" HEIGHT="48">
+        <TextLine ID="e32_ort" HPOS="957" VPOS="627" WIDTH="1" HEIGHT="46">
+          <String ID="s_e32_ort" CONTENT="Amt Oerlinghausen" HPOS="957" VPOS="627" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e32_gemeinde" HPOS="957" VPOS="627" WIDTH="1" HEIGHT="46">
+          <String ID="s_e32_gemeinde" CONTENT="Rittergut Nieder-Barkhausen" HPOS="957" VPOS="627" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e32_hausnr" HPOS="957" VPOS="627" WIDTH="28" HEIGHT="38">
+          <String ID="s_e32_hausnr" CONTENT="21" HPOS="957" VPOS="627" WIDTH="28" HEIGHT="38" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e32_nachname" HPOS="1015" VPOS="627" WIDTH="84" HEIGHT="43">
+          <String ID="s_e32_nachname" CONTENT="Klei" HPOS="1015" VPOS="627" WIDTH="84" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e32_vorname" HPOS="1111" VPOS="632" WIDTH="86" HEIGHT="42">
+          <String ID="s_e32_vorname" CONTENT="Fritz" HPOS="1111" VPOS="632" WIDTH="86" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e32_beruf" HPOS="1209" VPOS="629" WIDTH="126" HEIGHT="46">
+          <String ID="s_e32_beruf" CONTENT="Pächter." HPOS="1209" VPOS="629" WIDTH="126" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_33" HPOS="957" VPOS="664" WIDTH="434" HEIGHT="49">
+        <TextLine ID="e33_ort" HPOS="957" VPOS="664" WIDTH="1" HEIGHT="42">
+          <String ID="s_e33_ort" CONTENT="Amt Oerlinghausen" HPOS="957" VPOS="664" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e33_gemeinde" HPOS="957" VPOS="664" WIDTH="1" HEIGHT="42">
+          <String ID="s_e33_gemeinde" CONTENT="Rittergut Nieder-Barkhausen" HPOS="957" VPOS="664" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e33_hausnr" HPOS="957" VPOS="664" WIDTH="20" HEIGHT="42">
+          <String ID="s_e33_hausnr" CONTENT="22" HPOS="957" VPOS="664" WIDTH="20" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e33_nachname" HPOS="1013" VPOS="665" WIDTH="114" HEIGHT="42">
+          <String ID="s_e33_nachname" CONTENT="Deppe" HPOS="1013" VPOS="665" WIDTH="114" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e33_vorname" HPOS="1140" VPOS="668" WIDTH="125" HEIGHT="42">
+          <String ID="s_e33_vorname" CONTENT="August" HPOS="1140" VPOS="668" WIDTH="125" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e33_beruf" HPOS="1276" VPOS="671" WIDTH="115" HEIGHT="42">
+          <String ID="s_e33_beruf" CONTENT="Ziegler." HPOS="1276" VPOS="671" WIDTH="115" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_34" HPOS="956" VPOS="702" WIDTH="624" HEIGHT="48">
+        <TextLine ID="e34_ort" HPOS="956" VPOS="702" WIDTH="1" HEIGHT="42">
+          <String ID="s_e34_ort" CONTENT="Amt Oerlinghausen" HPOS="956" VPOS="702" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e34_gemeinde" HPOS="956" VPOS="702" WIDTH="1" HEIGHT="42">
+          <String ID="s_e34_gemeinde" CONTENT="Rittergut Nieder-Barkhausen" HPOS="956" VPOS="702" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e34_hausnr" HPOS="956" VPOS="702" WIDTH="20" HEIGHT="39">
+          <String ID="s_e34_hausnr" CONTENT="23" HPOS="956" VPOS="702" WIDTH="20" HEIGHT="39" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e34_nachname" HPOS="1013" VPOS="704" WIDTH="201" HEIGHT="42">
+          <String ID="s_e34_nachname" CONTENT="Brinkmann" HPOS="1013" VPOS="704" WIDTH="201" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e34_vorname" HPOS="1228" VPOS="706" WIDTH="159" HEIGHT="42">
+          <String ID="s_e34_vorname" CONTENT="Wilhelm" HPOS="1228" VPOS="706" WIDTH="159" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e34_beruf" HPOS="1402" VPOS="708" WIDTH="178" HEIGHT="42">
+          <String ID="s_e34_beruf" CONTENT="Tagelöhner." HPOS="1402" VPOS="708" WIDTH="178" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_35" HPOS="1009" VPOS="740" WIDTH="412" HEIGHT="47">
+        <TextLine ID="e35_ort" HPOS="1009" VPOS="740" WIDTH="1" HEIGHT="43">
+          <String ID="s_e35_ort" CONTENT="Amt Oerlinghausen" HPOS="1009" VPOS="740" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e35_gemeinde" HPOS="1009" VPOS="740" WIDTH="1" HEIGHT="43">
+          <String ID="s_e35_gemeinde" CONTENT="Rittergut Nieder-Barkhausen" HPOS="1009" VPOS="740" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e35_hausnr" HPOS="1009" VPOS="740" WIDTH="1" HEIGHT="43">
+          <String ID="s_e35_hausnr" CONTENT="23" HPOS="1009" VPOS="740" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e35_nachname" HPOS="1009" VPOS="740" WIDTH="142" HEIGHT="42">
+          <String ID="s_e35_nachname" CONTENT="Fehring" HPOS="1009" VPOS="740" WIDTH="142" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e35_vorname" HPOS="1164" VPOS="742" WIDTH="127" HEIGHT="42">
+          <String ID="s_e35_vorname" CONTENT="August" HPOS="1164" VPOS="742" WIDTH="127" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e35_beruf" HPOS="1303" VPOS="744" WIDTH="118" HEIGHT="43">
+          <String ID="s_e35_beruf" CONTENT="Ziegler." HPOS="1303" VPOS="744" WIDTH="118" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_36" HPOS="955" VPOS="776" WIDTH="703" HEIGHT="49">
+        <TextLine ID="e36_ort" HPOS="955" VPOS="776" WIDTH="1" HEIGHT="43">
+          <String ID="s_e36_ort" CONTENT="Amt Oerlinghausen" HPOS="955" VPOS="776" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e36_gemeinde" HPOS="955" VPOS="776" WIDTH="1" HEIGHT="43">
+          <String ID="s_e36_gemeinde" CONTENT="Rittergut Nieder-Barkhausen" HPOS="955" VPOS="776" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e36_hausnr" HPOS="955" VPOS="776" WIDTH="22" HEIGHT="35">
+          <String ID="s_e36_hausnr" CONTENT="24" HPOS="955" VPOS="776" WIDTH="22" HEIGHT="35" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e36_ortsteil" HPOS="1017" VPOS="776" WIDTH="214" HEIGHT="43">
+          <String ID="s_e36_ortsteil" CONTENT="Wellenbruch" HPOS="1017" VPOS="776" WIDTH="214" HEIGHT="43" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e36_nachname" HPOS="1263" VPOS="780" WIDTH="176" HEIGHT="42">
+          <String ID="s_e36_nachname" CONTENT="Pollmann" HPOS="1263" VPOS="780" WIDTH="176" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e36_vorname" HPOS="1450" VPOS="784" WIDTH="74" HEIGHT="38">
+          <String ID="s_e36_vorname" CONTENT="Ad." HPOS="1450" VPOS="784" WIDTH="74" HEIGHT="38" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e36_beruf" HPOS="1536" VPOS="784" WIDTH="122" HEIGHT="41">
+          <String ID="s_e36_beruf" CONTENT="Maurer." HPOS="1536" VPOS="784" WIDTH="122" HEIGHT="41" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_37" HPOS="954" VPOS="810" WIDTH="704" HEIGHT="54">
+        <TextLine ID="e37_ort" HPOS="954" VPOS="810" WIDTH="1" HEIGHT="45">
+          <String ID="s_e37_ort" CONTENT="Amt Oerlinghausen" HPOS="954" VPOS="810" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e37_gemeinde" HPOS="954" VPOS="810" WIDTH="1" HEIGHT="45">
+          <String ID="s_e37_gemeinde" CONTENT="Rittergut Nieder-Barkhausen" HPOS="954" VPOS="810" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e37_hausnr" HPOS="954" VPOS="810" WIDTH="22" HEIGHT="42">
+          <String ID="s_e37_hausnr" CONTENT="25" HPOS="954" VPOS="810" WIDTH="22" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e37_ortsteil" HPOS="1018" VPOS="813" WIDTH="209" HEIGHT="45">
+          <String ID="s_e37_ortsteil" CONTENT="Wellenbruch" HPOS="1018" VPOS="813" WIDTH="209" HEIGHT="45" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e37_nachname" HPOS="1268" VPOS="816" WIDTH="123" HEIGHT="42">
+          <String ID="s_e37_nachname" CONTENT="Fillies" HPOS="1268" VPOS="816" WIDTH="123" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e37_vorname" HPOS="1403" VPOS="819" WIDTH="94" HEIGHT="42">
+          <String ID="s_e37_vorname" CONTENT="Fritz" HPOS="1403" VPOS="819" WIDTH="94" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e37_beruf" HPOS="1512" VPOS="820" WIDTH="146" HEIGHT="44">
+          <String ID="s_e37_beruf" CONTENT="Tagelöhn." HPOS="1512" VPOS="820" WIDTH="146" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_38" HPOS="1008" VPOS="851" WIDTH="461" HEIGHT="44">
+        <TextLine ID="e38_ort" HPOS="1008" VPOS="851" WIDTH="1" HEIGHT="42">
+          <String ID="s_e38_ort" CONTENT="Amt Oerlinghausen" HPOS="1008" VPOS="851" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e38_gemeinde" HPOS="1008" VPOS="851" WIDTH="1" HEIGHT="42">
+          <String ID="s_e38_gemeinde" CONTENT="Rittergut Nieder-Barkhausen" HPOS="1008" VPOS="851" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e38_hausnr" HPOS="1008" VPOS="851" WIDTH="1" HEIGHT="42">
+          <String ID="s_e38_hausnr" CONTENT="25" HPOS="1008" VPOS="851" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e38_ortsteil" HPOS="1008" VPOS="851" WIDTH="1" HEIGHT="42">
+          <String ID="s_e38_ortsteil" CONTENT="Wellenbruch" HPOS="1008" VPOS="851" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e38_nachname" HPOS="1008" VPOS="851" WIDTH="150" HEIGHT="40">
+          <String ID="s_e38_nachname" CONTENT="Haverich" HPOS="1008" VPOS="851" WIDTH="150" HEIGHT="40" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e38_vorname" HPOS="1172" VPOS="851" WIDTH="156" HEIGHT="41">
+          <String ID="s_e38_vorname" CONTENT="Wilhelm" HPOS="1172" VPOS="851" WIDTH="156" HEIGHT="41" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e38_beruf" HPOS="1339" VPOS="853" WIDTH="130" HEIGHT="42">
+          <String ID="s_e38_beruf" CONTENT="Maurer." HPOS="1339" VPOS="853" WIDTH="130" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_39" HPOS="1006" VPOS="886" WIDTH="452" HEIGHT="44">
+        <TextLine ID="e39_ort" HPOS="1006" VPOS="886" WIDTH="1" HEIGHT="42">
+          <String ID="s_e39_ort" CONTENT="Amt Oerlinghausen" HPOS="1006" VPOS="886" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e39_gemeinde" HPOS="1006" VPOS="886" WIDTH="1" HEIGHT="42">
+          <String ID="s_e39_gemeinde" CONTENT="Rittergut Nieder-Barkhausen" HPOS="1006" VPOS="886" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e39_hausnr" HPOS="1006" VPOS="886" WIDTH="1" HEIGHT="42">
+          <String ID="s_e39_hausnr" CONTENT="25" HPOS="1006" VPOS="886" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e39_ortsteil" HPOS="1006" VPOS="886" WIDTH="1" HEIGHT="42">
+          <String ID="s_e39_ortsteil" CONTENT="Wellenbruch" HPOS="1006" VPOS="886" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e39_nachname" HPOS="1006" VPOS="886" WIDTH="194" HEIGHT="40">
+          <String ID="s_e39_nachname" CONTENT="Stuckmann" HPOS="1006" VPOS="886" WIDTH="194" HEIGHT="40" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e39_vorname" HPOS="1211" VPOS="888" WIDTH="90" HEIGHT="42">
+          <String ID="s_e39_vorname" CONTENT="Fritz" HPOS="1211" VPOS="888" WIDTH="90" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e39_beruf" HPOS="1312" VPOS="889" WIDTH="146" HEIGHT="41">
+          <String ID="s_e39_beruf" CONTENT="Invalide." HPOS="1312" VPOS="889" WIDTH="146" HEIGHT="41" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_40" HPOS="1007" VPOS="923" WIDTH="498" HEIGHT="47">
+        <TextLine ID="e40_ort" HPOS="1007" VPOS="923" WIDTH="1" HEIGHT="43">
+          <String ID="s_e40_ort" CONTENT="Amt Oerlinghausen" HPOS="1007" VPOS="923" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e40_gemeinde" HPOS="1007" VPOS="923" WIDTH="1" HEIGHT="43">
+          <String ID="s_e40_gemeinde" CONTENT="Rittergut Nieder-Barkhausen" HPOS="1007" VPOS="923" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e40_hausnr" HPOS="1007" VPOS="923" WIDTH="1" HEIGHT="43">
+          <String ID="s_e40_hausnr" CONTENT="25" HPOS="1007" VPOS="923" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e40_ortsteil" HPOS="1007" VPOS="923" WIDTH="1" HEIGHT="43">
+          <String ID="s_e40_ortsteil" CONTENT="Wellenbruch" HPOS="1007" VPOS="923" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e40_nachname" HPOS="1007" VPOS="923" WIDTH="109" HEIGHT="42">
+          <String ID="s_e40_nachname" CONTENT="Witte" HPOS="1007" VPOS="923" WIDTH="109" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e40_vorname" HPOS="1130" VPOS="923" WIDTH="158" HEIGHT="43">
+          <String ID="s_e40_vorname" CONTENT="Wilhelm" HPOS="1130" VPOS="923" WIDTH="158" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e40_beruf" HPOS="1297" VPOS="927" WIDTH="208" HEIGHT="43">
+          <String ID="s_e40_beruf" CONTENT="Schuhmacher." HPOS="1297" VPOS="927" WIDTH="208" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_41" HPOS="954" VPOS="960" WIDTH="704" HEIGHT="51">
+        <TextLine ID="e41_ort" HPOS="954" VPOS="960" WIDTH="1" HEIGHT="45">
+          <String ID="s_e41_ort" CONTENT="Amt Oerlinghausen" HPOS="954" VPOS="960" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e41_gemeinde" HPOS="954" VPOS="960" WIDTH="1" HEIGHT="45">
+          <String ID="s_e41_gemeinde" CONTENT="Rittergut Nieder-Barkhausen" HPOS="954" VPOS="960" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e41_hausnr" HPOS="954" VPOS="960" WIDTH="20" HEIGHT="37">
+          <String ID="s_e41_hausnr" CONTENT="26" HPOS="954" VPOS="960" WIDTH="20" HEIGHT="37" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e41_ortsteil" HPOS="1016" VPOS="962" WIDTH="210" HEIGHT="44">
+          <String ID="s_e41_ortsteil" CONTENT="Wellenbruch" HPOS="1016" VPOS="962" WIDTH="210" HEIGHT="44" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e41_nachname" HPOS="1256" VPOS="964" WIDTH="187" HEIGHT="45">
+          <String ID="s_e41_nachname" CONTENT="Heißenberg" HPOS="1256" VPOS="964" WIDTH="187" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e41_vorname" HPOS="1458" VPOS="968" WIDTH="68" HEIGHT="42">
+          <String ID="s_e41_vorname" CONTENT="Ad." HPOS="1458" VPOS="968" WIDTH="68" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e41_beruf" HPOS="1537" VPOS="969" WIDTH="121" HEIGHT="42">
+          <String ID="s_e41_beruf" CONTENT="Tischler." HPOS="1537" VPOS="969" WIDTH="121" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_42" HPOS="1006" VPOS="997" WIDTH="447" HEIGHT="48">
+        <TextLine ID="e42_ort" HPOS="1006" VPOS="997" WIDTH="1" HEIGHT="43">
+          <String ID="s_e42_ort" CONTENT="Amt Oerlinghausen" HPOS="1006" VPOS="997" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e42_gemeinde" HPOS="1006" VPOS="997" WIDTH="1" HEIGHT="43">
+          <String ID="s_e42_gemeinde" CONTENT="Rittergut Nieder-Barkhausen" HPOS="1006" VPOS="997" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e42_hausnr" HPOS="1006" VPOS="997" WIDTH="1" HEIGHT="43">
+          <String ID="s_e42_hausnr" CONTENT="26" HPOS="1006" VPOS="997" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e42_ortsteil" HPOS="1006" VPOS="997" WIDTH="1" HEIGHT="43">
+          <String ID="s_e42_ortsteil" CONTENT="Wellenbruch" HPOS="1006" VPOS="997" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e42_nachname" HPOS="1006" VPOS="997" WIDTH="147" HEIGHT="42">
+          <String ID="s_e42_nachname" CONTENT="Schmidt" HPOS="1006" VPOS="997" WIDTH="147" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e42_vorname" HPOS="1167" VPOS="1000" WIDTH="154" HEIGHT="42">
+          <String ID="s_e42_vorname" CONTENT="Wilhelm" HPOS="1167" VPOS="1000" WIDTH="154" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e42_beruf" HPOS="1335" VPOS="1002" WIDTH="118" HEIGHT="43">
+          <String ID="s_e42_beruf" CONTENT="Ziegler." HPOS="1335" VPOS="1002" WIDTH="118" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_43" HPOS="949" VPOS="1033" WIDTH="634" HEIGHT="52">
+        <TextLine ID="e43_ort" HPOS="949" VPOS="1033" WIDTH="1" HEIGHT="46">
+          <String ID="s_e43_ort" CONTENT="Amt Oerlinghausen" HPOS="949" VPOS="1033" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e43_gemeinde" HPOS="949" VPOS="1033" WIDTH="1" HEIGHT="46">
+          <String ID="s_e43_gemeinde" CONTENT="Rittergut Nieder-Barkhausen" HPOS="949" VPOS="1033" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e43_hausnr" HPOS="949" VPOS="1034" WIDTH="26" HEIGHT="38">
+          <String ID="s_e43_hausnr" CONTENT="27" HPOS="949" VPOS="1034" WIDTH="26" HEIGHT="38" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e43_ortsteil" HPOS="1015" VPOS="1033" WIDTH="210" HEIGHT="46">
+          <String ID="s_e43_ortsteil" CONTENT="Wellenbruch" HPOS="1015" VPOS="1033" WIDTH="210" HEIGHT="46" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e43_nachname" HPOS="1255" VPOS="1039" WIDTH="103" HEIGHT="40">
+          <String ID="s_e43_nachname" CONTENT="Wind" HPOS="1255" VPOS="1039" WIDTH="103" HEIGHT="40" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e43_vorname" HPOS="1368" VPOS="1041" WIDTH="91" HEIGHT="41">
+          <String ID="s_e43_vorname" CONTENT="Karl" HPOS="1368" VPOS="1041" WIDTH="91" HEIGHT="41" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e43_beruf" HPOS="1470" VPOS="1043" WIDTH="113" HEIGHT="42">
+          <String ID="s_e43_beruf" CONTENT="Ziegler." HPOS="1470" VPOS="1043" WIDTH="113" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_44" HPOS="1006" VPOS="1072" WIDTH="441" HEIGHT="47">
+        <TextLine ID="e44_ort" HPOS="1006" VPOS="1072" WIDTH="1" HEIGHT="44">
+          <String ID="s_e44_ort" CONTENT="Amt Oerlinghausen" HPOS="1006" VPOS="1072" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e44_gemeinde" HPOS="1006" VPOS="1072" WIDTH="1" HEIGHT="44">
+          <String ID="s_e44_gemeinde" CONTENT="Rittergut Nieder-Barkhausen" HPOS="1006" VPOS="1072" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e44_hausnr" HPOS="1006" VPOS="1072" WIDTH="1" HEIGHT="44">
+          <String ID="s_e44_hausnr" CONTENT="27" HPOS="1006" VPOS="1072" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e44_ortsteil" HPOS="1006" VPOS="1072" WIDTH="1" HEIGHT="44">
+          <String ID="s_e44_ortsteil" CONTENT="Wellenbruch" HPOS="1006" VPOS="1072" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e44_nachname" HPOS="1006" VPOS="1072" WIDTH="198" HEIGHT="44">
+          <String ID="s_e44_nachname" CONTENT="Holzkämper" HPOS="1006" VPOS="1072" WIDTH="198" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e44_vorname" HPOS="1215" VPOS="1075" WIDTH="124" HEIGHT="44">
+          <String ID="s_e44_vorname" CONTENT="August" HPOS="1215" VPOS="1075" WIDTH="124" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e44_beruf" HPOS="1353" VPOS="1076" WIDTH="94" HEIGHT="43">
+          <String ID="s_e44_beruf" CONTENT="Ziegler" HPOS="1353" VPOS="1076" WIDTH="94" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_45" HPOS="1002" VPOS="1109" WIDTH="436" HEIGHT="45">
+        <TextLine ID="e45_ort" HPOS="1002" VPOS="1109" WIDTH="1" HEIGHT="42">
+          <String ID="s_e45_ort" CONTENT="Amt Oerlinghausen" HPOS="1002" VPOS="1109" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e45_gemeinde" HPOS="1002" VPOS="1109" WIDTH="1" HEIGHT="42">
+          <String ID="s_e45_gemeinde" CONTENT="Rittergut Nieder-Barkhausen" HPOS="1002" VPOS="1109" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e45_hausnr" HPOS="1002" VPOS="1109" WIDTH="1" HEIGHT="42">
+          <String ID="s_e45_hausnr" CONTENT="27" HPOS="1002" VPOS="1109" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e45_ortsteil" HPOS="1002" VPOS="1109" WIDTH="1" HEIGHT="42">
+          <String ID="s_e45_ortsteil" CONTENT="Wellenbruch" HPOS="1002" VPOS="1109" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e45_nachname" HPOS="1002" VPOS="1109" WIDTH="102" HEIGHT="39">
+          <String ID="s_e45_nachname" CONTENT="Ober" HPOS="1002" VPOS="1109" WIDTH="102" HEIGHT="39" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e45_vorname" HPOS="1119" VPOS="1110" WIDTH="162" HEIGHT="42">
+          <String ID="s_e45_vorname" CONTENT="Friedrich" HPOS="1119" VPOS="1110" WIDTH="162" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e45_beruf" HPOS="1291" VPOS="1112" WIDTH="147" HEIGHT="42">
+          <String ID="s_e45_beruf" CONTENT="Invalide." HPOS="1291" VPOS="1112" WIDTH="147" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_46" HPOS="948" VPOS="1144" WIDTH="671" HEIGHT="50">
+        <TextLine ID="e46_ort" HPOS="948" VPOS="1144" WIDTH="1" HEIGHT="46">
+          <String ID="s_e46_ort" CONTENT="Amt Oerlinghausen" HPOS="948" VPOS="1144" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e46_gemeinde" HPOS="948" VPOS="1144" WIDTH="1" HEIGHT="46">
+          <String ID="s_e46_gemeinde" CONTENT="Rittergut Nieder-Barkhausen" HPOS="948" VPOS="1144" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e46_hausnr" HPOS="948" VPOS="1144" WIDTH="22" HEIGHT="38">
+          <String ID="s_e46_hausnr" CONTENT="28" HPOS="948" VPOS="1144" WIDTH="22" HEIGHT="38" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e46_ortsteil" HPOS="1013" VPOS="1144" WIDTH="210" HEIGHT="46">
+          <String ID="s_e46_ortsteil" CONTENT="Wellenbruch" HPOS="1013" VPOS="1144" WIDTH="210" HEIGHT="46" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e46_nachname" HPOS="1253" VPOS="1147" WIDTH="99" HEIGHT="44">
+          <String ID="s_e46_nachname" CONTENT="Berke" HPOS="1253" VPOS="1147" WIDTH="99" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e46_vorname" HPOS="1364" VPOS="1150" WIDTH="120" HEIGHT="43">
+          <String ID="s_e46_vorname" CONTENT="Christ." HPOS="1364" VPOS="1150" WIDTH="120" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e46_beruf" HPOS="1503" VPOS="1151" WIDTH="116" HEIGHT="43">
+          <String ID="s_e46_beruf" CONTENT="Tischler." HPOS="1503" VPOS="1151" WIDTH="116" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_47" HPOS="950" VPOS="1184" WIDTH="700" HEIGHT="51">
+        <TextLine ID="e47_ort" HPOS="950" VPOS="1184" WIDTH="1" HEIGHT="44">
+          <String ID="s_e47_ort" CONTENT="Amt Oerlinghausen" HPOS="950" VPOS="1184" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e47_gemeinde" HPOS="950" VPOS="1184" WIDTH="1" HEIGHT="44">
+          <String ID="s_e47_gemeinde" CONTENT="Rittergut Nieder-Barkhausen" HPOS="950" VPOS="1184" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e47_hausnr" HPOS="950" VPOS="1184" WIDTH="22" HEIGHT="38">
+          <String ID="s_e47_hausnr" CONTENT="29" HPOS="950" VPOS="1184" WIDTH="22" HEIGHT="38" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e47_ortsteil" HPOS="1015" VPOS="1184" WIDTH="174" HEIGHT="44">
+          <String ID="s_e47_ortsteil" CONTENT="Wellenbr" HPOS="1015" VPOS="1184" WIDTH="174" HEIGHT="44" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e47_nachname" HPOS="1231" VPOS="1187" WIDTH="198" HEIGHT="44">
+          <String ID="s_e47_nachname" CONTENT="Riesenberg" HPOS="1231" VPOS="1187" WIDTH="198" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e47_vorname" HPOS="1443" VPOS="1191" WIDTH="114" HEIGHT="42">
+          <String ID="s_e47_vorname" CONTENT="Henr." HPOS="1443" VPOS="1191" WIDTH="114" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e47_beruf" HPOS="1572" VPOS="1192" WIDTH="78" HEIGHT="43">
+          <String ID="s_e47_beruf" CONTENT="Wwe." HPOS="1572" VPOS="1192" WIDTH="78" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_48" HPOS="1003" VPOS="1220" WIDTH="386" HEIGHT="45">
+        <TextLine ID="e48_ort" HPOS="1003" VPOS="1220" WIDTH="1" HEIGHT="42">
+          <String ID="s_e48_ort" CONTENT="Amt Oerlinghausen" HPOS="1003" VPOS="1220" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e48_gemeinde" HPOS="1003" VPOS="1220" WIDTH="1" HEIGHT="42">
+          <String ID="s_e48_gemeinde" CONTENT="Rittergut Nieder-Barkhausen" HPOS="1003" VPOS="1220" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e48_hausnr" HPOS="1003" VPOS="1220" WIDTH="1" HEIGHT="42">
+          <String ID="s_e48_hausnr" CONTENT="29" HPOS="1003" VPOS="1220" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e48_ortsteil" HPOS="1003" VPOS="1220" WIDTH="1" HEIGHT="42">
+          <String ID="s_e48_ortsteil" CONTENT="Wellenbr" HPOS="1003" VPOS="1220" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e48_nachname" HPOS="1003" VPOS="1220" WIDTH="103" HEIGHT="40">
+          <String ID="s_e48_nachname" CONTENT="Wind" HPOS="1003" VPOS="1220" WIDTH="103" HEIGHT="40" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e48_vorname" HPOS="1119" VPOS="1221" WIDTH="150" HEIGHT="42">
+          <String ID="s_e48_vorname" CONTENT="Wilhelm" HPOS="1119" VPOS="1221" WIDTH="150" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e48_beruf" HPOS="1281" VPOS="1224" WIDTH="108" HEIGHT="41">
+          <String ID="s_e48_beruf" CONTENT="Knecht." HPOS="1281" VPOS="1224" WIDTH="108" HEIGHT="41" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_49" HPOS="951" VPOS="1253" WIDTH="700" HEIGHT="53">
+        <TextLine ID="e49_ort" HPOS="951" VPOS="1253" WIDTH="1" HEIGHT="44">
+          <String ID="s_e49_ort" CONTENT="Amt Oerlinghausen" HPOS="951" VPOS="1253" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e49_gemeinde" HPOS="951" VPOS="1253" WIDTH="1" HEIGHT="44">
+          <String ID="s_e49_gemeinde" CONTENT="Rittergut Nieder-Barkhausen" HPOS="951" VPOS="1253" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e49_hausnr" HPOS="951" VPOS="1253" WIDTH="21" HEIGHT="41">
+          <String ID="s_e49_hausnr" CONTENT="30" HPOS="951" VPOS="1253" WIDTH="21" HEIGHT="41" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e49_ortsteil" HPOS="1012" VPOS="1257" WIDTH="210" HEIGHT="44">
+          <String ID="s_e49_ortsteil" CONTENT="Wellenbruch" HPOS="1012" VPOS="1257" WIDTH="210" HEIGHT="44" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e49_nachname" HPOS="1270" VPOS="1261" WIDTH="175" HEIGHT="42">
+          <String ID="s_e49_nachname" CONTENT="Holzkamp" HPOS="1270" VPOS="1261" WIDTH="175" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e49_vorname" HPOS="1459" VPOS="1263" WIDTH="99" HEIGHT="42">
+          <String ID="s_e49_vorname" CONTENT="Carl" HPOS="1459" VPOS="1263" WIDTH="99" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e49_beruf" HPOS="1573" VPOS="1268" WIDTH="78" HEIGHT="38">
+          <String ID="s_e49_beruf" CONTENT="Wwe." HPOS="1573" VPOS="1268" WIDTH="78" HEIGHT="38" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_50" HPOS="951" VPOS="1292" WIDTH="698" HEIGHT="58">
+        <TextLine ID="e50_ort" HPOS="951" VPOS="1292" WIDTH="1" HEIGHT="50">
+          <String ID="s_e50_ort" CONTENT="Amt Oerlinghausen" HPOS="951" VPOS="1292" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e50_gemeinde" HPOS="951" VPOS="1292" WIDTH="1" HEIGHT="50">
+          <String ID="s_e50_gemeinde" CONTENT="Rittergut Nieder-Barkhausen" HPOS="951" VPOS="1292" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e50_hausnr" HPOS="951" VPOS="1292" WIDTH="25" HEIGHT="38">
+          <String ID="s_e50_hausnr" CONTENT="31" HPOS="951" VPOS="1292" WIDTH="25" HEIGHT="38" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e50_ortsteil" HPOS="1009" VPOS="1295" WIDTH="229" HEIGHT="50">
+          <String ID="s_e50_ortsteil" CONTENT="Im Welschen" HPOS="1009" VPOS="1295" WIDTH="229" HEIGHT="50" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e50_nachname" HPOS="1268" VPOS="1298" WIDTH="110" HEIGHT="46">
+          <String ID="s_e50_nachname" CONTENT="Hilker" HPOS="1268" VPOS="1298" WIDTH="110" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e50_vorname" HPOS="1391" VPOS="1298" WIDTH="100" HEIGHT="48">
+          <String ID="s_e50_vorname" CONTENT="Wilh." HPOS="1391" VPOS="1298" WIDTH="100" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e50_beruf" HPOS="1507" VPOS="1300" WIDTH="142" HEIGHT="50">
+          <String ID="s_e50_beruf" CONTENT="Forstaufs." HPOS="1507" VPOS="1300" WIDTH="142" HEIGHT="50" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_51" HPOS="624" VPOS="1513" WIDTH="1" HEIGHT="78">
+        <TextLine ID="e51_ort" HPOS="624" VPOS="1513" WIDTH="1" HEIGHT="78">
+          <String ID="s_e51_ort" CONTENT="Amt Oerlinghausen" HPOS="624" VPOS="1513" WIDTH="1" HEIGHT="78" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_52" HPOS="222" VPOS="1608" WIDTH="662" HEIGHT="46">
+        <TextLine ID="e52_ort" HPOS="222" VPOS="1608" WIDTH="1" HEIGHT="46">
+          <String ID="s_e52_ort" CONTENT="Amt Oerlinghausen" HPOS="222" VPOS="1608" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e52_gemeinde" HPOS="222" VPOS="1608" WIDTH="1" HEIGHT="46">
+          <String ID="s_e52_gemeinde" CONTENT="iuer erling hau 8" HPOS="222" VPOS="1608" WIDTH="1" HEIGHT="46" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e52_text" HPOS="222" VPOS="1608" WIDTH="662" HEIGHT="46">
+          <String ID="s_e52_text" CONTENT="Vorsteher: Aug. Reuter. - Gemeinde-" HPOS="222" VPOS="1608" WIDTH="662" HEIGHT="46" WC="1.00" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_53" HPOS="190" VPOS="1642" WIDTH="701" HEIGHT="51">
+        <TextLine ID="e53_ort" HPOS="190" VPOS="1642" WIDTH="1" HEIGHT="51">
+          <String ID="s_e53_ort" CONTENT="Amt Oerlinghausen" HPOS="190" VPOS="1642" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e53_gemeinde" HPOS="190" VPOS="1642" WIDTH="1" HEIGHT="51">
+          <String ID="s_e53_gemeinde" CONTENT="iuer erling hau 8" HPOS="190" VPOS="1642" WIDTH="1" HEIGHT="51" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e53_text" HPOS="190" VPOS="1642" WIDTH="701" HEIGHT="51">
+          <String ID="s_e53_text" CONTENT="vertreter: Aug. Asemissen, Hch. Holzkamp," HPOS="190" VPOS="1642" WIDTH="701" HEIGHT="51" WC="1.00" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_54" HPOS="192" VPOS="1678" WIDTH="700" HEIGHT="49">
+        <TextLine ID="e54_ort" HPOS="192" VPOS="1678" WIDTH="1" HEIGHT="49">
+          <String ID="s_e54_ort" CONTENT="Amt Oerlinghausen" HPOS="192" VPOS="1678" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e54_gemeinde" HPOS="192" VPOS="1678" WIDTH="1" HEIGHT="49">
+          <String ID="s_e54_gemeinde" CONTENT="iuer erling hau 8" HPOS="192" VPOS="1678" WIDTH="1" HEIGHT="49" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e54_text" HPOS="192" VPOS="1678" WIDTH="700" HEIGHT="49">
+          <String ID="s_e54_text" CONTENT="Fr. Becker, Hch. Bremer, Carl Brinkmann," HPOS="192" VPOS="1678" WIDTH="700" HEIGHT="49" WC="1.00" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_55" HPOS="189" VPOS="1712" WIDTH="694" HEIGHT="54">
+        <TextLine ID="e55_ort" HPOS="189" VPOS="1712" WIDTH="1" HEIGHT="54">
+          <String ID="s_e55_ort" CONTENT="Amt Oerlinghausen" HPOS="189" VPOS="1712" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e55_gemeinde" HPOS="189" VPOS="1712" WIDTH="1" HEIGHT="54">
+          <String ID="s_e55_gemeinde" CONTENT="iuer erling hau 8" HPOS="189" VPOS="1712" WIDTH="1" HEIGHT="54" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e55_text" HPOS="189" VPOS="1712" WIDTH="694" HEIGHT="54">
+          <String ID="s_e55_text" CONTENT="Carl Grote, Hch. Gronemeier, W. Hofbüker" HPOS="189" VPOS="1712" WIDTH="694" HEIGHT="54" WC="0.97" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_56" HPOS="191" VPOS="1750" WIDTH="675" HEIGHT="50">
+        <TextLine ID="e56_ort" HPOS="191" VPOS="1750" WIDTH="1" HEIGHT="50">
+          <String ID="s_e56_ort" CONTENT="Amt Oerlinghausen" HPOS="191" VPOS="1750" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e56_gemeinde" HPOS="191" VPOS="1750" WIDTH="1" HEIGHT="50">
+          <String ID="s_e56_gemeinde" CONTENT="iuer erling hau 8" HPOS="191" VPOS="1750" WIDTH="1" HEIGHT="50" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e56_text" HPOS="191" VPOS="1750" WIDTH="675" HEIGHT="50">
+          <String ID="s_e56_text" CONTENT="fun., A. Kohring, Bruno Müller, Wilhelm" HPOS="191" VPOS="1750" WIDTH="675" HEIGHT="50" WC="0.85" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_57" HPOS="189" VPOS="1783" WIDTH="697" HEIGHT="57">
+        <TextLine ID="e57_ort" HPOS="189" VPOS="1783" WIDTH="1" HEIGHT="57">
+          <String ID="s_e57_ort" CONTENT="Amt Oerlinghausen" HPOS="189" VPOS="1783" WIDTH="1" HEIGHT="57" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e57_gemeinde" HPOS="189" VPOS="1783" WIDTH="1" HEIGHT="57">
+          <String ID="s_e57_gemeinde" CONTENT="iuer erling hau 8" HPOS="189" VPOS="1783" WIDTH="1" HEIGHT="57" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e57_text" HPOS="189" VPOS="1783" WIDTH="697" HEIGHT="57">
+          <String ID="s_e57_text" CONTENT="Tellmann, Carl Weber jun. - Kirchenvorst.:" HPOS="189" VPOS="1783" WIDTH="697" HEIGHT="57" WC="1.00" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_58" HPOS="192" VPOS="1822" WIDTH="691" HEIGHT="52">
+        <TextLine ID="e58_ort" HPOS="192" VPOS="1822" WIDTH="1" HEIGHT="52">
+          <String ID="s_e58_ort" CONTENT="Amt Oerlinghausen" HPOS="192" VPOS="1822" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e58_gemeinde" HPOS="192" VPOS="1822" WIDTH="1" HEIGHT="52">
+          <String ID="s_e58_gemeinde" CONTENT="iuer erling hau 8" HPOS="192" VPOS="1822" WIDTH="1" HEIGHT="52" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e58_text" HPOS="192" VPOS="1822" WIDTH="691" HEIGHT="52">
+          <String ID="s_e58_text" CONTENT="Pastor Reber, Küster Kuhlmann, Ziegel-" HPOS="192" VPOS="1822" WIDTH="691" HEIGHT="52" WC="1.00" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_59" HPOS="187" VPOS="1858" WIDTH="700" HEIGHT="51">
+        <TextLine ID="e59_ort" HPOS="187" VPOS="1858" WIDTH="1" HEIGHT="51">
+          <String ID="s_e59_ort" CONTENT="Amt Oerlinghausen" HPOS="187" VPOS="1858" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e59_gemeinde" HPOS="187" VPOS="1858" WIDTH="1" HEIGHT="51">
+          <String ID="s_e59_gemeinde" CONTENT="iuer erling hau 8" HPOS="187" VPOS="1858" WIDTH="1" HEIGHT="51" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e59_text" HPOS="187" VPOS="1858" WIDTH="700" HEIGHT="51">
+          <String ID="s_e59_text" CONTENT="meister Gronemeher, Kaufm. Becker, Landw." HPOS="187" VPOS="1858" WIDTH="700" HEIGHT="51" WC="0.97" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_60" HPOS="185" VPOS="1892" WIDTH="702" HEIGHT="55">
+        <TextLine ID="e60_ort" HPOS="185" VPOS="1892" WIDTH="1" HEIGHT="55">
+          <String ID="s_e60_ort" CONTENT="Amt Oerlinghausen" HPOS="185" VPOS="1892" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e60_gemeinde" HPOS="185" VPOS="1892" WIDTH="1" HEIGHT="55">
+          <String ID="s_e60_gemeinde" CONTENT="iuer erling hau 8" HPOS="185" VPOS="1892" WIDTH="1" HEIGHT="55" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e60_text" HPOS="185" VPOS="1892" WIDTH="702" HEIGHT="55">
+          <String ID="s_e60_text" CONTENT="Reinele-Oetenhausen, Uhrmacher Sprenger," HPOS="185" VPOS="1892" WIDTH="702" HEIGHT="55" WC="1.00" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_61" HPOS="252" VPOS="1933" WIDTH="636" HEIGHT="47">
+        <TextLine ID="e61_ort" HPOS="252" VPOS="1933" WIDTH="1" HEIGHT="47">
+          <String ID="s_e61_ort" CONTENT="Amt Oerlinghausen" HPOS="252" VPOS="1933" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e61_gemeinde" HPOS="252" VPOS="1933" WIDTH="1" HEIGHT="47">
+          <String ID="s_e61_gemeinde" CONTENT="iuer erling hau 8" HPOS="252" VPOS="1933" WIDTH="1" HEIGHT="47" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e61_text" HPOS="252" VPOS="1933" WIDTH="636" HEIGHT="47">
+          <String ID="s_e61_text" CONTENT="Sandmann, Komm.-R. Bruno Müller," HPOS="252" VPOS="1933" WIDTH="636" HEIGHT="47" WC="0.94" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_62" HPOS="183" VPOS="1965" WIDTH="701" HEIGHT="52">
+        <TextLine ID="e62_ort" HPOS="183" VPOS="1965" WIDTH="1" HEIGHT="52">
+          <String ID="s_e62_ort" CONTENT="Amt Oerlinghausen" HPOS="183" VPOS="1965" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e62_gemeinde" HPOS="183" VPOS="1965" WIDTH="1" HEIGHT="52">
+          <String ID="s_e62_gemeinde" CONTENT="iuer erling hau 8" HPOS="183" VPOS="1965" WIDTH="1" HEIGHT="52" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e62_text" HPOS="183" VPOS="1965" WIDTH="701" HEIGHT="52">
+          <String ID="s_e62_text" CONTENT="Kaufmann Asemissen. - Schulvorstand:" HPOS="183" VPOS="1965" WIDTH="701" HEIGHT="52" WC="1.00" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_63" HPOS="185" VPOS="1999" WIDTH="702" HEIGHT="54">
+        <TextLine ID="e63_ort" HPOS="185" VPOS="1999" WIDTH="1" HEIGHT="54">
+          <String ID="s_e63_ort" CONTENT="Amt Oerlinghausen" HPOS="185" VPOS="1999" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e63_gemeinde" HPOS="185" VPOS="1999" WIDTH="1" HEIGHT="54">
+          <String ID="s_e63_gemeinde" CONTENT="iuer erling hau 8" HPOS="185" VPOS="1999" WIDTH="1" HEIGHT="54" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e63_text" HPOS="185" VPOS="1999" WIDTH="702" HEIGHT="54">
+          <String ID="s_e63_text" CONTENT="Gutsbes.Reineke-Oetenhausen, Pastor Reber," HPOS="185" VPOS="1999" WIDTH="702" HEIGHT="54" WC="1.00" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_64" HPOS="188" VPOS="2036" WIDTH="692" HEIGHT="53">
+        <TextLine ID="e64_ort" HPOS="188" VPOS="2036" WIDTH="1" HEIGHT="53">
+          <String ID="s_e64_ort" CONTENT="Amt Oerlinghausen" HPOS="188" VPOS="2036" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e64_gemeinde" HPOS="188" VPOS="2036" WIDTH="1" HEIGHT="53">
+          <String ID="s_e64_gemeinde" CONTENT="iuer erling hau 8" HPOS="188" VPOS="2036" WIDTH="1" HEIGHT="53" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e64_text" HPOS="188" VPOS="2036" WIDTH="692" HEIGHT="53">
+          <String ID="s_e64_text" CONTENT="Jiegelmstr. Gronemeyer, Cigarrenfabrikant" HPOS="188" VPOS="2036" WIDTH="692" HEIGHT="53" WC="0.95" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_65" HPOS="185" VPOS="2073" WIDTH="694" HEIGHT="51">
+        <TextLine ID="e65_ort" HPOS="185" VPOS="2073" WIDTH="1" HEIGHT="51">
+          <String ID="s_e65_ort" CONTENT="Amt Oerlinghausen" HPOS="185" VPOS="2073" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e65_gemeinde" HPOS="185" VPOS="2073" WIDTH="1" HEIGHT="51">
+          <String ID="s_e65_gemeinde" CONTENT="iuer erling hau 8" HPOS="185" VPOS="2073" WIDTH="1" HEIGHT="51" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e65_text" HPOS="185" VPOS="2073" WIDTH="694" HEIGHT="51">
+          <String ID="s_e65_text" CONTENT="Reuter, Kfm. Freitag jun., Klempner Tintel-" HPOS="185" VPOS="2073" WIDTH="694" HEIGHT="51" WC="1.00" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_66" HPOS="183" VPOS="2106" WIDTH="702" HEIGHT="55">
+        <TextLine ID="e66_ort" HPOS="183" VPOS="2106" WIDTH="1" HEIGHT="55">
+          <String ID="s_e66_ort" CONTENT="Amt Oerlinghausen" HPOS="183" VPOS="2106" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e66_gemeinde" HPOS="183" VPOS="2106" WIDTH="1" HEIGHT="55">
+          <String ID="s_e66_gemeinde" CONTENT="iuer erling hau 8" HPOS="183" VPOS="2106" WIDTH="1" HEIGHT="55" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e66_text" HPOS="183" VPOS="2106" WIDTH="702" HEIGHT="55">
+          <String ID="s_e66_text" CONTENT="not, Maurermstr. Stücke, Küster Kuhlmann," HPOS="183" VPOS="2106" WIDTH="702" HEIGHT="55" WC="1.00" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_67" HPOS="182" VPOS="2142" WIDTH="697" HEIGHT="55">
+        <TextLine ID="e67_ort" HPOS="182" VPOS="2142" WIDTH="1" HEIGHT="55">
+          <String ID="s_e67_ort" CONTENT="Amt Oerlinghausen" HPOS="182" VPOS="2142" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e67_gemeinde" HPOS="182" VPOS="2142" WIDTH="1" HEIGHT="55">
+          <String ID="s_e67_gemeinde" CONTENT="iuer erling hau 8" HPOS="182" VPOS="2142" WIDTH="1" HEIGHT="55" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e67_text" HPOS="182" VPOS="2142" WIDTH="697" HEIGHT="55">
+          <String ID="s_e67_text" CONTENT="Kantor Schäfermeyer. - Bauerricht.: Fried-" HPOS="182" VPOS="2142" WIDTH="697" HEIGHT="55" WC="0.96" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_68" HPOS="193" VPOS="2175" WIDTH="28" HEIGHT="31">
+        <TextLine ID="e68_ort" HPOS="193" VPOS="2175" WIDTH="1" HEIGHT="31">
+          <String ID="s_e68_ort" CONTENT="Amt Oerlinghausen" HPOS="193" VPOS="2175" WIDTH="1" HEIGHT="31" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e68_gemeinde" HPOS="193" VPOS="2175" WIDTH="1" HEIGHT="31">
+          <String ID="s_e68_gemeinde" CONTENT="tuer erling hau 8" HPOS="193" VPOS="2175" WIDTH="1" HEIGHT="31" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e68_text" HPOS="193" VPOS="2175" WIDTH="28" HEIGHT="31">
+          <String ID="s_e68_text" CONTENT="rie" HPOS="193" VPOS="2175" WIDTH="28" HEIGHT="31" WC="0.89" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_69" HPOS="260" VPOS="2183" WIDTH="625" HEIGHT="50">
+        <TextLine ID="e69_ort" HPOS="260" VPOS="2183" WIDTH="1" HEIGHT="50">
+          <String ID="s_e69_ort" CONTENT="Amt Oerlinghausen" HPOS="260" VPOS="2183" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e69_gemeinde" HPOS="260" VPOS="2183" WIDTH="1" HEIGHT="50">
+          <String ID="s_e69_gemeinde" CONTENT="tuer erling hau 8" HPOS="260" VPOS="2183" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e69_text" HPOS="260" VPOS="2183" WIDTH="625" HEIGHT="50">
+          <String ID="s_e69_text" CONTENT="Hermannst. 10.- Polizeid.: Müßmann," HPOS="260" VPOS="2183" WIDTH="625" HEIGHT="50" WC="1.00" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_70" HPOS="189" VPOS="2213" WIDTH="692" HEIGHT="59">
+        <TextLine ID="e70_ort" HPOS="189" VPOS="2213" WIDTH="1" HEIGHT="59">
+          <String ID="s_e70_ort" CONTENT="Amt Oerlinghausen" HPOS="189" VPOS="2213" WIDTH="1" HEIGHT="59" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e70_gemeinde" HPOS="189" VPOS="2213" WIDTH="1" HEIGHT="59">
+          <String ID="s_e70_gemeinde" CONTENT="iuer erling hau 8" HPOS="189" VPOS="2213" WIDTH="1" HEIGHT="59" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e70_text" HPOS="189" VPOS="2213" WIDTH="692" HEIGHT="59">
+          <String ID="s_e70_text" CONTENT="Detmolderstr. 10. - Gendarmeriestation:" HPOS="189" VPOS="2213" WIDTH="692" HEIGHT="59" WC="1.00" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_71" HPOS="185" VPOS="2249" WIDTH="698" HEIGHT="58">
+        <TextLine ID="e71_ort" HPOS="185" VPOS="2249" WIDTH="1" HEIGHT="58">
+          <String ID="s_e71_ort" CONTENT="Amt Oerlinghausen" HPOS="185" VPOS="2249" WIDTH="1" HEIGHT="58" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e71_gemeinde" HPOS="185" VPOS="2249" WIDTH="1" HEIGHT="58">
+          <String ID="s_e71_gemeinde" CONTENT="iuer erling hau 8" HPOS="185" VPOS="2249" WIDTH="1" HEIGHT="58" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e71_text" HPOS="185" VPOS="2249" WIDTH="698" HEIGHT="58">
+          <String ID="s_e71_text" CONTENT="Gendarm Graf. - Aerzte: Dr. Marthens." HPOS="185" VPOS="2249" WIDTH="698" HEIGHT="58" WC="0.95" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_72" HPOS="186" VPOS="2273" WIDTH="26" HEIGHT="41">
+        <TextLine ID="e72_ort" HPOS="186" VPOS="2273" WIDTH="1" HEIGHT="41">
+          <String ID="s_e72_ort" CONTENT="Amt Oerlinghausen" HPOS="186" VPOS="2273" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e72_gemeinde" HPOS="186" VPOS="2273" WIDTH="1" HEIGHT="41">
+          <String ID="s_e72_gemeinde" CONTENT="iuer erling hau 8" HPOS="186" VPOS="2273" WIDTH="1" HEIGHT="41" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e72_text" HPOS="186" VPOS="2273" WIDTH="26" HEIGHT="41">
+          <String ID="s_e72_text" CONTENT="An" HPOS="186" VPOS="2273" WIDTH="26" HEIGHT="41" WC="0.99" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_73" HPOS="244" VPOS="2293" WIDTH="629" HEIGHT="50">
+        <TextLine ID="e73_ort" HPOS="244" VPOS="2293" WIDTH="1" HEIGHT="50">
+          <String ID="s_e73_ort" CONTENT="Amt Oerlinghausen" HPOS="244" VPOS="2293" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e73_gemeinde" HPOS="244" VPOS="2293" WIDTH="1" HEIGHT="50">
+          <String ID="s_e73_gemeinde" CONTENT="iuer erling hau 8" HPOS="244" VPOS="2293" WIDTH="1" HEIGHT="50" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e73_text" HPOS="244" VPOS="2293" WIDTH="629" HEIGHT="50">
+          <String ID="s_e73_text" CONTENT="schirurg und Armenarzt, Dr. Meyer. -" HPOS="244" VPOS="2293" WIDTH="629" HEIGHT="50" WC="0.81" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_74" HPOS="189" VPOS="2323" WIDTH="685" HEIGHT="55">
+        <TextLine ID="e74_ort" HPOS="189" VPOS="2323" WIDTH="1" HEIGHT="55">
+          <String ID="s_e74_ort" CONTENT="Amt Oerlinghausen" HPOS="189" VPOS="2323" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e74_gemeinde" HPOS="189" VPOS="2323" WIDTH="1" HEIGHT="55">
+          <String ID="s_e74_gemeinde" CONTENT="iuer erling hau 8" HPOS="189" VPOS="2323" WIDTH="1" HEIGHT="55" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e74_text" HPOS="189" VPOS="2323" WIDTH="685" HEIGHT="55">
+          <String ID="s_e74_text" CONTENT="Thierarzt: Branding. - Apotheke: K. Wachs-" HPOS="189" VPOS="2323" WIDTH="685" HEIGHT="55" WC="1.00" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_75" HPOS="186" VPOS="2350" WIDTH="77" HEIGHT="43">
+        <TextLine ID="e75_ort" HPOS="186" VPOS="2350" WIDTH="1" HEIGHT="43">
+          <String ID="s_e75_ort" CONTENT="Amt Oerlinghausen" HPOS="186" VPOS="2350" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e75_gemeinde" HPOS="186" VPOS="2350" WIDTH="1" HEIGHT="43">
+          <String ID="s_e75_gemeinde" CONTENT="iuer erling hau 8" HPOS="186" VPOS="2350" WIDTH="1" HEIGHT="43" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e75_text" HPOS="186" VPOS="2350" WIDTH="77" HEIGHT="43">
+          <String ID="s_e75_text" CONTENT="muth." HPOS="186" VPOS="2350" WIDTH="77" HEIGHT="43" WC="1.00" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_76" HPOS="187" VPOS="2367" WIDTH="682" HEIGHT="57">
+        <TextLine ID="e76_ort" HPOS="187" VPOS="2367" WIDTH="1" HEIGHT="57">
+          <String ID="s_e76_ort" CONTENT="Amt Oerlinghausen" HPOS="187" VPOS="2367" WIDTH="1" HEIGHT="57" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e76_gemeinde" HPOS="187" VPOS="2367" WIDTH="1" HEIGHT="57">
+          <String ID="s_e76_gemeinde" CONTENT="tuer erling hau 8" HPOS="187" VPOS="2367" WIDTH="1" HEIGHT="57" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e76_text" HPOS="187" VPOS="2367" WIDTH="682" HEIGHT="57">
+          <String ID="s_e76_text" CONTENT="Am Postamt 3: Postverw. Winter. -" HPOS="187" VPOS="2367" WIDTH="682" HEIGHT="57" WC="0.77" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_77" HPOS="239" VPOS="2392" WIDTH="631" HEIGHT="57">
+        <TextLine ID="e77_ort" HPOS="239" VPOS="2392" WIDTH="1" HEIGHT="57">
+          <String ID="s_e77_ort" CONTENT="Amt Oerlinghausen" HPOS="239" VPOS="2392" WIDTH="1" HEIGHT="57" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e77_gemeinde" HPOS="239" VPOS="2392" WIDTH="1" HEIGHT="57">
+          <String ID="s_e77_gemeinde" CONTENT="tuer erling hau 8" HPOS="239" VPOS="2392" WIDTH="1" HEIGHT="57" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e77_text" HPOS="239" VPOS="2392" WIDTH="631" HEIGHT="57">
+          <String ID="s_e77_text" CONTENT="1e jericht (für Amt Oerlinghausen und" HPOS="239" VPOS="2392" WIDTH="631" HEIGHT="57" WC="0.47" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_78" HPOS="185" VPOS="2430" WIDTH="694" HEIGHT="60">
+        <TextLine ID="e78_ort" HPOS="185" VPOS="2430" WIDTH="1" HEIGHT="60">
+          <String ID="s_e78_ort" CONTENT="Amt Oerlinghausen" HPOS="185" VPOS="2430" WIDTH="1" HEIGHT="60" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e78_gemeinde" HPOS="185" VPOS="2430" WIDTH="1" HEIGHT="60">
+          <String ID="s_e78_gemeinde" CONTENT="iuer erling hau 8" HPOS="185" VPOS="2430" WIDTH="1" HEIGHT="60" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e78_text" HPOS="185" VPOS="2430" WIDTH="694" HEIGHT="60">
+          <String ID="s_e78_text" CONTENT="die Bauersch. Hörste): Amtsrichter Marten;" HPOS="185" VPOS="2430" WIDTH="694" HEIGHT="60" WC="0.95" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_79" HPOS="185" VPOS="2468" WIDTH="690" HEIGHT="58">
+        <TextLine ID="e79_ort" HPOS="185" VPOS="2468" WIDTH="1" HEIGHT="58">
+          <String ID="s_e79_ort" CONTENT="Amt Oerlinghausen" HPOS="185" VPOS="2468" WIDTH="1" HEIGHT="58" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e79_gemeinde" HPOS="185" VPOS="2468" WIDTH="1" HEIGHT="58">
+          <String ID="s_e79_gemeinde" CONTENT="iuer erling hau 8" HPOS="185" VPOS="2468" WIDTH="1" HEIGHT="58" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e79_text" HPOS="185" VPOS="2468" WIDTH="690" HEIGHT="58">
+          <String ID="s_e79_text" CONTENT="Amtsanwalt: Festing; Sekretär: Fehen:" HPOS="185" VPOS="2468" WIDTH="690" HEIGHT="58" WC="0.91" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_80" HPOS="189" VPOS="2493" WIDTH="75" HEIGHT="50">
+        <TextLine ID="e80_ort" HPOS="189" VPOS="2493" WIDTH="1" HEIGHT="50">
+          <String ID="s_e80_ort" CONTENT="Amt Oerlinghausen" HPOS="189" VPOS="2493" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e80_gemeinde" HPOS="189" VPOS="2493" WIDTH="1" HEIGHT="50">
+          <String ID="s_e80_gemeinde" CONTENT="iuer erling hau 8" HPOS="189" VPOS="2493" WIDTH="1" HEIGHT="50" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e80_text" HPOS="189" VPOS="2493" WIDTH="75" HEIGHT="50">
+          <String ID="s_e80_text" CONTENT="Serick" HPOS="189" VPOS="2493" WIDTH="75" HEIGHT="50" WC="0.95" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_81" HPOS="277" VPOS="2515" WIDTH="599" HEIGHT="46">
+        <TextLine ID="e81_ort" HPOS="277" VPOS="2515" WIDTH="1" HEIGHT="46">
+          <String ID="s_e81_ort" CONTENT="Amt Oerlinghausen" HPOS="277" VPOS="2515" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e81_gemeinde" HPOS="277" VPOS="2515" WIDTH="1" HEIGHT="46">
+          <String ID="s_e81_gemeinde" CONTENT="iuer erling hau 8" HPOS="277" VPOS="2515" WIDTH="1" HEIGHT="46" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e81_text" HPOS="277" VPOS="2515" WIDTH="599" HEIGHT="46">
+          <String ID="s_e81_text" CONTENT="tsvollzieher: Kaiser-Lage u. Vorwerk:" HPOS="277" VPOS="2515" WIDTH="599" HEIGHT="46" WC="0.99" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_82" HPOS="185" VPOS="2542" WIDTH="693" HEIGHT="56">
+        <TextLine ID="e82_ort" HPOS="185" VPOS="2542" WIDTH="1" HEIGHT="56">
+          <String ID="s_e82_ort" CONTENT="Amt Oerlinghausen" HPOS="185" VPOS="2542" WIDTH="1" HEIGHT="56" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e82_gemeinde" HPOS="185" VPOS="2542" WIDTH="1" HEIGHT="56">
+          <String ID="s_e82_gemeinde" CONTENT="iuer erling hau 8" HPOS="185" VPOS="2542" WIDTH="1" HEIGHT="56" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e82_text" HPOS="185" VPOS="2542" WIDTH="693" HEIGHT="56">
+          <String ID="s_e82_text" CONTENT="Serichtsd. u. Gefängnißwärter: Vorwerk;" HPOS="185" VPOS="2542" WIDTH="693" HEIGHT="56" WC="0.95" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_83" HPOS="193" VPOS="2570" WIDTH="683" HEIGHT="62">
+        <TextLine ID="e83_ort" HPOS="193" VPOS="2570" WIDTH="1" HEIGHT="62">
+          <String ID="s_e83_ort" CONTENT="Amt Oerlinghausen" HPOS="193" VPOS="2570" WIDTH="1" HEIGHT="62" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e83_gemeinde" HPOS="193" VPOS="2570" WIDTH="1" HEIGHT="62">
+          <String ID="s_e83_gemeinde" CONTENT="iuer erling hau 8" HPOS="193" VPOS="2570" WIDTH="1" HEIGHT="62" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e83_text" HPOS="193" VPOS="2570" WIDTH="683" HEIGHT="62">
+          <String ID="s_e83_text" CONTENT="Sprechtag für freiwillige Gerichtsbarkeit:" HPOS="193" VPOS="2570" WIDTH="683" HEIGHT="62" WC="1.00" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_84" HPOS="185" VPOS="2603" WIDTH="112" HEIGHT="54">
+        <TextLine ID="e84_ort" HPOS="185" VPOS="2603" WIDTH="1" HEIGHT="54">
+          <String ID="s_e84_ort" CONTENT="Amt Oerlinghausen" HPOS="185" VPOS="2603" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e84_gemeinde" HPOS="185" VPOS="2603" WIDTH="1" HEIGHT="54">
+          <String ID="s_e84_gemeinde" CONTENT="iuer erling hau 8" HPOS="185" VPOS="2603" WIDTH="1" HEIGHT="54" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e84_text" HPOS="185" VPOS="2603" WIDTH="112" HEIGHT="54">
+          <String ID="s_e84_text" CONTENT="Freitag." HPOS="185" VPOS="2603" WIDTH="112" HEIGHT="54" WC="1.00" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_85" HPOS="396" VPOS="2628" WIDTH="485" HEIGHT="40">
+        <TextLine ID="e85_ort" HPOS="396" VPOS="2628" WIDTH="1" HEIGHT="40">
+          <String ID="s_e85_ort" CONTENT="Amt Oerlinghausen" HPOS="396" VPOS="2628" WIDTH="1" HEIGHT="40" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e85_gemeinde" HPOS="396" VPOS="2628" WIDTH="1" HEIGHT="40">
+          <String ID="s_e85_gemeinde" CONTENT="iuer erling hau 8" HPOS="396" VPOS="2628" WIDTH="1" HEIGHT="40" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e85_text" HPOS="396" VPOS="2628" WIDTH="485" HEIGHT="40">
+          <String ID="s_e85_text" CONTENT="Standesamt: Kaufm. Reuter." HPOS="396" VPOS="2628" WIDTH="485" HEIGHT="40" WC="1.00" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_86" HPOS="221" VPOS="2655" WIDTH="654" HEIGHT="54">
+        <TextLine ID="e86_ort" HPOS="221" VPOS="2655" WIDTH="1" HEIGHT="54">
+          <String ID="s_e86_ort" CONTENT="Amt Oerlinghausen" HPOS="221" VPOS="2655" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e86_gemeinde" HPOS="221" VPOS="2655" WIDTH="1" HEIGHT="54">
+          <String ID="s_e86_gemeinde" CONTENT="iuer erling hau 8" HPOS="221" VPOS="2655" WIDTH="1" HEIGHT="54" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e86_text" HPOS="221" VPOS="2655" WIDTH="654" HEIGHT="54">
+          <String ID="s_e86_text" CONTENT="Schiedsm.: Uhrm. Sprenger.- Pfarrbez.:" HPOS="221" VPOS="2655" WIDTH="654" HEIGHT="54" WC="1.00" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_87" HPOS="186" VPOS="2676" WIDTH="81" HEIGHT="52">
+        <TextLine ID="e87_ort" HPOS="186" VPOS="2676" WIDTH="1" HEIGHT="52">
+          <String ID="s_e87_ort" CONTENT="Amt Oerlinghausen" HPOS="186" VPOS="2676" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e87_gemeinde" HPOS="186" VPOS="2676" WIDTH="1" HEIGHT="52">
+          <String ID="s_e87_gemeinde" CONTENT="iuer erling hau 8" HPOS="186" VPOS="2676" WIDTH="1" HEIGHT="52" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e87_text" HPOS="186" VPOS="2676" WIDTH="81" HEIGHT="52">
+          <String ID="s_e87_text" CONTENT="Oerlir" HPOS="186" VPOS="2676" WIDTH="81" HEIGHT="52" WC="0.99" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_88" HPOS="281" VPOS="2698" WIDTH="590" HEIGHT="46">
+        <TextLine ID="e88_ort" HPOS="281" VPOS="2698" WIDTH="1" HEIGHT="46">
+          <String ID="s_e88_ort" CONTENT="Amt Oerlinghausen" HPOS="281" VPOS="2698" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e88_gemeinde" HPOS="281" VPOS="2698" WIDTH="1" HEIGHT="46">
+          <String ID="s_e88_gemeinde" CONTENT="iuer erling hau 8" HPOS="281" VPOS="2698" WIDTH="1" HEIGHT="46" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e88_text" HPOS="281" VPOS="2698" WIDTH="590" HEIGHT="46">
+          <String ID="s_e88_text" CONTENT="ghausen, Pastor Reber, Hülfsprediger" HPOS="281" VPOS="2698" WIDTH="590" HEIGHT="46" WC="0.99" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_89" HPOS="181" VPOS="2726" WIDTH="691" HEIGHT="55">
+        <TextLine ID="e89_ort" HPOS="181" VPOS="2726" WIDTH="1" HEIGHT="55">
+          <String ID="s_e89_ort" CONTENT="Amt Oerlinghausen" HPOS="181" VPOS="2726" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e89_gemeinde" HPOS="181" VPOS="2726" WIDTH="1" HEIGHT="55">
+          <String ID="s_e89_gemeinde" CONTENT="iuer erling hau 8" HPOS="181" VPOS="2726" WIDTH="1" HEIGHT="55" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e89_text" HPOS="181" VPOS="2726" WIDTH="691" HEIGHT="55">
+          <String ID="s_e89_text" CONTENT="dutterweck. - Synagoge.- Schulbez.: Oer-" HPOS="181" VPOS="2726" WIDTH="691" HEIGHT="55" WC="0.90" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_90" HPOS="188" VPOS="2762" WIDTH="687" HEIGHT="55">
+        <TextLine ID="e90_ort" HPOS="188" VPOS="2762" WIDTH="1" HEIGHT="55">
+          <String ID="s_e90_ort" CONTENT="Amt Oerlinghausen" HPOS="188" VPOS="2762" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e90_gemeinde" HPOS="188" VPOS="2762" WIDTH="1" HEIGHT="55">
+          <String ID="s_e90_gemeinde" CONTENT="iuer erling hau 8" HPOS="188" VPOS="2762" WIDTH="1" HEIGHT="55" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e90_text" HPOS="188" VPOS="2762" WIDTH="687" HEIGHT="55">
+          <String ID="s_e90_text" CONTENT="einghausen, Kantor Schäfermener, Küster" HPOS="188" VPOS="2762" WIDTH="687" HEIGHT="55" WC="0.96" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_91" HPOS="181" VPOS="2800" WIDTH="690" HEIGHT="55">
+        <TextLine ID="e91_ort" HPOS="181" VPOS="2800" WIDTH="1" HEIGHT="55">
+          <String ID="s_e91_ort" CONTENT="Amt Oerlinghausen" HPOS="181" VPOS="2800" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e91_gemeinde" HPOS="181" VPOS="2800" WIDTH="1" HEIGHT="55">
+          <String ID="s_e91_gemeinde" CONTENT="iuer erling hau 8" HPOS="181" VPOS="2800" WIDTH="1" HEIGHT="55" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e91_text" HPOS="181" VPOS="2800" WIDTH="690" HEIGHT="55">
+          <String ID="s_e91_text" CONTENT="Kühlmann, Lehrer Husemann, Nebenlehrer" HPOS="181" VPOS="2800" WIDTH="690" HEIGHT="55" WC="0.92" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_92" HPOS="948" VPOS="1616" WIDTH="704" HEIGHT="48">
+        <TextLine ID="e92_ort" HPOS="948" VPOS="1616" WIDTH="1" HEIGHT="48">
+          <String ID="s_e92_ort" CONTENT="Amt Oerlinghausen" HPOS="948" VPOS="1616" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e92_gemeinde" HPOS="948" VPOS="1616" WIDTH="1" HEIGHT="48">
+          <String ID="s_e92_gemeinde" CONTENT="iuer erling hau 8" HPOS="948" VPOS="1616" WIDTH="1" HEIGHT="48" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e92_text" HPOS="948" VPOS="1616" WIDTH="704" HEIGHT="48">
+          <String ID="s_e92_text" CONTENT="Leßmann, Wendiggensen. - Jüdische Schule," HPOS="948" VPOS="1616" WIDTH="704" HEIGHT="48" WC="1.00" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_93" HPOS="950" VPOS="1653" WIDTH="695" HEIGHT="47">
+        <TextLine ID="e93_ort" HPOS="950" VPOS="1653" WIDTH="1" HEIGHT="47">
+          <String ID="s_e93_ort" CONTENT="Amt Oerlinghausen" HPOS="950" VPOS="1653" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e93_gemeinde" HPOS="950" VPOS="1653" WIDTH="1" HEIGHT="47">
+          <String ID="s_e93_gemeinde" CONTENT="iuer erling hau 8" HPOS="950" VPOS="1653" WIDTH="1" HEIGHT="47" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e93_text" HPOS="950" VPOS="1653" WIDTH="695" HEIGHT="47">
+          <String ID="s_e93_text" CONTENT="bacat. - Rektor-Schule: Rektor Barge, Kan-" HPOS="950" VPOS="1653" WIDTH="695" HEIGHT="47" WC="0.95" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_94" HPOS="950" VPOS="1688" WIDTH="694" HEIGHT="48">
+        <TextLine ID="e94_ort" HPOS="950" VPOS="1688" WIDTH="1" HEIGHT="48">
+          <String ID="s_e94_ort" CONTENT="Amt Oerlinghausen" HPOS="950" VPOS="1688" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e94_gemeinde" HPOS="950" VPOS="1688" WIDTH="1" HEIGHT="48">
+          <String ID="s_e94_gemeinde" CONTENT="iuer erling hau 8" HPOS="950" VPOS="1688" WIDTH="1" HEIGHT="48" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e94_text" HPOS="950" VPOS="1688" WIDTH="694" HEIGHT="48">
+          <String ID="s_e94_text" CONTENT="didat Pogge, Schulvorstand Amtsrichter" HPOS="950" VPOS="1688" WIDTH="694" HEIGHT="48" WC="1.00" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_95" HPOS="950" VPOS="1724" WIDTH="693" HEIGHT="50">
+        <TextLine ID="e95_ort" HPOS="950" VPOS="1724" WIDTH="1" HEIGHT="50">
+          <String ID="s_e95_ort" CONTENT="Amt Oerlinghausen" HPOS="950" VPOS="1724" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e95_gemeinde" HPOS="950" VPOS="1724" WIDTH="1" HEIGHT="50">
+          <String ID="s_e95_gemeinde" CONTENT="iuer erling hau 8" HPOS="950" VPOS="1724" WIDTH="1" HEIGHT="50" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e95_text" HPOS="950" VPOS="1724" WIDTH="693" HEIGHT="50">
+          <String ID="s_e95_text" CONTENT="Marten. - F. W. Kiffe-Stiftung, Asyl für" HPOS="950" VPOS="1724" WIDTH="693" HEIGHT="50" WC="0.99" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_96" HPOS="951" VPOS="1760" WIDTH="691" HEIGHT="48">
+        <TextLine ID="e96_ort" HPOS="951" VPOS="1760" WIDTH="1" HEIGHT="48">
+          <String ID="s_e96_ort" CONTENT="Amt Oerlinghausen" HPOS="951" VPOS="1760" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e96_gemeinde" HPOS="951" VPOS="1760" WIDTH="1" HEIGHT="48">
+          <String ID="s_e96_gemeinde" CONTENT="iuer erling hau 8" HPOS="951" VPOS="1760" WIDTH="1" HEIGHT="48" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e96_text" HPOS="951" VPOS="1760" WIDTH="691" HEIGHT="48">
+          <String ID="s_e96_text" CONTENT="hilfsbedürftige Personen des Dorfes und" HPOS="951" VPOS="1760" WIDTH="691" HEIGHT="48" WC="1.00" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_97" HPOS="947" VPOS="1798" WIDTH="696" HEIGHT="47">
+        <TextLine ID="e97_ort" HPOS="947" VPOS="1798" WIDTH="1" HEIGHT="47">
+          <String ID="s_e97_ort" CONTENT="Amt Oerlinghausen" HPOS="947" VPOS="1798" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e97_gemeinde" HPOS="947" VPOS="1798" WIDTH="1" HEIGHT="47">
+          <String ID="s_e97_gemeinde" CONTENT="iuer erling hau 8" HPOS="947" VPOS="1798" WIDTH="1" HEIGHT="47" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e97_text" HPOS="947" VPOS="1798" WIDTH="696" HEIGHT="47">
+          <String ID="s_e97_text" CONTENT="Amtes Oerlinghausen. Vorst.: Amtsrichter" HPOS="947" VPOS="1798" WIDTH="696" HEIGHT="47" WC="1.00" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_98" HPOS="947" VPOS="1834" WIDTH="704" HEIGHT="46">
+        <TextLine ID="e98_ort" HPOS="947" VPOS="1834" WIDTH="1" HEIGHT="46">
+          <String ID="s_e98_ort" CONTENT="Amt Oerlinghausen" HPOS="947" VPOS="1834" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e98_gemeinde" HPOS="947" VPOS="1834" WIDTH="1" HEIGHT="46">
+          <String ID="s_e98_gemeinde" CONTENT="iuer erling hau 8" HPOS="947" VPOS="1834" WIDTH="1" HEIGHT="46" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e98_text" HPOS="947" VPOS="1834" WIDTH="704" HEIGHT="46">
+          <String ID="s_e98_text" CONTENT="Marten, Pastor Reber, Dr. med. Martheus," HPOS="947" VPOS="1834" WIDTH="704" HEIGHT="46" WC="1.00" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_99" HPOS="947" VPOS="1870" WIDTH="700" HEIGHT="48">
+        <TextLine ID="e99_ort" HPOS="947" VPOS="1870" WIDTH="1" HEIGHT="48">
+          <String ID="s_e99_ort" CONTENT="Amt Oerlinghausen" HPOS="947" VPOS="1870" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e99_gemeinde" HPOS="947" VPOS="1870" WIDTH="1" HEIGHT="48">
+          <String ID="s_e99_gemeinde" CONTENT="iuer erling hau 8" HPOS="947" VPOS="1870" WIDTH="1" HEIGHT="48" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e99_text" HPOS="947" VPOS="1870" WIDTH="700" HEIGHT="48">
+          <String ID="s_e99_text" CONTENT="Vorst. Reuter. - Mariannenstift, Kranken-" HPOS="947" VPOS="1870" WIDTH="700" HEIGHT="48" WC="1.00" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_100" HPOS="948" VPOS="1908" WIDTH="690" HEIGHT="46">
+        <TextLine ID="e100_ort" HPOS="948" VPOS="1908" WIDTH="1" HEIGHT="46">
+          <String ID="s_e100_ort" CONTENT="Amt Oerlinghausen" HPOS="948" VPOS="1908" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e100_gemeinde" HPOS="948" VPOS="1908" WIDTH="1" HEIGHT="46">
+          <String ID="s_e100_gemeinde" CONTENT="iuer erling hau 8" HPOS="948" VPOS="1908" WIDTH="1" HEIGHT="46" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e100_text" HPOS="948" VPOS="1908" WIDTH="690" HEIGHT="46">
+          <String ID="s_e100_text" CONTENT="haus. Vorstand: Kommerzienrath Brund" HPOS="948" VPOS="1908" WIDTH="690" HEIGHT="46" WC="0.98" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_101" HPOS="947" VPOS="1944" WIDTH="702" HEIGHT="48">
+        <TextLine ID="e101_ort" HPOS="947" VPOS="1944" WIDTH="1" HEIGHT="48">
+          <String ID="s_e101_ort" CONTENT="Amt Oerlinghausen" HPOS="947" VPOS="1944" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e101_gemeinde" HPOS="947" VPOS="1944" WIDTH="1" HEIGHT="48">
+          <String ID="s_e101_gemeinde" CONTENT="iuer erling hau 8" HPOS="947" VPOS="1944" WIDTH="1" HEIGHT="48" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e101_text" HPOS="947" VPOS="1944" WIDTH="702" HEIGHT="48">
+          <String ID="s_e101_text" CONTENT="Müller, Pastor Reber, Amtsrichter Marten," HPOS="947" VPOS="1944" WIDTH="702" HEIGHT="48" WC="1.00" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_102" HPOS="945" VPOS="1982" WIDTH="701" HEIGHT="47">
+        <TextLine ID="e102_ort" HPOS="945" VPOS="1982" WIDTH="1" HEIGHT="47">
+          <String ID="s_e102_ort" CONTENT="Amt Oerlinghausen" HPOS="945" VPOS="1982" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e102_gemeinde" HPOS="945" VPOS="1982" WIDTH="1" HEIGHT="47">
+          <String ID="s_e102_gemeinde" CONTENT="iuer erling hau 8" HPOS="945" VPOS="1982" WIDTH="1" HEIGHT="47" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e102_text" HPOS="945" VPOS="1982" WIDTH="701" HEIGHT="47">
+          <String ID="s_e102_text" CONTENT="Dr. med. Martheus, Vorsteher Reuter, C." HPOS="945" VPOS="1982" WIDTH="701" HEIGHT="47" WC="0.99" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_103" HPOS="946" VPOS="2018" WIDTH="675" HEIGHT="46">
+        <TextLine ID="e103_ort" HPOS="946" VPOS="2018" WIDTH="1" HEIGHT="46">
+          <String ID="s_e103_ort" CONTENT="Amt Oerlinghausen" HPOS="946" VPOS="2018" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e103_gemeinde" HPOS="946" VPOS="2018" WIDTH="1" HEIGHT="46">
+          <String ID="s_e103_gemeinde" CONTENT="iuer erling hau 8" HPOS="946" VPOS="2018" WIDTH="1" HEIGHT="46" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e103_text" HPOS="946" VPOS="2018" WIDTH="675" HEIGHT="46">
+          <String ID="s_e103_text" CONTENT="Weber jun., Rittergutsbesitzer Tenge. =" HPOS="946" VPOS="2018" WIDTH="675" HEIGHT="46" WC="0.56" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_104" HPOS="944" VPOS="2054" WIDTH="690" HEIGHT="47">
+        <TextLine ID="e104_ort" HPOS="944" VPOS="2054" WIDTH="1" HEIGHT="47">
+          <String ID="s_e104_ort" CONTENT="Amt Oerlinghausen" HPOS="944" VPOS="2054" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e104_gemeinde" HPOS="944" VPOS="2054" WIDTH="1" HEIGHT="47">
+          <String ID="s_e104_gemeinde" CONTENT="iuer erling hau 8" HPOS="944" VPOS="2054" WIDTH="1" HEIGHT="47" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e104_text" HPOS="944" VPOS="2054" WIDTH="690" HEIGHT="47">
+          <String ID="s_e104_text" CONTENT="Vaterländischer Frauen-Verein, Zweigverein" HPOS="944" VPOS="2054" WIDTH="690" HEIGHT="47" WC="1.00" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_105" HPOS="941" VPOS="2091" WIDTH="699" HEIGHT="47">
+        <TextLine ID="e105_ort" HPOS="941" VPOS="2091" WIDTH="1" HEIGHT="47">
+          <String ID="s_e105_ort" CONTENT="Amt Oerlinghausen" HPOS="941" VPOS="2091" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e105_gemeinde" HPOS="941" VPOS="2091" WIDTH="1" HEIGHT="47">
+          <String ID="s_e105_gemeinde" CONTENT="iuer erling hau 8" HPOS="941" VPOS="2091" WIDTH="1" HEIGHT="47" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e105_text" HPOS="941" VPOS="2091" WIDTH="699" HEIGHT="47">
+          <String ID="s_e105_text" CONTENT="Oerlinghausen - Oerlinghauser Spar-" HPOS="941" VPOS="2091" WIDTH="699" HEIGHT="47" WC="1.00" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_106" HPOS="946" VPOS="2127" WIDTH="696" HEIGHT="48">
+        <TextLine ID="e106_ort" HPOS="946" VPOS="2127" WIDTH="1" HEIGHT="48">
+          <String ID="s_e106_ort" CONTENT="Amt Oerlinghausen" HPOS="946" VPOS="2127" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e106_gemeinde" HPOS="946" VPOS="2127" WIDTH="1" HEIGHT="48">
+          <String ID="s_e106_gemeinde" CONTENT="iuer erling hau 8" HPOS="946" VPOS="2127" WIDTH="1" HEIGHT="48" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e106_text" HPOS="946" VPOS="2127" WIDTH="696" HEIGHT="48">
+          <String ID="s_e106_text" CONTENT="und Darlehnskasse, e. G. m. u. H. Vors.:" HPOS="946" VPOS="2127" WIDTH="696" HEIGHT="48" WC="1.00" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_107" HPOS="941" VPOS="2164" WIDTH="707" HEIGHT="46">
+        <TextLine ID="e107_ort" HPOS="941" VPOS="2164" WIDTH="1" HEIGHT="46">
+          <String ID="s_e107_ort" CONTENT="Amt Oerlinghausen" HPOS="941" VPOS="2164" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e107_gemeinde" HPOS="941" VPOS="2164" WIDTH="1" HEIGHT="46">
+          <String ID="s_e107_gemeinde" CONTENT="iuer erling hau 8" HPOS="941" VPOS="2164" WIDTH="1" HEIGHT="46" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e107_text" HPOS="941" VPOS="2164" WIDTH="707" HEIGHT="46">
+          <String ID="s_e107_text" CONTENT="Rittergutsbesitzer Tenge-Niederbarkhausen." HPOS="941" VPOS="2164" WIDTH="707" HEIGHT="46" WC="1.00" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_108" HPOS="1015" VPOS="2202" WIDTH="629" HEIGHT="45">
+        <TextLine ID="e108_ort" HPOS="1015" VPOS="2202" WIDTH="1" HEIGHT="45">
+          <String ID="s_e108_ort" CONTENT="Amt Oerlinghausen" HPOS="1015" VPOS="2202" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e108_gemeinde" HPOS="1015" VPOS="2202" WIDTH="1" HEIGHT="45">
+          <String ID="s_e108_gemeinde" CONTENT="iuer erling hau 8" HPOS="1015" VPOS="2202" WIDTH="1" HEIGHT="45" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e108_text" HPOS="1015" VPOS="2202" WIDTH="629" HEIGHT="45">
+          <String ID="s_e108_text" CONTENT="Nebenrendantur d. Landes-Sparkasse:" HPOS="1015" VPOS="2202" WIDTH="629" HEIGHT="45" WC="1.00" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_109" HPOS="942" VPOS="2234" WIDTH="702" HEIGHT="53">
+        <TextLine ID="e109_ort" HPOS="942" VPOS="2234" WIDTH="1" HEIGHT="53">
+          <String ID="s_e109_ort" CONTENT="Amt Oerlinghausen" HPOS="942" VPOS="2234" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e109_gemeinde" HPOS="942" VPOS="2234" WIDTH="1" HEIGHT="53">
+          <String ID="s_e109_gemeinde" CONTENT="iuer erling hau 8" HPOS="942" VPOS="2234" WIDTH="1" HEIGHT="53" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e109_text" HPOS="942" VPOS="2234" WIDTH="702" HEIGHT="53">
+          <String ID="s_e109_text" CONTENT="Kfm. H. Freitag. - Ziegler-Krankenkasse:" HPOS="942" VPOS="2234" WIDTH="702" HEIGHT="53" WC="0.93" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_110" HPOS="941" VPOS="2275" WIDTH="708" HEIGHT="45">
+        <TextLine ID="e110_ort" HPOS="941" VPOS="2275" WIDTH="1" HEIGHT="45">
+          <String ID="s_e110_ort" CONTENT="Amt Oerlinghausen" HPOS="941" VPOS="2275" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e110_gemeinde" HPOS="941" VPOS="2275" WIDTH="1" HEIGHT="45">
+          <String ID="s_e110_gemeinde" CONTENT="iuer erling hau 8" HPOS="941" VPOS="2275" WIDTH="1" HEIGHT="45" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e110_text" HPOS="941" VPOS="2275" WIDTH="708" HEIGHT="45">
+          <String ID="s_e110_text" CONTENT="Kassenf.: H. Holzkamp. - Vereine (Name," HPOS="941" VPOS="2275" WIDTH="708" HEIGHT="45" WC="0.99" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_111" HPOS="939" VPOS="2312" WIDTH="703" HEIGHT="45">
+        <TextLine ID="e111_ort" HPOS="939" VPOS="2312" WIDTH="1" HEIGHT="45">
+          <String ID="s_e111_ort" CONTENT="Amt Oerlinghausen" HPOS="939" VPOS="2312" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e111_gemeinde" HPOS="939" VPOS="2312" WIDTH="1" HEIGHT="45">
+          <String ID="s_e111_gemeinde" CONTENT="iuer erling hau 8" HPOS="939" VPOS="2312" WIDTH="1" HEIGHT="45" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e111_text" HPOS="939" VPOS="2312" WIDTH="703" HEIGHT="45">
+          <String ID="s_e111_text" CONTENT="Vorstand u. Vereinslokal): Kriegerverein:" HPOS="939" VPOS="2312" WIDTH="703" HEIGHT="45" WC="0.99" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_112" HPOS="939" VPOS="2346" WIDTH="702" HEIGHT="47">
+        <TextLine ID="e112_ort" HPOS="939" VPOS="2346" WIDTH="1" HEIGHT="47">
+          <String ID="s_e112_ort" CONTENT="Amt Oerlinghausen" HPOS="939" VPOS="2346" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e112_gemeinde" HPOS="939" VPOS="2346" WIDTH="1" HEIGHT="47">
+          <String ID="s_e112_gemeinde" CONTENT="iuer erling hau 8" HPOS="939" VPOS="2346" WIDTH="1" HEIGHT="47" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e112_text" HPOS="939" VPOS="2346" WIDTH="702" HEIGHT="47">
+          <String ID="s_e112_text" CONTENT="Gutsbes. Steinmeister-Menkhausen. Hotel" HPOS="939" VPOS="2346" WIDTH="702" HEIGHT="47" WC="1.00" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_113" HPOS="947" VPOS="2382" WIDTH="693" HEIGHT="46">
+        <TextLine ID="e113_ort" HPOS="947" VPOS="2382" WIDTH="1" HEIGHT="46">
+          <String ID="s_e113_ort" CONTENT="Amt Oerlinghausen" HPOS="947" VPOS="2382" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e113_gemeinde" HPOS="947" VPOS="2382" WIDTH="1" HEIGHT="46">
+          <String ID="s_e113_gemeinde" CONTENT="iuer erling hau 8" HPOS="947" VPOS="2382" WIDTH="1" HEIGHT="46" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e113_text" HPOS="947" VPOS="2382" WIDTH="693" HEIGHT="46">
+          <String ID="s_e113_text" CONTENT="&quot;Stadt Bremen.&quot; Verschönerungsverein:" HPOS="947" VPOS="2382" WIDTH="693" HEIGHT="46" WC="0.99" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_114" HPOS="944" VPOS="2418" WIDTH="696" HEIGHT="46">
+        <TextLine ID="e114_ort" HPOS="944" VPOS="2418" WIDTH="1" HEIGHT="46">
+          <String ID="s_e114_ort" CONTENT="Amt Oerlinghausen" HPOS="944" VPOS="2418" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e114_gemeinde" HPOS="944" VPOS="2418" WIDTH="1" HEIGHT="46">
+          <String ID="s_e114_gemeinde" CONTENT="iuer erling hau 8" HPOS="944" VPOS="2418" WIDTH="1" HEIGHT="46" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e114_text" HPOS="944" VPOS="2418" WIDTH="696" HEIGHT="46">
+          <String ID="s_e114_text" CONTENT="Kabrikant C. Weber jun. Hotel &quot;Stadt" HPOS="944" VPOS="2418" WIDTH="696" HEIGHT="46" WC="0.96" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_115" HPOS="939" VPOS="2454" WIDTH="699" HEIGHT="46">
+        <TextLine ID="e115_ort" HPOS="939" VPOS="2454" WIDTH="1" HEIGHT="46">
+          <String ID="s_e115_ort" CONTENT="Amt Oerlinghausen" HPOS="939" VPOS="2454" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e115_gemeinde" HPOS="939" VPOS="2454" WIDTH="1" HEIGHT="46">
+          <String ID="s_e115_gemeinde" CONTENT="iuer erling hau 8" HPOS="939" VPOS="2454" WIDTH="1" HEIGHT="46" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e115_text" HPOS="939" VPOS="2454" WIDTH="699" HEIGHT="46">
+          <String ID="s_e115_text" CONTENT="Bremen.&quot; Schützenverein: Kaufm. W. Hof-" HPOS="939" VPOS="2454" WIDTH="699" HEIGHT="46" WC="1.00" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_116" HPOS="939" VPOS="2490" WIDTH="697" HEIGHT="47">
+        <TextLine ID="e116_ort" HPOS="939" VPOS="2490" WIDTH="1" HEIGHT="47">
+          <String ID="s_e116_ort" CONTENT="Amt Oerlinghausen" HPOS="939" VPOS="2490" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e116_gemeinde" HPOS="939" VPOS="2490" WIDTH="1" HEIGHT="47">
+          <String ID="s_e116_gemeinde" CONTENT="iuer erling hau 8" HPOS="939" VPOS="2490" WIDTH="1" HEIGHT="47" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e116_text" HPOS="939" VPOS="2490" WIDTH="697" HEIGHT="47">
+          <String ID="s_e116_text" CONTENT="büker jun. FreiwilligeFeuerwehr: Haupt-" HPOS="939" VPOS="2490" WIDTH="697" HEIGHT="47" WC="1.00" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_117" HPOS="939" VPOS="2526" WIDTH="699" HEIGHT="42">
+        <TextLine ID="e117_ort" HPOS="939" VPOS="2526" WIDTH="1" HEIGHT="42">
+          <String ID="s_e117_ort" CONTENT="Amt Oerlinghausen" HPOS="939" VPOS="2526" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e117_gemeinde" HPOS="939" VPOS="2526" WIDTH="1" HEIGHT="42">
+          <String ID="s_e117_gemeinde" CONTENT="iuer erling hau 8" HPOS="939" VPOS="2526" WIDTH="1" HEIGHT="42" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e117_text" HPOS="939" VPOS="2526" WIDTH="699" HEIGHT="42">
+          <String ID="s_e117_text" CONTENT="mann H. Tintelnot. Brandmeister: W. Hof-" HPOS="939" VPOS="2526" WIDTH="699" HEIGHT="42" WC="0.93" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_118" HPOS="938" VPOS="2562" WIDTH="698" HEIGHT="45">
+        <TextLine ID="e118_ort" HPOS="938" VPOS="2562" WIDTH="1" HEIGHT="45">
+          <String ID="s_e118_ort" CONTENT="Amt Oerlinghausen" HPOS="938" VPOS="2562" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e118_gemeinde" HPOS="938" VPOS="2562" WIDTH="1" HEIGHT="45">
+          <String ID="s_e118_gemeinde" CONTENT="iuer erling hau 8" HPOS="938" VPOS="2562" WIDTH="1" HEIGHT="45" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e118_text" HPOS="938" VPOS="2562" WIDTH="698" HEIGHT="45">
+          <String ID="s_e118_text" CONTENT="büker jun. Gesangverein &quot;Eintracht&quot;: Cig.-" HPOS="938" VPOS="2562" WIDTH="698" HEIGHT="45" WC="0.94" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_119" HPOS="939" VPOS="2596" WIDTH="701" HEIGHT="45">
+        <TextLine ID="e119_ort" HPOS="939" VPOS="2596" WIDTH="1" HEIGHT="45">
+          <String ID="s_e119_ort" CONTENT="Amt Oerlinghausen" HPOS="939" VPOS="2596" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e119_gemeinde" HPOS="939" VPOS="2596" WIDTH="1" HEIGHT="45">
+          <String ID="s_e119_gemeinde" CONTENT="iuer erling hau 8" HPOS="939" VPOS="2596" WIDTH="1" HEIGHT="45" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e119_text" HPOS="939" VPOS="2596" WIDTH="701" HEIGHT="45">
+          <String ID="s_e119_text" CONTENT="Sortirer Herm. Steinmeier. Hotel &quot;Stadt" HPOS="939" VPOS="2596" WIDTH="701" HEIGHT="45" WC="1.00" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_120" HPOS="935" VPOS="2632" WIDTH="702" HEIGHT="46">
+        <TextLine ID="e120_ort" HPOS="935" VPOS="2632" WIDTH="1" HEIGHT="46">
+          <String ID="s_e120_ort" CONTENT="Amt Oerlinghausen" HPOS="935" VPOS="2632" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e120_gemeinde" HPOS="935" VPOS="2632" WIDTH="1" HEIGHT="46">
+          <String ID="s_e120_gemeinde" CONTENT="iuer erling hau 8" HPOS="935" VPOS="2632" WIDTH="1" HEIGHT="46" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e120_text" HPOS="935" VPOS="2632" WIDTH="702" HEIGHT="46">
+          <String ID="s_e120_text" CONTENT="Bremen.&quot; Gesangverein Liedertafel&quot;: Uhr-" HPOS="935" VPOS="2632" WIDTH="702" HEIGHT="46" WC="1.00" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_121" HPOS="938" VPOS="2668" WIDTH="700" HEIGHT="44">
+        <TextLine ID="e121_ort" HPOS="938" VPOS="2668" WIDTH="1" HEIGHT="44">
+          <String ID="s_e121_ort" CONTENT="Amt Oerlinghausen" HPOS="938" VPOS="2668" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e121_gemeinde" HPOS="938" VPOS="2668" WIDTH="1" HEIGHT="44">
+          <String ID="s_e121_gemeinde" CONTENT="iuer erling hau 8" HPOS="938" VPOS="2668" WIDTH="1" HEIGHT="44" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e121_text" HPOS="938" VPOS="2668" WIDTH="700" HEIGHT="44">
+          <String ID="s_e121_text" CONTENT="macher Julius Tellmann. Hotel &quot;Stadt" HPOS="938" VPOS="2668" WIDTH="700" HEIGHT="44" WC="1.00" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_122" HPOS="935" VPOS="2702" WIDTH="704" HEIGHT="46">
+        <TextLine ID="e122_ort" HPOS="935" VPOS="2702" WIDTH="1" HEIGHT="46">
+          <String ID="s_e122_ort" CONTENT="Amt Oerlinghausen" HPOS="935" VPOS="2702" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e122_gemeinde" HPOS="935" VPOS="2702" WIDTH="1" HEIGHT="46">
+          <String ID="s_e122_gemeinde" CONTENT="iuer erling hau 8" HPOS="935" VPOS="2702" WIDTH="1" HEIGHT="46" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e122_text" HPOS="935" VPOS="2702" WIDTH="704" HEIGHT="46">
+          <String ID="s_e122_text" CONTENT="Bremen.&quot; Gemischter Chor: Fabrikant" HPOS="935" VPOS="2702" WIDTH="704" HEIGHT="46" WC="1.00" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_123" HPOS="937" VPOS="2738" WIDTH="700" HEIGHT="45">
+        <TextLine ID="e123_ort" HPOS="937" VPOS="2738" WIDTH="1" HEIGHT="45">
+          <String ID="s_e123_ort" CONTENT="Amt Oerlinghausen" HPOS="937" VPOS="2738" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e123_gemeinde" HPOS="937" VPOS="2738" WIDTH="1" HEIGHT="45">
+          <String ID="s_e123_gemeinde" CONTENT="iuer erling hau 8" HPOS="937" VPOS="2738" WIDTH="1" HEIGHT="45" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e123_text" HPOS="937" VPOS="2738" WIDTH="700" HEIGHT="45">
+          <String ID="s_e123_text" CONTENT="F. A. Büker. Hotel &quot;Stadt Bremen.&quot; Turn-" HPOS="937" VPOS="2738" WIDTH="700" HEIGHT="45" WC="1.00" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_124" HPOS="938" VPOS="2776" WIDTH="705" HEIGHT="45">
+        <TextLine ID="e124_ort" HPOS="938" VPOS="2776" WIDTH="1" HEIGHT="45">
+          <String ID="s_e124_ort" CONTENT="Amt Oerlinghausen" HPOS="938" VPOS="2776" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e124_gemeinde" HPOS="938" VPOS="2776" WIDTH="1" HEIGHT="45">
+          <String ID="s_e124_gemeinde" CONTENT="iuer erling hau 8" HPOS="938" VPOS="2776" WIDTH="1" HEIGHT="45" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e124_text" HPOS="938" VPOS="2776" WIDTH="705" HEIGHT="45">
+          <String ID="s_e124_text" CONTENT="verein: Kfm. W. Hofbüker jun. L. Niewald." HPOS="938" VPOS="2776" WIDTH="705" HEIGHT="45" WC="0.99" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_125" HPOS="996" VPOS="2810" WIDTH="464" HEIGHT="45">
+        <TextLine ID="e125_ort" HPOS="996" VPOS="2810" WIDTH="1" HEIGHT="45">
+          <String ID="s_e125_ort" CONTENT="Amt Oerlinghausen" HPOS="996" VPOS="2810" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e125_gemeinde" HPOS="996" VPOS="2810" WIDTH="1" HEIGHT="45">
+          <String ID="s_e125_gemeinde" CONTENT="iuer erling hau 8" HPOS="996" VPOS="2810" WIDTH="1" HEIGHT="45" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e125_text" HPOS="996" VPOS="2810" WIDTH="464" HEIGHT="45">
+          <String ID="s_e125_text" CONTENT="Einwohnerzahl 2425 175" HPOS="996" VPOS="2810" WIDTH="464" HEIGHT="45" WC="1.00" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      </PrintSpace>
+    </Page>
+  </Layout>
+</alto>

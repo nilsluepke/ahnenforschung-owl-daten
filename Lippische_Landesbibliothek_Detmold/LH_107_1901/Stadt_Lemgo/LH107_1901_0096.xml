@@ -1,0 +1,2347 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alto xmlns="http://www.loc.gov/standards/alto/ns-v4#"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v4# http://www.loc.gov/standards/alto/v4/alto-4-2.xsd">
+  <Description>
+    <MeasurementUnit>pixel</MeasurementUnit>
+    <sourceImageInformation>
+      <fileName>https://s2w.hbz-nrw.de/download/webcache/0/985010</fileName>
+    </sourceImageInformation>
+    <Processing ID="P1">
+      <processingCategory>contentGeneration</processingCategory>
+      <processingAgency>Nils Lüpke</processingAgency>
+      <processingStepDescription>Satzspiegel automatisch erkannt, Fraktur durch Kraken gelesen (hausliste), Korrektur gegen den Band</processingStepDescription>
+      <processingStepSettings>Engine: Kraken (austriannewspapers)</processingStepSettings>
+      <processingSoftware>
+        <softwareCreator>Nils Lüpke</softwareCreator>
+        <softwareName>ahnenforschung-owl.nilsluepke.de</softwareName>
+        <softwareVersion>Kraken</softwareVersion>
+        <applicationDescription>ahnenforschung-owl.nilsluepke.de</applicationDescription>
+      </processingSoftware>
+    </Processing>
+  </Description>
+  <Tags>
+    <OtherTag ID="SP_ort" TYPE="column" LABEL="Ort"/>
+    <OtherTag ID="SP_strasse" TYPE="column" LABEL="Straße"/>
+    <OtherTag ID="SP_bauerschaft" TYPE="column" LABEL="Bauerschaft oder Bezirk"/>
+    <OtherTag ID="SP_hausnr" TYPE="column" LABEL="Haus-Nr."/>
+    <OtherTag ID="SP_eigentuemer" TYPE="column" LABEL="Eigentümer"/>
+    <OtherTag ID="SP_nachname" TYPE="column" LABEL="Name"/>
+    <OtherTag ID="SP_vorname" TYPE="column" LABEL="Vorname"/>
+    <OtherTag ID="SP_beruf" TYPE="column" LABEL="Stand oder Gewerbe"/>
+    <OtherTag ID="SP_zusatz" TYPE="column" LABEL="Zusatz"/>
+    <NamedEntityTag ID="ORT_1019_h_SB8" TYPE="location" LABEL="Mittelstraße 78" DESCRIPTION="hausgenau; S. B. 8 = Mittelstraße 78 laut Häuserverzeichnis Bib 6312 (Stadtarchiv Lemgo); Koordinate: OpenStreetMap über OpenCage" URI="geo:52.028686,8.899615"/>
+    <NamedEntityTag ID="ORT_1063_h_SB19" TYPE="location" LABEL="Mittelstraße 100" DESCRIPTION="hausgenau; S. B. 19 = Mittelstraße 100 laut Häuserverzeichnis Bib 6312 (Stadtarchiv Lemgo); Koordinate: OpenStreetMap über OpenCage" URI="geo:52.028640,8.897704"/>
+    <NamedEntityTag ID="ORT_1079_h_SB23" TYPE="location" LABEL="Mittelstraße 108" DESCRIPTION="hausgenau; S. B. 23 = Mittelstraße 108 laut Häuserverzeichnis Bib 6312 (Stadtarchiv Lemgo); Koordinate: OpenStreetMap über OpenCage" URI="geo:52.028618,8.896961"/>
+    <NamedEntityTag ID="ORT_1104_h_SB32" TYPE="location" LABEL="Mittelstraße 124" DESCRIPTION="hausgenau; S. B. 32 = Mittelstraße 124 laut Häuserverzeichnis Bib 6312 (Stadtarchiv Lemgo); Koordinate: OpenStreetMap über OpenCage" URI="geo:52.028505,8.895461"/>
+    <NamedEntityTag ID="ORT_1121_h_SB37" TYPE="location" LABEL="Mittelstraße 136" DESCRIPTION="hausgenau; S. B. 37 = Mittelstraße 136 laut Häuserverzeichnis Bib 6312 (Stadtarchiv Lemgo); Koordinate: OpenStreetMap über OpenCage" URI="geo:52.028441,8.894240"/>
+    <NamedEntityTag ID="ORT_192_s" TYPE="location" LABEL="Diebesgasse" DESCRIPTION="nur Straße; Straße laut Häuserverzeichnis Bib 6312 (Stadtarchiv Lemgo); Koordinate: OpenStreetMap über OpenCage" URI="geo:52.027680,8.901452"/>
+    <NamedEntityTag ID="ORT_2104_s" TYPE="location" LABEL="Liemerweg" DESCRIPTION="nur Straße; Straße laut Straßenangabe dieses Bandes; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.027597,8.880756"/>
+    <NamedEntityTag ID="ORT_2126_s" TYPE="location" LABEL="Mittelstraße" DESCRIPTION="nur Straße; Straße laut Straßenangabe dieses Bandes; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.028264,8.893886"/>
+    <NamedEntityTag ID="ORT_2971_s" TYPE="location" LABEL="Herforder Straße" DESCRIPTION="nur Straße; Straße laut Adreßbuch 1921, Bib 10396 (Stadtarchiv Lemgo); Koordinate: OpenStreetMap über OpenCage" URI="geo:52.028550,8.881389"/>
+    <NamedEntityTag ID="ORT_4492_s" TYPE="location" LABEL="Rintelner Straße" DESCRIPTION="nur Straße; Straße laut Adreßbuch 1949, Bib 10398 (Stadtarchiv Lemgo); Koordinate: OpenStreetMap über OpenCage" URI="geo:52.064571,8.909396"/>
+    <NamedEntityTag ID="ORT_610_s" TYPE="location" LABEL="Herforder Straße" DESCRIPTION="nur Straße; Straße laut Häuserverzeichnis Bib 6312 (Stadtarchiv Lemgo); Koordinate: OpenStreetMap über OpenCage" URI="geo:52.028550,8.881389"/>
+    <NamedEntityTag ID="ORT_845_h_RB137k" TYPE="location" LABEL="Liemer Weg 95" DESCRIPTION="hausgenau über die Grundnummer (R. B. 137k → 95); R. B. 137k = Liemer Weg 95 laut Häuserverzeichnis Bib 6312 (Stadtarchiv Lemgo); Koordinate: OpenStreetMap über OpenCage" URI="geo:52.026199,8.860188"/>
+    <NamedEntityTag ID="ORT_847_s" TYPE="location" LABEL="Liemer Weg" DESCRIPTION="nur Straße; Straße laut Häuserverzeichnis Bib 6312 (Stadtarchiv Lemgo); Koordinate: OpenStreetMap über OpenCage" URI="geo:52.027597,8.880756"/>
+    <NamedEntityTag ID="ORT_849_h_RB136" TYPE="location" LABEL="Liemer Weg 104" DESCRIPTION="hausgenau; R. B. 136 = Liemer Weg 104 laut Häuserverzeichnis Bib 6312 (Stadtarchiv Lemgo); Koordinate: OpenStreetMap über OpenCage" URI="geo:52.026371,8.858543"/>
+    <NamedEntityTag ID="ORT_851_h_RB138" TYPE="location" LABEL="Liemer Weg 109" DESCRIPTION="hausgenau; R. B. 138 = Liemer Weg 109 laut Häuserverzeichnis Bib 6312 (Stadtarchiv Lemgo); Koordinate: OpenStreetMap über OpenCage" URI="geo:52.025936,8.856892"/>
+    <NamedEntityTag ID="ORT_853_h_RB135" TYPE="location" LABEL="Liemer Weg 111" DESCRIPTION="hausgenau; R. B. 135 = Liemer Weg 111 laut Häuserverzeichnis Bib 6312 (Stadtarchiv Lemgo); Koordinate: OpenStreetMap über OpenCage" URI="geo:52.025921,8.856404"/>
+    <NamedEntityTag ID="ORT_855_h_RB139" TYPE="location" LABEL="Liemer Weg 140" DESCRIPTION="hausgenau; R. B. 139 = Liemer Weg 140 laut Häuserverzeichnis Bib 6312 (Stadtarchiv Lemgo); Koordinate: OpenStreetMap über OpenCage" URI="geo:52.025742,8.852165"/>
+    <NamedEntityTag ID="ORT_857_h_RB133" TYPE="location" LABEL="Liemer Weg 143" DESCRIPTION="hausgenau; R. B. 133 = Liemer Weg 143 laut Häuserverzeichnis Bib 6312 (Stadtarchiv Lemgo); Koordinate: OpenStreetMap über OpenCage" URI="geo:52.024840,8.849456"/>
+    <NamedEntityTag ID="ORT_860_h_NB17" TYPE="location" LABEL="Marktplatz 1" DESCRIPTION="hausgenau; N. B. 17 = Marktplatz 1 laut Häuserverzeichnis Bib 6312 (Stadtarchiv Lemgo); Koordinate: OpenStreetMap über OpenCage" URI="geo:52.028092,8.901588"/>
+    <NamedEntityTag ID="ORT_864_h_NB14" TYPE="location" LABEL="Marktplatz 3" DESCRIPTION="hausgenau; N. B. 14 = Marktplatz 3 laut Häuserverzeichnis Bib 6312 (Stadtarchiv Lemgo); Koordinate: OpenStreetMap über OpenCage" URI="geo:52.027687,8.901312"/>
+    <NamedEntityTag ID="ORT_866_h_NB13" TYPE="location" LABEL="Marktplatz 4" DESCRIPTION="hausgenau; N. B. 13 = Marktplatz 4 laut Häuserverzeichnis Bib 6312 (Stadtarchiv Lemgo); Koordinate: OpenStreetMap über OpenCage" URI="geo:52.027732,8.901001"/>
+    <NamedEntityTag ID="ORT_868_h_NB11" TYPE="location" LABEL="Marktplatz 5" DESCRIPTION="hausgenau; N. B. 11 = Marktplatz 5 laut Häuserverzeichnis Bib 6312 (Stadtarchiv Lemgo); Koordinate: OpenStreetMap über OpenCage" URI="geo:52.027984,8.900985"/>
+    <NamedEntityTag ID="ORT_898_h_NB38" TYPE="location" LABEL="Mittelstraße 13" DESCRIPTION="hausgenau; N. B. 38 = Mittelstraße 13 laut Häuserverzeichnis Bib 6312 (Stadtarchiv Lemgo); Koordinate: OpenStreetMap über OpenCage" URI="geo:52.027937,8.905112"/>
+    <NamedEntityTag ID="ORT_906_h_NB36" TYPE="location" LABEL="Mittelstraße 17" DESCRIPTION="hausgenau; N. B. 36 = Mittelstraße 17 laut Häuserverzeichnis Bib 6312 (Stadtarchiv Lemgo); Koordinate: OpenStreetMap über OpenCage" URI="geo:52.027973,8.904703"/>
+    <NamedEntityTag ID="ORT_910_h_NB35" TYPE="location" LABEL="Mittelstraße 19" DESCRIPTION="hausgenau; N. B. 35 = Mittelstraße 19 laut Häuserverzeichnis Bib 6312 (Stadtarchiv Lemgo); Koordinate: OpenStreetMap über OpenCage" URI="geo:52.028033,8.904496"/>
+    <NamedEntityTag ID="ORT_914_h_NB34" TYPE="location" LABEL="Mittelstraße 21" DESCRIPTION="hausgenau; N. B. 34 = Mittelstraße 21 laut Häuserverzeichnis Bib 6312 (Stadtarchiv Lemgo); Koordinate: OpenStreetMap über OpenCage" URI="geo:52.028053,8.904339"/>
+    <NamedEntityTag ID="ORT_922_h_NB33" TYPE="location" LABEL="Mittelstraße 25" DESCRIPTION="hausgenau; N. B. 33 = Mittelstraße 25 laut Häuserverzeichnis Bib 6312 (Stadtarchiv Lemgo); Koordinate: OpenStreetMap über OpenCage" URI="geo:52.028078,8.904059"/>
+    <NamedEntityTag ID="ORT_929_h_NB31" TYPE="location" LABEL="Mittelstraße 29" DESCRIPTION="hausgenau; N. B. 31 = Mittelstraße 29 laut Häuserverzeichnis Bib 6312 (Stadtarchiv Lemgo); Koordinate: OpenStreetMap über OpenCage" URI="geo:52.028055,8.903623"/>
+    <NamedEntityTag ID="ORT_933_h_NB30" TYPE="location" LABEL="Mittelstraße 31" DESCRIPTION="hausgenau; N. B. 30 = Mittelstraße 31 laut Häuserverzeichnis Bib 6312 (Stadtarchiv Lemgo); Koordinate: OpenStreetMap über OpenCage" URI="geo:52.028107,8.903418"/>
+    <NamedEntityTag ID="ORT_937_h_NB29" TYPE="location" LABEL="Mittelstraße 33" DESCRIPTION="hausgenau; N. B. 29 = Mittelstraße 33 laut Häuserverzeichnis Bib 6312 (Stadtarchiv Lemgo); Koordinate: OpenStreetMap über OpenCage" URI="geo:52.028112,8.903181"/>
+    <NamedEntityTag ID="ORT_943_h_NB28" TYPE="location" LABEL="Mittelstraße 37" DESCRIPTION="hausgenau; N. B. 28 = Mittelstraße 37 laut Häuserverzeichnis Bib 6312 (Stadtarchiv Lemgo); Koordinate: OpenStreetMap über OpenCage" URI="geo:52.028113,8.902929"/>
+    <NamedEntityTag ID="ORT_947_h_NB27" TYPE="location" LABEL="Mittelstraße 39" DESCRIPTION="hausgenau; N. B. 27 = Mittelstraße 39 laut Häuserverzeichnis Bib 6312 (Stadtarchiv Lemgo); Koordinate: OpenStreetMap über OpenCage" URI="geo:52.028155,8.902831"/>
+    <NamedEntityTag ID="ORT_951_h_NB26" TYPE="location" LABEL="Mittelstraße 41" DESCRIPTION="hausgenau; N. B. 26 = Mittelstraße 41 laut Häuserverzeichnis Bib 6312 (Stadtarchiv Lemgo); Koordinate: OpenStreetMap über OpenCage" URI="geo:52.028168,8.902674"/>
+    <NamedEntityTag ID="ORT_955_h_NB25b" TYPE="location" LABEL="Mittelstraße 43" DESCRIPTION="hausgenau; N. B. 25b = Mittelstraße 43 laut Häuserverzeichnis Bib 6312 (Stadtarchiv Lemgo); Koordinate: OpenStreetMap über OpenCage" URI="geo:52.028204,8.902489"/>
+    <NamedEntityTag ID="ORT_959_h_NB25a" TYPE="location" LABEL="Mittelstraße 45" DESCRIPTION="hausgenau; N. B. 25a = Mittelstraße 45 laut Häuserverzeichnis Bib 6312 (Stadtarchiv Lemgo); Koordinate: OpenStreetMap über OpenCage" URI="geo:52.028214,8.902400"/>
+    <NamedEntityTag ID="ORT_961_h_NB24" TYPE="location" LABEL="Mittelstraße 47" DESCRIPTION="hausgenau; N. B. 24 = Mittelstraße 47 laut Häuserverzeichnis Bib 6312 (Stadtarchiv Lemgo); Koordinate: OpenStreetMap über OpenCage" URI="geo:52.028225,8.902316"/>
+    <NamedEntityTag ID="ORT_969_h_NB22" TYPE="location" LABEL="Mittelstraße 51" DESCRIPTION="hausgenau; N. B. 22 = Mittelstraße 51 laut Häuserverzeichnis Bib 6312 (Stadtarchiv Lemgo); Koordinate: OpenStreetMap über OpenCage" URI="geo:52.028246,8.902119"/>
+    <NamedEntityTag ID="ORT_971_h_NB21" TYPE="location" LABEL="Mittelstraße 53" DESCRIPTION="hausgenau; N. B. 21 = Mittelstraße 53 laut Häuserverzeichnis Bib 6312 (Stadtarchiv Lemgo); Koordinate: OpenStreetMap über OpenCage" URI="geo:52.028254,8.902032"/>
+    <NamedEntityTag ID="ORT_975_h_NB20" TYPE="location" LABEL="Mittelstraße 55" DESCRIPTION="hausgenau; N. B. 20 = Mittelstraße 55 laut Häuserverzeichnis Bib 6312 (Stadtarchiv Lemgo); Koordinate: OpenStreetMap über OpenCage" URI="geo:52.028260,8.901964"/>
+    <NamedEntityTag ID="ORT_983_h_NB18" TYPE="location" LABEL="Mittelstraße 59" DESCRIPTION="hausgenau; N. B. 18 = Mittelstraße 59 laut Häuserverzeichnis Bib 6312 (Stadtarchiv Lemgo); Koordinate: OpenStreetMap über OpenCage" URI="geo:52.028270,8.901772"/>
+    <OtherTag ID="CERTAINTY_HOUSE_LEVEL" TYPE="certainty" LABEL="HOUSE_LEVEL"/>
+    <OtherTag ID="CERTAINTY_STREET_LEVEL" TYPE="certainty" LABEL="STREET_LEVEL"/>
+  </Tags>
+  <Layout>
+    <Page ID="seite_096" PRINTED_IMG_NR="86" PHYSICAL_IMG_NR="96" WIDTH="2314" HEIGHT="3060"
+          ACCURACY="98.0">
+      <PrintSpace HPOS="0" VPOS="0" WIDTH="2314" HEIGHT="3060">
+      <TextBlock ID="eintrag_0" HPOS="850" VPOS="397" WIDTH="1" HEIGHT="60">
+        <TextLine ID="e0_ort" HPOS="850" VPOS="397" WIDTH="1" HEIGHT="60">
+          <String ID="s_e0_ort" CONTENT="Stadt Lemgo" HPOS="850" VPOS="397" WIDTH="1" HEIGHT="60" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_1" TAGREFS="ORT_610_s CERTAINTY_STREET_LEVEL" HPOS="783" VPOS="487" WIDTH="441" HEIGHT="46">
+        <TextLine ID="e1_ort" HPOS="783" VPOS="487" WIDTH="1" HEIGHT="46">
+          <String ID="s_e1_ort" CONTENT="Stadt Lemgo" HPOS="783" VPOS="487" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e1_strasse" HPOS="783" VPOS="487" WIDTH="1" HEIGHT="46">
+          <String ID="s_e1_strasse" CONTENT="Liemerthurm" HPOS="783" VPOS="487" WIDTH="1" HEIGHT="46" WC="0.60" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e1_bauerschaft" HPOS="783" VPOS="487" WIDTH="1" HEIGHT="46">
+          <String ID="s_e1_bauerschaft" CONTENT="R. B." HPOS="783" VPOS="487" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e1_hausnr" HPOS="783" VPOS="487" WIDTH="1" HEIGHT="46">
+          <String ID="s_e1_hausnr" CONTENT="119" HPOS="783" VPOS="487" WIDTH="1" HEIGHT="46" WC="0.50" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e1_eigentuemer" HPOS="783" VPOS="487" WIDTH="1" HEIGHT="46">
+          <String ID="s_e1_eigentuemer" CONTENT="F. Schwabedissen, Welstorf b. Kirchhde" HPOS="783" VPOS="487" WIDTH="1" HEIGHT="46" WC="0.80" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e1_nachname" HPOS="783" VPOS="489" WIDTH="138" HEIGHT="42">
+          <String ID="s_e1_nachname" CONTENT="Pankoke" HPOS="783" VPOS="489" WIDTH="138" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e1_vorname" HPOS="935" VPOS="487" WIDTH="149" HEIGHT="46">
+          <String ID="s_e1_vorname" CONTENT="Wilhelm" HPOS="935" VPOS="487" WIDTH="149" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e1_beruf" HPOS="1095" VPOS="487" WIDTH="129" HEIGHT="46">
+          <String ID="s_e1_beruf" CONTENT="Pächter." HPOS="1095" VPOS="487" WIDTH="129" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_2" TAGREFS="ORT_610_s CERTAINTY_STREET_LEVEL" HPOS="783" VPOS="520" WIDTH="469" HEIGHT="57">
+        <TextLine ID="e2_ort" HPOS="783" VPOS="520" WIDTH="1" HEIGHT="55">
+          <String ID="s_e2_ort" CONTENT="Stadt Lemgo" HPOS="783" VPOS="520" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e2_strasse" HPOS="783" VPOS="520" WIDTH="1" HEIGHT="55">
+          <String ID="s_e2_strasse" CONTENT="Liemerthurm" HPOS="783" VPOS="520" WIDTH="1" HEIGHT="55" WC="0.60" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e2_bauerschaft" HPOS="783" VPOS="520" WIDTH="1" HEIGHT="55">
+          <String ID="s_e2_bauerschaft" CONTENT="R. B." HPOS="783" VPOS="520" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e2_hausnr" HPOS="783" VPOS="520" WIDTH="1" HEIGHT="55">
+          <String ID="s_e2_hausnr" CONTENT="119" HPOS="783" VPOS="520" WIDTH="1" HEIGHT="55" WC="0.50" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e2_eigentuemer" HPOS="783" VPOS="520" WIDTH="1" HEIGHT="55">
+          <String ID="s_e2_eigentuemer" CONTENT="F. Schwabedissen, Welstorf b. Kirchhde" HPOS="783" VPOS="520" WIDTH="1" HEIGHT="55" WC="0.80" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e2_nachname" HPOS="783" VPOS="523" WIDTH="157" HEIGHT="54">
+          <String ID="s_e2_nachname" CONTENT="Kinsgraf" HPOS="783" VPOS="523" WIDTH="157" HEIGHT="54" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e2_vorname" HPOS="955" VPOS="527" WIDTH="101" HEIGHT="48">
+          <String ID="s_e2_vorname" CONTENT="Ernst" HPOS="955" VPOS="527" WIDTH="101" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e2_beruf" HPOS="1070" VPOS="520" WIDTH="182" HEIGHT="55">
+          <String ID="s_e2_beruf" CONTENT="Tagelöhner." HPOS="1070" VPOS="520" WIDTH="182" HEIGHT="55" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_3" HPOS="874" VPOS="592" WIDTH="1" HEIGHT="62">
+        <TextLine ID="e3_ort" HPOS="874" VPOS="592" WIDTH="1" HEIGHT="62">
+          <String ID="s_e3_ort" CONTENT="Stadt Lemgo" HPOS="874" VPOS="592" WIDTH="1" HEIGHT="62" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_4" TAGREFS="ORT_847_s CERTAINTY_STREET_LEVEL" HPOS="719" VPOS="644" WIDTH="470" HEIGHT="51">
+        <TextLine ID="e4_ort" HPOS="719" VPOS="644" WIDTH="1" HEIGHT="50">
+          <String ID="s_e4_ort" CONTENT="Stadt Lemgo" HPOS="719" VPOS="644" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e4_strasse" HPOS="719" VPOS="644" WIDTH="1" HEIGHT="50">
+          <String ID="s_e4_strasse" CONTENT="Liemerweg" HPOS="719" VPOS="644" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e4_bauerschaft" HPOS="719" VPOS="644" WIDTH="1" HEIGHT="50">
+          <String ID="s_e4_bauerschaft" CONTENT="R. B." HPOS="719" VPOS="644" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e4_hausnr" HPOS="719" VPOS="646" WIDTH="31" HEIGHT="47">
+          <String ID="s_e4_hausnr" CONTENT="132" HPOS="719" VPOS="646" WIDTH="31" HEIGHT="47" WC="0.50" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e4_nachname" HPOS="785" VPOS="647" WIDTH="126" HEIGHT="46">
+          <String ID="s_e4_nachname" CONTENT="Jasper" HPOS="785" VPOS="647" WIDTH="126" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e4_vorname" HPOS="924" VPOS="646" WIDTH="154" HEIGHT="49">
+          <String ID="s_e4_vorname" CONTENT="Wilhelm" HPOS="924" VPOS="646" WIDTH="154" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e4_beruf" HPOS="1095" VPOS="644" WIDTH="94" HEIGHT="50">
+          <String ID="s_e4_beruf" CONTENT="Ziegler" HPOS="1095" VPOS="644" WIDTH="94" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_5" TAGREFS="ORT_857_h_RB133 CERTAINTY_HOUSE_LEVEL" HPOS="715" VPOS="684" WIDTH="504" HEIGHT="45">
+        <TextLine ID="e5_ort" HPOS="715" VPOS="684" WIDTH="1" HEIGHT="45">
+          <String ID="s_e5_ort" CONTENT="Stadt Lemgo" HPOS="715" VPOS="684" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e5_strasse" HPOS="715" VPOS="684" WIDTH="1" HEIGHT="45">
+          <String ID="s_e5_strasse" CONTENT="Liemerweg" HPOS="715" VPOS="684" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e5_bauerschaft" HPOS="715" VPOS="684" WIDTH="1" HEIGHT="45">
+          <String ID="s_e5_bauerschaft" CONTENT="R. B." HPOS="715" VPOS="684" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e5_hausnr" HPOS="715" VPOS="684" WIDTH="37" HEIGHT="44">
+          <String ID="s_e5_hausnr" CONTENT="133" HPOS="715" VPOS="684" WIDTH="37" HEIGHT="44" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e5_nachname" HPOS="787" VPOS="684" WIDTH="131" HEIGHT="44">
+          <String ID="s_e5_nachname" CONTENT="Reineke" HPOS="787" VPOS="684" WIDTH="131" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e5_vorname" HPOS="931" VPOS="684" WIDTH="155" HEIGHT="45">
+          <String ID="s_e5_vorname" CONTENT="Friedrich" HPOS="931" VPOS="684" WIDTH="155" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e5_beruf" HPOS="1098" VPOS="684" WIDTH="121" HEIGHT="45">
+          <String ID="s_e5_beruf" CONTENT="Ziegler." HPOS="1098" VPOS="684" WIDTH="121" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_6" TAGREFS="ORT_853_h_RB135 CERTAINTY_HOUSE_LEVEL" HPOS="715" VPOS="719" WIDTH="536" HEIGHT="47">
+        <TextLine ID="e6_ort" HPOS="715" VPOS="719" WIDTH="1" HEIGHT="46">
+          <String ID="s_e6_ort" CONTENT="Stadt Lemgo" HPOS="715" VPOS="719" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e6_strasse" HPOS="715" VPOS="719" WIDTH="1" HEIGHT="46">
+          <String ID="s_e6_strasse" CONTENT="Liemerweg" HPOS="715" VPOS="719" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e6_bauerschaft" HPOS="715" VPOS="719" WIDTH="1" HEIGHT="46">
+          <String ID="s_e6_bauerschaft" CONTENT="R. B." HPOS="715" VPOS="719" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e6_hausnr" HPOS="715" VPOS="719" WIDTH="38" HEIGHT="46">
+          <String ID="s_e6_hausnr" CONTENT="135" HPOS="715" VPOS="719" WIDTH="38" HEIGHT="46" WC="0.85" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e6_nachname" HPOS="788" VPOS="719" WIDTH="148" HEIGHT="46">
+          <String ID="s_e6_nachname" CONTENT="Prüßner" HPOS="788" VPOS="719" WIDTH="148" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e6_vorname" HPOS="952" VPOS="720" WIDTH="146" HEIGHT="46">
+          <String ID="s_e6_vorname" CONTENT="Wilhelm" HPOS="952" VPOS="720" WIDTH="146" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e6_beruf" HPOS="1113" VPOS="719" WIDTH="138" HEIGHT="46">
+          <String ID="s_e6_beruf" CONTENT="Arbeiter." HPOS="1113" VPOS="719" WIDTH="138" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_7" TAGREFS="ORT_849_h_RB136 CERTAINTY_HOUSE_LEVEL" HPOS="719" VPOS="756" WIDTH="575" HEIGHT="46">
+        <TextLine ID="e7_ort" HPOS="719" VPOS="756" WIDTH="1" HEIGHT="44">
+          <String ID="s_e7_ort" CONTENT="Stadt Lemgo" HPOS="719" VPOS="756" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e7_strasse" HPOS="719" VPOS="756" WIDTH="1" HEIGHT="44">
+          <String ID="s_e7_strasse" CONTENT="Liemerweg" HPOS="719" VPOS="756" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e7_bauerschaft" HPOS="719" VPOS="756" WIDTH="1" HEIGHT="44">
+          <String ID="s_e7_bauerschaft" CONTENT="R. B." HPOS="719" VPOS="756" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e7_hausnr" HPOS="719" VPOS="763" WIDTH="30" HEIGHT="39">
+          <String ID="s_e7_hausnr" CONTENT="136" HPOS="719" VPOS="763" WIDTH="30" HEIGHT="39" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e7_nachname" HPOS="785" VPOS="763" WIDTH="117" HEIGHT="38">
+          <String ID="s_e7_nachname" CONTENT="Dröge" HPOS="785" VPOS="763" WIDTH="117" HEIGHT="38" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e7_vorname" HPOS="914" VPOS="763" WIDTH="155" HEIGHT="38">
+          <String ID="s_e7_vorname" CONTENT="Friedrich" HPOS="914" VPOS="763" WIDTH="155" HEIGHT="38" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e7_beruf" HPOS="1084" VPOS="756" WIDTH="210" HEIGHT="44">
+          <String ID="s_e7_beruf" CONTENT="Ziegelmeister." HPOS="1084" VPOS="756" WIDTH="210" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_8" TAGREFS="ORT_849_h_RB136 CERTAINTY_HOUSE_LEVEL" HPOS="785" VPOS="794" WIDTH="574" HEIGHT="46">
+        <TextLine ID="e8_ort" HPOS="785" VPOS="794" WIDTH="1" HEIGHT="46">
+          <String ID="s_e8_ort" CONTENT="Stadt Lemgo" HPOS="785" VPOS="794" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e8_strasse" HPOS="785" VPOS="794" WIDTH="1" HEIGHT="46">
+          <String ID="s_e8_strasse" CONTENT="Liemerweg" HPOS="785" VPOS="794" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e8_bauerschaft" HPOS="785" VPOS="794" WIDTH="1" HEIGHT="46">
+          <String ID="s_e8_bauerschaft" CONTENT="R. B." HPOS="785" VPOS="794" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e8_hausnr" HPOS="785" VPOS="794" WIDTH="1" HEIGHT="46">
+          <String ID="s_e8_hausnr" CONTENT="136" HPOS="785" VPOS="794" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e8_nachname" HPOS="785" VPOS="795" WIDTH="174" HEIGHT="44">
+          <String ID="s_e8_nachname" CONTENT="Wehmeier" HPOS="785" VPOS="795" WIDTH="174" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e8_vorname" HPOS="971" VPOS="799" WIDTH="167" HEIGHT="41">
+          <String ID="s_e8_vorname" CONTENT="Hermann" HPOS="971" VPOS="799" WIDTH="167" HEIGHT="41" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e8_beruf" HPOS="1151" VPOS="794" WIDTH="208" HEIGHT="46">
+          <String ID="s_e8_beruf" CONTENT="Ziegelmeister." HPOS="1151" VPOS="794" WIDTH="208" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_9" TAGREFS="ORT_845_h_RB137k CERTAINTY_HOUSE_LEVEL" HPOS="719" VPOS="829" WIDTH="515" HEIGHT="48">
+        <TextLine ID="e9_ort" HPOS="719" VPOS="829" WIDTH="1" HEIGHT="47">
+          <String ID="s_e9_ort" CONTENT="Stadt Lemgo" HPOS="719" VPOS="829" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e9_strasse" HPOS="719" VPOS="829" WIDTH="1" HEIGHT="47">
+          <String ID="s_e9_strasse" CONTENT="Liemerweg" HPOS="719" VPOS="829" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e9_bauerschaft" HPOS="719" VPOS="829" WIDTH="1" HEIGHT="47">
+          <String ID="s_e9_bauerschaft" CONTENT="R. B." HPOS="719" VPOS="829" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e9_hausnr" HPOS="719" VPOS="831" WIDTH="39" HEIGHT="42">
+          <String ID="s_e9_hausnr" CONTENT="137" HPOS="719" VPOS="831" WIDTH="39" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e9_nachname" HPOS="792" VPOS="833" WIDTH="152" HEIGHT="42">
+          <String ID="s_e9_nachname" CONTENT="Prüßner" HPOS="792" VPOS="833" WIDTH="152" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e9_vorname" HPOS="958" VPOS="829" WIDTH="146" HEIGHT="47">
+          <String ID="s_e9_vorname" CONTENT="Heinrich" HPOS="958" VPOS="829" WIDTH="146" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e9_beruf" HPOS="1120" VPOS="831" WIDTH="114" HEIGHT="46">
+          <String ID="s_e9_beruf" CONTENT="Ziegler." HPOS="1120" VPOS="831" WIDTH="114" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_10" TAGREFS="ORT_851_h_RB138 CERTAINTY_HOUSE_LEVEL" HPOS="717" VPOS="875" WIDTH="510" HEIGHT="38">
+        <TextLine ID="e10_ort" HPOS="717" VPOS="875" WIDTH="1" HEIGHT="38">
+          <String ID="s_e10_ort" CONTENT="Stadt Lemgo" HPOS="717" VPOS="875" WIDTH="1" HEIGHT="38" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e10_strasse" HPOS="717" VPOS="875" WIDTH="1" HEIGHT="38">
+          <String ID="s_e10_strasse" CONTENT="Liemerweg" HPOS="717" VPOS="875" WIDTH="1" HEIGHT="38" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e10_bauerschaft" HPOS="717" VPOS="875" WIDTH="1" HEIGHT="38">
+          <String ID="s_e10_bauerschaft" CONTENT="R. B." HPOS="717" VPOS="875" WIDTH="1" HEIGHT="38" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e10_hausnr" HPOS="717" VPOS="875" WIDTH="31" HEIGHT="38">
+          <String ID="s_e10_hausnr" CONTENT="138" HPOS="717" VPOS="875" WIDTH="31" HEIGHT="38" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e10_nachname" HPOS="784" VPOS="875" WIDTH="113" HEIGHT="38">
+          <String ID="s_e10_nachname" CONTENT="Weege" HPOS="784" VPOS="875" WIDTH="113" HEIGHT="38" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e10_vorname" HPOS="910" VPOS="875" WIDTH="90" HEIGHT="38">
+          <String ID="s_e10_vorname" CONTENT="Fritz" HPOS="910" VPOS="875" WIDTH="90" HEIGHT="38" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e10_beruf" HPOS="1012" VPOS="875" WIDTH="215" HEIGHT="38">
+          <String ID="s_e10_beruf" CONTENT="Ziegelmeister." HPOS="1012" VPOS="875" WIDTH="215" HEIGHT="38" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_11" TAGREFS="ORT_851_h_RB138 CERTAINTY_HOUSE_LEVEL" HPOS="788" VPOS="902" WIDTH="373" HEIGHT="48">
+        <TextLine ID="e11_ort" HPOS="788" VPOS="902" WIDTH="1" HEIGHT="48">
+          <String ID="s_e11_ort" CONTENT="Stadt Lemgo" HPOS="788" VPOS="902" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e11_strasse" HPOS="788" VPOS="902" WIDTH="1" HEIGHT="48">
+          <String ID="s_e11_strasse" CONTENT="Liemerweg" HPOS="788" VPOS="902" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e11_bauerschaft" HPOS="788" VPOS="902" WIDTH="1" HEIGHT="48">
+          <String ID="s_e11_bauerschaft" CONTENT="R. B." HPOS="788" VPOS="902" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e11_hausnr" HPOS="788" VPOS="902" WIDTH="1" HEIGHT="48">
+          <String ID="s_e11_hausnr" CONTENT="138" HPOS="788" VPOS="902" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e11_nachname" HPOS="788" VPOS="903" WIDTH="86" HEIGHT="47">
+          <String ID="s_e11_nachname" CONTENT="Hüls" HPOS="788" VPOS="903" WIDTH="86" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e11_vorname" HPOS="887" VPOS="902" WIDTH="274" HEIGHT="48">
+          <String ID="s_e11_vorname" CONTENT="Wilhelm Ziegler." HPOS="887" VPOS="902" WIDTH="274" HEIGHT="48" WC="0.90" TAGREFS="SP_vorname"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_12" TAGREFS="ORT_851_h_RB138 CERTAINTY_HOUSE_LEVEL" HPOS="788" VPOS="939" WIDTH="458" HEIGHT="46">
+        <TextLine ID="e12_ort" HPOS="788" VPOS="939" WIDTH="1" HEIGHT="46">
+          <String ID="s_e12_ort" CONTENT="Stadt Lemgo" HPOS="788" VPOS="939" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e12_strasse" HPOS="788" VPOS="939" WIDTH="1" HEIGHT="46">
+          <String ID="s_e12_strasse" CONTENT="Liemerweg" HPOS="788" VPOS="939" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e12_bauerschaft" HPOS="788" VPOS="939" WIDTH="1" HEIGHT="46">
+          <String ID="s_e12_bauerschaft" CONTENT="R. B." HPOS="788" VPOS="939" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e12_hausnr" HPOS="788" VPOS="939" WIDTH="1" HEIGHT="46">
+          <String ID="s_e12_hausnr" CONTENT="138" HPOS="788" VPOS="939" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e12_nachname" HPOS="788" VPOS="939" WIDTH="189" HEIGHT="46">
+          <String ID="s_e12_nachname" CONTENT="Mühlmeier" HPOS="788" VPOS="939" WIDTH="189" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e12_vorname" HPOS="989" VPOS="940" WIDTH="123" HEIGHT="45">
+          <String ID="s_e12_vorname" CONTENT="Simon" HPOS="989" VPOS="940" WIDTH="123" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e12_beruf" HPOS="1128" VPOS="939" WIDTH="118" HEIGHT="46">
+          <String ID="s_e12_beruf" CONTENT="Ziegler." HPOS="1128" VPOS="939" WIDTH="118" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_13" TAGREFS="ORT_855_h_RB139 CERTAINTY_HOUSE_LEVEL" HPOS="783" VPOS="1011" WIDTH="495" HEIGHT="52">
+        <TextLine ID="e13_ort" HPOS="783" VPOS="1011" WIDTH="1" HEIGHT="52">
+          <String ID="s_e13_ort" CONTENT="Stadt Lemgo" HPOS="783" VPOS="1011" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e13_strasse" HPOS="783" VPOS="1011" WIDTH="1" HEIGHT="52">
+          <String ID="s_e13_strasse" CONTENT="Liemerweg" HPOS="783" VPOS="1011" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e13_bauerschaft" HPOS="783" VPOS="1011" WIDTH="1" HEIGHT="52">
+          <String ID="s_e13_bauerschaft" CONTENT="R. B." HPOS="783" VPOS="1011" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e13_hausnr" HPOS="783" VPOS="1011" WIDTH="1" HEIGHT="52">
+          <String ID="s_e13_hausnr" CONTENT="139" HPOS="783" VPOS="1011" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e13_eigentuemer" HPOS="783" VPOS="1011" WIDTH="1" HEIGHT="52">
+          <String ID="s_e13_eigentuemer" CONTENT="Wwe. Radau." HPOS="783" VPOS="1011" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e13_nachname" HPOS="783" VPOS="1011" WIDTH="188" HEIGHT="49">
+          <String ID="s_e13_nachname" CONTENT="Pielemeier" HPOS="783" VPOS="1011" WIDTH="188" HEIGHT="49" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e13_vorname" HPOS="984" VPOS="1013" WIDTH="163" HEIGHT="49">
+          <String ID="s_e13_vorname" CONTENT="Hermann" HPOS="984" VPOS="1013" WIDTH="163" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e13_beruf" HPOS="1162" VPOS="1011" WIDTH="116" HEIGHT="52">
+          <String ID="s_e13_beruf" CONTENT="Ziegler." HPOS="1162" VPOS="1011" WIDTH="116" HEIGHT="52" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_14" TAGREFS="ORT_855_h_RB139 CERTAINTY_HOUSE_LEVEL" HPOS="787" VPOS="1048" WIDTH="414" HEIGHT="49">
+        <TextLine ID="e14_ort" HPOS="787" VPOS="1048" WIDTH="1" HEIGHT="49">
+          <String ID="s_e14_ort" CONTENT="Stadt Lemgo" HPOS="787" VPOS="1048" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e14_strasse" HPOS="787" VPOS="1048" WIDTH="1" HEIGHT="49">
+          <String ID="s_e14_strasse" CONTENT="Liemerweg" HPOS="787" VPOS="1048" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e14_bauerschaft" HPOS="787" VPOS="1048" WIDTH="1" HEIGHT="49">
+          <String ID="s_e14_bauerschaft" CONTENT="R. B." HPOS="787" VPOS="1048" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e14_hausnr" HPOS="787" VPOS="1048" WIDTH="1" HEIGHT="49">
+          <String ID="s_e14_hausnr" CONTENT="139" HPOS="787" VPOS="1048" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e14_eigentuemer" HPOS="787" VPOS="1048" WIDTH="1" HEIGHT="49">
+          <String ID="s_e14_eigentuemer" CONTENT="Wwe. Radau." HPOS="787" VPOS="1048" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e14_nachname" HPOS="787" VPOS="1049" WIDTH="130" HEIGHT="47">
+          <String ID="s_e14_nachname" CONTENT="Schäfer" HPOS="787" VPOS="1049" WIDTH="130" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e14_vorname" HPOS="930" VPOS="1049" WIDTH="143" HEIGHT="47">
+          <String ID="s_e14_vorname" CONTENT="Heinrich" HPOS="930" VPOS="1049" WIDTH="143" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e14_beruf" HPOS="1087" VPOS="1048" WIDTH="114" HEIGHT="49">
+          <String ID="s_e14_beruf" CONTENT="Ziegler." HPOS="1087" VPOS="1048" WIDTH="114" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_15" TAGREFS="ORT_2104_s CERTAINTY_STREET_LEVEL" HPOS="719" VPOS="1084" WIDTH="507" HEIGHT="53">
+        <TextLine ID="e15_ort" HPOS="719" VPOS="1084" WIDTH="1" HEIGHT="50">
+          <String ID="s_e15_ort" CONTENT="Stadt Lemgo" HPOS="719" VPOS="1084" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e15_strasse" HPOS="719" VPOS="1084" WIDTH="1" HEIGHT="50">
+          <String ID="s_e15_strasse" CONTENT="Liemerweg" HPOS="719" VPOS="1084" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e15_bauerschaft" HPOS="719" VPOS="1084" WIDTH="1" HEIGHT="50">
+          <String ID="s_e15_bauerschaft" CONTENT="R. B." HPOS="719" VPOS="1084" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e15_hausnr" HPOS="719" VPOS="1086" WIDTH="33" HEIGHT="46">
+          <String ID="s_e15_hausnr" CONTENT="140" HPOS="719" VPOS="1086" WIDTH="33" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e15_nachname" HPOS="789" VPOS="1087" WIDTH="131" HEIGHT="50">
+          <String ID="s_e15_nachname" CONTENT="Althoff" HPOS="789" VPOS="1087" WIDTH="131" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e15_vorname" HPOS="935" VPOS="1084" WIDTH="157" HEIGHT="50">
+          <String ID="s_e15_vorname" CONTENT="Wilhelm" HPOS="935" VPOS="1084" WIDTH="157" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e15_beruf" HPOS="1110" VPOS="1089" WIDTH="116" HEIGHT="47">
+          <String ID="s_e15_beruf" CONTENT="Ziegler." HPOS="1110" VPOS="1089" WIDTH="116" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_16" TAGREFS="ORT_2104_s CERTAINTY_STREET_LEVEL" HPOS="787" VPOS="1160" WIDTH="402" HEIGHT="45">
+        <TextLine ID="e16_ort" HPOS="787" VPOS="1160" WIDTH="1" HEIGHT="45">
+          <String ID="s_e16_ort" CONTENT="Stadt Lemgo" HPOS="787" VPOS="1160" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e16_strasse" HPOS="787" VPOS="1160" WIDTH="1" HEIGHT="45">
+          <String ID="s_e16_strasse" CONTENT="Liemerweg" HPOS="787" VPOS="1160" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e16_bauerschaft" HPOS="787" VPOS="1160" WIDTH="1" HEIGHT="45">
+          <String ID="s_e16_bauerschaft" CONTENT="R. B." HPOS="787" VPOS="1160" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e16_hausnr" HPOS="787" VPOS="1160" WIDTH="1" HEIGHT="45">
+          <String ID="s_e16_hausnr" CONTENT="141" HPOS="787" VPOS="1160" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e16_eigentuemer" HPOS="787" VPOS="1160" WIDTH="1" HEIGHT="45">
+          <String ID="s_e16_eigentuemer" CONTENT="Wwe. Luise Reinke, Düsseldorf" HPOS="787" VPOS="1160" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e16_nachname" HPOS="787" VPOS="1164" WIDTH="168" HEIGHT="41">
+          <String ID="s_e16_nachname" CONTENT="Branding" HPOS="787" VPOS="1164" WIDTH="168" HEIGHT="41" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e16_vorname" HPOS="967" VPOS="1160" WIDTH="88" HEIGHT="45">
+          <String ID="s_e16_vorname" CONTENT="Karl" HPOS="967" VPOS="1160" WIDTH="88" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e16_beruf" HPOS="1071" VPOS="1160" WIDTH="118" HEIGHT="45">
+          <String ID="s_e16_beruf" CONTENT="Ziegler." HPOS="1071" VPOS="1160" WIDTH="118" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_17" TAGREFS="ORT_2104_s CERTAINTY_STREET_LEVEL" HPOS="788" VPOS="1203" WIDTH="408" HEIGHT="42">
+        <TextLine ID="e17_ort" HPOS="788" VPOS="1203" WIDTH="1" HEIGHT="42">
+          <String ID="s_e17_ort" CONTENT="Stadt Lemgo" HPOS="788" VPOS="1203" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e17_strasse" HPOS="788" VPOS="1203" WIDTH="1" HEIGHT="42">
+          <String ID="s_e17_strasse" CONTENT="Liemerweg" HPOS="788" VPOS="1203" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e17_bauerschaft" HPOS="788" VPOS="1203" WIDTH="1" HEIGHT="42">
+          <String ID="s_e17_bauerschaft" CONTENT="R. B." HPOS="788" VPOS="1203" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e17_hausnr" HPOS="788" VPOS="1203" WIDTH="1" HEIGHT="42">
+          <String ID="s_e17_hausnr" CONTENT="141" HPOS="788" VPOS="1203" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e17_eigentuemer" HPOS="788" VPOS="1203" WIDTH="1" HEIGHT="42">
+          <String ID="s_e17_eigentuemer" CONTENT="Wwe. Luise Reinke, Düsseldorf" HPOS="788" VPOS="1203" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e17_nachname" HPOS="788" VPOS="1203" WIDTH="122" HEIGHT="42">
+          <String ID="s_e17_nachname" CONTENT="Reuter" HPOS="788" VPOS="1203" WIDTH="122" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e17_vorname" HPOS="922" VPOS="1203" WIDTH="142" HEIGHT="40">
+          <String ID="s_e17_vorname" CONTENT="Heinrich" HPOS="922" VPOS="1203" WIDTH="142" HEIGHT="40" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e17_beruf" HPOS="1078" VPOS="1203" WIDTH="118" HEIGHT="38">
+          <String ID="s_e17_beruf" CONTENT="Ziegler." HPOS="1078" VPOS="1203" WIDTH="118" HEIGHT="38" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_18" TAGREFS="ORT_2104_s CERTAINTY_STREET_LEVEL" HPOS="720" VPOS="1231" WIDTH="469" HEIGHT="47">
+        <TextLine ID="e18_ort" HPOS="720" VPOS="1231" WIDTH="1" HEIGHT="45">
+          <String ID="s_e18_ort" CONTENT="Stadt Lemgo" HPOS="720" VPOS="1231" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e18_strasse" HPOS="720" VPOS="1231" WIDTH="1" HEIGHT="45">
+          <String ID="s_e18_strasse" CONTENT="Liemerweg" HPOS="720" VPOS="1231" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e18_bauerschaft" HPOS="720" VPOS="1231" WIDTH="1" HEIGHT="45">
+          <String ID="s_e18_bauerschaft" CONTENT="R. B." HPOS="720" VPOS="1231" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e18_hausnr" HPOS="720" VPOS="1233" WIDTH="37" HEIGHT="45">
+          <String ID="s_e18_hausnr" CONTENT="142" HPOS="720" VPOS="1233" WIDTH="37" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e18_nachname" HPOS="794" VPOS="1235" WIDTH="94" HEIGHT="42">
+          <String ID="s_e18_nachname" CONTENT="Saak" HPOS="794" VPOS="1235" WIDTH="94" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e18_vorname" HPOS="903" VPOS="1231" WIDTH="152" HEIGHT="45">
+          <String ID="s_e18_vorname" CONTENT="Wilhelm" HPOS="903" VPOS="1231" WIDTH="152" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e18_beruf" HPOS="1071" VPOS="1235" WIDTH="118" HEIGHT="39">
+          <String ID="s_e18_beruf" CONTENT="Ziegler." HPOS="1071" VPOS="1235" WIDTH="118" HEIGHT="39" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_19" TAGREFS="ORT_2104_s CERTAINTY_STREET_LEVEL" HPOS="787" VPOS="1269" WIDTH="502" HEIGHT="51">
+        <TextLine ID="e19_ort" HPOS="787" VPOS="1269" WIDTH="1" HEIGHT="50">
+          <String ID="s_e19_ort" CONTENT="Stadt Lemgo" HPOS="787" VPOS="1269" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e19_strasse" HPOS="787" VPOS="1269" WIDTH="1" HEIGHT="50">
+          <String ID="s_e19_strasse" CONTENT="Liemerweg" HPOS="787" VPOS="1269" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e19_bauerschaft" HPOS="787" VPOS="1269" WIDTH="1" HEIGHT="50">
+          <String ID="s_e19_bauerschaft" CONTENT="R. B." HPOS="787" VPOS="1269" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e19_hausnr" HPOS="787" VPOS="1269" WIDTH="1" HEIGHT="50">
+          <String ID="s_e19_hausnr" CONTENT="142" HPOS="787" VPOS="1269" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e19_nachname" HPOS="787" VPOS="1270" WIDTH="229" HEIGHT="50">
+          <String ID="s_e19_nachname" CONTENT="Sundermann" HPOS="787" VPOS="1270" WIDTH="229" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e19_vorname" HPOS="1030" VPOS="1270" WIDTH="126" HEIGHT="48">
+          <String ID="s_e19_vorname" CONTENT="August" HPOS="1030" VPOS="1270" WIDTH="126" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e19_beruf" HPOS="1173" VPOS="1269" WIDTH="116" HEIGHT="47">
+          <String ID="s_e19_beruf" CONTENT="Ziegler." HPOS="1173" VPOS="1269" WIDTH="116" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_20" TAGREFS="ORT_2104_s CERTAINTY_STREET_LEVEL" HPOS="722" VPOS="1303" WIDTH="504" HEIGHT="50">
+        <TextLine ID="e20_ort" HPOS="722" VPOS="1303" WIDTH="1" HEIGHT="50">
+          <String ID="s_e20_ort" CONTENT="Stadt Lemgo" HPOS="722" VPOS="1303" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e20_strasse" HPOS="722" VPOS="1303" WIDTH="1" HEIGHT="50">
+          <String ID="s_e20_strasse" CONTENT="Liemerweg" HPOS="722" VPOS="1303" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e20_bauerschaft" HPOS="722" VPOS="1303" WIDTH="1" HEIGHT="50">
+          <String ID="s_e20_bauerschaft" CONTENT="R. B." HPOS="722" VPOS="1303" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e20_hausnr" HPOS="722" VPOS="1305" WIDTH="36" HEIGHT="48">
+          <String ID="s_e20_hausnr" CONTENT="144" HPOS="722" VPOS="1305" WIDTH="36" HEIGHT="48" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e20_nachname" HPOS="795" VPOS="1307" WIDTH="106" HEIGHT="45">
+          <String ID="s_e20_nachname" CONTENT="Riecke" HPOS="795" VPOS="1307" WIDTH="106" HEIGHT="45" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e20_vorname" HPOS="915" VPOS="1303" WIDTH="86" HEIGHT="50">
+          <String ID="s_e20_vorname" CONTENT="Fritz" HPOS="915" VPOS="1303" WIDTH="86" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e20_beruf" HPOS="1017" VPOS="1303" WIDTH="209" HEIGHT="49">
+          <String ID="s_e20_beruf" CONTENT="Ziegelmeister." HPOS="1017" VPOS="1303" WIDTH="209" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_21" TAGREFS="ORT_2104_s CERTAINTY_STREET_LEVEL" HPOS="791" VPOS="1339" WIDTH="462" HEIGHT="49">
+        <TextLine ID="e21_ort" HPOS="791" VPOS="1339" WIDTH="1" HEIGHT="48">
+          <String ID="s_e21_ort" CONTENT="Stadt Lemgo" HPOS="791" VPOS="1339" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e21_strasse" HPOS="791" VPOS="1339" WIDTH="1" HEIGHT="48">
+          <String ID="s_e21_strasse" CONTENT="Liemerweg" HPOS="791" VPOS="1339" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e21_bauerschaft" HPOS="791" VPOS="1339" WIDTH="1" HEIGHT="48">
+          <String ID="s_e21_bauerschaft" CONTENT="R. B." HPOS="791" VPOS="1339" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e21_hausnr" HPOS="791" VPOS="1339" WIDTH="1" HEIGHT="48">
+          <String ID="s_e21_hausnr" CONTENT="144" HPOS="791" VPOS="1339" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e21_nachname" HPOS="791" VPOS="1342" WIDTH="172" HEIGHT="45">
+          <String ID="s_e21_nachname" CONTENT="Erttmann" HPOS="791" VPOS="1342" WIDTH="172" HEIGHT="45" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e21_vorname" HPOS="980" VPOS="1339" WIDTH="145" HEIGHT="48">
+          <String ID="s_e21_vorname" CONTENT="Theodor" HPOS="980" VPOS="1339" WIDTH="145" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e21_beruf" HPOS="1139" VPOS="1340" WIDTH="114" HEIGHT="48">
+          <String ID="s_e21_beruf" CONTENT="Ziegler." HPOS="1139" VPOS="1340" WIDTH="114" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_22" TAGREFS="ORT_2104_s CERTAINTY_STREET_LEVEL" HPOS="720" VPOS="1375" WIDTH="485" HEIGHT="52">
+        <TextLine ID="e22_ort" HPOS="720" VPOS="1375" WIDTH="1" HEIGHT="51">
+          <String ID="s_e22_ort" CONTENT="Stadt Lemgo" HPOS="720" VPOS="1375" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e22_strasse" HPOS="720" VPOS="1375" WIDTH="1" HEIGHT="51">
+          <String ID="s_e22_strasse" CONTENT="Liemerweg" HPOS="720" VPOS="1375" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e22_bauerschaft" HPOS="720" VPOS="1375" WIDTH="1" HEIGHT="51">
+          <String ID="s_e22_bauerschaft" CONTENT="R. B." HPOS="720" VPOS="1375" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e22_hausnr" HPOS="720" VPOS="1376" WIDTH="35" HEIGHT="51">
+          <String ID="s_e22_hausnr" CONTENT="145" HPOS="720" VPOS="1376" WIDTH="35" HEIGHT="51" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e22_nachname" HPOS="790" VPOS="1378" WIDTH="114" HEIGHT="48">
+          <String ID="s_e22_nachname" CONTENT="Weege" HPOS="790" VPOS="1378" WIDTH="114" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e22_vorname" HPOS="919" VPOS="1375" WIDTH="153" HEIGHT="50">
+          <String ID="s_e22_vorname" CONTENT="Wilhelm" HPOS="919" VPOS="1375" WIDTH="153" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e22_beruf" HPOS="1085" VPOS="1383" WIDTH="120" HEIGHT="38">
+          <String ID="s_e22_beruf" CONTENT="Ziegler." HPOS="1085" VPOS="1383" WIDTH="120" HEIGHT="38" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_23" TAGREFS="ORT_2104_s CERTAINTY_STREET_LEVEL" HPOS="786" VPOS="1416" WIDTH="487" HEIGHT="44">
+        <TextLine ID="e23_ort" HPOS="786" VPOS="1416" WIDTH="1" HEIGHT="44">
+          <String ID="s_e23_ort" CONTENT="Stadt Lemgo" HPOS="786" VPOS="1416" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e23_strasse" HPOS="786" VPOS="1416" WIDTH="1" HEIGHT="44">
+          <String ID="s_e23_strasse" CONTENT="Liemerweg" HPOS="786" VPOS="1416" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e23_bauerschaft" HPOS="786" VPOS="1416" WIDTH="1" HEIGHT="44">
+          <String ID="s_e23_bauerschaft" CONTENT="R. B." HPOS="786" VPOS="1416" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e23_hausnr" HPOS="786" VPOS="1416" WIDTH="1" HEIGHT="44">
+          <String ID="s_e23_hausnr" CONTENT="145" HPOS="786" VPOS="1416" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e23_nachname" HPOS="786" VPOS="1416" WIDTH="183" HEIGHT="44">
+          <String ID="s_e23_nachname" CONTENT="Brockmeier" HPOS="786" VPOS="1416" WIDTH="183" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e23_vorname" HPOS="981" VPOS="1418" WIDTH="194" HEIGHT="42">
+          <String ID="s_e23_vorname" CONTENT="Wilhelmine" HPOS="981" VPOS="1418" WIDTH="194" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e23_beruf" HPOS="1187" VPOS="1420" WIDTH="86" HEIGHT="40">
+          <String ID="s_e23_beruf" CONTENT="Wwe." HPOS="1187" VPOS="1420" WIDTH="86" HEIGHT="40" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_24" TAGREFS="ORT_2104_s CERTAINTY_STREET_LEVEL" HPOS="724" VPOS="1455" WIDTH="539" HEIGHT="39">
+        <TextLine ID="e24_ort" HPOS="724" VPOS="1455" WIDTH="1" HEIGHT="39">
+          <String ID="s_e24_ort" CONTENT="Stadt Lemgo" HPOS="724" VPOS="1455" WIDTH="1" HEIGHT="39" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e24_strasse" HPOS="724" VPOS="1455" WIDTH="1" HEIGHT="39">
+          <String ID="s_e24_strasse" CONTENT="Liemerweg" HPOS="724" VPOS="1455" WIDTH="1" HEIGHT="39" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e24_bauerschaft" HPOS="724" VPOS="1455" WIDTH="1" HEIGHT="39">
+          <String ID="s_e24_bauerschaft" CONTENT="R. B." HPOS="724" VPOS="1455" WIDTH="1" HEIGHT="39" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e24_hausnr" HPOS="724" VPOS="1455" WIDTH="34" HEIGHT="38">
+          <String ID="s_e24_hausnr" CONTENT="147" HPOS="724" VPOS="1455" WIDTH="34" HEIGHT="38" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e24_nachname" HPOS="791" VPOS="1455" WIDTH="110" HEIGHT="38">
+          <String ID="s_e24_nachname" CONTENT="Adam" HPOS="791" VPOS="1455" WIDTH="110" HEIGHT="38" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e24_vorname" HPOS="911" VPOS="1455" WIDTH="125" HEIGHT="39">
+          <String ID="s_e24_vorname" CONTENT="August" HPOS="911" VPOS="1455" WIDTH="125" HEIGHT="39" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e24_beruf" HPOS="1051" VPOS="1455" WIDTH="212" HEIGHT="39">
+          <String ID="s_e24_beruf" CONTENT="Ziegelmeister." HPOS="1051" VPOS="1455" WIDTH="212" HEIGHT="39" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_25" TAGREFS="ORT_2104_s CERTAINTY_STREET_LEVEL" HPOS="723" VPOS="1487" WIDTH="538" HEIGHT="50">
+        <TextLine ID="e25_ort" HPOS="723" VPOS="1487" WIDTH="1" HEIGHT="50">
+          <String ID="s_e25_ort" CONTENT="Stadt Lemgo" HPOS="723" VPOS="1487" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e25_strasse" HPOS="723" VPOS="1487" WIDTH="1" HEIGHT="50">
+          <String ID="s_e25_strasse" CONTENT="Liemerweg" HPOS="723" VPOS="1487" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e25_bauerschaft" HPOS="723" VPOS="1487" WIDTH="1" HEIGHT="50">
+          <String ID="s_e25_bauerschaft" CONTENT="R. B." HPOS="723" VPOS="1487" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e25_hausnr" HPOS="723" VPOS="1487" WIDTH="31" HEIGHT="50">
+          <String ID="s_e25_hausnr" CONTENT="148" HPOS="723" VPOS="1487" WIDTH="31" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e25_nachname" HPOS="789" VPOS="1490" WIDTH="182" HEIGHT="47">
+          <String ID="s_e25_nachname" CONTENT="Rottmann" HPOS="789" VPOS="1490" WIDTH="182" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e25_vorname" HPOS="981" VPOS="1487" WIDTH="147" HEIGHT="50">
+          <String ID="s_e25_vorname" CONTENT="Gottlieb" HPOS="981" VPOS="1487" WIDTH="147" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e25_beruf" HPOS="1145" VPOS="1487" WIDTH="116" HEIGHT="49">
+          <String ID="s_e25_beruf" CONTENT="Ziegler." HPOS="1145" VPOS="1487" WIDTH="116" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_26" TAGREFS="ORT_2104_s CERTAINTY_STREET_LEVEL" HPOS="788" VPOS="1523" WIDTH="387" HEIGHT="46">
+        <TextLine ID="e26_ort" HPOS="788" VPOS="1523" WIDTH="1" HEIGHT="46">
+          <String ID="s_e26_ort" CONTENT="Stadt Lemgo" HPOS="788" VPOS="1523" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e26_strasse" HPOS="788" VPOS="1523" WIDTH="1" HEIGHT="46">
+          <String ID="s_e26_strasse" CONTENT="Liemerweg" HPOS="788" VPOS="1523" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e26_bauerschaft" HPOS="788" VPOS="1523" WIDTH="1" HEIGHT="46">
+          <String ID="s_e26_bauerschaft" CONTENT="R. B." HPOS="788" VPOS="1523" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e26_hausnr" HPOS="788" VPOS="1523" WIDTH="1" HEIGHT="46">
+          <String ID="s_e26_hausnr" CONTENT="148" HPOS="788" VPOS="1523" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e26_nachname" HPOS="788" VPOS="1523" WIDTH="155" HEIGHT="46">
+          <String ID="s_e26_nachname" CONTENT="Niemeier" HPOS="788" VPOS="1523" WIDTH="155" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e26_vorname" HPOS="955" VPOS="1523" WIDTH="84" HEIGHT="46">
+          <String ID="s_e26_vorname" CONTENT="Fritz" HPOS="955" VPOS="1523" WIDTH="84" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e26_beruf" HPOS="1055" VPOS="1523" WIDTH="120" HEIGHT="45">
+          <String ID="s_e26_beruf" CONTENT="Ziegler." HPOS="1055" VPOS="1523" WIDTH="120" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_27" TAGREFS="ORT_2104_s CERTAINTY_STREET_LEVEL" HPOS="722" VPOS="1557" WIDTH="498" HEIGHT="51">
+        <TextLine ID="e27_ort" HPOS="722" VPOS="1557" WIDTH="1" HEIGHT="50">
+          <String ID="s_e27_ort" CONTENT="Stadt Lemgo" HPOS="722" VPOS="1557" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e27_strasse" HPOS="722" VPOS="1557" WIDTH="1" HEIGHT="50">
+          <String ID="s_e27_strasse" CONTENT="Liemerweg" HPOS="722" VPOS="1557" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e27_bauerschaft" HPOS="722" VPOS="1557" WIDTH="1" HEIGHT="50">
+          <String ID="s_e27_bauerschaft" CONTENT="R. B." HPOS="722" VPOS="1557" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e27_hausnr" HPOS="722" VPOS="1559" WIDTH="38" HEIGHT="48">
+          <String ID="s_e27_hausnr" CONTENT="149" HPOS="722" VPOS="1559" WIDTH="38" HEIGHT="48" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e27_nachname" HPOS="795" VPOS="1562" WIDTH="132" HEIGHT="46">
+          <String ID="s_e27_nachname" CONTENT="Reineke" HPOS="795" VPOS="1562" WIDTH="132" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e27_vorname" HPOS="941" VPOS="1557" WIDTH="146" HEIGHT="50">
+          <String ID="s_e27_vorname" CONTENT="Wilhelm" HPOS="941" VPOS="1557" WIDTH="146" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e27_beruf" HPOS="1104" VPOS="1557" WIDTH="116" HEIGHT="50">
+          <String ID="s_e27_beruf" CONTENT="Ziegler." HPOS="1104" VPOS="1557" WIDTH="116" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_28" TAGREFS="ORT_2104_s CERTAINTY_STREET_LEVEL" HPOS="787" VPOS="1599" WIDTH="414" HEIGHT="44">
+        <TextLine ID="e28_ort" HPOS="787" VPOS="1599" WIDTH="1" HEIGHT="43">
+          <String ID="s_e28_ort" CONTENT="Stadt Lemgo" HPOS="787" VPOS="1599" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e28_strasse" HPOS="787" VPOS="1599" WIDTH="1" HEIGHT="43">
+          <String ID="s_e28_strasse" CONTENT="Liemerweg" HPOS="787" VPOS="1599" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e28_bauerschaft" HPOS="787" VPOS="1599" WIDTH="1" HEIGHT="43">
+          <String ID="s_e28_bauerschaft" CONTENT="R. B." HPOS="787" VPOS="1599" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e28_hausnr" HPOS="787" VPOS="1599" WIDTH="1" HEIGHT="43">
+          <String ID="s_e28_hausnr" CONTENT="149" HPOS="787" VPOS="1599" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e28_nachname" HPOS="787" VPOS="1599" WIDTH="144" HEIGHT="43">
+          <String ID="s_e28_nachname" CONTENT="Althöfer" HPOS="787" VPOS="1599" WIDTH="144" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e28_vorname" HPOS="943" VPOS="1600" WIDTH="123" HEIGHT="42">
+          <String ID="s_e28_vorname" CONTENT="August" HPOS="943" VPOS="1600" WIDTH="123" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e28_beruf" HPOS="1082" VPOS="1602" WIDTH="119" HEIGHT="41">
+          <String ID="s_e28_beruf" CONTENT="Ziegler." HPOS="1082" VPOS="1602" WIDTH="119" HEIGHT="41" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_29" TAGREFS="ORT_2104_s CERTAINTY_STREET_LEVEL" HPOS="723" VPOS="1631" WIDTH="609" HEIGHT="49">
+        <TextLine ID="e29_ort" HPOS="723" VPOS="1631" WIDTH="1" HEIGHT="49">
+          <String ID="s_e29_ort" CONTENT="Stadt Lemgo" HPOS="723" VPOS="1631" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e29_strasse" HPOS="723" VPOS="1631" WIDTH="1" HEIGHT="49">
+          <String ID="s_e29_strasse" CONTENT="Liemerweg" HPOS="723" VPOS="1631" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e29_bauerschaft" HPOS="723" VPOS="1631" WIDTH="1" HEIGHT="49">
+          <String ID="s_e29_bauerschaft" CONTENT="R. B." HPOS="723" VPOS="1631" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e29_hausnr" HPOS="723" VPOS="1635" WIDTH="34" HEIGHT="42">
+          <String ID="s_e29_hausnr" CONTENT="150" HPOS="723" VPOS="1635" WIDTH="34" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e29_nachname" HPOS="792" VPOS="1632" WIDTH="147" HEIGHT="46">
+          <String ID="s_e29_nachname" CONTENT="Diedrich" HPOS="792" VPOS="1632" WIDTH="147" HEIGHT="46" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e29_vorname" HPOS="953" VPOS="1632" WIDTH="144" HEIGHT="46">
+          <String ID="s_e29_vorname" CONTENT="Heinrich" HPOS="953" VPOS="1632" WIDTH="144" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e29_beruf" HPOS="1114" VPOS="1631" WIDTH="218" HEIGHT="49">
+          <String ID="s_e29_beruf" CONTENT="Zimmermann." HPOS="1114" VPOS="1631" WIDTH="218" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_30" TAGREFS="ORT_2104_s CERTAINTY_STREET_LEVEL" HPOS="723" VPOS="1667" WIDTH="560" HEIGHT="49">
+        <TextLine ID="e30_ort" HPOS="723" VPOS="1667" WIDTH="1" HEIGHT="49">
+          <String ID="s_e30_ort" CONTENT="Stadt Lemgo" HPOS="723" VPOS="1667" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e30_strasse" HPOS="723" VPOS="1667" WIDTH="1" HEIGHT="49">
+          <String ID="s_e30_strasse" CONTENT="Liemerweg" HPOS="723" VPOS="1667" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e30_bauerschaft" HPOS="723" VPOS="1667" WIDTH="1" HEIGHT="49">
+          <String ID="s_e30_bauerschaft" CONTENT="R. B." HPOS="723" VPOS="1667" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e30_hausnr" HPOS="723" VPOS="1673" WIDTH="37" HEIGHT="43">
+          <String ID="s_e30_hausnr" CONTENT="151" HPOS="723" VPOS="1673" WIDTH="37" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e30_nachname" HPOS="791" VPOS="1670" WIDTH="104" HEIGHT="46">
+          <String ID="s_e30_nachname" CONTENT="Rehse" HPOS="791" VPOS="1670" WIDTH="104" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e30_vorname" HPOS="908" VPOS="1667" WIDTH="148" HEIGHT="49">
+          <String ID="s_e30_vorname" CONTENT="Wilhelm" HPOS="908" VPOS="1667" WIDTH="148" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e30_beruf" HPOS="1073" VPOS="1667" WIDTH="210" HEIGHT="49">
+          <String ID="s_e30_beruf" CONTENT="Ziegelmeister." HPOS="1073" VPOS="1667" WIDTH="210" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_31" TAGREFS="ORT_2104_s CERTAINTY_STREET_LEVEL" HPOS="789" VPOS="1705" WIDTH="390" HEIGHT="46">
+        <TextLine ID="e31_ort" HPOS="789" VPOS="1705" WIDTH="1" HEIGHT="46">
+          <String ID="s_e31_ort" CONTENT="Stadt Lemgo" HPOS="789" VPOS="1705" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e31_strasse" HPOS="789" VPOS="1705" WIDTH="1" HEIGHT="46">
+          <String ID="s_e31_strasse" CONTENT="Liemerweg" HPOS="789" VPOS="1705" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e31_bauerschaft" HPOS="789" VPOS="1705" WIDTH="1" HEIGHT="46">
+          <String ID="s_e31_bauerschaft" CONTENT="R. B." HPOS="789" VPOS="1705" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e31_hausnr" HPOS="789" VPOS="1705" WIDTH="1" HEIGHT="46">
+          <String ID="s_e31_hausnr" CONTENT="151" HPOS="789" VPOS="1705" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e31_nachname" HPOS="789" VPOS="1705" WIDTH="104" HEIGHT="46">
+          <String ID="s_e31_nachname" CONTENT="Rehse" HPOS="789" VPOS="1705" WIDTH="104" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e31_vorname" HPOS="906" VPOS="1705" WIDTH="142" HEIGHT="46">
+          <String ID="s_e31_vorname" CONTENT="Heinrich" HPOS="906" VPOS="1705" WIDTH="142" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e31_beruf" HPOS="1063" VPOS="1712" WIDTH="116" HEIGHT="38">
+          <String ID="s_e31_beruf" CONTENT="Ziegler." HPOS="1063" VPOS="1712" WIDTH="116" HEIGHT="38" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_32" TAGREFS="ORT_2104_s CERTAINTY_STREET_LEVEL" HPOS="726" VPOS="1746" WIDTH="569" HEIGHT="46">
+        <TextLine ID="e32_ort" HPOS="726" VPOS="1746" WIDTH="1" HEIGHT="44">
+          <String ID="s_e32_ort" CONTENT="Stadt Lemgo" HPOS="726" VPOS="1746" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e32_strasse" HPOS="726" VPOS="1746" WIDTH="1" HEIGHT="44">
+          <String ID="s_e32_strasse" CONTENT="Liemerweg" HPOS="726" VPOS="1746" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e32_bauerschaft" HPOS="726" VPOS="1746" WIDTH="1" HEIGHT="44">
+          <String ID="s_e32_bauerschaft" CONTENT="R. B." HPOS="726" VPOS="1746" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e32_hausnr" HPOS="726" VPOS="1746" WIDTH="34" HEIGHT="42">
+          <String ID="s_e32_hausnr" CONTENT="154" HPOS="726" VPOS="1746" WIDTH="34" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e32_nachname" HPOS="798" VPOS="1747" WIDTH="170" HEIGHT="42">
+          <String ID="s_e32_nachname" CONTENT="Krusekopf" HPOS="798" VPOS="1747" WIDTH="170" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e32_vorname" HPOS="980" VPOS="1747" WIDTH="126" HEIGHT="43">
+          <String ID="s_e32_vorname" CONTENT="August" HPOS="980" VPOS="1747" WIDTH="126" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e32_beruf" HPOS="1123" VPOS="1748" WIDTH="172" HEIGHT="44">
+          <String ID="s_e32_beruf" CONTENT="Landwirth." HPOS="1123" VPOS="1748" WIDTH="172" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_33" TAGREFS="ORT_2104_s CERTAINTY_STREET_LEVEL" HPOS="723" VPOS="1779" WIDTH="445" HEIGHT="45">
+        <TextLine ID="e33_ort" HPOS="723" VPOS="1779" WIDTH="1" HEIGHT="45">
+          <String ID="s_e33_ort" CONTENT="Stadt Lemgo" HPOS="723" VPOS="1779" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e33_strasse" HPOS="723" VPOS="1779" WIDTH="1" HEIGHT="45">
+          <String ID="s_e33_strasse" CONTENT="Liemerweg" HPOS="723" VPOS="1779" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e33_bauerschaft" HPOS="723" VPOS="1779" WIDTH="1" HEIGHT="45">
+          <String ID="s_e33_bauerschaft" CONTENT="R. B." HPOS="723" VPOS="1779" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e33_hausnr" HPOS="723" VPOS="1779" WIDTH="33" HEIGHT="45">
+          <String ID="s_e33_hausnr" CONTENT="155" HPOS="723" VPOS="1779" WIDTH="33" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e33_nachname" HPOS="791" VPOS="1779" WIDTH="99" HEIGHT="44">
+          <String ID="s_e33_nachname" CONTENT="Nolte" HPOS="791" VPOS="1779" WIDTH="99" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e33_vorname" HPOS="903" VPOS="1780" WIDTH="265" HEIGHT="43">
+          <String ID="s_e33_vorname" CONTENT="Heinrich Ziegler." HPOS="903" VPOS="1780" WIDTH="265" HEIGHT="43" WC="0.90" TAGREFS="SP_vorname"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_34" TAGREFS="ORT_2104_s CERTAINTY_STREET_LEVEL" HPOS="793" VPOS="1813" WIDTH="392" HEIGHT="46">
+        <TextLine ID="e34_ort" HPOS="793" VPOS="1813" WIDTH="1" HEIGHT="46">
+          <String ID="s_e34_ort" CONTENT="Stadt Lemgo" HPOS="793" VPOS="1813" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e34_strasse" HPOS="793" VPOS="1813" WIDTH="1" HEIGHT="46">
+          <String ID="s_e34_strasse" CONTENT="Liemerweg" HPOS="793" VPOS="1813" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e34_bauerschaft" HPOS="793" VPOS="1813" WIDTH="1" HEIGHT="46">
+          <String ID="s_e34_bauerschaft" CONTENT="R. B." HPOS="793" VPOS="1813" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e34_hausnr" HPOS="793" VPOS="1813" WIDTH="1" HEIGHT="46">
+          <String ID="s_e34_hausnr" CONTENT="155" HPOS="793" VPOS="1813" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e34_nachname" HPOS="793" VPOS="1816" WIDTH="107" HEIGHT="43">
+          <String ID="s_e34_nachname" CONTENT="Ruhre" HPOS="793" VPOS="1816" WIDTH="107" HEIGHT="43" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e34_vorname" HPOS="915" VPOS="1813" WIDTH="146" HEIGHT="46">
+          <String ID="s_e34_vorname" CONTENT="Wilhelm" HPOS="915" VPOS="1813" WIDTH="146" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e34_beruf" HPOS="1074" VPOS="1814" WIDTH="111" HEIGHT="44">
+          <String ID="s_e34_beruf" CONTENT="Knecht." HPOS="1074" VPOS="1814" WIDTH="111" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_35" TAGREFS="ORT_2104_s CERTAINTY_STREET_LEVEL" HPOS="727" VPOS="1848" WIDTH="473" HEIGHT="54">
+        <TextLine ID="e35_ort" HPOS="727" VPOS="1848" WIDTH="1" HEIGHT="54">
+          <String ID="s_e35_ort" CONTENT="Stadt Lemgo" HPOS="727" VPOS="1848" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e35_strasse" HPOS="727" VPOS="1848" WIDTH="1" HEIGHT="54">
+          <String ID="s_e35_strasse" CONTENT="Liemerweg" HPOS="727" VPOS="1848" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e35_bauerschaft" HPOS="727" VPOS="1848" WIDTH="1" HEIGHT="54">
+          <String ID="s_e35_bauerschaft" CONTENT="R. B." HPOS="727" VPOS="1848" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e35_hausnr" HPOS="727" VPOS="1854" WIDTH="30" HEIGHT="45">
+          <String ID="s_e35_hausnr" CONTENT="156" HPOS="727" VPOS="1854" WIDTH="30" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e35_nachname" HPOS="794" VPOS="1852" WIDTH="96" HEIGHT="47">
+          <String ID="s_e35_nachname" CONTENT="Nolte" HPOS="794" VPOS="1852" WIDTH="96" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e35_vorname" HPOS="904" VPOS="1852" WIDTH="160" HEIGHT="49">
+          <String ID="s_e35_vorname" CONTENT="Hermann" HPOS="904" VPOS="1852" WIDTH="160" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e35_beruf" HPOS="1083" VPOS="1848" WIDTH="117" HEIGHT="54">
+          <String ID="s_e35_beruf" CONTENT="Ziegler." HPOS="1083" VPOS="1848" WIDTH="117" HEIGHT="54" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_36" TAGREFS="ORT_2104_s CERTAINTY_STREET_LEVEL" HPOS="793" VPOS="1883" WIDTH="594" HEIGHT="54">
+        <TextLine ID="e36_ort" HPOS="793" VPOS="1883" WIDTH="1" HEIGHT="53">
+          <String ID="s_e36_ort" CONTENT="Stadt Lemgo" HPOS="793" VPOS="1883" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e36_strasse" HPOS="793" VPOS="1883" WIDTH="1" HEIGHT="53">
+          <String ID="s_e36_strasse" CONTENT="Liemerweg" HPOS="793" VPOS="1883" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e36_bauerschaft" HPOS="793" VPOS="1883" WIDTH="1" HEIGHT="53">
+          <String ID="s_e36_bauerschaft" CONTENT="R. B." HPOS="793" VPOS="1883" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e36_hausnr" HPOS="793" VPOS="1883" WIDTH="1" HEIGHT="53">
+          <String ID="s_e36_hausnr" CONTENT="156" HPOS="793" VPOS="1883" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e36_nachname" HPOS="793" VPOS="1887" WIDTH="115" HEIGHT="50">
+          <String ID="s_e36_nachname" CONTENT="Kracht" HPOS="793" VPOS="1887" WIDTH="115" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e36_vorname" HPOS="923" VPOS="1886" WIDTH="169" HEIGHT="51">
+          <String ID="s_e36_vorname" CONTENT="Friederike" HPOS="923" VPOS="1886" WIDTH="169" HEIGHT="51" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e36_beruf" HPOS="1109" VPOS="1883" WIDTH="278" HEIGHT="53">
+          <String ID="s_e36_beruf" CONTENT="Wwe., Arbeiterin." HPOS="1109" VPOS="1883" WIDTH="278" HEIGHT="53" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_37" TAGREFS="ORT_2104_s CERTAINTY_STREET_LEVEL" HPOS="796" VPOS="1923" WIDTH="504" HEIGHT="55">
+        <TextLine ID="e37_ort" HPOS="796" VPOS="1923" WIDTH="1" HEIGHT="54">
+          <String ID="s_e37_ort" CONTENT="Stadt Lemgo" HPOS="796" VPOS="1923" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e37_strasse" HPOS="796" VPOS="1923" WIDTH="1" HEIGHT="54">
+          <String ID="s_e37_strasse" CONTENT="Liemerweg" HPOS="796" VPOS="1923" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e37_bauerschaft" HPOS="796" VPOS="1923" WIDTH="1" HEIGHT="54">
+          <String ID="s_e37_bauerschaft" CONTENT="R. B." HPOS="796" VPOS="1923" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e37_hausnr" HPOS="796" VPOS="1923" WIDTH="1" HEIGHT="54">
+          <String ID="s_e37_hausnr" CONTENT="156" HPOS="796" VPOS="1923" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e37_nachname" HPOS="796" VPOS="1924" WIDTH="171" HEIGHT="54">
+          <String ID="s_e37_nachname" CONTENT="Multhaup" HPOS="796" VPOS="1924" WIDTH="171" HEIGHT="54" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e37_vorname" HPOS="983" VPOS="1923" WIDTH="167" HEIGHT="54">
+          <String ID="s_e37_vorname" CONTENT="Friederike" HPOS="983" VPOS="1923" WIDTH="167" HEIGHT="54" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e37_beruf" HPOS="1165" VPOS="1923" WIDTH="135" HEIGHT="53">
+          <String ID="s_e37_beruf" CONTENT="Arbeiter." HPOS="1165" VPOS="1923" WIDTH="135" HEIGHT="53" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_38" HPOS="885" VPOS="1991" WIDTH="1" HEIGHT="63">
+        <TextLine ID="e38_ort" HPOS="885" VPOS="1991" WIDTH="1" HEIGHT="63">
+          <String ID="s_e38_ort" CONTENT="Stadt Lemgo" HPOS="885" VPOS="1991" WIDTH="1" HEIGHT="63" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_39" TAGREFS="ORT_2971_s CERTAINTY_STREET_LEVEL" HPOS="727" VPOS="2046" WIDTH="476" HEIGHT="52">
+        <TextLine ID="e39_ort" HPOS="727" VPOS="2046" WIDTH="1" HEIGHT="50">
+          <String ID="s_e39_ort" CONTENT="Stadt Lemgo" HPOS="727" VPOS="2046" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e39_strasse" HPOS="727" VPOS="2046" WIDTH="1" HEIGHT="50">
+          <String ID="s_e39_strasse" CONTENT="Luherheide" HPOS="727" VPOS="2046" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e39_bauerschaft" HPOS="727" VPOS="2046" WIDTH="1" HEIGHT="50">
+          <String ID="s_e39_bauerschaft" CONTENT="S. B." HPOS="727" VPOS="2046" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e39_hausnr" HPOS="727" VPOS="2051" WIDTH="34" HEIGHT="47">
+          <String ID="s_e39_hausnr" CONTENT="161" HPOS="727" VPOS="2051" WIDTH="34" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e39_nachname" HPOS="794" VPOS="2047" WIDTH="129" HEIGHT="50">
+          <String ID="s_e39_nachname" CONTENT="Brandt" HPOS="794" VPOS="2047" WIDTH="129" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e39_vorname" HPOS="936" VPOS="2046" WIDTH="146" HEIGHT="50">
+          <String ID="s_e39_vorname" CONTENT="Wilhelm" HPOS="936" VPOS="2046" WIDTH="146" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e39_beruf" HPOS="1097" VPOS="2051" WIDTH="106" HEIGHT="42">
+          <String ID="s_e39_beruf" CONTENT="Heizer." HPOS="1097" VPOS="2051" WIDTH="106" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_40" TAGREFS="ORT_2971_s CERTAINTY_STREET_LEVEL" HPOS="728" VPOS="2087" WIDTH="511" HEIGHT="48">
+        <TextLine ID="e40_ort" HPOS="728" VPOS="2087" WIDTH="1" HEIGHT="48">
+          <String ID="s_e40_ort" CONTENT="Stadt Lemgo" HPOS="728" VPOS="2087" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e40_strasse" HPOS="728" VPOS="2087" WIDTH="1" HEIGHT="48">
+          <String ID="s_e40_strasse" CONTENT="Luherheide" HPOS="728" VPOS="2087" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e40_bauerschaft" HPOS="728" VPOS="2087" WIDTH="1" HEIGHT="48">
+          <String ID="s_e40_bauerschaft" CONTENT="S. B." HPOS="728" VPOS="2087" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e40_hausnr" HPOS="728" VPOS="2087" WIDTH="33" HEIGHT="48">
+          <String ID="s_e40_hausnr" CONTENT="165" HPOS="728" VPOS="2087" WIDTH="33" HEIGHT="48" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e40_nachname" HPOS="797" VPOS="2087" WIDTH="209" HEIGHT="47">
+          <String ID="s_e40_nachname" CONTENT="Warttenberg" HPOS="797" VPOS="2087" WIDTH="209" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e40_vorname" HPOS="1019" VPOS="2087" WIDTH="88" HEIGHT="44">
+          <String ID="s_e40_vorname" CONTENT="Karl" HPOS="1019" VPOS="2087" WIDTH="88" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e40_beruf" HPOS="1123" VPOS="2087" WIDTH="116" HEIGHT="42">
+          <String ID="s_e40_beruf" CONTENT="Ziegler." HPOS="1123" VPOS="2087" WIDTH="116" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_41" TAGREFS="ORT_2971_s CERTAINTY_STREET_LEVEL" HPOS="794" VPOS="2123" WIDTH="378" HEIGHT="49">
+        <TextLine ID="e41_ort" HPOS="794" VPOS="2123" WIDTH="1" HEIGHT="49">
+          <String ID="s_e41_ort" CONTENT="Stadt Lemgo" HPOS="794" VPOS="2123" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e41_strasse" HPOS="794" VPOS="2123" WIDTH="1" HEIGHT="49">
+          <String ID="s_e41_strasse" CONTENT="Luherheide" HPOS="794" VPOS="2123" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e41_bauerschaft" HPOS="794" VPOS="2123" WIDTH="1" HEIGHT="49">
+          <String ID="s_e41_bauerschaft" CONTENT="S. B." HPOS="794" VPOS="2123" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e41_hausnr" HPOS="794" VPOS="2123" WIDTH="1" HEIGHT="49">
+          <String ID="s_e41_hausnr" CONTENT="165" HPOS="794" VPOS="2123" WIDTH="1" HEIGHT="49" WC="0.50" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e41_nachname" HPOS="794" VPOS="2123" WIDTH="103" HEIGHT="49">
+          <String ID="s_e41_nachname" CONTENT="Fincke" HPOS="794" VPOS="2123" WIDTH="103" HEIGHT="49" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e41_vorname" HPOS="911" VPOS="2124" WIDTH="123" HEIGHT="46">
+          <String ID="s_e41_vorname" CONTENT="Simon" HPOS="911" VPOS="2124" WIDTH="123" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e41_beruf" HPOS="1050" VPOS="2123" WIDTH="122" HEIGHT="45">
+          <String ID="s_e41_beruf" CONTENT="Ziegler." HPOS="1050" VPOS="2123" WIDTH="122" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_42" HPOS="728" VPOS="2157" WIDTH="512" HEIGHT="52">
+        <TextLine ID="e42_ort" HPOS="728" VPOS="2157" WIDTH="1" HEIGHT="52">
+          <String ID="s_e42_ort" CONTENT="Stadt Lemgo" HPOS="728" VPOS="2157" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e42_strasse" HPOS="728" VPOS="2157" WIDTH="1" HEIGHT="52">
+          <String ID="s_e42_strasse" CONTENT="Luherheide" HPOS="728" VPOS="2157" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e42_bauerschaft" HPOS="728" VPOS="2157" WIDTH="1" HEIGHT="52">
+          <String ID="s_e42_bauerschaft" CONTENT="S. B." HPOS="728" VPOS="2157" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e42_hausnr" HPOS="728" VPOS="2159" WIDTH="35" HEIGHT="47">
+          <String ID="s_e42_hausnr" CONTENT="166" HPOS="728" VPOS="2159" WIDTH="35" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e42_nachname" HPOS="799" VPOS="2159" WIDTH="122" HEIGHT="50">
+          <String ID="s_e42_nachname" CONTENT="Pipper" HPOS="799" VPOS="2159" WIDTH="122" HEIGHT="50" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e42_vorname" HPOS="936" VPOS="2157" WIDTH="118" HEIGHT="52">
+          <String ID="s_e42_vorname" CONTENT="August" HPOS="936" VPOS="2157" WIDTH="118" HEIGHT="52" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e42_beruf" HPOS="1069" VPOS="2157" WIDTH="171" HEIGHT="50">
+          <String ID="s_e42_beruf" CONTENT="Landwirth." HPOS="1069" VPOS="2157" WIDTH="171" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_43" HPOS="791" VPOS="2192" WIDTH="526" HEIGHT="55">
+        <TextLine ID="e43_ort" HPOS="791" VPOS="2192" WIDTH="1" HEIGHT="53">
+          <String ID="s_e43_ort" CONTENT="Stadt Lemgo" HPOS="791" VPOS="2192" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e43_strasse" HPOS="791" VPOS="2192" WIDTH="1" HEIGHT="53">
+          <String ID="s_e43_strasse" CONTENT="Luherheide" HPOS="791" VPOS="2192" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e43_bauerschaft" HPOS="791" VPOS="2192" WIDTH="1" HEIGHT="53">
+          <String ID="s_e43_bauerschaft" CONTENT="S. B." HPOS="791" VPOS="2192" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e43_hausnr" HPOS="791" VPOS="2192" WIDTH="1" HEIGHT="53">
+          <String ID="s_e43_hausnr" CONTENT="166" HPOS="791" VPOS="2192" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e43_nachname" HPOS="791" VPOS="2194" WIDTH="237" HEIGHT="53">
+          <String ID="s_e43_nachname" CONTENT="Behrensmeier" HPOS="791" VPOS="2194" WIDTH="237" HEIGHT="53" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e43_vorname" HPOS="1043" VPOS="2193" WIDTH="143" HEIGHT="52">
+          <String ID="s_e43_vorname" CONTENT="Heinrich" HPOS="1043" VPOS="2193" WIDTH="143" HEIGHT="52" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e43_beruf" HPOS="1200" VPOS="2192" WIDTH="117" HEIGHT="50">
+          <String ID="s_e43_beruf" CONTENT="Ziegler." HPOS="1200" VPOS="2192" WIDTH="117" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_44" HPOS="795" VPOS="2229" WIDTH="470" HEIGHT="50">
+        <TextLine ID="e44_ort" HPOS="795" VPOS="2229" WIDTH="1" HEIGHT="48">
+          <String ID="s_e44_ort" CONTENT="Stadt Lemgo" HPOS="795" VPOS="2229" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e44_strasse" HPOS="795" VPOS="2229" WIDTH="1" HEIGHT="48">
+          <String ID="s_e44_strasse" CONTENT="Luherheide" HPOS="795" VPOS="2229" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e44_bauerschaft" HPOS="795" VPOS="2229" WIDTH="1" HEIGHT="48">
+          <String ID="s_e44_bauerschaft" CONTENT="S. B." HPOS="795" VPOS="2229" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e44_hausnr" HPOS="795" VPOS="2229" WIDTH="1" HEIGHT="48">
+          <String ID="s_e44_hausnr" CONTENT="166" HPOS="795" VPOS="2229" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e44_nachname" HPOS="795" VPOS="2235" WIDTH="112" HEIGHT="44">
+          <String ID="s_e44_nachname" CONTENT="Köster" HPOS="795" VPOS="2235" WIDTH="112" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e44_vorname" HPOS="920" VPOS="2230" WIDTH="145" HEIGHT="48">
+          <String ID="s_e44_vorname" CONTENT="Heinrich" HPOS="920" VPOS="2230" WIDTH="145" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e44_beruf" HPOS="1078" VPOS="2229" WIDTH="187" HEIGHT="47">
+          <String ID="s_e44_beruf" CONTENT="Tagelöhner." HPOS="1078" VPOS="2229" WIDTH="187" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_45" HPOS="728" VPOS="2267" WIDTH="425" HEIGHT="53">
+        <TextLine ID="e45_ort" HPOS="728" VPOS="2267" WIDTH="1" HEIGHT="51">
+          <String ID="s_e45_ort" CONTENT="Stadt Lemgo" HPOS="728" VPOS="2267" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e45_strasse" HPOS="728" VPOS="2267" WIDTH="1" HEIGHT="51">
+          <String ID="s_e45_strasse" CONTENT="Luherheide" HPOS="728" VPOS="2267" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e45_bauerschaft" HPOS="728" VPOS="2267" WIDTH="1" HEIGHT="51">
+          <String ID="s_e45_bauerschaft" CONTENT="S. B." HPOS="728" VPOS="2267" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e45_hausnr" HPOS="728" VPOS="2269" WIDTH="33" HEIGHT="48">
+          <String ID="s_e45_hausnr" CONTENT="175" HPOS="728" VPOS="2269" WIDTH="33" HEIGHT="48" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e45_nachname" HPOS="796" VPOS="2269" WIDTH="68" HEIGHT="51">
+          <String ID="s_e45_nachname" CONTENT="Ide" HPOS="796" VPOS="2269" WIDTH="68" HEIGHT="51" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e45_vorname" HPOS="879" VPOS="2269" WIDTH="139" HEIGHT="50">
+          <String ID="s_e45_vorname" CONTENT="Heinrich" HPOS="879" VPOS="2269" WIDTH="139" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e45_beruf" HPOS="1032" VPOS="2267" WIDTH="121" HEIGHT="50">
+          <String ID="s_e45_beruf" CONTENT="Ziegler." HPOS="1032" VPOS="2267" WIDTH="121" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_46" HPOS="796" VPOS="2304" WIDTH="378" HEIGHT="46">
+        <TextLine ID="e46_ort" HPOS="796" VPOS="2304" WIDTH="1" HEIGHT="46">
+          <String ID="s_e46_ort" CONTENT="Stadt Lemgo" HPOS="796" VPOS="2304" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e46_strasse" HPOS="796" VPOS="2304" WIDTH="1" HEIGHT="46">
+          <String ID="s_e46_strasse" CONTENT="Luherheide" HPOS="796" VPOS="2304" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e46_bauerschaft" HPOS="796" VPOS="2304" WIDTH="1" HEIGHT="46">
+          <String ID="s_e46_bauerschaft" CONTENT="S. B." HPOS="796" VPOS="2304" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e46_hausnr" HPOS="796" VPOS="2304" WIDTH="1" HEIGHT="46">
+          <String ID="s_e46_hausnr" CONTENT="175" HPOS="796" VPOS="2304" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e46_nachname" HPOS="796" VPOS="2306" WIDTH="115" HEIGHT="44">
+          <String ID="s_e46_nachname" CONTENT="Blome" HPOS="796" VPOS="2306" WIDTH="115" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e46_vorname" HPOS="925" VPOS="2304" WIDTH="118" HEIGHT="46">
+          <String ID="s_e46_vorname" CONTENT="August" HPOS="925" VPOS="2304" WIDTH="118" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e46_beruf" HPOS="1057" VPOS="2304" WIDTH="117" HEIGHT="46">
+          <String ID="s_e46_beruf" CONTENT="Ziegler." HPOS="1057" VPOS="2304" WIDTH="117" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_47" HPOS="727" VPOS="2341" WIDTH="442" HEIGHT="51">
+        <TextLine ID="e47_ort" HPOS="727" VPOS="2341" WIDTH="1" HEIGHT="51">
+          <String ID="s_e47_ort" CONTENT="Stadt Lemgo" HPOS="727" VPOS="2341" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e47_strasse" HPOS="727" VPOS="2341" WIDTH="1" HEIGHT="51">
+          <String ID="s_e47_strasse" CONTENT="Luherheide" HPOS="727" VPOS="2341" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e47_bauerschaft" HPOS="727" VPOS="2341" WIDTH="1" HEIGHT="51">
+          <String ID="s_e47_bauerschaft" CONTENT="S. B." HPOS="727" VPOS="2341" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e47_hausnr" HPOS="727" VPOS="2342" WIDTH="35" HEIGHT="50">
+          <String ID="s_e47_hausnr" CONTENT="193" HPOS="727" VPOS="2342" WIDTH="35" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e47_nachname" HPOS="797" VPOS="2344" WIDTH="123" HEIGHT="47">
+          <String ID="s_e47_nachname" CONTENT="Wülker" HPOS="797" VPOS="2344" WIDTH="123" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e47_vorname" HPOS="934" VPOS="2341" WIDTH="95" HEIGHT="51">
+          <String ID="s_e47_vorname" CONTENT="Ernst" HPOS="934" VPOS="2341" WIDTH="95" HEIGHT="51" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e47_beruf" HPOS="1047" VPOS="2341" WIDTH="122" HEIGHT="47">
+          <String ID="s_e47_beruf" CONTENT="Ziegler." HPOS="1047" VPOS="2341" WIDTH="122" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_48" HPOS="796" VPOS="2373" WIDTH="578" HEIGHT="59">
+        <TextLine ID="e48_ort" HPOS="796" VPOS="2373" WIDTH="1" HEIGHT="58">
+          <String ID="s_e48_ort" CONTENT="Stadt Lemgo" HPOS="796" VPOS="2373" WIDTH="1" HEIGHT="58" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e48_strasse" HPOS="796" VPOS="2373" WIDTH="1" HEIGHT="58">
+          <String ID="s_e48_strasse" CONTENT="Luherheide" HPOS="796" VPOS="2373" WIDTH="1" HEIGHT="58" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e48_bauerschaft" HPOS="796" VPOS="2373" WIDTH="1" HEIGHT="58">
+          <String ID="s_e48_bauerschaft" CONTENT="S. B." HPOS="796" VPOS="2373" WIDTH="1" HEIGHT="58" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e48_hausnr" HPOS="796" VPOS="2373" WIDTH="1" HEIGHT="58">
+          <String ID="s_e48_hausnr" CONTENT="193" HPOS="796" VPOS="2373" WIDTH="1" HEIGHT="58" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e48_nachname" HPOS="796" VPOS="2378" WIDTH="172" HEIGHT="54">
+          <String ID="s_e48_nachname" CONTENT="Hofemann" HPOS="796" VPOS="2378" WIDTH="172" HEIGHT="54" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e48_vorname" HPOS="983" VPOS="2377" WIDTH="97" HEIGHT="50">
+          <String ID="s_e48_vorname" CONTENT="Ernst" HPOS="983" VPOS="2377" WIDTH="97" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e48_beruf" HPOS="1096" VPOS="2373" WIDTH="278" HEIGHT="58">
+          <String ID="s_e48_beruf" CONTENT="Ziegler, Hausschl." HPOS="1096" VPOS="2373" WIDTH="278" HEIGHT="58" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_49" TAGREFS="ORT_4492_s CERTAINTY_STREET_LEVEL" HPOS="795" VPOS="2447" WIDTH="491" HEIGHT="55">
+        <TextLine ID="e49_ort" HPOS="795" VPOS="2447" WIDTH="1" HEIGHT="51">
+          <String ID="s_e49_ort" CONTENT="Stadt Lemgo" HPOS="795" VPOS="2447" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e49_strasse" HPOS="795" VPOS="2447" WIDTH="1" HEIGHT="51">
+          <String ID="s_e49_strasse" CONTENT="Luherheide" HPOS="795" VPOS="2447" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e49_bauerschaft" HPOS="795" VPOS="2447" WIDTH="1" HEIGHT="51">
+          <String ID="s_e49_bauerschaft" CONTENT="T. B." HPOS="795" VPOS="2447" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e49_hausnr" HPOS="795" VPOS="2447" WIDTH="1" HEIGHT="51">
+          <String ID="s_e49_hausnr" CONTENT="190" HPOS="795" VPOS="2447" WIDTH="1" HEIGHT="51" WC="0.50" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e49_eigentuemer" HPOS="795" VPOS="2447" WIDTH="1" HEIGHT="51">
+          <String ID="s_e49_eigentuemer" CONTENT="Fritz Eldagsen" HPOS="795" VPOS="2447" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e49_nachname" HPOS="795" VPOS="2451" WIDTH="185" HEIGHT="51">
+          <String ID="s_e49_nachname" CONTENT="Stockmeier" HPOS="795" VPOS="2451" WIDTH="185" HEIGHT="51" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e49_vorname" HPOS="995" VPOS="2449" WIDTH="87" HEIGHT="49">
+          <String ID="s_e49_vorname" CONTENT="Fritz" HPOS="995" VPOS="2449" WIDTH="87" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e49_beruf" HPOS="1095" VPOS="2447" WIDTH="191" HEIGHT="49">
+          <String ID="s_e49_beruf" CONTENT="Fischmeister." HPOS="1095" VPOS="2447" WIDTH="191" HEIGHT="49" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_50" HPOS="881" VPOS="2520" WIDTH="1" HEIGHT="62">
+        <TextLine ID="e50_ort" HPOS="881" VPOS="2520" WIDTH="1" HEIGHT="62">
+          <String ID="s_e50_ort" CONTENT="Stadt Lemgo" HPOS="881" VPOS="2520" WIDTH="1" HEIGHT="62" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_51" HPOS="742" VPOS="2571" WIDTH="598" HEIGHT="57">
+        <TextLine ID="e51_ort" HPOS="742" VPOS="2571" WIDTH="1" HEIGHT="57">
+          <String ID="s_e51_ort" CONTENT="Stadt Lemgo" HPOS="742" VPOS="2571" WIDTH="1" HEIGHT="57" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e51_strasse" HPOS="742" VPOS="2571" WIDTH="1" HEIGHT="57">
+          <String ID="s_e51_strasse" CONTENT="Marktplatz" HPOS="742" VPOS="2571" WIDTH="1" HEIGHT="57" WC="0.60" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e51_bauerschaft" HPOS="742" VPOS="2571" WIDTH="1" HEIGHT="57">
+          <String ID="s_e51_bauerschaft" CONTENT="N. B." HPOS="742" VPOS="2571" WIDTH="1" HEIGHT="57" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e51_nachname" HPOS="742" VPOS="2577" WIDTH="251" HEIGHT="51">
+          <String ID="s_e51_nachname" CONTENT="9 u. 10 Wittrock" HPOS="742" VPOS="2577" WIDTH="251" HEIGHT="51" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e51_vorname" HPOS="1008" VPOS="2571" WIDTH="332" HEIGHT="57">
+          <String ID="s_e51_vorname" CONTENT="Fritz. Gasthofbesitzer." HPOS="1008" VPOS="2571" WIDTH="332" HEIGHT="57" WC="0.90" TAGREFS="SP_vorname"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_52" HPOS="839" VPOS="2612" WIDTH="1" HEIGHT="47">
+        <TextLine ID="e52_ort" HPOS="839" VPOS="2612" WIDTH="1" HEIGHT="47">
+          <String ID="s_e52_ort" CONTENT="Stadt Lemgo" HPOS="839" VPOS="2612" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_53" TAGREFS="ORT_868_h_NB11 CERTAINTY_HOUSE_LEVEL" HPOS="781" VPOS="2684" WIDTH="351" HEIGHT="49">
+        <TextLine ID="e53_ort" HPOS="781" VPOS="2684" WIDTH="1" HEIGHT="47">
+          <String ID="s_e53_ort" CONTENT="Stadt Lemgo" HPOS="781" VPOS="2684" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e53_strasse" HPOS="781" VPOS="2684" WIDTH="1" HEIGHT="47">
+          <String ID="s_e53_strasse" CONTENT="Marktplatz" HPOS="781" VPOS="2684" WIDTH="1" HEIGHT="47" WC="0.60" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e53_bauerschaft" HPOS="781" VPOS="2684" WIDTH="1" HEIGHT="47">
+          <String ID="s_e53_bauerschaft" CONTENT="N. B." HPOS="781" VPOS="2684" WIDTH="1" HEIGHT="47" WC="0.60" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e53_hausnr" HPOS="781" VPOS="2684" WIDTH="1" HEIGHT="47">
+          <String ID="s_e53_hausnr" CONTENT="11" HPOS="781" VPOS="2684" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e53_eigentuemer" HPOS="781" VPOS="2684" WIDTH="1" HEIGHT="47">
+          <String ID="s_e53_eigentuemer" CONTENT="Wittwe Pauline Schnitger." HPOS="781" VPOS="2684" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e53_nachname" HPOS="781" VPOS="2686" WIDTH="83" HEIGHT="47">
+          <String ID="s_e53_nachname" CONTENT="Koch" HPOS="781" VPOS="2686" WIDTH="83" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e53_vorname" HPOS="877" VPOS="2686" WIDTH="90" HEIGHT="46">
+          <String ID="s_e53_vorname" CONTENT="Carl" HPOS="877" VPOS="2686" WIDTH="90" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e53_beruf" HPOS="980" VPOS="2684" WIDTH="152" HEIGHT="46">
+          <String ID="s_e53_beruf" CONTENT="Conditor." HPOS="980" VPOS="2684" WIDTH="152" HEIGHT="46" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_54" TAGREFS="ORT_868_h_NB11 CERTAINTY_HOUSE_LEVEL" HPOS="781" VPOS="2717" WIDTH="562" HEIGHT="51">
+        <TextLine ID="e54_ort" HPOS="781" VPOS="2717" WIDTH="1" HEIGHT="47">
+          <String ID="s_e54_ort" CONTENT="Stadt Lemgo" HPOS="781" VPOS="2717" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e54_strasse" HPOS="781" VPOS="2717" WIDTH="1" HEIGHT="47">
+          <String ID="s_e54_strasse" CONTENT="Marktplatz" HPOS="781" VPOS="2717" WIDTH="1" HEIGHT="47" WC="0.60" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e54_bauerschaft" HPOS="781" VPOS="2717" WIDTH="1" HEIGHT="47">
+          <String ID="s_e54_bauerschaft" CONTENT="N. B." HPOS="781" VPOS="2717" WIDTH="1" HEIGHT="47" WC="0.60" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e54_hausnr" HPOS="781" VPOS="2717" WIDTH="1" HEIGHT="47">
+          <String ID="s_e54_hausnr" CONTENT="11" HPOS="781" VPOS="2717" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e54_eigentuemer" HPOS="781" VPOS="2717" WIDTH="1" HEIGHT="47">
+          <String ID="s_e54_eigentuemer" CONTENT="Wittwe Pauline Schnitger." HPOS="781" VPOS="2717" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e54_nachname" HPOS="781" VPOS="2722" WIDTH="166" HEIGHT="46">
+          <String ID="s_e54_nachname" CONTENT="Wilhelmy" HPOS="781" VPOS="2722" WIDTH="166" HEIGHT="46" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e54_vorname" HPOS="960" VPOS="2721" WIDTH="109" HEIGHT="45">
+          <String ID="s_e54_vorname" CONTENT="Herm." HPOS="960" VPOS="2721" WIDTH="109" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e54_beruf" HPOS="1085" VPOS="2717" WIDTH="258" HEIGHT="47">
+          <String ID="s_e54_beruf" CONTENT="Conditorgehülfe." HPOS="1085" VPOS="2717" WIDTH="258" HEIGHT="47" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_55" TAGREFS="ORT_866_h_NB13 CERTAINTY_HOUSE_LEVEL" HPOS="727" VPOS="2751" WIDTH="702" HEIGHT="129">
+        <TextLine ID="e55_ort" HPOS="727" VPOS="2751" WIDTH="1" HEIGHT="57">
+          <String ID="s_e55_ort" CONTENT="Stadt Lemgo" HPOS="727" VPOS="2751" WIDTH="1" HEIGHT="57" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e55_strasse" HPOS="727" VPOS="2751" WIDTH="1" HEIGHT="57">
+          <String ID="s_e55_strasse" CONTENT="Marktplatz" HPOS="727" VPOS="2751" WIDTH="1" HEIGHT="57" WC="0.60" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e55_bauerschaft" HPOS="727" VPOS="2751" WIDTH="1" HEIGHT="57">
+          <String ID="s_e55_bauerschaft" CONTENT="N. B." HPOS="727" VPOS="2751" WIDTH="1" HEIGHT="57" WC="0.60" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e55_hausnr" HPOS="727" VPOS="2762" WIDTH="18" HEIGHT="47">
+          <String ID="s_e55_hausnr" CONTENT="13" HPOS="727" VPOS="2762" WIDTH="18" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e55_nachname" HPOS="783" VPOS="2757" WIDTH="191" HEIGHT="54">
+          <String ID="s_e55_nachname" CONTENT="Steinbicker" HPOS="783" VPOS="2757" WIDTH="191" HEIGHT="54" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e55_vorname" HPOS="988" VPOS="2755" WIDTH="102" HEIGHT="54">
+          <String ID="s_e55_vorname" CONTENT="Ernst" HPOS="988" VPOS="2755" WIDTH="102" HEIGHT="54" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e55_beruf" HPOS="1104" VPOS="2751" WIDTH="325" HEIGHT="57">
+          <String ID="s_e55_beruf" CONTENT="Buch- u. Papierhdl." HPOS="1104" VPOS="2751" WIDTH="325" HEIGHT="57" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e55_zusatz" HPOS="844" VPOS="2831" WIDTH="317" HEIGHT="49">
+          <String ID="s_e55_zusatz" CONTENT="i. Fa.: Wagenersche Buchhandlung. Siehe Inserat." HPOS="844" VPOS="2831" WIDTH="317" HEIGHT="49" WC="0.80" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_56" TAGREFS="ORT_864_h_NB14 CERTAINTY_HOUSE_LEVEL" HPOS="1478" VPOS="395" WIDTH="482" HEIGHT="84">
+        <TextLine ID="e56_ort" HPOS="1478" VPOS="395" WIDTH="1" HEIGHT="49">
+          <String ID="s_e56_ort" CONTENT="Stadt Lemgo" HPOS="1478" VPOS="395" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e56_strasse" HPOS="1478" VPOS="395" WIDTH="1" HEIGHT="49">
+          <String ID="s_e56_strasse" CONTENT="Marktplatz" HPOS="1478" VPOS="395" WIDTH="1" HEIGHT="49" WC="0.60" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e56_bauerschaft" HPOS="1478" VPOS="395" WIDTH="1" HEIGHT="49">
+          <String ID="s_e56_bauerschaft" CONTENT="N. B." HPOS="1478" VPOS="395" WIDTH="1" HEIGHT="49" WC="0.60" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e56_hausnr" HPOS="1478" VPOS="395" WIDTH="14" HEIGHT="44">
+          <String ID="s_e56_hausnr" CONTENT="14" HPOS="1478" VPOS="395" WIDTH="14" HEIGHT="44" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e56_eigentuemer" HPOS="1535" VPOS="396" WIDTH="236" HEIGHT="49">
+          <String ID="s_e56_eigentuemer" CONTENT="Stadt Lemgo" HPOS="1535" VPOS="396" WIDTH="236" HEIGHT="49" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e56_nachname" HPOS="1807" VPOS="401" WIDTH="147" HEIGHT="40">
+          <String ID="s_e56_nachname" CONTENT="Ballhaus." HPOS="1807" VPOS="401" WIDTH="147" HEIGHT="40" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e56_zusatz" HPOS="1560" VPOS="434" WIDTH="400" HEIGHT="45">
+          <String ID="s_e56_zusatz" CONTENT="Stadtkasse - Sparkasse." HPOS="1560" VPOS="434" WIDTH="400" HEIGHT="45" WC="0.99" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_57" TAGREFS="ORT_192_s CERTAINTY_STREET_LEVEL" HPOS="1477" VPOS="464" WIDTH="528" HEIGHT="46">
+        <TextLine ID="e57_ort" HPOS="1477" VPOS="464" WIDTH="1" HEIGHT="46">
+          <String ID="s_e57_ort" CONTENT="Stadt Lemgo" HPOS="1477" VPOS="464" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e57_strasse" HPOS="1477" VPOS="464" WIDTH="1" HEIGHT="46">
+          <String ID="s_e57_strasse" CONTENT="Marktplatz" HPOS="1477" VPOS="464" WIDTH="1" HEIGHT="46" WC="0.60" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e57_bauerschaft" HPOS="1477" VPOS="464" WIDTH="1" HEIGHT="46">
+          <String ID="s_e57_bauerschaft" CONTENT="N. B." HPOS="1477" VPOS="464" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e57_hausnr" HPOS="1477" VPOS="468" WIDTH="12" HEIGHT="41">
+          <String ID="s_e57_hausnr" CONTENT="15" HPOS="1477" VPOS="468" WIDTH="12" HEIGHT="41" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e57_nachname" HPOS="1527" VPOS="464" WIDTH="101" HEIGHT="46">
+          <String ID="s_e57_nachname" CONTENT="Witte" HPOS="1527" VPOS="464" WIDTH="101" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e57_vorname" HPOS="1637" VPOS="464" WIDTH="154" HEIGHT="46">
+          <String ID="s_e57_vorname" CONTENT="Karoline" HPOS="1637" VPOS="464" WIDTH="154" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e57_beruf" HPOS="1801" VPOS="464" WIDTH="204" HEIGHT="46">
+          <String ID="s_e57_beruf" CONTENT="Korbgeschäft." HPOS="1801" VPOS="464" WIDTH="204" HEIGHT="46" WC="0.50" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_58" TAGREFS="ORT_192_s CERTAINTY_STREET_LEVEL" HPOS="1527" VPOS="499" WIDTH="393" HEIGHT="52">
+        <TextLine ID="e58_ort" HPOS="1527" VPOS="499" WIDTH="1" HEIGHT="50">
+          <String ID="s_e58_ort" CONTENT="Stadt Lemgo" HPOS="1527" VPOS="499" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e58_strasse" HPOS="1527" VPOS="499" WIDTH="1" HEIGHT="50">
+          <String ID="s_e58_strasse" CONTENT="Marktplatz" HPOS="1527" VPOS="499" WIDTH="1" HEIGHT="50" WC="0.60" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e58_bauerschaft" HPOS="1527" VPOS="499" WIDTH="1" HEIGHT="50">
+          <String ID="s_e58_bauerschaft" CONTENT="N. B." HPOS="1527" VPOS="499" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e58_hausnr" HPOS="1527" VPOS="499" WIDTH="1" HEIGHT="50">
+          <String ID="s_e58_hausnr" CONTENT="15" HPOS="1527" VPOS="499" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e58_nachname" HPOS="1527" VPOS="501" WIDTH="102" HEIGHT="50">
+          <String ID="s_e58_nachname" CONTENT="Gerth" HPOS="1527" VPOS="501" WIDTH="102" HEIGHT="50" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e58_vorname" HPOS="1643" VPOS="500" WIDTH="198" HEIGHT="49">
+          <String ID="s_e58_vorname" CONTENT="Wilhelmine" HPOS="1643" VPOS="500" WIDTH="198" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e58_beruf" HPOS="1854" VPOS="499" WIDTH="66" HEIGHT="45">
+          <String ID="s_e58_beruf" CONTENT="Frl." HPOS="1854" VPOS="499" WIDTH="66" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_59" TAGREFS="ORT_192_s CERTAINTY_STREET_LEVEL" HPOS="1525" VPOS="537" WIDTH="450" HEIGHT="48">
+        <TextLine ID="e59_ort" HPOS="1525" VPOS="537" WIDTH="1" HEIGHT="48">
+          <String ID="s_e59_ort" CONTENT="Stadt Lemgo" HPOS="1525" VPOS="537" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e59_strasse" HPOS="1525" VPOS="537" WIDTH="1" HEIGHT="48">
+          <String ID="s_e59_strasse" CONTENT="Marktplatz" HPOS="1525" VPOS="537" WIDTH="1" HEIGHT="48" WC="0.60" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e59_bauerschaft" HPOS="1525" VPOS="537" WIDTH="1" HEIGHT="48">
+          <String ID="s_e59_bauerschaft" CONTENT="N. B." HPOS="1525" VPOS="537" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e59_hausnr" HPOS="1525" VPOS="537" WIDTH="1" HEIGHT="48">
+          <String ID="s_e59_hausnr" CONTENT="15" HPOS="1525" VPOS="537" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e59_nachname" HPOS="1525" VPOS="537" WIDTH="114" HEIGHT="48">
+          <String ID="s_e59_nachname" CONTENT="Moses" HPOS="1525" VPOS="537" WIDTH="114" HEIGHT="48" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e59_vorname" HPOS="1653" VPOS="537" WIDTH="134" HEIGHT="46">
+          <String ID="s_e59_vorname" CONTENT="Eduard" HPOS="1653" VPOS="537" WIDTH="134" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e59_beruf" HPOS="1799" VPOS="537" WIDTH="176" HEIGHT="45">
+          <String ID="s_e59_beruf" CONTENT="Kaufmann." HPOS="1799" VPOS="537" WIDTH="176" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_60" TAGREFS="ORT_192_s CERTAINTY_STREET_LEVEL" HPOS="1526" VPOS="575" WIDTH="596" HEIGHT="42">
+        <TextLine ID="e60_ort" HPOS="1526" VPOS="575" WIDTH="1" HEIGHT="42">
+          <String ID="s_e60_ort" CONTENT="Stadt Lemgo" HPOS="1526" VPOS="575" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e60_strasse" HPOS="1526" VPOS="575" WIDTH="1" HEIGHT="42">
+          <String ID="s_e60_strasse" CONTENT="Marktplatz" HPOS="1526" VPOS="575" WIDTH="1" HEIGHT="42" WC="0.60" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e60_bauerschaft" HPOS="1526" VPOS="575" WIDTH="1" HEIGHT="42">
+          <String ID="s_e60_bauerschaft" CONTENT="N. B." HPOS="1526" VPOS="575" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e60_hausnr" HPOS="1526" VPOS="575" WIDTH="1" HEIGHT="42">
+          <String ID="s_e60_hausnr" CONTENT="15" HPOS="1526" VPOS="575" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e60_nachname" HPOS="1526" VPOS="575" WIDTH="108" HEIGHT="42">
+          <String ID="s_e60_nachname" CONTENT="Tooke" HPOS="1526" VPOS="575" WIDTH="108" HEIGHT="42" WC="0.45" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e60_vorname" HPOS="1645" VPOS="575" WIDTH="138" HEIGHT="41">
+          <String ID="s_e60_vorname" CONTENT="Auguste" HPOS="1645" VPOS="575" WIDTH="138" HEIGHT="41" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e60_beruf" HPOS="1796" VPOS="575" WIDTH="326" HEIGHT="41">
+          <String ID="s_e60_beruf" CONTENT="Wwe. (Landmesser)." HPOS="1796" VPOS="575" WIDTH="326" HEIGHT="41" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_61" TAGREFS="ORT_860_h_NB17 CERTAINTY_HOUSE_LEVEL" HPOS="1477" VPOS="606" WIDTH="614" HEIGHT="152">
+        <TextLine ID="e61_ort" HPOS="1477" VPOS="606" WIDTH="1" HEIGHT="48">
+          <String ID="s_e61_ort" CONTENT="Stadt Lemgo" HPOS="1477" VPOS="606" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e61_strasse" HPOS="1477" VPOS="606" WIDTH="1" HEIGHT="48">
+          <String ID="s_e61_strasse" CONTENT="Marktplatz" HPOS="1477" VPOS="606" WIDTH="1" HEIGHT="48" WC="0.60" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e61_bauerschaft" HPOS="1477" VPOS="606" WIDTH="1" HEIGHT="48">
+          <String ID="s_e61_bauerschaft" CONTENT="N. B." HPOS="1477" VPOS="606" WIDTH="1" HEIGHT="48" WC="0.60" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e61_hausnr" HPOS="1477" VPOS="616" WIDTH="21" HEIGHT="45">
+          <String ID="s_e61_hausnr" CONTENT="17" HPOS="1477" VPOS="616" WIDTH="21" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e61_eigentuemer" HPOS="1537" VPOS="607" WIDTH="226" HEIGHT="47">
+          <String ID="s_e61_eigentuemer" CONTENT="Stadt Lemgo" HPOS="1537" VPOS="607" WIDTH="226" HEIGHT="47" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e61_nachname" HPOS="1794" VPOS="606" WIDTH="165" HEIGHT="48">
+          <String ID="s_e61_nachname" CONTENT="Rathhaus." HPOS="1794" VPOS="606" WIDTH="165" HEIGHT="48" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e61_zusatz" HPOS="1563" VPOS="714" WIDTH="528" HEIGHT="44">
+          <String ID="s_e61_zusatz" CONTENT="Magistrat - Stadtbauamt - Städt. Forstamt - Amtsgericht 1 und 2 Standesamt. - Gewerbegericht." HPOS="1563" VPOS="714" WIDTH="528" HEIGHT="44" WC="1.00" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_62" TAGREFS="ORT_860_h_NB17 CERTAINTY_HOUSE_LEVEL" HPOS="1526" VPOS="752" WIDTH="568" HEIGHT="47">
+        <TextLine ID="e62_ort" HPOS="1526" VPOS="752" WIDTH="1" HEIGHT="47">
+          <String ID="s_e62_ort" CONTENT="Stadt Lemgo" HPOS="1526" VPOS="752" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e62_strasse" HPOS="1526" VPOS="752" WIDTH="1" HEIGHT="47">
+          <String ID="s_e62_strasse" CONTENT="Marktplatz" HPOS="1526" VPOS="752" WIDTH="1" HEIGHT="47" WC="0.60" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e62_bauerschaft" HPOS="1526" VPOS="752" WIDTH="1" HEIGHT="47">
+          <String ID="s_e62_bauerschaft" CONTENT="N. B." HPOS="1526" VPOS="752" WIDTH="1" HEIGHT="47" WC="0.60" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e62_hausnr" HPOS="1526" VPOS="752" WIDTH="1" HEIGHT="47">
+          <String ID="s_e62_hausnr" CONTENT="17" HPOS="1526" VPOS="752" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e62_eigentuemer" HPOS="1526" VPOS="752" WIDTH="1" HEIGHT="47">
+          <String ID="s_e62_eigentuemer" CONTENT="Stadt Lemgo" HPOS="1526" VPOS="752" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e62_nachname" HPOS="1526" VPOS="752" WIDTH="199" HEIGHT="47">
+          <String ID="s_e62_nachname" CONTENT="Heynemann" HPOS="1526" VPOS="752" WIDTH="199" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e62_vorname" HPOS="1738" VPOS="755" WIDTH="87" HEIGHT="42">
+          <String ID="s_e62_vorname" CONTENT="Karl" HPOS="1738" VPOS="755" WIDTH="87" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e62_beruf" HPOS="1841" VPOS="755" WIDTH="253" HEIGHT="41">
+          <String ID="s_e62_beruf" CONTENT="Raths-Apotheke." HPOS="1841" VPOS="755" WIDTH="253" HEIGHT="41" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_63" TAGREFS="ORT_860_h_NB17 CERTAINTY_HOUSE_LEVEL" HPOS="1533" VPOS="784" WIDTH="507" HEIGHT="53">
+        <TextLine ID="e63_ort" HPOS="1533" VPOS="784" WIDTH="1" HEIGHT="51">
+          <String ID="s_e63_ort" CONTENT="Stadt Lemgo" HPOS="1533" VPOS="784" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e63_strasse" HPOS="1533" VPOS="784" WIDTH="1" HEIGHT="51">
+          <String ID="s_e63_strasse" CONTENT="Marktplatz" HPOS="1533" VPOS="784" WIDTH="1" HEIGHT="51" WC="0.60" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e63_bauerschaft" HPOS="1533" VPOS="784" WIDTH="1" HEIGHT="51">
+          <String ID="s_e63_bauerschaft" CONTENT="N. B." HPOS="1533" VPOS="784" WIDTH="1" HEIGHT="51" WC="0.60" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e63_hausnr" HPOS="1533" VPOS="784" WIDTH="1" HEIGHT="51">
+          <String ID="s_e63_hausnr" CONTENT="17" HPOS="1533" VPOS="784" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e63_eigentuemer" HPOS="1533" VPOS="784" WIDTH="1" HEIGHT="51">
+          <String ID="s_e63_eigentuemer" CONTENT="Stadt Lemgo" HPOS="1533" VPOS="784" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e63_nachname" HPOS="1533" VPOS="786" WIDTH="122" HEIGHT="51">
+          <String ID="s_e63_nachname" CONTENT="Müller" HPOS="1533" VPOS="786" WIDTH="122" HEIGHT="51" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e63_vorname" HPOS="1669" VPOS="787" WIDTH="86" HEIGHT="49">
+          <String ID="s_e63_vorname" CONTENT="Karl" HPOS="1669" VPOS="787" WIDTH="86" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e63_beruf" HPOS="1770" VPOS="784" WIDTH="270" HEIGHT="51">
+          <String ID="s_e63_beruf" CONTENT="Rathskellerwirth." HPOS="1770" VPOS="784" WIDTH="270" HEIGHT="51" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_64" HPOS="1693" VPOS="848" WIDTH="1" HEIGHT="61">
+        <TextLine ID="e64_ort" HPOS="1693" VPOS="848" WIDTH="1" HEIGHT="61">
+          <String ID="s_e64_ort" CONTENT="Stadt Lemgo" HPOS="1693" VPOS="848" WIDTH="1" HEIGHT="61" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_65" TAGREFS="ORT_1019_h_SB8 CERTAINTY_HOUSE_LEVEL" HPOS="1513" VPOS="906" WIDTH="665" HEIGHT="155">
+        <TextLine ID="e65_ort" HPOS="1513" VPOS="906" WIDTH="1" HEIGHT="55">
+          <String ID="s_e65_ort" CONTENT="Stadt Lemgo" HPOS="1513" VPOS="906" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e65_strasse" HPOS="1513" VPOS="906" WIDTH="1" HEIGHT="55">
+          <String ID="s_e65_strasse" CONTENT="Mittelstraße" HPOS="1513" VPOS="906" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e65_bauerschaft" HPOS="1555" VPOS="907" WIDTH="107" HEIGHT="54">
+          <String ID="s_e65_bauerschaft" CONTENT="S. B." HPOS="1555" VPOS="907" WIDTH="107" HEIGHT="54" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e65_hausnr" HPOS="1513" VPOS="907" WIDTH="0" HEIGHT="50">
+          <String ID="s_e65_hausnr" CONTENT="8" HPOS="1513" VPOS="907" WIDTH="0" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e65_nachname" HPOS="1715" VPOS="908" WIDTH="137" HEIGHT="53">
+          <String ID="s_e65_nachname" CONTENT="Kellner" HPOS="1715" VPOS="908" WIDTH="137" HEIGHT="53" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e65_vorname" HPOS="1867" VPOS="907" WIDTH="121" HEIGHT="54">
+          <String ID="s_e65_vorname" CONTENT="Franz" HPOS="1867" VPOS="907" WIDTH="121" HEIGHT="54" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e65_beruf" HPOS="2003" VPOS="906" WIDTH="175" HEIGHT="55">
+          <String ID="s_e65_beruf" CONTENT="Kaufmann;" HPOS="2003" VPOS="906" WIDTH="175" HEIGHT="55" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e65_zusatz" HPOS="1584" VPOS="1019" WIDTH="183" HEIGHT="42">
+          <String ID="s_e65_zusatz" CONTENT="in Firma: Th. Kellner. - Fernsprech-Anschluß Nr. 31. - Siehe Inserat." HPOS="1584" VPOS="1019" WIDTH="183" HEIGHT="42" WC="0.99" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_66" TAGREFS="ORT_983_h_NB18 CERTAINTY_HOUSE_LEVEL" HPOS="1498" VPOS="1047" WIDTH="688" HEIGHT="85">
+        <TextLine ID="e66_ort" HPOS="1498" VPOS="1047" WIDTH="1" HEIGHT="55">
+          <String ID="s_e66_ort" CONTENT="Stadt Lemgo" HPOS="1498" VPOS="1047" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e66_strasse" HPOS="1498" VPOS="1047" WIDTH="1" HEIGHT="55">
+          <String ID="s_e66_strasse" CONTENT="Mittelstraße" HPOS="1498" VPOS="1047" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e66_bauerschaft" HPOS="1556" VPOS="1049" WIDTH="97" HEIGHT="54">
+          <String ID="s_e66_bauerschaft" CONTENT="N. B." HPOS="1556" VPOS="1049" WIDTH="97" HEIGHT="54" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e66_hausnr" HPOS="1498" VPOS="1047" WIDTH="15" HEIGHT="50">
+          <String ID="s_e66_hausnr" CONTENT="18" HPOS="1498" VPOS="1047" WIDTH="15" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e66_eigentuemer" HPOS="1498" VPOS="1047" WIDTH="1" HEIGHT="55">
+          <String ID="s_e66_eigentuemer" CONTENT="N B." HPOS="1498" VPOS="1047" WIDTH="1" HEIGHT="55" WC="0.60" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e66_nachname" HPOS="1683" VPOS="1048" WIDTH="181" HEIGHT="55">
+          <String ID="s_e66_nachname" CONTENT="Meierkamp" HPOS="1683" VPOS="1048" WIDTH="181" HEIGHT="55" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e66_vorname" HPOS="1879" VPOS="1047" WIDTH="77" HEIGHT="54">
+          <String ID="s_e66_vorname" CONTENT="Fritz" HPOS="1879" VPOS="1047" WIDTH="77" HEIGHT="54" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e66_beruf" HPOS="1972" VPOS="1047" WIDTH="214" HEIGHT="53">
+          <String ID="s_e66_beruf" CONTENT="Uhrm., Optik." HPOS="1972" VPOS="1047" WIDTH="214" HEIGHT="53" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e66_zusatz" HPOS="1549" VPOS="1088" WIDTH="216" HEIGHT="44">
+          <String ID="s_e66_zusatz" CONTENT="Aichungsamt." HPOS="1549" VPOS="1088" WIDTH="216" HEIGHT="44" WC="0.96" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_67" TAGREFS="ORT_983_h_NB18 CERTAINTY_HOUSE_LEVEL" HPOS="1549" VPOS="1121" WIDTH="374" HEIGHT="45">
+        <TextLine ID="e67_ort" HPOS="1549" VPOS="1121" WIDTH="1" HEIGHT="44">
+          <String ID="s_e67_ort" CONTENT="Stadt Lemgo" HPOS="1549" VPOS="1121" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e67_strasse" HPOS="1549" VPOS="1121" WIDTH="1" HEIGHT="44">
+          <String ID="s_e67_strasse" CONTENT="Mittelstraße" HPOS="1549" VPOS="1121" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e67_bauerschaft" HPOS="1549" VPOS="1121" WIDTH="1" HEIGHT="44">
+          <String ID="s_e67_bauerschaft" CONTENT="N. B." HPOS="1549" VPOS="1121" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e67_hausnr" HPOS="1549" VPOS="1121" WIDTH="1" HEIGHT="44">
+          <String ID="s_e67_hausnr" CONTENT="18" HPOS="1549" VPOS="1121" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e67_eigentuemer" HPOS="1549" VPOS="1121" WIDTH="1" HEIGHT="44">
+          <String ID="s_e67_eigentuemer" CONTENT="N B." HPOS="1549" VPOS="1121" WIDTH="1" HEIGHT="44" WC="0.60" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e67_nachname" HPOS="1549" VPOS="1125" WIDTH="94" HEIGHT="41">
+          <String ID="s_e67_nachname" CONTENT="Sasse" HPOS="1549" VPOS="1125" WIDTH="94" HEIGHT="41" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e67_vorname" HPOS="1658" VPOS="1121" WIDTH="159" HEIGHT="44">
+          <String ID="s_e67_vorname" CONTENT="Dorothea" HPOS="1658" VPOS="1121" WIDTH="159" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e67_beruf" HPOS="1829" VPOS="1122" WIDTH="94" HEIGHT="42">
+          <String ID="s_e67_beruf" CONTENT="Wwe." HPOS="1829" VPOS="1122" WIDTH="94" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_68" TAGREFS="ORT_1063_h_SB19 CERTAINTY_HOUSE_LEVEL" HPOS="1499" VPOS="1153" WIDTH="635" HEIGHT="87">
+        <TextLine ID="e68_ort" HPOS="1499" VPOS="1153" WIDTH="1" HEIGHT="46">
+          <String ID="s_e68_ort" CONTENT="Stadt Lemgo" HPOS="1499" VPOS="1153" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e68_strasse" HPOS="1499" VPOS="1153" WIDTH="1" HEIGHT="46">
+          <String ID="s_e68_strasse" CONTENT="Mittelstraße" HPOS="1499" VPOS="1153" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e68_bauerschaft" HPOS="1558" VPOS="1156" WIDTH="111" HEIGHT="45">
+          <String ID="s_e68_bauerschaft" CONTENT="S. B." HPOS="1558" VPOS="1156" WIDTH="111" HEIGHT="45" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e68_hausnr" HPOS="1499" VPOS="1159" WIDTH="16" HEIGHT="43">
+          <String ID="s_e68_hausnr" CONTENT="19" HPOS="1499" VPOS="1159" WIDTH="16" HEIGHT="43" WC="0.85" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e68_nachname" HPOS="1697" VPOS="1155" WIDTH="149" HEIGHT="46">
+          <String ID="s_e68_nachname" CONTENT="Emmrich" HPOS="1697" VPOS="1155" WIDTH="149" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e68_vorname" HPOS="1861" VPOS="1156" WIDTH="99" HEIGHT="43">
+          <String ID="s_e68_vorname" CONTENT="Wilh." HPOS="1861" VPOS="1156" WIDTH="99" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e68_beruf" HPOS="1973" VPOS="1153" WIDTH="161" HEIGHT="46">
+          <String ID="s_e68_beruf" CONTENT="Drechsler." HPOS="1973" VPOS="1153" WIDTH="161" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e68_zusatz" HPOS="1588" VPOS="1194" WIDTH="458" HEIGHT="46">
+          <String ID="s_e68_zusatz" CONTENT="Meerschaumwaaren-Geschäft." HPOS="1588" VPOS="1194" WIDTH="458" HEIGHT="46" WC="0.98" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_69" TAGREFS="ORT_975_h_NB20 CERTAINTY_HOUSE_LEVEL" HPOS="1498" VPOS="1227" WIDTH="694" HEIGHT="90">
+        <TextLine ID="e69_ort" HPOS="1498" VPOS="1227" WIDTH="1" HEIGHT="52">
+          <String ID="s_e69_ort" CONTENT="Stadt Lemgo" HPOS="1498" VPOS="1227" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e69_strasse" HPOS="1498" VPOS="1227" WIDTH="1" HEIGHT="52">
+          <String ID="s_e69_strasse" CONTENT="Mittelstraße" HPOS="1498" VPOS="1227" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e69_bauerschaft" HPOS="1556" VPOS="1235" WIDTH="100" HEIGHT="43">
+          <String ID="s_e69_bauerschaft" CONTENT="N. B." HPOS="1556" VPOS="1235" WIDTH="100" HEIGHT="43" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e69_hausnr" HPOS="1498" VPOS="1233" WIDTH="18" HEIGHT="45">
+          <String ID="s_e69_hausnr" CONTENT="20" HPOS="1498" VPOS="1233" WIDTH="18" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e69_nachname" HPOS="1692" VPOS="1228" WIDTH="136" HEIGHT="50">
+          <String ID="s_e69_nachname" CONTENT="Siebert" HPOS="1692" VPOS="1228" WIDTH="136" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e69_vorname" HPOS="1842" VPOS="1237" WIDTH="90" HEIGHT="42">
+          <String ID="s_e69_vorname" CONTENT="Aug." HPOS="1842" VPOS="1237" WIDTH="90" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e69_beruf" HPOS="1946" VPOS="1227" WIDTH="246" HEIGHT="52">
+          <String ID="s_e69_beruf" CONTENT="Cigarrenfabrik" HPOS="1946" VPOS="1227" WIDTH="246" HEIGHT="52" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e69_zusatz" HPOS="1585" VPOS="1268" WIDTH="458" HEIGHT="49">
+          <String ID="s_e69_zusatz" CONTENT="Buch- und Papierhandlung." HPOS="1585" VPOS="1268" WIDTH="458" HEIGHT="49" WC="0.99" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_70" TAGREFS="ORT_971_h_NB21 CERTAINTY_HOUSE_LEVEL" HPOS="1497" VPOS="1302" WIDTH="696" HEIGHT="48">
+        <TextLine ID="e70_ort" HPOS="1497" VPOS="1302" WIDTH="1" HEIGHT="46">
+          <String ID="s_e70_ort" CONTENT="Stadt Lemgo" HPOS="1497" VPOS="1302" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e70_strasse" HPOS="1497" VPOS="1302" WIDTH="1" HEIGHT="46">
+          <String ID="s_e70_strasse" CONTENT="Mittelstraße" HPOS="1497" VPOS="1302" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e70_bauerschaft" HPOS="1557" VPOS="1307" WIDTH="101" HEIGHT="43">
+          <String ID="s_e70_bauerschaft" CONTENT="N. B." HPOS="1557" VPOS="1307" WIDTH="101" HEIGHT="43" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e70_hausnr" HPOS="1497" VPOS="1304" WIDTH="25" HEIGHT="46">
+          <String ID="s_e70_hausnr" CONTENT="21" HPOS="1497" VPOS="1304" WIDTH="25" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e70_nachname" HPOS="1692" VPOS="1303" WIDTH="218" HEIGHT="46">
+          <String ID="s_e70_nachname" CONTENT="Blankenburg" HPOS="1692" VPOS="1303" WIDTH="218" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e70_vorname" HPOS="1922" VPOS="1302" WIDTH="117" HEIGHT="46">
+          <String ID="s_e70_vorname" CONTENT="Christ." HPOS="1922" VPOS="1302" WIDTH="117" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e70_beruf" HPOS="2052" VPOS="1302" WIDTH="141" HEIGHT="44">
+          <String ID="s_e70_beruf" CONTENT="Rentner." HPOS="2052" VPOS="1302" WIDTH="141" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_71" TAGREFS="ORT_969_h_NB22 CERTAINTY_HOUSE_LEVEL" HPOS="1497" VPOS="1338" WIDTH="696" HEIGHT="48">
+        <TextLine ID="e71_ort" HPOS="1497" VPOS="1338" WIDTH="1" HEIGHT="46">
+          <String ID="s_e71_ort" CONTENT="Stadt Lemgo" HPOS="1497" VPOS="1338" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e71_strasse" HPOS="1497" VPOS="1338" WIDTH="1" HEIGHT="46">
+          <String ID="s_e71_strasse" CONTENT="Mittelstraße" HPOS="1497" VPOS="1338" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e71_bauerschaft" HPOS="1558" VPOS="1341" WIDTH="98" HEIGHT="44">
+          <String ID="s_e71_bauerschaft" CONTENT="N. B." HPOS="1558" VPOS="1341" WIDTH="98" HEIGHT="44" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e71_hausnr" HPOS="1497" VPOS="1343" WIDTH="18" HEIGHT="43">
+          <String ID="s_e71_hausnr" CONTENT="22" HPOS="1497" VPOS="1343" WIDTH="18" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e71_nachname" HPOS="1683" VPOS="1339" WIDTH="213" HEIGHT="46">
+          <String ID="s_e71_nachname" CONTENT="Blankenburg" HPOS="1683" VPOS="1339" WIDTH="213" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e71_vorname" HPOS="1909" VPOS="1339" WIDTH="106" HEIGHT="45">
+          <String ID="s_e71_vorname" CONTENT="Heinr." HPOS="1909" VPOS="1339" WIDTH="106" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e71_beruf" HPOS="2027" VPOS="1338" WIDTH="166" HEIGHT="45">
+          <String ID="s_e71_beruf" CONTENT="Kürschner." HPOS="2027" VPOS="1338" WIDTH="166" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_72" TAGREFS="ORT_1079_h_SB23 CERTAINTY_HOUSE_LEVEL" HPOS="1496" VPOS="1375" WIDTH="695" HEIGHT="116">
+        <TextLine ID="e72_ort" HPOS="1496" VPOS="1375" WIDTH="1" HEIGHT="45">
+          <String ID="s_e72_ort" CONTENT="Stadt Lemgo" HPOS="1496" VPOS="1375" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e72_strasse" HPOS="1496" VPOS="1375" WIDTH="1" HEIGHT="45">
+          <String ID="s_e72_strasse" CONTENT="Mittelstraße" HPOS="1496" VPOS="1375" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e72_bauerschaft" HPOS="1560" VPOS="1377" WIDTH="109" HEIGHT="44">
+          <String ID="s_e72_bauerschaft" CONTENT="S. B." HPOS="1560" VPOS="1377" WIDTH="109" HEIGHT="44" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e72_hausnr" HPOS="1496" VPOS="1383" WIDTH="20" HEIGHT="39">
+          <String ID="s_e72_hausnr" CONTENT="23" HPOS="1496" VPOS="1383" WIDTH="20" HEIGHT="39" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e72_nachname" HPOS="1695" VPOS="1378" WIDTH="86" HEIGHT="42">
+          <String ID="s_e72_nachname" CONTENT="Tille" HPOS="1695" VPOS="1378" WIDTH="86" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e72_vorname" HPOS="1793" VPOS="1379" WIDTH="158" HEIGHT="40">
+          <String ID="s_e72_vorname" CONTENT="Bernhard" HPOS="1793" VPOS="1379" WIDTH="158" HEIGHT="40" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e72_beruf" HPOS="1963" VPOS="1375" WIDTH="228" HEIGHT="43">
+          <String ID="s_e72_beruf" CONTENT="Drechslermstr." HPOS="1963" VPOS="1375" WIDTH="228" HEIGHT="43" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e72_zusatz" HPOS="1588" VPOS="1446" WIDTH="603" HEIGHT="45">
+          <String ID="s_e72_zusatz" CONTENT="i. Fa.: Georg Tille. - Meerschaumwaarenfabrik. Siehe Inserat." HPOS="1588" VPOS="1446" WIDTH="603" HEIGHT="45" WC="0.96" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_73" TAGREFS="ORT_961_h_NB24 CERTAINTY_HOUSE_LEVEL" HPOS="1493" VPOS="1480" WIDTH="697" HEIGHT="49">
+        <TextLine ID="e73_ort" HPOS="1493" VPOS="1480" WIDTH="1" HEIGHT="49">
+          <String ID="s_e73_ort" CONTENT="Stadt Lemgo" HPOS="1493" VPOS="1480" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e73_strasse" HPOS="1493" VPOS="1480" WIDTH="1" HEIGHT="49">
+          <String ID="s_e73_strasse" CONTENT="Mittelstraße" HPOS="1493" VPOS="1480" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e73_bauerschaft" HPOS="1554" VPOS="1485" WIDTH="98" HEIGHT="44">
+          <String ID="s_e73_bauerschaft" CONTENT="N. B." HPOS="1554" VPOS="1485" WIDTH="98" HEIGHT="44" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e73_hausnr" HPOS="1493" VPOS="1487" WIDTH="20" HEIGHT="42">
+          <String ID="s_e73_hausnr" CONTENT="24" HPOS="1493" VPOS="1487" WIDTH="20" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e73_nachname" HPOS="1682" VPOS="1482" WIDTH="186" HEIGHT="47">
+          <String ID="s_e73_nachname" CONTENT="Brinkmann" HPOS="1682" VPOS="1482" WIDTH="186" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e73_vorname" HPOS="1881" VPOS="1481" WIDTH="68" HEIGHT="48">
+          <String ID="s_e73_vorname" CONTENT="Hch." HPOS="1881" VPOS="1481" WIDTH="68" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e73_beruf" HPOS="1958" VPOS="1480" WIDTH="232" HEIGHT="49">
+          <String ID="s_e73_beruf" CONTENT="Klempnermstr." HPOS="1958" VPOS="1480" WIDTH="232" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_74" TAGREFS="ORT_959_h_NB25a CERTAINTY_HOUSE_LEVEL" HPOS="1498" VPOS="1517" WIDTH="693" HEIGHT="52">
+        <TextLine ID="e74_ort" HPOS="1498" VPOS="1517" WIDTH="1" HEIGHT="51">
+          <String ID="s_e74_ort" CONTENT="Stadt Lemgo" HPOS="1498" VPOS="1517" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e74_strasse" HPOS="1498" VPOS="1517" WIDTH="1" HEIGHT="51">
+          <String ID="s_e74_strasse" CONTENT="Mittelstraße" HPOS="1498" VPOS="1517" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e74_bauerschaft" HPOS="1564" VPOS="1522" WIDTH="112" HEIGHT="47">
+          <String ID="s_e74_bauerschaft" CONTENT="N. B." HPOS="1564" VPOS="1522" WIDTH="112" HEIGHT="47" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e74_hausnr" HPOS="1498" VPOS="1524" WIDTH="40" HEIGHT="44">
+          <String ID="s_e74_hausnr" CONTENT="25a" HPOS="1498" VPOS="1524" WIDTH="40" HEIGHT="44" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e74_nachname" HPOS="1705" VPOS="1518" WIDTH="210" HEIGHT="50">
+          <String ID="s_e74_nachname" CONTENT="Blankenburg" HPOS="1705" VPOS="1518" WIDTH="210" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e74_vorname" HPOS="1930" VPOS="1521" WIDTH="87" HEIGHT="47">
+          <String ID="s_e74_vorname" CONTENT="Karl" HPOS="1930" VPOS="1521" WIDTH="87" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e74_beruf" HPOS="2029" VPOS="1517" WIDTH="162" HEIGHT="51">
+          <String ID="s_e74_beruf" CONTENT="Kürschner." HPOS="2029" VPOS="1517" WIDTH="162" HEIGHT="51" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_75" TAGREFS="ORT_955_h_NB25b CERTAINTY_HOUSE_LEVEL" HPOS="1499" VPOS="1554" WIDTH="638" HEIGHT="54">
+        <TextLine ID="e75_ort" HPOS="1499" VPOS="1554" WIDTH="1" HEIGHT="50">
+          <String ID="s_e75_ort" CONTENT="Stadt Lemgo" HPOS="1499" VPOS="1554" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e75_strasse" HPOS="1499" VPOS="1554" WIDTH="1" HEIGHT="50">
+          <String ID="s_e75_strasse" CONTENT="Mittelstraße" HPOS="1499" VPOS="1554" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e75_bauerschaft" HPOS="1569" VPOS="1558" WIDTH="101" HEIGHT="50">
+          <String ID="s_e75_bauerschaft" CONTENT="N. B." HPOS="1569" VPOS="1558" WIDTH="101" HEIGHT="50" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e75_hausnr" HPOS="1499" VPOS="1559" WIDTH="38" HEIGHT="43">
+          <String ID="s_e75_hausnr" CONTENT="25b" HPOS="1499" VPOS="1559" WIDTH="38" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e75_nachname" HPOS="1697" VPOS="1556" WIDTH="94" HEIGHT="50">
+          <String ID="s_e75_nachname" CONTENT="Tölle" HPOS="1697" VPOS="1556" WIDTH="94" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e75_vorname" HPOS="1805" VPOS="1555" WIDTH="111" HEIGHT="49">
+          <String ID="s_e75_vorname" CONTENT="Heinr." HPOS="1805" VPOS="1555" WIDTH="111" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e75_beruf" HPOS="1927" VPOS="1554" WIDTH="210" HEIGHT="48">
+          <String ID="s_e75_beruf" CONTENT="Schuhmacher." HPOS="1927" VPOS="1554" WIDTH="210" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_76" TAGREFS="ORT_951_h_NB26 CERTAINTY_HOUSE_LEVEL" HPOS="1500" VPOS="1591" WIDTH="603" HEIGHT="52">
+        <TextLine ID="e76_ort" HPOS="1500" VPOS="1591" WIDTH="1" HEIGHT="52">
+          <String ID="s_e76_ort" CONTENT="Stadt Lemgo" HPOS="1500" VPOS="1591" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e76_strasse" HPOS="1500" VPOS="1591" WIDTH="1" HEIGHT="52">
+          <String ID="s_e76_strasse" CONTENT="Mittelstraße" HPOS="1500" VPOS="1591" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e76_bauerschaft" HPOS="1558" VPOS="1592" WIDTH="102" HEIGHT="50">
+          <String ID="s_e76_bauerschaft" CONTENT="N. B." HPOS="1558" VPOS="1592" WIDTH="102" HEIGHT="50" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e76_hausnr" HPOS="1500" VPOS="1594" WIDTH="22" HEIGHT="46">
+          <String ID="s_e76_hausnr" CONTENT="26" HPOS="1500" VPOS="1594" WIDTH="22" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e76_nachname" HPOS="1693" VPOS="1593" WIDTH="154" HEIGHT="50">
+          <String ID="s_e76_nachname" CONTENT="Ostmann" HPOS="1693" VPOS="1593" WIDTH="154" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e76_vorname" HPOS="1861" VPOS="1591" WIDTH="120" HEIGHT="52">
+          <String ID="s_e76_vorname" CONTENT="August" HPOS="1861" VPOS="1591" WIDTH="120" HEIGHT="52" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e76_beruf" HPOS="1995" VPOS="1591" WIDTH="108" HEIGHT="52">
+          <String ID="s_e76_beruf" CONTENT="Bäcker." HPOS="1995" VPOS="1591" WIDTH="108" HEIGHT="52" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_77" TAGREFS="ORT_951_h_NB26 CERTAINTY_HOUSE_LEVEL" HPOS="1555" VPOS="1628" WIDTH="399" HEIGHT="47">
+        <TextLine ID="e77_ort" HPOS="1555" VPOS="1628" WIDTH="1" HEIGHT="44">
+          <String ID="s_e77_ort" CONTENT="Stadt Lemgo" HPOS="1555" VPOS="1628" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e77_strasse" HPOS="1555" VPOS="1628" WIDTH="1" HEIGHT="44">
+          <String ID="s_e77_strasse" CONTENT="Mittelstraße" HPOS="1555" VPOS="1628" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e77_bauerschaft" HPOS="1555" VPOS="1628" WIDTH="1" HEIGHT="44">
+          <String ID="s_e77_bauerschaft" CONTENT="N. B." HPOS="1555" VPOS="1628" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e77_hausnr" HPOS="1555" VPOS="1628" WIDTH="1" HEIGHT="44">
+          <String ID="s_e77_hausnr" CONTENT="26" HPOS="1555" VPOS="1628" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e77_nachname" HPOS="1555" VPOS="1638" WIDTH="91" HEIGHT="37">
+          <String ID="s_e77_nachname" CONTENT="Doer" HPOS="1555" VPOS="1638" WIDTH="91" HEIGHT="37" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e77_vorname" HPOS="1658" VPOS="1631" WIDTH="121" HEIGHT="43">
+          <String ID="s_e77_vorname" CONTENT="August" HPOS="1658" VPOS="1631" WIDTH="121" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e77_beruf" HPOS="1791" VPOS="1628" WIDTH="163" HEIGHT="44">
+          <String ID="s_e77_beruf" CONTENT="Schneider." HPOS="1791" VPOS="1628" WIDTH="163" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_78" TAGREFS="ORT_951_h_NB26 CERTAINTY_HOUSE_LEVEL" HPOS="1555" VPOS="1663" WIDTH="481" HEIGHT="53">
+        <TextLine ID="e78_ort" HPOS="1555" VPOS="1663" WIDTH="1" HEIGHT="51">
+          <String ID="s_e78_ort" CONTENT="Stadt Lemgo" HPOS="1555" VPOS="1663" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e78_strasse" HPOS="1555" VPOS="1663" WIDTH="1" HEIGHT="51">
+          <String ID="s_e78_strasse" CONTENT="Mittelstraße" HPOS="1555" VPOS="1663" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e78_bauerschaft" HPOS="1555" VPOS="1663" WIDTH="1" HEIGHT="51">
+          <String ID="s_e78_bauerschaft" CONTENT="N. B." HPOS="1555" VPOS="1663" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e78_hausnr" HPOS="1555" VPOS="1663" WIDTH="1" HEIGHT="51">
+          <String ID="s_e78_hausnr" CONTENT="26" HPOS="1555" VPOS="1663" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e78_nachname" HPOS="1555" VPOS="1665" WIDTH="160" HEIGHT="51">
+          <String ID="s_e78_nachname" CONTENT="Tauming" HPOS="1555" VPOS="1665" WIDTH="160" HEIGHT="51" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e78_vorname" HPOS="1729" VPOS="1665" WIDTH="139" HEIGHT="48">
+          <String ID="s_e78_vorname" CONTENT="Heinrich" HPOS="1729" VPOS="1665" WIDTH="139" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e78_beruf" HPOS="1881" VPOS="1663" WIDTH="155" HEIGHT="47">
+          <String ID="s_e78_beruf" CONTENT="Techniker." HPOS="1881" VPOS="1663" WIDTH="155" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_79" TAGREFS="ORT_947_h_NB27 CERTAINTY_HOUSE_LEVEL" HPOS="1501" VPOS="1698" WIDTH="639" HEIGHT="53">
+        <TextLine ID="e79_ort" HPOS="1501" VPOS="1698" WIDTH="1" HEIGHT="49">
+          <String ID="s_e79_ort" CONTENT="Stadt Lemgo" HPOS="1501" VPOS="1698" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e79_strasse" HPOS="1501" VPOS="1698" WIDTH="1" HEIGHT="49">
+          <String ID="s_e79_strasse" CONTENT="Mittelstraße" HPOS="1501" VPOS="1698" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e79_bauerschaft" HPOS="1565" VPOS="1703" WIDTH="110" HEIGHT="47">
+          <String ID="s_e79_bauerschaft" CONTENT="N. B." HPOS="1565" VPOS="1703" WIDTH="110" HEIGHT="47" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e79_hausnr" HPOS="1501" VPOS="1703" WIDTH="23" HEIGHT="48">
+          <String ID="s_e79_hausnr" CONTENT="27" HPOS="1501" VPOS="1703" WIDTH="23" HEIGHT="48" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e79_nachname" HPOS="1705" VPOS="1705" WIDTH="121" HEIGHT="44">
+          <String ID="s_e79_nachname" CONTENT="Adams" HPOS="1705" VPOS="1705" WIDTH="121" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e79_vorname" HPOS="1840" VPOS="1699" WIDTH="141" HEIGHT="49">
+          <String ID="s_e79_vorname" CONTENT="Heinrich" HPOS="1840" VPOS="1699" WIDTH="141" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e79_beruf" HPOS="1994" VPOS="1698" WIDTH="146" HEIGHT="49">
+          <String ID="s_e79_beruf" CONTENT="Schleifer." HPOS="1994" VPOS="1698" WIDTH="146" HEIGHT="49" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_80" TAGREFS="ORT_943_h_NB28 CERTAINTY_HOUSE_LEVEL" HPOS="1499" VPOS="1739" WIDTH="521" HEIGHT="50">
+        <TextLine ID="e80_ort" HPOS="1499" VPOS="1739" WIDTH="1" HEIGHT="50">
+          <String ID="s_e80_ort" CONTENT="Stadt Lemgo" HPOS="1499" VPOS="1739" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e80_strasse" HPOS="1499" VPOS="1739" WIDTH="1" HEIGHT="50">
+          <String ID="s_e80_strasse" CONTENT="Mittelstraße" HPOS="1499" VPOS="1739" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e80_bauerschaft" HPOS="1559" VPOS="1739" WIDTH="103" HEIGHT="48">
+          <String ID="s_e80_bauerschaft" CONTENT="N. B." HPOS="1559" VPOS="1739" WIDTH="103" HEIGHT="48" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e80_hausnr" HPOS="1499" VPOS="1739" WIDTH="20" HEIGHT="50">
+          <String ID="s_e80_hausnr" CONTENT="28" HPOS="1499" VPOS="1739" WIDTH="20" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e80_nachname" HPOS="1689" VPOS="1740" WIDTH="93" HEIGHT="45">
+          <String ID="s_e80_nachname" CONTENT="Bahr" HPOS="1689" VPOS="1740" WIDTH="93" HEIGHT="45" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e80_vorname" HPOS="1795" VPOS="1741" WIDTH="86" HEIGHT="42">
+          <String ID="s_e80_vorname" CONTENT="Max" HPOS="1795" VPOS="1741" WIDTH="86" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e80_beruf" HPOS="1891" VPOS="1743" WIDTH="129" HEIGHT="39">
+          <String ID="s_e80_beruf" CONTENT="Drogist." HPOS="1891" VPOS="1743" WIDTH="129" HEIGHT="39" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_81" TAGREFS="ORT_937_h_NB29 CERTAINTY_HOUSE_LEVEL" HPOS="1499" VPOS="1774" WIDTH="610" HEIGHT="50">
+        <TextLine ID="e81_ort" HPOS="1499" VPOS="1774" WIDTH="1" HEIGHT="49">
+          <String ID="s_e81_ort" CONTENT="Stadt Lemgo" HPOS="1499" VPOS="1774" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e81_strasse" HPOS="1499" VPOS="1774" WIDTH="1" HEIGHT="49">
+          <String ID="s_e81_strasse" CONTENT="Mittelstraße" HPOS="1499" VPOS="1774" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e81_bauerschaft" HPOS="1559" VPOS="1777" WIDTH="99" HEIGHT="46">
+          <String ID="s_e81_bauerschaft" CONTENT="N. B." HPOS="1559" VPOS="1777" WIDTH="99" HEIGHT="46" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e81_hausnr" HPOS="1499" VPOS="1775" WIDTH="20" HEIGHT="49">
+          <String ID="s_e81_hausnr" CONTENT="29" HPOS="1499" VPOS="1775" WIDTH="20" HEIGHT="49" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e81_nachname" HPOS="1692" VPOS="1774" WIDTH="86" HEIGHT="48">
+          <String ID="s_e81_nachname" CONTENT="Ohle" HPOS="1692" VPOS="1774" WIDTH="86" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e81_vorname" HPOS="1791" VPOS="1775" WIDTH="96" HEIGHT="46">
+          <String ID="s_e81_vorname" CONTENT="Ernst" HPOS="1791" VPOS="1775" WIDTH="96" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e81_beruf" HPOS="1901" VPOS="1776" WIDTH="208" HEIGHT="44">
+          <String ID="s_e81_beruf" CONTENT="Buchhändler." HPOS="1901" VPOS="1776" WIDTH="208" HEIGHT="44" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_82" TAGREFS="ORT_937_h_NB29 CERTAINTY_HOUSE_LEVEL" HPOS="1557" VPOS="1811" WIDTH="472" HEIGHT="188">
+        <TextLine ID="e82_ort" HPOS="1557" VPOS="1811" WIDTH="1" HEIGHT="47">
+          <String ID="s_e82_ort" CONTENT="Stadt Lemgo" HPOS="1557" VPOS="1811" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e82_strasse" HPOS="1557" VPOS="1811" WIDTH="1" HEIGHT="47">
+          <String ID="s_e82_strasse" CONTENT="Mittelstraße" HPOS="1557" VPOS="1811" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e82_bauerschaft" HPOS="1557" VPOS="1811" WIDTH="1" HEIGHT="47">
+          <String ID="s_e82_bauerschaft" CONTENT="N. B." HPOS="1557" VPOS="1811" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e82_hausnr" HPOS="1557" VPOS="1811" WIDTH="1" HEIGHT="47">
+          <String ID="s_e82_hausnr" CONTENT="29" HPOS="1557" VPOS="1811" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e82_nachname" HPOS="1557" VPOS="1815" WIDTH="98" HEIGHT="47">
+          <String ID="s_e82_nachname" CONTENT="Horn" HPOS="1557" VPOS="1815" WIDTH="98" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e82_vorname" HPOS="1668" VPOS="1812" WIDTH="165" HEIGHT="47">
+          <String ID="s_e82_vorname" CONTENT="Hermann" HPOS="1668" VPOS="1812" WIDTH="165" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e82_beruf" HPOS="1849" VPOS="1811" WIDTH="180" HEIGHT="45">
+          <String ID="s_e82_beruf" CONTENT="Kaufmann." HPOS="1849" VPOS="1811" WIDTH="180" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e82_zusatz" HPOS="1615" VPOS="1954" WIDTH="317" HEIGHT="45">
+          <String ID="s_e82_zusatz" CONTENT="Geschäftsstelle der Westfälisch-Lippischen Vereinsbank. - Fernsprech-Anschluß Nr. 8.- Geschäftsführer:Max Meyer. Siehe Inserat." HPOS="1615" VPOS="1954" WIDTH="317" HEIGHT="45" WC="1.00" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_83" TAGREFS="ORT_933_h_NB30 CERTAINTY_HOUSE_LEVEL" HPOS="1501" VPOS="1995" WIDTH="681" HEIGHT="75">
+        <TextLine ID="e83_ort" HPOS="1501" VPOS="1995" WIDTH="1" HEIGHT="44">
+          <String ID="s_e83_ort" CONTENT="Stadt Lemgo" HPOS="1501" VPOS="1995" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e83_strasse" HPOS="1501" VPOS="1995" WIDTH="1" HEIGHT="44">
+          <String ID="s_e83_strasse" CONTENT="Mittelstraße" HPOS="1501" VPOS="1995" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e83_bauerschaft" HPOS="1561" VPOS="1995" WIDTH="99" HEIGHT="40">
+          <String ID="s_e83_bauerschaft" CONTENT="N. B." HPOS="1561" VPOS="1995" WIDTH="99" HEIGHT="40" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e83_hausnr" HPOS="1501" VPOS="1995" WIDTH="18" HEIGHT="39">
+          <String ID="s_e83_hausnr" CONTENT="30" HPOS="1501" VPOS="1995" WIDTH="18" HEIGHT="39" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e83_nachname" HPOS="1690" VPOS="1995" WIDTH="165" HEIGHT="42">
+          <String ID="s_e83_nachname" CONTENT="Brinkhoff" HPOS="1690" VPOS="1995" WIDTH="165" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e83_vorname" HPOS="1870" VPOS="1995" WIDTH="114" HEIGHT="42">
+          <String ID="s_e83_vorname" CONTENT="Theod." HPOS="1870" VPOS="1995" WIDTH="114" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e83_beruf" HPOS="1997" VPOS="1995" WIDTH="185" HEIGHT="44">
+          <String ID="s_e83_beruf" CONTENT="Kaufmann." HPOS="1997" VPOS="1995" WIDTH="185" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e83_zusatz" HPOS="1620" VPOS="2034" WIDTH="523" HEIGHT="36">
+          <String ID="s_e83_zusatz" CONTENT="Manufaktur- u. Modewaaren." HPOS="1620" VPOS="2034" WIDTH="523" HEIGHT="36" WC="0.99" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_84" TAGREFS="ORT_929_h_NB31 CERTAINTY_HOUSE_LEVEL" HPOS="1503" VPOS="2059" WIDTH="690" HEIGHT="58">
+        <TextLine ID="e84_ort" HPOS="1503" VPOS="2059" WIDTH="1" HEIGHT="54">
+          <String ID="s_e84_ort" CONTENT="Stadt Lemgo" HPOS="1503" VPOS="2059" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e84_strasse" HPOS="1503" VPOS="2059" WIDTH="1" HEIGHT="54">
+          <String ID="s_e84_strasse" CONTENT="Mittelstraße" HPOS="1503" VPOS="2059" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e84_bauerschaft" HPOS="1565" VPOS="2063" WIDTH="106" HEIGHT="54">
+          <String ID="s_e84_bauerschaft" CONTENT="N. B." HPOS="1565" VPOS="2063" WIDTH="106" HEIGHT="54" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e84_hausnr" HPOS="1503" VPOS="2064" WIDTH="26" HEIGHT="45">
+          <String ID="s_e84_hausnr" CONTENT="31" HPOS="1503" VPOS="2064" WIDTH="26" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e84_nachname" HPOS="1711" VPOS="2063" WIDTH="189" HEIGHT="50">
+          <String ID="s_e84_nachname" CONTENT="Leesemann" HPOS="1711" VPOS="2063" WIDTH="189" HEIGHT="50" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e84_vorname" HPOS="1915" VPOS="2060" WIDTH="149" HEIGHT="52">
+          <String ID="s_e84_vorname" CONTENT="Heinrich" HPOS="1915" VPOS="2060" WIDTH="149" HEIGHT="52" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e84_beruf" HPOS="2078" VPOS="2059" WIDTH="115" HEIGHT="51">
+          <String ID="s_e84_beruf" CONTENT="Kaufm." HPOS="2078" VPOS="2059" WIDTH="115" HEIGHT="51" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_85" TAGREFS="ORT_929_h_NB31 CERTAINTY_HOUSE_LEVEL" HPOS="1558" VPOS="2097" WIDTH="451" HEIGHT="46">
+        <TextLine ID="e85_ort" HPOS="1558" VPOS="2097" WIDTH="1" HEIGHT="45">
+          <String ID="s_e85_ort" CONTENT="Stadt Lemgo" HPOS="1558" VPOS="2097" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e85_strasse" HPOS="1558" VPOS="2097" WIDTH="1" HEIGHT="45">
+          <String ID="s_e85_strasse" CONTENT="Mittelstraße" HPOS="1558" VPOS="2097" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e85_bauerschaft" HPOS="1558" VPOS="2097" WIDTH="1" HEIGHT="45">
+          <String ID="s_e85_bauerschaft" CONTENT="N. B." HPOS="1558" VPOS="2097" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e85_hausnr" HPOS="1558" VPOS="2097" WIDTH="1" HEIGHT="45">
+          <String ID="s_e85_hausnr" CONTENT="31" HPOS="1558" VPOS="2097" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e85_nachname" HPOS="1558" VPOS="2101" WIDTH="114" HEIGHT="42">
+          <String ID="s_e85_nachname" CONTENT="Stone" HPOS="1558" VPOS="2101" WIDTH="114" HEIGHT="42" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e85_vorname" HPOS="1685" VPOS="2099" WIDTH="142" HEIGHT="44">
+          <String ID="s_e85_vorname" CONTENT="Auguste" HPOS="1685" VPOS="2099" WIDTH="142" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e85_beruf" HPOS="1840" VPOS="2097" WIDTH="169" HEIGHT="45">
+          <String ID="s_e85_beruf" CONTENT="Rentnerin." HPOS="1840" VPOS="2097" WIDTH="169" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_86" TAGREFS="ORT_929_h_NB31 CERTAINTY_HOUSE_LEVEL" HPOS="1558" VPOS="2140" WIDTH="443" HEIGHT="41">
+        <TextLine ID="e86_ort" HPOS="1558" VPOS="2140" WIDTH="1" HEIGHT="41">
+          <String ID="s_e86_ort" CONTENT="Stadt Lemgo" HPOS="1558" VPOS="2140" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e86_strasse" HPOS="1558" VPOS="2140" WIDTH="1" HEIGHT="41">
+          <String ID="s_e86_strasse" CONTENT="Mittelstraße" HPOS="1558" VPOS="2140" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e86_bauerschaft" HPOS="1558" VPOS="2140" WIDTH="1" HEIGHT="41">
+          <String ID="s_e86_bauerschaft" CONTENT="N. B." HPOS="1558" VPOS="2140" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e86_hausnr" HPOS="1558" VPOS="2140" WIDTH="1" HEIGHT="41">
+          <String ID="s_e86_hausnr" CONTENT="31" HPOS="1558" VPOS="2140" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e86_nachname" HPOS="1558" VPOS="2140" WIDTH="125" HEIGHT="41">
+          <String ID="s_e86_nachname" CONTENT="Winter" HPOS="1558" VPOS="2140" WIDTH="125" HEIGHT="41" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e86_vorname" HPOS="1697" VPOS="2140" WIDTH="122" HEIGHT="39">
+          <String ID="s_e86_vorname" CONTENT="Minna" HPOS="1697" VPOS="2140" WIDTH="122" HEIGHT="39" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e86_beruf" HPOS="1831" VPOS="2140" WIDTH="170" HEIGHT="38">
+          <String ID="s_e86_beruf" CONTENT="Rentnerin." HPOS="1831" VPOS="2140" WIDTH="170" HEIGHT="38" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_87" TAGREFS="ORT_1104_h_SB32 CERTAINTY_HOUSE_LEVEL" HPOS="1504" VPOS="2167" WIDTH="691" HEIGHT="54">
+        <TextLine ID="e87_ort" HPOS="1504" VPOS="2167" WIDTH="1" HEIGHT="51">
+          <String ID="s_e87_ort" CONTENT="Stadt Lemgo" HPOS="1504" VPOS="2167" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e87_strasse" HPOS="1504" VPOS="2167" WIDTH="1" HEIGHT="51">
+          <String ID="s_e87_strasse" CONTENT="Mittelstraße" HPOS="1504" VPOS="2167" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e87_bauerschaft" HPOS="1564" VPOS="2176" WIDTH="109" HEIGHT="42">
+          <String ID="s_e87_bauerschaft" CONTENT="S. B." HPOS="1564" VPOS="2176" WIDTH="109" HEIGHT="42" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e87_hausnr" HPOS="1504" VPOS="2176" WIDTH="18" HEIGHT="39">
+          <String ID="s_e87_hausnr" CONTENT="32" HPOS="1504" VPOS="2176" WIDTH="18" HEIGHT="39" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e87_nachname" HPOS="1701" VPOS="2176" WIDTH="194" HEIGHT="45">
+          <String ID="s_e87_nachname" CONTENT="Rosenbaum" HPOS="1701" VPOS="2176" WIDTH="194" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e87_vorname" HPOS="1906" VPOS="2170" WIDTH="99" HEIGHT="50">
+          <String ID="s_e87_vorname" CONTENT="J. F." HPOS="1906" VPOS="2170" WIDTH="99" HEIGHT="50" WC="0.90" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e87_beruf" HPOS="2019" VPOS="2167" WIDTH="176" HEIGHT="51">
+          <String ID="s_e87_beruf" CONTENT="Kaufmann." HPOS="2019" VPOS="2167" WIDTH="176" HEIGHT="51" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_88" TAGREFS="ORT_2126_s CERTAINTY_STREET_LEVEL" HPOS="1507" VPOS="2204" WIDTH="688" HEIGHT="87">
+        <TextLine ID="e88_ort" HPOS="1507" VPOS="2204" WIDTH="1" HEIGHT="50">
+          <String ID="s_e88_ort" CONTENT="Stadt Lemgo" HPOS="1507" VPOS="2204" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e88_strasse" HPOS="1507" VPOS="2204" WIDTH="1" HEIGHT="50">
+          <String ID="s_e88_strasse" CONTENT="Mittelstraße" HPOS="1507" VPOS="2204" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e88_bauerschaft" HPOS="1573" VPOS="2210" WIDTH="100" HEIGHT="43">
+          <String ID="s_e88_bauerschaft" CONTENT="N. B." HPOS="1573" VPOS="2210" WIDTH="100" HEIGHT="43" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e88_hausnr" HPOS="1507" VPOS="2207" WIDTH="34" HEIGHT="46">
+          <String ID="s_e88_hausnr" CONTENT="325" HPOS="1507" VPOS="2207" WIDTH="34" HEIGHT="46" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e88_nachname" HPOS="1709" VPOS="2206" WIDTH="154" HEIGHT="46">
+          <String ID="s_e88_nachname" CONTENT="Wagener" HPOS="1709" VPOS="2206" WIDTH="154" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e88_vorname" HPOS="1878" VPOS="2208" WIDTH="86" HEIGHT="42">
+          <String ID="s_e88_vorname" CONTENT="Fritz" HPOS="1878" VPOS="2208" WIDTH="86" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e88_beruf" HPOS="1979" VPOS="2204" WIDTH="216" HEIGHT="45">
+          <String ID="s_e88_beruf" CONTENT="Buchdruckerei." HPOS="1979" VPOS="2204" WIDTH="216" HEIGHT="45" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e88_zusatz" HPOS="1616" VPOS="2241" WIDTH="470" HEIGHT="50">
+          <String ID="s_e88_zusatz" CONTENT="Fernsprech-Anschluß Nr. 7." HPOS="1616" VPOS="2241" WIDTH="470" HEIGHT="50" WC="0.80" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_89" TAGREFS="ORT_922_h_NB33 CERTAINTY_HOUSE_LEVEL" HPOS="1505" VPOS="2275" WIDTH="690" HEIGHT="48">
+        <TextLine ID="e89_ort" HPOS="1505" VPOS="2275" WIDTH="1" HEIGHT="48">
+          <String ID="s_e89_ort" CONTENT="Stadt Lemgo" HPOS="1505" VPOS="2275" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e89_strasse" HPOS="1505" VPOS="2275" WIDTH="1" HEIGHT="48">
+          <String ID="s_e89_strasse" CONTENT="Mittelstraße" HPOS="1505" VPOS="2275" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e89_bauerschaft" HPOS="1567" VPOS="2284" WIDTH="115" HEIGHT="38">
+          <String ID="s_e89_bauerschaft" CONTENT="N. B." HPOS="1567" VPOS="2284" WIDTH="115" HEIGHT="38" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e89_hausnr" HPOS="1505" VPOS="2284" WIDTH="20" HEIGHT="38">
+          <String ID="s_e89_hausnr" CONTENT="33" HPOS="1505" VPOS="2284" WIDTH="20" HEIGHT="38" WC="0.50" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e89_nachname" HPOS="1710" VPOS="2281" WIDTH="202" HEIGHT="42">
+          <String ID="s_e89_nachname" CONTENT="Küstermann" HPOS="1710" VPOS="2281" WIDTH="202" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e89_vorname" HPOS="1925" VPOS="2275" WIDTH="166" HEIGHT="48">
+          <String ID="s_e89_vorname" CONTENT="Friederike" HPOS="1925" VPOS="2275" WIDTH="166" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e89_beruf" HPOS="2109" VPOS="2279" WIDTH="86" HEIGHT="44">
+          <String ID="s_e89_beruf" CONTENT="Wwe." HPOS="2109" VPOS="2279" WIDTH="86" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_90" TAGREFS="ORT_922_h_NB33 CERTAINTY_HOUSE_LEVEL" HPOS="1557" VPOS="2321" WIDTH="605" HEIGHT="42">
+        <TextLine ID="e90_ort" HPOS="1557" VPOS="2321" WIDTH="1" HEIGHT="42">
+          <String ID="s_e90_ort" CONTENT="Stadt Lemgo" HPOS="1557" VPOS="2321" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e90_strasse" HPOS="1557" VPOS="2321" WIDTH="1" HEIGHT="42">
+          <String ID="s_e90_strasse" CONTENT="Mittelstraße" HPOS="1557" VPOS="2321" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e90_bauerschaft" HPOS="1557" VPOS="2321" WIDTH="1" HEIGHT="42">
+          <String ID="s_e90_bauerschaft" CONTENT="N. B." HPOS="1557" VPOS="2321" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e90_hausnr" HPOS="1557" VPOS="2321" WIDTH="1" HEIGHT="42">
+          <String ID="s_e90_hausnr" CONTENT="33" HPOS="1557" VPOS="2321" WIDTH="1" HEIGHT="42" WC="0.50" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e90_nachname" HPOS="1557" VPOS="2321" WIDTH="175" HEIGHT="42">
+          <String ID="s_e90_nachname" CONTENT="Bernhardt" HPOS="1557" VPOS="2321" WIDTH="175" HEIGHT="42" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e90_vorname" HPOS="1746" VPOS="2321" WIDTH="110" HEIGHT="40">
+          <String ID="s_e90_vorname" CONTENT="Marie" HPOS="1746" VPOS="2321" WIDTH="110" HEIGHT="40" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e90_beruf" HPOS="1868" VPOS="2321" WIDTH="294" HEIGHT="39">
+          <String ID="s_e90_beruf" CONTENT="Wwe. (Professor)." HPOS="1868" VPOS="2321" WIDTH="294" HEIGHT="39" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_91" TAGREFS="ORT_922_h_NB33 CERTAINTY_HOUSE_LEVEL" HPOS="1559" VPOS="2350" WIDTH="407" HEIGHT="52">
+        <TextLine ID="e91_ort" HPOS="1559" VPOS="2350" WIDTH="1" HEIGHT="51">
+          <String ID="s_e91_ort" CONTENT="Stadt Lemgo" HPOS="1559" VPOS="2350" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e91_strasse" HPOS="1559" VPOS="2350" WIDTH="1" HEIGHT="51">
+          <String ID="s_e91_strasse" CONTENT="Mittelstraße" HPOS="1559" VPOS="2350" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e91_bauerschaft" HPOS="1559" VPOS="2350" WIDTH="1" HEIGHT="51">
+          <String ID="s_e91_bauerschaft" CONTENT="N. B." HPOS="1559" VPOS="2350" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e91_hausnr" HPOS="1559" VPOS="2350" WIDTH="1" HEIGHT="51">
+          <String ID="s_e91_hausnr" CONTENT="33" HPOS="1559" VPOS="2350" WIDTH="1" HEIGHT="51" WC="0.85" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e91_nachname" HPOS="1559" VPOS="2351" WIDTH="83" HEIGHT="51">
+          <String ID="s_e91_nachname" CONTENT="Hold" HPOS="1559" VPOS="2351" WIDTH="83" HEIGHT="51" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e91_vorname" HPOS="1657" VPOS="2351" WIDTH="118" HEIGHT="50">
+          <String ID="s_e91_vorname" CONTENT="Rudolf" HPOS="1657" VPOS="2351" WIDTH="118" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e91_beruf" HPOS="1793" VPOS="2350" WIDTH="173" HEIGHT="47">
+          <String ID="s_e91_beruf" CONTENT="Uhrmacher." HPOS="1793" VPOS="2350" WIDTH="173" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_92" TAGREFS="ORT_914_h_NB34 CERTAINTY_HOUSE_LEVEL" HPOS="1503" VPOS="2384" WIDTH="694" HEIGHT="83">
+        <TextLine ID="e92_ort" HPOS="1503" VPOS="2384" WIDTH="1" HEIGHT="52">
+          <String ID="s_e92_ort" CONTENT="Stadt Lemgo" HPOS="1503" VPOS="2384" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e92_strasse" HPOS="1503" VPOS="2384" WIDTH="1" HEIGHT="52">
+          <String ID="s_e92_strasse" CONTENT="Mittelstraße" HPOS="1503" VPOS="2384" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e92_bauerschaft" HPOS="1568" VPOS="2387" WIDTH="103" HEIGHT="51">
+          <String ID="s_e92_bauerschaft" CONTENT="N. B." HPOS="1568" VPOS="2387" WIDTH="103" HEIGHT="51" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e92_hausnr" HPOS="1503" VPOS="2388" WIDTH="22" HEIGHT="46">
+          <String ID="s_e92_hausnr" CONTENT="34" HPOS="1503" VPOS="2388" WIDTH="22" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e92_nachname" HPOS="1729" VPOS="2387" WIDTH="168" HEIGHT="52">
+          <String ID="s_e92_nachname" CONTENT="Overbeck" HPOS="1729" VPOS="2387" WIDTH="168" HEIGHT="52" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e92_vorname" HPOS="1911" VPOS="2386" WIDTH="171" HEIGHT="51">
+          <String ID="s_e92_vorname" CONTENT="Wilhelm" HPOS="1911" VPOS="2386" WIDTH="171" HEIGHT="51" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e92_beruf" HPOS="2100" VPOS="2384" WIDTH="82" HEIGHT="50">
+          <String ID="s_e92_beruf" CONTENT="Zahntechniker" HPOS="2100" VPOS="2384" WIDTH="82" HEIGHT="50" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e92_zusatz" HPOS="1593" VPOS="2420" WIDTH="604" HEIGHT="47">
+          <String ID="s_e92_zusatz" CONTENT="u. Friseur.- S. Inserat." HPOS="1593" VPOS="2420" WIDTH="604" HEIGHT="47" WC="1.00" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_93" TAGREFS="ORT_910_h_NB35 CERTAINTY_HOUSE_LEVEL" HPOS="1509" VPOS="2455" WIDTH="688" HEIGHT="49">
+        <TextLine ID="e93_ort" HPOS="1509" VPOS="2455" WIDTH="1" HEIGHT="47">
+          <String ID="s_e93_ort" CONTENT="Stadt Lemgo" HPOS="1509" VPOS="2455" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e93_strasse" HPOS="1509" VPOS="2455" WIDTH="1" HEIGHT="47">
+          <String ID="s_e93_strasse" CONTENT="Mittelstraße" HPOS="1509" VPOS="2455" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e93_bauerschaft" HPOS="1565" VPOS="2458" WIDTH="94" HEIGHT="46">
+          <String ID="s_e93_bauerschaft" CONTENT="N. B." HPOS="1565" VPOS="2458" WIDTH="94" HEIGHT="46" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e93_hausnr" HPOS="1509" VPOS="2457" WIDTH="20" HEIGHT="47">
+          <String ID="s_e93_hausnr" CONTENT="35" HPOS="1509" VPOS="2457" WIDTH="20" HEIGHT="47" WC="0.50" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e93_eigentuemer" HPOS="1509" VPOS="2455" WIDTH="1" HEIGHT="47">
+          <String ID="s_e93_eigentuemer" CONTENT="N B." HPOS="1509" VPOS="2455" WIDTH="1" HEIGHT="47" WC="0.60" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e93_nachname" HPOS="1686" VPOS="2459" WIDTH="134" HEIGHT="44">
+          <String ID="s_e93_nachname" CONTENT="Schröter" HPOS="1686" VPOS="2459" WIDTH="134" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e93_vorname" HPOS="1829" VPOS="2461" WIDTH="72" HEIGHT="42">
+          <String ID="s_e93_vorname" CONTENT="Alb." HPOS="1829" VPOS="2461" WIDTH="72" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e93_beruf" HPOS="1914" VPOS="2455" WIDTH="283" HEIGHT="47">
+          <String ID="s_e93_beruf" CONTENT="i.Fa.-W.Schröter" HPOS="1914" VPOS="2455" WIDTH="283" HEIGHT="47" WC="0.40" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_94" TAGREFS="ORT_910_h_NB35 CERTAINTY_HOUSE_LEVEL" HPOS="1594" VPOS="2493" WIDTH="533" HEIGHT="46">
+        <TextLine ID="e94_ort" HPOS="1594" VPOS="2493" WIDTH="1" HEIGHT="45">
+          <String ID="s_e94_ort" CONTENT="Stadt Lemgo" HPOS="1594" VPOS="2493" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e94_strasse" HPOS="1594" VPOS="2493" WIDTH="1" HEIGHT="45">
+          <String ID="s_e94_strasse" CONTENT="Mittelstraße" HPOS="1594" VPOS="2493" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e94_bauerschaft" HPOS="1594" VPOS="2493" WIDTH="1" HEIGHT="45">
+          <String ID="s_e94_bauerschaft" CONTENT="N. B." HPOS="1594" VPOS="2493" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e94_hausnr" HPOS="1594" VPOS="2493" WIDTH="1" HEIGHT="45">
+          <String ID="s_e94_hausnr" CONTENT="35" HPOS="1594" VPOS="2493" WIDTH="1" HEIGHT="45" WC="0.50" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e94_eigentuemer" HPOS="1594" VPOS="2493" WIDTH="1" HEIGHT="45">
+          <String ID="s_e94_eigentuemer" CONTENT="N B." HPOS="1594" VPOS="2493" WIDTH="1" HEIGHT="45" WC="0.60" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e94_nachname" HPOS="1594" VPOS="2496" WIDTH="206" HEIGHT="43">
+          <String ID="s_e94_nachname" CONTENT="Manufaktur" HPOS="1594" VPOS="2496" WIDTH="206" HEIGHT="43" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e94_vorname" HPOS="1812" VPOS="2493" WIDTH="315" HEIGHT="45">
+          <String ID="s_e94_vorname" CONTENT="Agentur des Lloyd." HPOS="1812" VPOS="2493" WIDTH="315" HEIGHT="45" WC="0.50" TAGREFS="SP_vorname"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_95" TAGREFS="ORT_906_h_NB36 CERTAINTY_HOUSE_LEVEL" HPOS="1505" VPOS="2529" WIDTH="688" HEIGHT="49">
+        <TextLine ID="e95_ort" HPOS="1505" VPOS="2529" WIDTH="1" HEIGHT="49">
+          <String ID="s_e95_ort" CONTENT="Stadt Lemgo" HPOS="1505" VPOS="2529" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e95_strasse" HPOS="1505" VPOS="2529" WIDTH="1" HEIGHT="49">
+          <String ID="s_e95_strasse" CONTENT="Mittelstraße" HPOS="1505" VPOS="2529" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e95_bauerschaft" HPOS="1566" VPOS="2533" WIDTH="106" HEIGHT="44">
+          <String ID="s_e95_bauerschaft" CONTENT="N. B." HPOS="1566" VPOS="2533" WIDTH="106" HEIGHT="44" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e95_hausnr" HPOS="1505" VPOS="2533" WIDTH="21" HEIGHT="43">
+          <String ID="s_e95_hausnr" CONTENT="36" HPOS="1505" VPOS="2533" WIDTH="21" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e95_nachname" HPOS="1706" VPOS="2531" WIDTH="263" HEIGHT="46">
+          <String ID="s_e95_nachname" CONTENT="Friedrichsmeyer" HPOS="1706" VPOS="2531" WIDTH="263" HEIGHT="46" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e95_vorname" HPOS="1983" VPOS="2531" WIDTH="92" HEIGHT="46">
+          <String ID="s_e95_vorname" CONTENT="Aug." HPOS="1983" VPOS="2531" WIDTH="92" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e95_beruf" HPOS="2089" VPOS="2529" WIDTH="104" HEIGHT="49">
+          <String ID="s_e95_beruf" CONTENT="Gastw." HPOS="2089" VPOS="2529" WIDTH="104" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_96" TAGREFS="ORT_906_h_NB36 CERTAINTY_HOUSE_LEVEL" HPOS="1556" VPOS="2567" WIDTH="538" HEIGHT="52">
+        <TextLine ID="e96_ort" HPOS="1556" VPOS="2567" WIDTH="1" HEIGHT="50">
+          <String ID="s_e96_ort" CONTENT="Stadt Lemgo" HPOS="1556" VPOS="2567" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e96_strasse" HPOS="1556" VPOS="2567" WIDTH="1" HEIGHT="50">
+          <String ID="s_e96_strasse" CONTENT="Mittelstraße" HPOS="1556" VPOS="2567" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e96_bauerschaft" HPOS="1556" VPOS="2567" WIDTH="1" HEIGHT="50">
+          <String ID="s_e96_bauerschaft" CONTENT="N. B." HPOS="1556" VPOS="2567" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e96_hausnr" HPOS="1556" VPOS="2567" WIDTH="1" HEIGHT="50">
+          <String ID="s_e96_hausnr" CONTENT="36" HPOS="1556" VPOS="2567" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e96_nachname" HPOS="1556" VPOS="2569" WIDTH="90" HEIGHT="50">
+          <String ID="s_e96_nachname" CONTENT="Löhr" HPOS="1556" VPOS="2569" WIDTH="90" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e96_vorname" HPOS="1657" VPOS="2567" WIDTH="126" HEIGHT="50">
+          <String ID="s_e96_vorname" CONTENT="Gustav" HPOS="1657" VPOS="2567" WIDTH="126" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e96_beruf" HPOS="1796" VPOS="2567" WIDTH="298" HEIGHT="49">
+          <String ID="s_e96_beruf" CONTENT="Handlungsgehülfe." HPOS="1796" VPOS="2567" WIDTH="298" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_97" TAGREFS="ORT_906_h_NB36 CERTAINTY_HOUSE_LEVEL" HPOS="1559" VPOS="2603" WIDTH="397" HEIGHT="46">
+        <TextLine ID="e97_ort" HPOS="1559" VPOS="2603" WIDTH="1" HEIGHT="43">
+          <String ID="s_e97_ort" CONTENT="Stadt Lemgo" HPOS="1559" VPOS="2603" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e97_strasse" HPOS="1559" VPOS="2603" WIDTH="1" HEIGHT="43">
+          <String ID="s_e97_strasse" CONTENT="Mittelstraße" HPOS="1559" VPOS="2603" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e97_bauerschaft" HPOS="1559" VPOS="2603" WIDTH="1" HEIGHT="43">
+          <String ID="s_e97_bauerschaft" CONTENT="N. B." HPOS="1559" VPOS="2603" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e97_hausnr" HPOS="1559" VPOS="2603" WIDTH="1" HEIGHT="43">
+          <String ID="s_e97_hausnr" CONTENT="36" HPOS="1559" VPOS="2603" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e97_nachname" HPOS="1559" VPOS="2610" WIDTH="91" HEIGHT="39">
+          <String ID="s_e97_nachname" CONTENT="Tille" HPOS="1559" VPOS="2610" WIDTH="91" HEIGHT="39" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e97_vorname" HPOS="1661" VPOS="2604" WIDTH="141" HEIGHT="43">
+          <String ID="s_e97_vorname" CONTENT="Heinrich" HPOS="1661" VPOS="2604" WIDTH="141" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e97_beruf" HPOS="1817" VPOS="2603" WIDTH="139" HEIGHT="42">
+          <String ID="s_e97_beruf" CONTENT="Rentner." HPOS="1817" VPOS="2603" WIDTH="139" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_98" TAGREFS="ORT_1121_h_SB37 CERTAINTY_HOUSE_LEVEL" HPOS="1505" VPOS="2632" WIDTH="690" HEIGHT="88">
+        <TextLine ID="e98_ort" HPOS="1505" VPOS="2632" WIDTH="1" HEIGHT="50">
+          <String ID="s_e98_ort" CONTENT="Stadt Lemgo" HPOS="1505" VPOS="2632" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e98_strasse" HPOS="1505" VPOS="2632" WIDTH="1" HEIGHT="50">
+          <String ID="s_e98_strasse" CONTENT="Mittelstraße" HPOS="1505" VPOS="2632" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e98_bauerschaft" HPOS="1567" VPOS="2640" WIDTH="93" HEIGHT="45">
+          <String ID="s_e98_bauerschaft" CONTENT="S. B." HPOS="1567" VPOS="2640" WIDTH="93" HEIGHT="45" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e98_hausnr" HPOS="1505" VPOS="2639" WIDTH="23" HEIGHT="47">
+          <String ID="s_e98_hausnr" CONTENT="37" HPOS="1505" VPOS="2639" WIDTH="23" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e98_eigentuemer" HPOS="1505" VPOS="2632" WIDTH="1" HEIGHT="50">
+          <String ID="s_e98_eigentuemer" CONTENT="N B." HPOS="1505" VPOS="2632" WIDTH="1" HEIGHT="50" WC="0.60" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e98_nachname" HPOS="1677" VPOS="2636" WIDTH="146" HEIGHT="48">
+          <String ID="s_e98_nachname" CONTENT="Theopold" HPOS="1677" VPOS="2636" WIDTH="146" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e98_vorname" HPOS="1833" VPOS="2639" WIDTH="62" HEIGHT="45">
+          <String ID="s_e98_vorname" CONTENT="Hch." HPOS="1833" VPOS="2639" WIDTH="62" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e98_beruf" HPOS="1901" VPOS="2632" WIDTH="294" HEIGHT="50">
+          <String ID="s_e98_beruf" CONTENT="Dr., Arzt, Physikus." HPOS="1901" VPOS="2632" WIDTH="294" HEIGHT="50" WC="0.50" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e98_zusatz" HPOS="1593" VPOS="2680" WIDTH="219" HEIGHT="40">
+          <String ID="s_e98_zusatz" CONTENT="Sanitätsrath." HPOS="1593" VPOS="2680" WIDTH="219" HEIGHT="40" WC="0.98" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_99" TAGREFS="ORT_898_h_NB38 CERTAINTY_HOUSE_LEVEL" HPOS="1560" VPOS="2747" WIDTH="636" HEIGHT="128">
+        <TextLine ID="e99_ort" HPOS="1560" VPOS="2747" WIDTH="1" HEIGHT="59">
+          <String ID="s_e99_ort" CONTENT="Stadt Lemgo" HPOS="1560" VPOS="2747" WIDTH="1" HEIGHT="59" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e99_strasse" HPOS="1560" VPOS="2747" WIDTH="1" HEIGHT="59">
+          <String ID="s_e99_strasse" CONTENT="Mittelstraße" HPOS="1560" VPOS="2747" WIDTH="1" HEIGHT="59" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e99_bauerschaft" HPOS="1560" VPOS="2747" WIDTH="1" HEIGHT="59">
+          <String ID="s_e99_bauerschaft" CONTENT="N. B." HPOS="1560" VPOS="2747" WIDTH="1" HEIGHT="59" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e99_hausnr" HPOS="1560" VPOS="2747" WIDTH="1" HEIGHT="59">
+          <String ID="s_e99_hausnr" CONTENT="38" HPOS="1560" VPOS="2747" WIDTH="1" HEIGHT="59" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e99_eigentuemer" HPOS="1560" VPOS="2747" WIDTH="1" HEIGHT="59">
+          <String ID="s_e99_eigentuemer" CONTENT="Wwe. Marie Schmidt." HPOS="1560" VPOS="2747" WIDTH="1" HEIGHT="59" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e99_nachname" HPOS="1560" VPOS="2748" WIDTH="144" HEIGHT="50">
+          <String ID="s_e99_nachname" CONTENT="Schmidt" HPOS="1560" VPOS="2748" WIDTH="144" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e99_vorname" HPOS="1717" VPOS="2748" WIDTH="83" HEIGHT="50">
+          <String ID="s_e99_vorname" CONTENT="Fritz" HPOS="1717" VPOS="2748" WIDTH="83" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e99_beruf" HPOS="1814" VPOS="2747" WIDTH="382" HEIGHT="48">
+          <String ID="s_e99_beruf" CONTENT="Cigarren- u. Tabakfabr." HPOS="1814" VPOS="2747" WIDTH="382" HEIGHT="48" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e99_zusatz" HPOS="1596" VPOS="2816" WIDTH="355" HEIGHT="59">
+          <String ID="s_e99_zusatz" CONTENT="i. Fa.: Th. Schmidt &amp; Co. - Fernsprech-Anschluß Nr. 6." HPOS="1596" VPOS="2816" WIDTH="355" HEIGHT="59" WC="1.00" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      </PrintSpace>
+    </Page>
+  </Layout>
+</alto>

@@ -1,0 +1,2008 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alto xmlns="http://www.loc.gov/standards/alto/ns-v4#"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v4# http://www.loc.gov/standards/alto/v4/alto-4-2.xsd">
+  <Description>
+    <MeasurementUnit>pixel</MeasurementUnit>
+    <sourceImageInformation>
+      <fileName>https://s2w.hbz-nrw.de/download/webcache/0/985318</fileName>
+    </sourceImageInformation>
+    <Processing ID="P1">
+      <processingCategory>contentGeneration</processingCategory>
+      <processingAgency>Nils Lüpke</processingAgency>
+      <processingStepDescription>Satzspiegel automatisch erkannt, Fraktur durch Kraken gelesen (hausliste), Korrektur gegen den Band</processingStepDescription>
+      <processingStepSettings>Engine: Kraken (austriannewspapers)</processingStepSettings>
+      <processingSoftware>
+        <softwareCreator>Nils Lüpke</softwareCreator>
+        <softwareName>ahnenforschung-owl.nilsluepke.de</softwareName>
+        <softwareVersion>Kraken</softwareVersion>
+        <applicationDescription>ahnenforschung-owl.nilsluepke.de</applicationDescription>
+      </processingSoftware>
+    </Processing>
+  </Description>
+  <Tags>
+    <OtherTag ID="SP_ort" TYPE="column" LABEL="Ort"/>
+    <OtherTag ID="SP_gemeinde" TYPE="column" LABEL="Gemeinde"/>
+    <OtherTag ID="SP_hausnr" TYPE="column" LABEL="Haus-Nr."/>
+    <OtherTag ID="SP_eigentuemer" TYPE="column" LABEL="Eigentümer"/>
+    <OtherTag ID="SP_nachname" TYPE="column" LABEL="Name"/>
+    <OtherTag ID="SP_firma" TYPE="column" LABEL="Firma"/>
+    <OtherTag ID="SP_vorname" TYPE="column" LABEL="Vorname"/>
+    <OtherTag ID="SP_beruf" TYPE="column" LABEL="Stand oder Gewerbe"/>
+    <OtherTag ID="SP_zusatz" TYPE="column" LABEL="Zusatz"/>
+    <OtherTag ID="SP_text" TYPE="column" LABEL="Text"/>
+  </Tags>
+  <Layout>
+    <Page ID="seite_397" PRINTED_IMG_NR="387" PHYSICAL_IMG_NR="397" WIDTH="2315" HEIGHT="3060"
+          ACCURACY="99.0">
+      <PrintSpace HPOS="0" VPOS="0" WIDTH="2315" HEIGHT="3060">
+      <TextBlock ID="eintrag_0" HPOS="200" VPOS="379" WIDTH="504" HEIGHT="56">
+        <TextLine ID="e0_ort" HPOS="200" VPOS="379" WIDTH="1" HEIGHT="44">
+          <String ID="s_e0_ort" CONTENT="Amt Varenholz" HPOS="200" VPOS="379" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e0_gemeinde" HPOS="200" VPOS="379" WIDTH="1" HEIGHT="44">
+          <String ID="s_e0_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="200" VPOS="379" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e0_hausnr" HPOS="200" VPOS="379" WIDTH="20" HEIGHT="34">
+          <String ID="s_e0_hausnr" CONTENT="98" HPOS="200" VPOS="379" WIDTH="20" HEIGHT="34" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e0_nachname" HPOS="250" VPOS="385" WIDTH="81" HEIGHT="42">
+          <String ID="s_e0_nachname" CONTENT="Katz" HPOS="250" VPOS="385" WIDTH="81" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e0_vorname" HPOS="339" VPOS="388" WIDTH="160" HEIGHT="44">
+          <String ID="s_e0_vorname" CONTENT="Abraham" HPOS="339" VPOS="388" WIDTH="160" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e0_beruf" HPOS="510" VPOS="393" WIDTH="194" HEIGHT="42">
+          <String ID="s_e0_beruf" CONTENT="Viehhändler." HPOS="510" VPOS="393" WIDTH="194" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_1" HPOS="252" VPOS="424" WIDTH="417" HEIGHT="49">
+        <TextLine ID="e1_ort" HPOS="252" VPOS="424" WIDTH="1" HEIGHT="43">
+          <String ID="s_e1_ort" CONTENT="Amt Varenholz" HPOS="252" VPOS="424" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e1_gemeinde" HPOS="252" VPOS="424" WIDTH="1" HEIGHT="43">
+          <String ID="s_e1_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="252" VPOS="424" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e1_hausnr" HPOS="252" VPOS="424" WIDTH="1" HEIGHT="43">
+          <String ID="s_e1_hausnr" CONTENT="99" HPOS="252" VPOS="424" WIDTH="1" HEIGHT="43" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e1_nachname" HPOS="252" VPOS="424" WIDTH="130" HEIGHT="40">
+          <String ID="s_e1_nachname" CONTENT="Frevert" HPOS="252" VPOS="424" WIDTH="130" HEIGHT="40" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e1_vorname" HPOS="394" VPOS="427" WIDTH="147" HEIGHT="43">
+          <String ID="s_e1_vorname" CONTENT="Wilhelm" HPOS="394" VPOS="427" WIDTH="147" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e1_beruf" HPOS="552" VPOS="430" WIDTH="117" HEIGHT="43">
+          <String ID="s_e1_beruf" CONTENT="Ziegler." HPOS="552" VPOS="430" WIDTH="117" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_2" HPOS="186" VPOS="451" WIDTH="458" HEIGHT="55">
+        <TextLine ID="e2_ort" HPOS="186" VPOS="451" WIDTH="1" HEIGHT="40">
+          <String ID="s_e2_ort" CONTENT="Amt Varenholz" HPOS="186" VPOS="451" WIDTH="1" HEIGHT="40" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e2_gemeinde" HPOS="186" VPOS="451" WIDTH="1" HEIGHT="40">
+          <String ID="s_e2_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="186" VPOS="451" WIDTH="1" HEIGHT="40" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e2_hausnr" HPOS="186" VPOS="451" WIDTH="33" HEIGHT="36">
+          <String ID="s_e2_hausnr" CONTENT="100" HPOS="186" VPOS="451" WIDTH="33" HEIGHT="36" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e2_nachname" HPOS="250" VPOS="460" WIDTH="110" HEIGHT="39">
+          <String ID="s_e2_nachname" CONTENT="Bauer" HPOS="250" VPOS="460" WIDTH="110" HEIGHT="39" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e2_vorname" HPOS="369" VPOS="463" WIDTH="129" HEIGHT="39">
+          <String ID="s_e2_vorname" CONTENT="Eduard" HPOS="369" VPOS="463" WIDTH="129" HEIGHT="39" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e2_beruf" HPOS="510" VPOS="466" WIDTH="134" HEIGHT="40">
+          <String ID="s_e2_beruf" CONTENT="Rentner." HPOS="510" VPOS="466" WIDTH="134" HEIGHT="40" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_3" HPOS="250" VPOS="493" WIDTH="401" HEIGHT="49">
+        <TextLine ID="e3_ort" HPOS="250" VPOS="493" WIDTH="1" HEIGHT="43">
+          <String ID="s_e3_ort" CONTENT="Amt Varenholz" HPOS="250" VPOS="493" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e3_gemeinde" HPOS="250" VPOS="493" WIDTH="1" HEIGHT="43">
+          <String ID="s_e3_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="250" VPOS="493" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e3_hausnr" HPOS="250" VPOS="493" WIDTH="1" HEIGHT="43">
+          <String ID="s_e3_hausnr" CONTENT="100" HPOS="250" VPOS="493" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e3_nachname" HPOS="250" VPOS="493" WIDTH="66" HEIGHT="42">
+          <String ID="s_e3_nachname" CONTENT="Kix" HPOS="250" VPOS="493" WIDTH="66" HEIGHT="42" WC="0.85" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e3_vorname" HPOS="326" VPOS="496" WIDTH="119" HEIGHT="43">
+          <String ID="s_e3_vorname" CONTENT="August" HPOS="326" VPOS="496" WIDTH="119" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e3_beruf" HPOS="459" VPOS="500" WIDTH="192" HEIGHT="42">
+          <String ID="s_e3_beruf" CONTENT="Lehrer a. D." HPOS="459" VPOS="500" WIDTH="192" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_4" HPOS="247" VPOS="532" WIDTH="621" HEIGHT="52">
+        <TextLine ID="e4_ort" HPOS="247" VPOS="532" WIDTH="1" HEIGHT="45">
+          <String ID="s_e4_ort" CONTENT="Amt Varenholz" HPOS="247" VPOS="532" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e4_gemeinde" HPOS="247" VPOS="532" WIDTH="1" HEIGHT="45">
+          <String ID="s_e4_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="247" VPOS="532" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e4_hausnr" HPOS="247" VPOS="532" WIDTH="1" HEIGHT="45">
+          <String ID="s_e4_hausnr" CONTENT="101" HPOS="247" VPOS="532" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e4_nachname" HPOS="247" VPOS="532" WIDTH="125" HEIGHT="42">
+          <String ID="s_e4_nachname" CONTENT="Richter" HPOS="247" VPOS="532" WIDTH="125" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e4_vorname" HPOS="382" VPOS="536" WIDTH="142" HEIGHT="40">
+          <String ID="s_e4_vorname" CONTENT="Gottlieb" HPOS="382" VPOS="536" WIDTH="142" HEIGHT="40" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e4_beruf" HPOS="534" VPOS="539" WIDTH="334" HEIGHT="45">
+          <String ID="s_e4_beruf" CONTENT="Kaufmann, Gastwirth" HPOS="534" VPOS="539" WIDTH="334" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_5" HPOS="247" VPOS="566" WIDTH="439" HEIGHT="54">
+        <TextLine ID="e5_ort" HPOS="247" VPOS="566" WIDTH="1" HEIGHT="46">
+          <String ID="s_e5_ort" CONTENT="Amt Varenholz" HPOS="247" VPOS="566" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e5_gemeinde" HPOS="247" VPOS="566" WIDTH="1" HEIGHT="46">
+          <String ID="s_e5_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="247" VPOS="566" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e5_hausnr" HPOS="247" VPOS="566" WIDTH="1" HEIGHT="46">
+          <String ID="s_e5_hausnr" CONTENT="101" HPOS="247" VPOS="566" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e5_nachname" HPOS="247" VPOS="566" WIDTH="115" HEIGHT="43">
+          <String ID="s_e5_nachname" CONTENT="Köster" HPOS="247" VPOS="566" WIDTH="115" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e5_vorname" HPOS="371" VPOS="575" WIDTH="108" HEIGHT="38">
+          <String ID="s_e5_vorname" CONTENT="Ernst" HPOS="371" VPOS="575" WIDTH="108" HEIGHT="38" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e5_beruf" HPOS="490" VPOS="574" WIDTH="196" HEIGHT="46">
+          <String ID="s_e5_beruf" CONTENT="Forstgehülfe." HPOS="490" VPOS="574" WIDTH="196" HEIGHT="46" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_6" HPOS="184" VPOS="592" WIDTH="681" HEIGHT="113">
+        <TextLine ID="e6_ort" HPOS="184" VPOS="592" WIDTH="1" HEIGHT="62">
+          <String ID="s_e6_ort" CONTENT="Amt Varenholz" HPOS="184" VPOS="592" WIDTH="1" HEIGHT="62" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e6_gemeinde" HPOS="184" VPOS="592" WIDTH="1" HEIGHT="62">
+          <String ID="s_e6_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="184" VPOS="592" WIDTH="1" HEIGHT="62" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e6_hausnr" HPOS="184" VPOS="592" WIDTH="33" HEIGHT="46">
+          <String ID="s_e6_hausnr" CONTENT="102" HPOS="184" VPOS="592" WIDTH="33" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e6_nachname" HPOS="270" VPOS="604" WIDTH="384" HEIGHT="47">
+          <String ID="s_e6_nachname" CONTENT="Fürstliche Rentkammer)." HPOS="270" VPOS="604" WIDTH="384" HEIGHT="47" WC="0.90" TAGREFS="SP_firma"/>
+        </TextLine>
+        <TextLine ID="e6_zusatz" HPOS="185" VPOS="643" WIDTH="680" HEIGHT="62">
+          <String ID="s_e6_zusatz" CONTENT="103 von Lauchert, Jos. Forstassessor, Kammerj" HPOS="185" VPOS="643" WIDTH="680" HEIGHT="62" WC="0.99" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_7" HPOS="250" VPOS="678" WIDTH="482" HEIGHT="50">
+        <TextLine ID="e7_ort" HPOS="250" VPOS="678" WIDTH="1" HEIGHT="43">
+          <String ID="s_e7_ort" CONTENT="Amt Varenholz" HPOS="250" VPOS="678" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e7_gemeinde" HPOS="250" VPOS="678" WIDTH="1" HEIGHT="43">
+          <String ID="s_e7_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="250" VPOS="678" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e7_hausnr" HPOS="250" VPOS="678" WIDTH="1" HEIGHT="43">
+          <String ID="s_e7_hausnr" CONTENT="102" HPOS="250" VPOS="678" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e7_nachname" HPOS="250" VPOS="678" WIDTH="115" HEIGHT="43">
+          <String ID="s_e7_nachname" CONTENT="Staas" HPOS="250" VPOS="678" WIDTH="115" HEIGHT="43" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e7_vorname" HPOS="374" VPOS="683" WIDTH="146" HEIGHT="40">
+          <String ID="s_e7_vorname" CONTENT="Heinrich" HPOS="374" VPOS="683" WIDTH="146" HEIGHT="40" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e7_beruf" HPOS="534" VPOS="686" WIDTH="198" HEIGHT="42">
+          <String ID="s_e7_beruf" CONTENT="Wegaufseher." HPOS="534" VPOS="686" WIDTH="198" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_8" HPOS="183" VPOS="702" WIDTH="333" HEIGHT="58">
+        <TextLine ID="e8_ort" HPOS="183" VPOS="702" WIDTH="1" HEIGHT="47">
+          <String ID="s_e8_ort" CONTENT="Amt Varenholz" HPOS="183" VPOS="702" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e8_gemeinde" HPOS="183" VPOS="702" WIDTH="1" HEIGHT="47">
+          <String ID="s_e8_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="183" VPOS="702" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e8_hausnr" HPOS="183" VPOS="702" WIDTH="40" HEIGHT="43">
+          <String ID="s_e8_hausnr" CONTENT="104" HPOS="183" VPOS="702" WIDTH="40" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e8_nachname" HPOS="272" VPOS="713" WIDTH="244" HEIGHT="47">
+          <String ID="s_e8_nachname" CONTENT="Bauer Nr. 68.)" HPOS="272" VPOS="713" WIDTH="244" HEIGHT="47" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_9" HPOS="247" VPOS="750" WIDTH="554" HEIGHT="50">
+        <TextLine ID="e9_ort" HPOS="247" VPOS="750" WIDTH="1" HEIGHT="45">
+          <String ID="s_e9_ort" CONTENT="Amt Varenholz" HPOS="247" VPOS="750" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e9_gemeinde" HPOS="247" VPOS="750" WIDTH="1" HEIGHT="45">
+          <String ID="s_e9_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="247" VPOS="750" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e9_hausnr" HPOS="247" VPOS="750" WIDTH="1" HEIGHT="45">
+          <String ID="s_e9_hausnr" CONTENT="104" HPOS="247" VPOS="750" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e9_nachname" HPOS="247" VPOS="750" WIDTH="134" HEIGHT="45">
+          <String ID="s_e9_nachname" CONTENT="Frevert" HPOS="247" VPOS="750" WIDTH="134" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e9_vorname" HPOS="391" VPOS="756" WIDTH="165" HEIGHT="40">
+          <String ID="s_e9_vorname" CONTENT="Hermann" HPOS="391" VPOS="756" WIDTH="165" HEIGHT="40" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e9_beruf" HPOS="570" VPOS="756" WIDTH="231" HEIGHT="44">
+          <String ID="s_e9_beruf" CONTENT="Mühlenpächter." HPOS="570" VPOS="756" WIDTH="231" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_10" HPOS="250" VPOS="788" WIDTH="468" HEIGHT="47">
+        <TextLine ID="e10_ort" HPOS="250" VPOS="788" WIDTH="1" HEIGHT="42">
+          <String ID="s_e10_ort" CONTENT="Amt Varenholz" HPOS="250" VPOS="788" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e10_gemeinde" HPOS="250" VPOS="788" WIDTH="1" HEIGHT="42">
+          <String ID="s_e10_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="250" VPOS="788" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e10_hausnr" HPOS="250" VPOS="788" WIDTH="1" HEIGHT="42">
+          <String ID="s_e10_hausnr" CONTENT="105" HPOS="250" VPOS="788" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e10_nachname" HPOS="250" VPOS="788" WIDTH="121" HEIGHT="41">
+          <String ID="s_e10_nachname" CONTENT="Daniel" HPOS="250" VPOS="788" WIDTH="121" HEIGHT="41" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e10_vorname" HPOS="382" VPOS="792" WIDTH="131" HEIGHT="38">
+          <String ID="s_e10_vorname" CONTENT="Konrad" HPOS="382" VPOS="792" WIDTH="131" HEIGHT="38" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e10_beruf" HPOS="526" VPOS="793" WIDTH="192" HEIGHT="42">
+          <String ID="s_e10_beruf" CONTENT="Wegarbeiter." HPOS="526" VPOS="793" WIDTH="192" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_11" HPOS="183" VPOS="811" WIDTH="485" HEIGHT="112">
+        <TextLine ID="e11_ort" HPOS="183" VPOS="811" WIDTH="1" HEIGHT="63">
+          <String ID="s_e11_ort" CONTENT="Amt Varenholz" HPOS="183" VPOS="811" WIDTH="1" HEIGHT="63" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e11_gemeinde" HPOS="183" VPOS="811" WIDTH="1" HEIGHT="63">
+          <String ID="s_e11_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="183" VPOS="811" WIDTH="1" HEIGHT="63" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e11_hausnr" HPOS="186" VPOS="811" WIDTH="30" HEIGHT="40">
+          <String ID="s_e11_hausnr" CONTENT="106" HPOS="186" VPOS="811" WIDTH="30" HEIGHT="40" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e11_nachname" HPOS="248" VPOS="823" WIDTH="122" HEIGHT="42">
+          <String ID="s_e11_nachname" CONTENT="Helmke" HPOS="248" VPOS="823" WIDTH="122" HEIGHT="42" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e11_vorname" HPOS="379" VPOS="827" WIDTH="134" HEIGHT="39">
+          <String ID="s_e11_vorname" CONTENT="Auguste" HPOS="379" VPOS="827" WIDTH="134" HEIGHT="39" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e11_beruf" HPOS="526" VPOS="829" WIDTH="82" HEIGHT="39">
+          <String ID="s_e11_beruf" CONTENT="Wwe." HPOS="526" VPOS="829" WIDTH="82" HEIGHT="39" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e11_zusatz" HPOS="183" VPOS="860" WIDTH="485" HEIGHT="63">
+          <String ID="s_e11_zusatz" CONTENT="107 v. Alten, Krankenschwester." HPOS="183" VPOS="860" WIDTH="485" HEIGHT="63" WC="1.00" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_12" HPOS="248" VPOS="894" WIDTH="460" HEIGHT="85">
+        <TextLine ID="e12_ort" HPOS="248" VPOS="894" WIDTH="1" HEIGHT="47">
+          <String ID="s_e12_ort" CONTENT="Amt Varenholz" HPOS="248" VPOS="894" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e12_gemeinde" HPOS="248" VPOS="894" WIDTH="1" HEIGHT="47">
+          <String ID="s_e12_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="248" VPOS="894" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e12_hausnr" HPOS="248" VPOS="894" WIDTH="1" HEIGHT="47">
+          <String ID="s_e12_hausnr" CONTENT="106" HPOS="248" VPOS="894" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e12_nachname" HPOS="248" VPOS="894" WIDTH="106" HEIGHT="41">
+          <String ID="s_e12_nachname" CONTENT="Hottel" HPOS="248" VPOS="894" WIDTH="106" HEIGHT="41" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e12_vorname" HPOS="364" VPOS="905" WIDTH="126" HEIGHT="33">
+          <String ID="s_e12_vorname" CONTENT="Simon" HPOS="364" VPOS="905" WIDTH="126" HEIGHT="33" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e12_beruf" HPOS="498" VPOS="902" WIDTH="210" HEIGHT="42">
+          <String ID="s_e12_beruf" CONTENT="Ziegelmeister." HPOS="498" VPOS="902" WIDTH="210" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e12_zusatz" HPOS="254" VPOS="932" WIDTH="374" HEIGHT="47">
+          <String ID="s_e12_zusatz" CONTENT="pottel, Simon, Ziegler." HPOS="254" VPOS="932" WIDTH="374" HEIGHT="47" WC="1.00" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_13" HPOS="253" VPOS="968" WIDTH="531" HEIGHT="48">
+        <TextLine ID="e13_ort" HPOS="253" VPOS="968" WIDTH="1" HEIGHT="42">
+          <String ID="s_e13_ort" CONTENT="Amt Varenholz" HPOS="253" VPOS="968" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e13_gemeinde" HPOS="253" VPOS="968" WIDTH="1" HEIGHT="42">
+          <String ID="s_e13_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="253" VPOS="968" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e13_hausnr" HPOS="253" VPOS="968" WIDTH="1" HEIGHT="42">
+          <String ID="s_e13_hausnr" CONTENT="108" HPOS="253" VPOS="968" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e13_nachname" HPOS="253" VPOS="968" WIDTH="174" HEIGHT="42">
+          <String ID="s_e13_nachname" CONTENT="Diekmann" HPOS="253" VPOS="968" WIDTH="174" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e13_vorname" HPOS="438" VPOS="977" WIDTH="129" HEIGHT="34">
+          <String ID="s_e13_vorname" CONTENT="Simon" HPOS="438" VPOS="977" WIDTH="129" HEIGHT="34" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e13_beruf" HPOS="577" VPOS="978" WIDTH="207" HEIGHT="38">
+          <String ID="s_e13_beruf" CONTENT="Schuhmacher." HPOS="577" VPOS="978" WIDTH="207" HEIGHT="38" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_14" HPOS="245" VPOS="1004" WIDTH="627" HEIGHT="54">
+        <TextLine ID="e14_ort" HPOS="245" VPOS="1004" WIDTH="1" HEIGHT="46">
+          <String ID="s_e14_ort" CONTENT="Amt Varenholz" HPOS="245" VPOS="1004" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e14_gemeinde" HPOS="245" VPOS="1004" WIDTH="1" HEIGHT="46">
+          <String ID="s_e14_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="245" VPOS="1004" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e14_hausnr" HPOS="245" VPOS="1004" WIDTH="1" HEIGHT="46">
+          <String ID="s_e14_hausnr" CONTENT="109" HPOS="245" VPOS="1004" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e14_nachname" HPOS="245" VPOS="1004" WIDTH="246" HEIGHT="46">
+          <String ID="s_e14_nachname" CONTENT="Martensmeier" HPOS="245" VPOS="1004" WIDTH="246" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e14_vorname" HPOS="502" VPOS="1011" WIDTH="127" HEIGHT="41">
+          <String ID="s_e14_vorname" CONTENT="August" HPOS="502" VPOS="1011" WIDTH="127" HEIGHT="41" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e14_beruf" HPOS="642" VPOS="1012" WIDTH="230" HEIGHT="46">
+          <String ID="s_e14_beruf" CONTENT="Tischlermeister." HPOS="642" VPOS="1012" WIDTH="230" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_15" HPOS="179" VPOS="1028" WIDTH="490" HEIGHT="60">
+        <TextLine ID="e15_ort" HPOS="179" VPOS="1028" WIDTH="1" HEIGHT="42">
+          <String ID="s_e15_ort" CONTENT="Amt Varenholz" HPOS="179" VPOS="1028" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e15_gemeinde" HPOS="179" VPOS="1028" WIDTH="1" HEIGHT="42">
+          <String ID="s_e15_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="179" VPOS="1028" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e15_hausnr" HPOS="179" VPOS="1028" WIDTH="36" HEIGHT="42">
+          <String ID="s_e15_hausnr" CONTENT="110" HPOS="179" VPOS="1028" WIDTH="36" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e15_nachname" HPOS="246" VPOS="1038" WIDTH="112" HEIGHT="42">
+          <String ID="s_e15_nachname" CONTENT="Willer" HPOS="246" VPOS="1038" WIDTH="112" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e15_vorname" HPOS="366" VPOS="1046" WIDTH="86" HEIGHT="38">
+          <String ID="s_e15_vorname" CONTENT="Fritz" HPOS="366" VPOS="1046" WIDTH="86" HEIGHT="38" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e15_beruf" HPOS="462" VPOS="1046" WIDTH="207" HEIGHT="42">
+          <String ID="s_e15_beruf" CONTENT="Schuhmacher." HPOS="462" VPOS="1046" WIDTH="207" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_16" HPOS="245" VPOS="1076" WIDTH="420" HEIGHT="49">
+        <TextLine ID="e16_ort" HPOS="245" VPOS="1076" WIDTH="1" HEIGHT="42">
+          <String ID="s_e16_ort" CONTENT="Amt Varenholz" HPOS="245" VPOS="1076" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e16_gemeinde" HPOS="245" VPOS="1076" WIDTH="1" HEIGHT="42">
+          <String ID="s_e16_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="245" VPOS="1076" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e16_hausnr" HPOS="245" VPOS="1076" WIDTH="1" HEIGHT="42">
+          <String ID="s_e16_hausnr" CONTENT="110" HPOS="245" VPOS="1076" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e16_nachname" HPOS="245" VPOS="1076" WIDTH="122" HEIGHT="41">
+          <String ID="s_e16_nachname" CONTENT="Fischer" HPOS="245" VPOS="1076" WIDTH="122" HEIGHT="41" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e16_vorname" HPOS="376" VPOS="1082" WIDTH="129" HEIGHT="39">
+          <String ID="s_e16_vorname" CONTENT="Sophie" HPOS="376" VPOS="1082" WIDTH="129" HEIGHT="39" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e16_beruf" HPOS="515" VPOS="1083" WIDTH="150" HEIGHT="42">
+          <String ID="s_e16_beruf" CONTENT="Plätterin." HPOS="515" VPOS="1083" WIDTH="150" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_17" HPOS="179" VPOS="1100" WIDTH="482" HEIGHT="58">
+        <TextLine ID="e17_ort" HPOS="179" VPOS="1100" WIDTH="1" HEIGHT="41">
+          <String ID="s_e17_ort" CONTENT="Amt Varenholz" HPOS="179" VPOS="1100" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e17_gemeinde" HPOS="179" VPOS="1100" WIDTH="1" HEIGHT="41">
+          <String ID="s_e17_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="179" VPOS="1100" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e17_hausnr" HPOS="179" VPOS="1100" WIDTH="38" HEIGHT="39">
+          <String ID="s_e17_hausnr" CONTENT="111" HPOS="179" VPOS="1100" WIDTH="38" HEIGHT="39" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e17_nachname" HPOS="246" VPOS="1113" WIDTH="203" HEIGHT="41">
+          <String ID="s_e17_nachname" CONTENT="Hermsmeier" HPOS="246" VPOS="1113" WIDTH="203" HEIGHT="41" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e17_vorname" HPOS="460" VPOS="1120" WIDTH="85" HEIGHT="36">
+          <String ID="s_e17_vorname" CONTENT="Karl" HPOS="460" VPOS="1120" WIDTH="85" HEIGHT="36" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e17_beruf" HPOS="558" VPOS="1120" WIDTH="103" HEIGHT="38">
+          <String ID="s_e17_beruf" CONTENT="Bäcker." HPOS="558" VPOS="1120" WIDTH="103" HEIGHT="38" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_18" HPOS="247" VPOS="1148" WIDTH="465" HEIGHT="50">
+        <TextLine ID="e18_ort" HPOS="247" VPOS="1148" WIDTH="1" HEIGHT="45">
+          <String ID="s_e18_ort" CONTENT="Amt Varenholz" HPOS="247" VPOS="1148" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e18_gemeinde" HPOS="247" VPOS="1148" WIDTH="1" HEIGHT="45">
+          <String ID="s_e18_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="247" VPOS="1148" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e18_hausnr" HPOS="247" VPOS="1148" WIDTH="1" HEIGHT="45">
+          <String ID="s_e18_hausnr" CONTENT="111" HPOS="247" VPOS="1148" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e18_nachname" HPOS="247" VPOS="1148" WIDTH="173" HEIGHT="45">
+          <String ID="s_e18_nachname" CONTENT="Diederichs" HPOS="247" VPOS="1148" WIDTH="173" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e18_vorname" HPOS="434" VPOS="1154" WIDTH="140" HEIGHT="41">
+          <String ID="s_e18_vorname" CONTENT="Albrecht" HPOS="434" VPOS="1154" WIDTH="140" HEIGHT="41" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e18_beruf" HPOS="584" VPOS="1156" WIDTH="128" HEIGHT="42">
+          <String ID="s_e18_beruf" CONTENT="Rentner." HPOS="584" VPOS="1156" WIDTH="128" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_19" HPOS="181" VPOS="1172" WIDTH="494" HEIGHT="59">
+        <TextLine ID="e19_ort" HPOS="181" VPOS="1172" WIDTH="1" HEIGHT="42">
+          <String ID="s_e19_ort" CONTENT="Amt Varenholz" HPOS="181" VPOS="1172" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e19_gemeinde" HPOS="181" VPOS="1172" WIDTH="1" HEIGHT="42">
+          <String ID="s_e19_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="181" VPOS="1172" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e19_hausnr" HPOS="181" VPOS="1172" WIDTH="32" HEIGHT="42">
+          <String ID="s_e19_hausnr" CONTENT="112" HPOS="181" VPOS="1172" WIDTH="32" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e19_nachname" HPOS="242" VPOS="1185" WIDTH="136" HEIGHT="42">
+          <String ID="s_e19_nachname" CONTENT="Büscher" HPOS="242" VPOS="1185" WIDTH="136" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e19_vorname" HPOS="386" VPOS="1191" WIDTH="146" HEIGHT="39">
+          <String ID="s_e19_vorname" CONTENT="Heinrich" HPOS="386" VPOS="1191" WIDTH="146" HEIGHT="39" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e19_beruf" HPOS="544" VPOS="1193" WIDTH="131" HEIGHT="38">
+          <String ID="s_e19_beruf" CONTENT="Arbeiter." HPOS="544" VPOS="1193" WIDTH="131" HEIGHT="38" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_20" HPOS="181" VPOS="1208" WIDTH="385" HEIGHT="59">
+        <TextLine ID="e20_ort" HPOS="181" VPOS="1208" WIDTH="1" HEIGHT="44">
+          <String ID="s_e20_ort" CONTENT="Amt Varenholz" HPOS="181" VPOS="1208" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e20_gemeinde" HPOS="181" VPOS="1208" WIDTH="1" HEIGHT="44">
+          <String ID="s_e20_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="181" VPOS="1208" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e20_hausnr" HPOS="181" VPOS="1208" WIDTH="30" HEIGHT="44">
+          <String ID="s_e20_hausnr" CONTENT="113" HPOS="181" VPOS="1208" WIDTH="30" HEIGHT="44" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e20_nachname" HPOS="242" VPOS="1220" WIDTH="97" HEIGHT="41">
+          <String ID="s_e20_nachname" CONTENT="Telm" HPOS="242" VPOS="1220" WIDTH="97" HEIGHT="41" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e20_vorname" HPOS="348" VPOS="1227" WIDTH="90" HEIGHT="39">
+          <String ID="s_e20_vorname" CONTENT="Karl" HPOS="348" VPOS="1227" WIDTH="90" HEIGHT="39" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e20_beruf" HPOS="450" VPOS="1224" WIDTH="116" HEIGHT="43">
+          <String ID="s_e20_beruf" CONTENT="Ziegler." HPOS="450" VPOS="1224" WIDTH="116" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_21" HPOS="243" VPOS="1258" WIDTH="473" HEIGHT="51">
+        <TextLine ID="e21_ort" HPOS="243" VPOS="1258" WIDTH="1" HEIGHT="46">
+          <String ID="s_e21_ort" CONTENT="Amt Varenholz" HPOS="243" VPOS="1258" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e21_gemeinde" HPOS="243" VPOS="1258" WIDTH="1" HEIGHT="46">
+          <String ID="s_e21_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="243" VPOS="1258" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e21_hausnr" HPOS="243" VPOS="1258" WIDTH="1" HEIGHT="46">
+          <String ID="s_e21_hausnr" CONTENT="113" HPOS="243" VPOS="1258" WIDTH="1" HEIGHT="46" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e21_nachname" HPOS="243" VPOS="1258" WIDTH="94" HEIGHT="46">
+          <String ID="s_e21_nachname" CONTENT="Telm" HPOS="243" VPOS="1258" WIDTH="94" HEIGHT="46" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e21_vorname" HPOS="346" VPOS="1262" WIDTH="154" HEIGHT="44">
+          <String ID="s_e21_vorname" CONTENT="Friedrich" HPOS="346" VPOS="1262" WIDTH="154" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e21_beruf" HPOS="511" VPOS="1263" WIDTH="205" HEIGHT="46">
+          <String ID="s_e21_beruf" CONTENT="Schuhmacher." HPOS="511" VPOS="1263" WIDTH="205" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_22" HPOS="941" VPOS="401" WIDTH="527" HEIGHT="47">
+        <TextLine ID="e22_ort" HPOS="941" VPOS="401" WIDTH="1" HEIGHT="42">
+          <String ID="s_e22_ort" CONTENT="Amt Varenholz" HPOS="941" VPOS="401" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e22_gemeinde" HPOS="941" VPOS="401" WIDTH="1" HEIGHT="42">
+          <String ID="s_e22_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="941" VPOS="401" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e22_hausnr" HPOS="941" VPOS="401" WIDTH="34" HEIGHT="36">
+          <String ID="s_e22_hausnr" CONTENT="114" HPOS="941" VPOS="401" WIDTH="34" HEIGHT="36" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e22_nachname" HPOS="1012" VPOS="403" WIDTH="229" HEIGHT="40">
+          <String ID="s_e22_nachname" CONTENT="Grünewälder" HPOS="1012" VPOS="403" WIDTH="229" HEIGHT="40" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e22_vorname" HPOS="1254" VPOS="405" WIDTH="90" HEIGHT="41">
+          <String ID="s_e22_vorname" CONTENT="Fritz" HPOS="1254" VPOS="405" WIDTH="90" HEIGHT="41" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e22_beruf" HPOS="1354" VPOS="406" WIDTH="114" HEIGHT="42">
+          <String ID="s_e22_beruf" CONTENT="Ziegler." HPOS="1354" VPOS="406" WIDTH="114" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_23" HPOS="941" VPOS="437" WIDTH="516" HEIGHT="46">
+        <TextLine ID="e23_ort" HPOS="941" VPOS="437" WIDTH="1" HEIGHT="39">
+          <String ID="s_e23_ort" CONTENT="Amt Varenholz" HPOS="941" VPOS="437" WIDTH="1" HEIGHT="39" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e23_gemeinde" HPOS="941" VPOS="437" WIDTH="1" HEIGHT="39">
+          <String ID="s_e23_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="941" VPOS="437" WIDTH="1" HEIGHT="39" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e23_hausnr" HPOS="941" VPOS="437" WIDTH="32" HEIGHT="37">
+          <String ID="s_e23_hausnr" CONTENT="115" HPOS="941" VPOS="437" WIDTH="32" HEIGHT="37" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e23_nachname" HPOS="1009" VPOS="439" WIDTH="196" HEIGHT="39">
+          <String ID="s_e23_nachname" CONTENT="Gausmann" HPOS="1009" VPOS="439" WIDTH="196" HEIGHT="39" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e23_vorname" HPOS="1215" VPOS="442" WIDTH="115" HEIGHT="38">
+          <String ID="s_e23_vorname" CONTENT="Georg" HPOS="1215" VPOS="442" WIDTH="115" HEIGHT="38" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e23_beruf" HPOS="1343" VPOS="445" WIDTH="114" HEIGHT="38">
+          <String ID="s_e23_beruf" CONTENT="Ziegler." HPOS="1343" VPOS="445" WIDTH="114" HEIGHT="38" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_24" HPOS="1005" VPOS="476" WIDTH="422" HEIGHT="43">
+        <TextLine ID="e24_ort" HPOS="1005" VPOS="476" WIDTH="1" HEIGHT="40">
+          <String ID="s_e24_ort" CONTENT="Amt Varenholz" HPOS="1005" VPOS="476" WIDTH="1" HEIGHT="40" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e24_gemeinde" HPOS="1005" VPOS="476" WIDTH="1" HEIGHT="40">
+          <String ID="s_e24_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="1005" VPOS="476" WIDTH="1" HEIGHT="40" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e24_hausnr" HPOS="1005" VPOS="476" WIDTH="1" HEIGHT="40">
+          <String ID="s_e24_hausnr" CONTENT="115" HPOS="1005" VPOS="476" WIDTH="1" HEIGHT="40" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e24_nachname" HPOS="1005" VPOS="476" WIDTH="120" HEIGHT="38">
+          <String ID="s_e24_nachname" CONTENT="Knaup" HPOS="1005" VPOS="476" WIDTH="120" HEIGHT="38" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e24_vorname" HPOS="1137" VPOS="479" WIDTH="163" HEIGHT="36">
+          <String ID="s_e24_vorname" CONTENT="Hermann" HPOS="1137" VPOS="479" WIDTH="163" HEIGHT="36" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e24_beruf" HPOS="1313" VPOS="479" WIDTH="114" HEIGHT="40">
+          <String ID="s_e24_beruf" CONTENT="Ziegler." HPOS="1313" VPOS="479" WIDTH="114" HEIGHT="40" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_25" HPOS="1007" VPOS="510" WIDTH="363" HEIGHT="43">
+        <TextLine ID="e25_ort" HPOS="1007" VPOS="510" WIDTH="1" HEIGHT="41">
+          <String ID="s_e25_ort" CONTENT="Amt Varenholz" HPOS="1007" VPOS="510" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e25_gemeinde" HPOS="1007" VPOS="510" WIDTH="1" HEIGHT="41">
+          <String ID="s_e25_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="1007" VPOS="510" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e25_hausnr" HPOS="1007" VPOS="510" WIDTH="1" HEIGHT="41">
+          <String ID="s_e25_hausnr" CONTENT="115" HPOS="1007" VPOS="510" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e25_nachname" HPOS="1007" VPOS="510" WIDTH="102" HEIGHT="39">
+          <String ID="s_e25_nachname" CONTENT="Kruse" HPOS="1007" VPOS="510" WIDTH="102" HEIGHT="39" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e25_vorname" HPOS="1122" VPOS="511" WIDTH="118" HEIGHT="41">
+          <String ID="s_e25_vorname" CONTENT="August" HPOS="1122" VPOS="511" WIDTH="118" HEIGHT="41" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e25_beruf" HPOS="1253" VPOS="513" WIDTH="117" HEIGHT="40">
+          <String ID="s_e25_beruf" CONTENT="Ziegler." HPOS="1253" VPOS="513" WIDTH="117" HEIGHT="40" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_26" HPOS="937" VPOS="544" WIDTH="527" HEIGHT="47">
+        <TextLine ID="e26_ort" HPOS="937" VPOS="544" WIDTH="1" HEIGHT="40">
+          <String ID="s_e26_ort" CONTENT="Amt Varenholz" HPOS="937" VPOS="544" WIDTH="1" HEIGHT="40" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e26_gemeinde" HPOS="937" VPOS="544" WIDTH="1" HEIGHT="40">
+          <String ID="s_e26_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="937" VPOS="544" WIDTH="1" HEIGHT="40" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e26_hausnr" HPOS="937" VPOS="544" WIDTH="36" HEIGHT="37">
+          <String ID="s_e26_hausnr" CONTENT="116" HPOS="937" VPOS="544" WIDTH="36" HEIGHT="37" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e26_nachname" HPOS="1009" VPOS="547" WIDTH="174" HEIGHT="39">
+          <String ID="s_e26_nachname" CONTENT="Rosemeier" HPOS="1009" VPOS="547" WIDTH="174" HEIGHT="39" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e26_vorname" HPOS="1194" VPOS="550" WIDTH="142" HEIGHT="38">
+          <String ID="s_e26_vorname" CONTENT="Heinrich" HPOS="1194" VPOS="550" WIDTH="142" HEIGHT="38" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e26_beruf" HPOS="1350" VPOS="551" WIDTH="114" HEIGHT="40">
+          <String ID="s_e26_beruf" CONTENT="Ziegler." HPOS="1350" VPOS="551" WIDTH="114" HEIGHT="40" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_27" HPOS="940" VPOS="581" WIDTH="485" HEIGHT="45">
+        <TextLine ID="e27_ort" HPOS="940" VPOS="581" WIDTH="1" HEIGHT="41">
+          <String ID="s_e27_ort" CONTENT="Amt Varenholz" HPOS="940" VPOS="581" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e27_gemeinde" HPOS="940" VPOS="581" WIDTH="1" HEIGHT="41">
+          <String ID="s_e27_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="940" VPOS="581" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e27_hausnr" HPOS="940" VPOS="582" WIDTH="34" HEIGHT="36">
+          <String ID="s_e27_hausnr" CONTENT="117" HPOS="940" VPOS="582" WIDTH="34" HEIGHT="36" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e27_nachname" HPOS="1007" VPOS="581" WIDTH="90" HEIGHT="41">
+          <String ID="s_e27_nachname" CONTENT="Röhr" HPOS="1007" VPOS="581" WIDTH="90" HEIGHT="41" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e27_vorname" HPOS="1111" VPOS="583" WIDTH="144" HEIGHT="39">
+          <String ID="s_e27_vorname" CONTENT="Wilhelm" HPOS="1111" VPOS="583" WIDTH="144" HEIGHT="39" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e27_beruf" HPOS="1266" VPOS="588" WIDTH="159" HEIGHT="38">
+          <String ID="s_e27_beruf" CONTENT="Schneider." HPOS="1266" VPOS="588" WIDTH="159" HEIGHT="38" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_28" HPOS="941" VPOS="617" WIDTH="576" HEIGHT="46">
+        <TextLine ID="e28_ort" HPOS="941" VPOS="617" WIDTH="1" HEIGHT="39">
+          <String ID="s_e28_ort" CONTENT="Amt Varenholz" HPOS="941" VPOS="617" WIDTH="1" HEIGHT="39" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e28_gemeinde" HPOS="941" VPOS="617" WIDTH="1" HEIGHT="39">
+          <String ID="s_e28_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="941" VPOS="617" WIDTH="1" HEIGHT="39" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e28_hausnr" HPOS="941" VPOS="617" WIDTH="36" HEIGHT="36">
+          <String ID="s_e28_hausnr" CONTENT="118" HPOS="941" VPOS="617" WIDTH="36" HEIGHT="36" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e28_nachname" HPOS="1011" VPOS="620" WIDTH="233" HEIGHT="39">
+          <String ID="s_e28_nachname" CONTENT="Simonsmeier" HPOS="1011" VPOS="620" WIDTH="233" HEIGHT="39" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e28_vorname" HPOS="1257" VPOS="624" WIDTH="134" HEIGHT="38">
+          <String ID="s_e28_vorname" CONTENT="Konrad" HPOS="1257" VPOS="624" WIDTH="134" HEIGHT="38" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e28_beruf" HPOS="1402" VPOS="625" WIDTH="115" HEIGHT="38">
+          <String ID="s_e28_beruf" CONTENT="Arbeiter" HPOS="1402" VPOS="625" WIDTH="115" HEIGHT="38" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_29" HPOS="942" VPOS="655" WIDTH="475" HEIGHT="45">
+        <TextLine ID="e29_ort" HPOS="942" VPOS="655" WIDTH="1" HEIGHT="42">
+          <String ID="s_e29_ort" CONTENT="Amt Varenholz" HPOS="942" VPOS="655" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e29_gemeinde" HPOS="942" VPOS="655" WIDTH="1" HEIGHT="42">
+          <String ID="s_e29_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="942" VPOS="655" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e29_hausnr" HPOS="942" VPOS="655" WIDTH="31" HEIGHT="37">
+          <String ID="s_e29_hausnr" CONTENT="119" HPOS="942" VPOS="655" WIDTH="31" HEIGHT="37" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e29_nachname" HPOS="1009" VPOS="655" WIDTH="147" HEIGHT="42">
+          <String ID="s_e29_nachname" CONTENT="Fromme" HPOS="1009" VPOS="655" WIDTH="147" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e29_vorname" HPOS="1167" VPOS="658" WIDTH="121" HEIGHT="40">
+          <String ID="s_e29_vorname" CONTENT="August" HPOS="1167" VPOS="658" WIDTH="121" HEIGHT="40" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e29_beruf" HPOS="1301" VPOS="659" WIDTH="116" HEIGHT="41">
+          <String ID="s_e29_beruf" CONTENT="Ziegler." HPOS="1301" VPOS="659" WIDTH="116" HEIGHT="41" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_30" HPOS="1004" VPOS="692" WIDTH="419" HEIGHT="43">
+        <TextLine ID="e30_ort" HPOS="1004" VPOS="692" WIDTH="1" HEIGHT="41">
+          <String ID="s_e30_ort" CONTENT="Amt Varenholz" HPOS="1004" VPOS="692" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e30_gemeinde" HPOS="1004" VPOS="692" WIDTH="1" HEIGHT="41">
+          <String ID="s_e30_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="1004" VPOS="692" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e30_hausnr" HPOS="1004" VPOS="692" WIDTH="1" HEIGHT="41">
+          <String ID="s_e30_hausnr" CONTENT="119" HPOS="1004" VPOS="692" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e30_nachname" HPOS="1004" VPOS="692" WIDTH="196" HEIGHT="41">
+          <String ID="s_e30_nachname" CONTENT="Strohmeier" HPOS="1004" VPOS="692" WIDTH="196" HEIGHT="41" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e30_vorname" HPOS="1210" VPOS="694" WIDTH="89" HEIGHT="41">
+          <String ID="s_e30_vorname" CONTENT="Fritz" HPOS="1210" VPOS="694" WIDTH="89" HEIGHT="41" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e30_beruf" HPOS="1309" VPOS="696" WIDTH="114" HEIGHT="39">
+          <String ID="s_e30_beruf" CONTENT="Ziegler." HPOS="1309" VPOS="696" WIDTH="114" HEIGHT="39" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_31" HPOS="940" VPOS="727" WIDTH="623" HEIGHT="47">
+        <TextLine ID="e31_ort" HPOS="940" VPOS="727" WIDTH="1" HEIGHT="42">
+          <String ID="s_e31_ort" CONTENT="Amt Varenholz" HPOS="940" VPOS="727" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e31_gemeinde" HPOS="940" VPOS="727" WIDTH="1" HEIGHT="42">
+          <String ID="s_e31_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="940" VPOS="727" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e31_hausnr" HPOS="940" VPOS="727" WIDTH="31" HEIGHT="37">
+          <String ID="s_e31_hausnr" CONTENT="120" HPOS="940" VPOS="727" WIDTH="31" HEIGHT="37" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e31_nachname" HPOS="1009" VPOS="728" WIDTH="194" HEIGHT="42">
+          <String ID="s_e31_nachname" CONTENT="Heidemann" HPOS="1009" VPOS="728" WIDTH="194" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e31_vorname" HPOS="1212" VPOS="737" WIDTH="130" HEIGHT="34">
+          <String ID="s_e31_vorname" CONTENT="Simon" HPOS="1212" VPOS="737" WIDTH="130" HEIGHT="34" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e31_beruf" HPOS="1353" VPOS="732" WIDTH="210" HEIGHT="42">
+          <String ID="s_e31_beruf" CONTENT="Ziegelmeister." HPOS="1353" VPOS="732" WIDTH="210" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_32" HPOS="1005" VPOS="766" WIDTH="629" HEIGHT="46">
+        <TextLine ID="e32_ort" HPOS="1005" VPOS="766" WIDTH="1" HEIGHT="42">
+          <String ID="s_e32_ort" CONTENT="Amt Varenholz" HPOS="1005" VPOS="766" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e32_gemeinde" HPOS="1005" VPOS="766" WIDTH="1" HEIGHT="42">
+          <String ID="s_e32_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="1005" VPOS="766" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e32_hausnr" HPOS="1005" VPOS="766" WIDTH="1" HEIGHT="42">
+          <String ID="s_e32_hausnr" CONTENT="120" HPOS="1005" VPOS="766" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e32_nachname" HPOS="1005" VPOS="766" WIDTH="275" HEIGHT="41">
+          <String ID="s_e32_nachname" CONTENT="Heidemann sen." HPOS="1005" VPOS="766" WIDTH="275" HEIGHT="41" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e32_vorname" HPOS="1294" VPOS="769" WIDTH="146" HEIGHT="41">
+          <String ID="s_e32_vorname" CONTENT="Heinrich" HPOS="1294" VPOS="769" WIDTH="146" HEIGHT="41" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e32_beruf" HPOS="1452" VPOS="770" WIDTH="182" HEIGHT="42">
+          <String ID="s_e32_beruf" CONTENT="Tagelöhner." HPOS="1452" VPOS="770" WIDTH="182" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_33" HPOS="1006" VPOS="801" WIDTH="407" HEIGHT="44">
+        <TextLine ID="e33_ort" HPOS="1006" VPOS="801" WIDTH="1" HEIGHT="41">
+          <String ID="s_e33_ort" CONTENT="Amt Varenholz" HPOS="1006" VPOS="801" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e33_gemeinde" HPOS="1006" VPOS="801" WIDTH="1" HEIGHT="41">
+          <String ID="s_e33_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="1006" VPOS="801" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e33_hausnr" HPOS="1006" VPOS="801" WIDTH="1" HEIGHT="41">
+          <String ID="s_e33_hausnr" CONTENT="120" HPOS="1006" VPOS="801" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e33_nachname" HPOS="1006" VPOS="801" WIDTH="122" HEIGHT="39">
+          <String ID="s_e33_nachname" CONTENT="Delius" HPOS="1006" VPOS="801" WIDTH="122" HEIGHT="39" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e33_vorname" HPOS="1142" VPOS="804" WIDTH="142" HEIGHT="39">
+          <String ID="s_e33_vorname" CONTENT="Heinrich" HPOS="1142" VPOS="804" WIDTH="142" HEIGHT="39" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e33_beruf" HPOS="1294" VPOS="804" WIDTH="119" HEIGHT="41">
+          <String ID="s_e33_beruf" CONTENT="Ziegler." HPOS="1294" VPOS="804" WIDTH="119" HEIGHT="41" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_34" HPOS="937" VPOS="836" WIDTH="550" HEIGHT="48">
+        <TextLine ID="e34_ort" HPOS="937" VPOS="836" WIDTH="1" HEIGHT="42">
+          <String ID="s_e34_ort" CONTENT="Amt Varenholz" HPOS="937" VPOS="836" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e34_gemeinde" HPOS="937" VPOS="836" WIDTH="1" HEIGHT="42">
+          <String ID="s_e34_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="937" VPOS="836" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e34_hausnr" HPOS="937" VPOS="836" WIDTH="38" HEIGHT="37">
+          <String ID="s_e34_hausnr" CONTENT="121" HPOS="937" VPOS="836" WIDTH="38" HEIGHT="37" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e34_nachname" HPOS="1006" VPOS="836" WIDTH="186" HEIGHT="40">
+          <String ID="s_e34_nachname" CONTENT="Achtemeier" HPOS="1006" VPOS="836" WIDTH="186" HEIGHT="40" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e34_vorname" HPOS="1204" VPOS="840" WIDTH="157" HEIGHT="40">
+          <String ID="s_e34_vorname" CONTENT="Friedrich" HPOS="1204" VPOS="840" WIDTH="157" HEIGHT="40" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e34_beruf" HPOS="1373" VPOS="842" WIDTH="114" HEIGHT="42">
+          <String ID="s_e34_beruf" CONTENT="Ziegler." HPOS="1373" VPOS="842" WIDTH="114" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_35" HPOS="940" VPOS="872" WIDTH="548" HEIGHT="47">
+        <TextLine ID="e35_ort" HPOS="940" VPOS="872" WIDTH="1" HEIGHT="40">
+          <String ID="s_e35_ort" CONTENT="Amt Varenholz" HPOS="940" VPOS="872" WIDTH="1" HEIGHT="40" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e35_gemeinde" HPOS="940" VPOS="872" WIDTH="1" HEIGHT="40">
+          <String ID="s_e35_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="940" VPOS="872" WIDTH="1" HEIGHT="40" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e35_hausnr" HPOS="940" VPOS="872" WIDTH="32" HEIGHT="35">
+          <String ID="s_e35_hausnr" CONTENT="122" HPOS="940" VPOS="872" WIDTH="32" HEIGHT="35" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e35_nachname" HPOS="1006" VPOS="873" WIDTH="198" HEIGHT="40">
+          <String ID="s_e35_nachname" CONTENT="Heidemann" HPOS="1006" VPOS="873" WIDTH="198" HEIGHT="40" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e35_vorname" HPOS="1213" VPOS="879" WIDTH="147" HEIGHT="39">
+          <String ID="s_e35_vorname" CONTENT="Heinrich" HPOS="1213" VPOS="879" WIDTH="147" HEIGHT="39" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e35_beruf" HPOS="1373" VPOS="880" WIDTH="115" HEIGHT="39">
+          <String ID="s_e35_beruf" CONTENT="Ziegler." HPOS="1373" VPOS="880" WIDTH="115" HEIGHT="39" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_36" HPOS="1006" VPOS="910" WIDTH="541" HEIGHT="47">
+        <TextLine ID="e36_ort" HPOS="1006" VPOS="910" WIDTH="1" HEIGHT="42">
+          <String ID="s_e36_ort" CONTENT="Amt Varenholz" HPOS="1006" VPOS="910" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e36_gemeinde" HPOS="1006" VPOS="910" WIDTH="1" HEIGHT="42">
+          <String ID="s_e36_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="1006" VPOS="910" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e36_hausnr" HPOS="1006" VPOS="910" WIDTH="1" HEIGHT="42">
+          <String ID="s_e36_hausnr" CONTENT="122" HPOS="1006" VPOS="910" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e36_nachname" HPOS="1006" VPOS="910" WIDTH="194" HEIGHT="42">
+          <String ID="s_e36_nachname" CONTENT="Brinkmann" HPOS="1006" VPOS="910" WIDTH="194" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e36_vorname" HPOS="1212" VPOS="913" WIDTH="153" HEIGHT="42">
+          <String ID="s_e36_vorname" CONTENT="Friedrich" HPOS="1212" VPOS="913" WIDTH="153" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e36_beruf" HPOS="1378" VPOS="916" WIDTH="169" HEIGHT="41">
+          <String ID="s_e36_beruf" CONTENT="Hofmeister." HPOS="1378" VPOS="916" WIDTH="169" HEIGHT="41" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_37" HPOS="938" VPOS="941" WIDTH="523" HEIGHT="50">
+        <TextLine ID="e37_ort" HPOS="938" VPOS="941" WIDTH="1" HEIGHT="40">
+          <String ID="s_e37_ort" CONTENT="Amt Varenholz" HPOS="938" VPOS="941" WIDTH="1" HEIGHT="40" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e37_gemeinde" HPOS="938" VPOS="941" WIDTH="1" HEIGHT="40">
+          <String ID="s_e37_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="938" VPOS="941" WIDTH="1" HEIGHT="40" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e37_hausnr" HPOS="938" VPOS="941" WIDTH="35" HEIGHT="40">
+          <String ID="s_e37_hausnr" CONTENT="123" HPOS="938" VPOS="941" WIDTH="35" HEIGHT="40" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e37_nachname" HPOS="1006" VPOS="948" WIDTH="174" HEIGHT="38">
+          <String ID="s_e37_nachname" CONTENT="Meiercord" HPOS="1006" VPOS="948" WIDTH="174" HEIGHT="38" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e37_vorname" HPOS="1192" VPOS="952" WIDTH="143" HEIGHT="38">
+          <String ID="s_e37_vorname" CONTENT="Heinrich" HPOS="1192" VPOS="952" WIDTH="143" HEIGHT="38" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e37_beruf" HPOS="1347" VPOS="953" WIDTH="114" HEIGHT="38">
+          <String ID="s_e37_beruf" CONTENT="Ziegler." HPOS="1347" VPOS="953" WIDTH="114" HEIGHT="38" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_38" HPOS="1006" VPOS="985" WIDTH="457" HEIGHT="43">
+        <TextLine ID="e38_ort" HPOS="1006" VPOS="985" WIDTH="1" HEIGHT="41">
+          <String ID="s_e38_ort" CONTENT="Amt Varenholz" HPOS="1006" VPOS="985" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e38_gemeinde" HPOS="1006" VPOS="985" WIDTH="1" HEIGHT="41">
+          <String ID="s_e38_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="1006" VPOS="985" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e38_hausnr" HPOS="1006" VPOS="985" WIDTH="1" HEIGHT="41">
+          <String ID="s_e38_hausnr" CONTENT="123" HPOS="1006" VPOS="985" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e38_nachname" HPOS="1006" VPOS="985" WIDTH="194" HEIGHT="38">
+          <String ID="s_e38_nachname" CONTENT="Brinkmann" HPOS="1006" VPOS="985" WIDTH="194" HEIGHT="38" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e38_vorname" HPOS="1210" VPOS="987" WIDTH="124" HEIGHT="41">
+          <String ID="s_e38_vorname" CONTENT="Simon" HPOS="1210" VPOS="987" WIDTH="124" HEIGHT="41" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e38_beruf" HPOS="1346" VPOS="989" WIDTH="117" HEIGHT="38">
+          <String ID="s_e38_beruf" CONTENT="Ziegler." HPOS="1346" VPOS="989" WIDTH="117" HEIGHT="38" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_39" HPOS="937" VPOS="1018" WIDTH="645" HEIGHT="86">
+        <TextLine ID="e39_ort" HPOS="937" VPOS="1018" WIDTH="1" HEIGHT="48">
+          <String ID="s_e39_ort" CONTENT="Amt Varenholz" HPOS="937" VPOS="1018" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e39_gemeinde" HPOS="937" VPOS="1018" WIDTH="1" HEIGHT="48">
+          <String ID="s_e39_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="937" VPOS="1018" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e39_hausnr" HPOS="937" VPOS="1018" WIDTH="34" HEIGHT="39">
+          <String ID="s_e39_hausnr" CONTENT="124" HPOS="937" VPOS="1018" WIDTH="34" HEIGHT="39" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e39_nachname" HPOS="1005" VPOS="1019" WIDTH="220" HEIGHT="42">
+          <String ID="s_e39_nachname" CONTENT="Linnenbröker" HPOS="1005" VPOS="1019" WIDTH="220" HEIGHT="42" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e39_vorname" HPOS="1237" VPOS="1022" WIDTH="124" HEIGHT="41">
+          <String ID="s_e39_vorname" CONTENT="August" HPOS="1237" VPOS="1022" WIDTH="124" HEIGHT="41" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e39_beruf" HPOS="1373" VPOS="1025" WIDTH="114" HEIGHT="38">
+          <String ID="s_e39_beruf" CONTENT="Ziegler." HPOS="1373" VPOS="1025" WIDTH="114" HEIGHT="38" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e39_zusatz" HPOS="1024" VPOS="1056" WIDTH="558" HEIGHT="48">
+          <String ID="s_e39_zusatz" CONTENT="Pfarrgemeinde Langenholzhausen)." HPOS="1024" VPOS="1056" WIDTH="558" HEIGHT="48" WC="1.00" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_40" HPOS="1004" VPOS="1092" WIDTH="629" HEIGHT="86">
+        <TextLine ID="e40_ort" HPOS="1004" VPOS="1092" WIDTH="1" HEIGHT="50">
+          <String ID="s_e40_ort" CONTENT="Amt Varenholz" HPOS="1004" VPOS="1092" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e40_gemeinde" HPOS="1004" VPOS="1092" WIDTH="1" HEIGHT="50">
+          <String ID="s_e40_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="1004" VPOS="1092" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e40_hausnr" HPOS="1004" VPOS="1092" WIDTH="1" HEIGHT="50">
+          <String ID="s_e40_hausnr" CONTENT="124" HPOS="1004" VPOS="1092" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e40_nachname" HPOS="1004" VPOS="1092" WIDTH="127" HEIGHT="41">
+          <String ID="s_e40_nachname" CONTENT="Schelpf" HPOS="1004" VPOS="1092" WIDTH="127" HEIGHT="41" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e40_vorname" HPOS="1142" VPOS="1093" WIDTH="86" HEIGHT="42">
+          <String ID="s_e40_vorname" CONTENT="Fritz" HPOS="1142" VPOS="1093" WIDTH="86" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e40_beruf" HPOS="1239" VPOS="1094" WIDTH="110" HEIGHT="41">
+          <String ID="s_e40_beruf" CONTENT="Pastor." HPOS="1239" VPOS="1094" WIDTH="110" HEIGHT="41" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e40_zusatz" HPOS="1026" VPOS="1128" WIDTH="607" HEIGHT="50">
+          <String ID="s_e40_zusatz" CONTENT="Schulgem. Langenholzhausen) Schule." HPOS="1026" VPOS="1128" WIDTH="607" HEIGHT="50" WC="1.00" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_41" HPOS="1001" VPOS="1166" WIDTH="602" HEIGHT="48">
+        <TextLine ID="e41_ort" HPOS="1001" VPOS="1166" WIDTH="1" HEIGHT="43">
+          <String ID="s_e41_ort" CONTENT="Amt Varenholz" HPOS="1001" VPOS="1166" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e41_gemeinde" HPOS="1001" VPOS="1166" WIDTH="1" HEIGHT="43">
+          <String ID="s_e41_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="1001" VPOS="1166" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e41_hausnr" HPOS="1001" VPOS="1166" WIDTH="1" HEIGHT="43">
+          <String ID="s_e41_hausnr" CONTENT="124" HPOS="1001" VPOS="1166" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e41_nachname" HPOS="1001" VPOS="1166" WIDTH="200" HEIGHT="40">
+          <String ID="s_e41_nachname" CONTENT="Rüggemeier" HPOS="1001" VPOS="1166" WIDTH="200" HEIGHT="40" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e41_vorname" HPOS="1211" VPOS="1168" WIDTH="118" HEIGHT="41">
+          <String ID="s_e41_vorname" CONTENT="August" HPOS="1211" VPOS="1168" WIDTH="118" HEIGHT="41" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e41_beruf" HPOS="1342" VPOS="1171" WIDTH="261" HEIGHT="43">
+          <String ID="s_e41_beruf" CONTENT="Lehrer u. Küster." HPOS="1342" VPOS="1171" WIDTH="261" HEIGHT="43" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_42" HPOS="1001" VPOS="1203" WIDTH="310" HEIGHT="38">
+        <TextLine ID="e42_ort" HPOS="1001" VPOS="1203" WIDTH="1" HEIGHT="37">
+          <String ID="s_e42_ort" CONTENT="Amt Varenholz" HPOS="1001" VPOS="1203" WIDTH="1" HEIGHT="37" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e42_gemeinde" HPOS="1001" VPOS="1203" WIDTH="1" HEIGHT="37">
+          <String ID="s_e42_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="1001" VPOS="1203" WIDTH="1" HEIGHT="37" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e42_hausnr" HPOS="1001" VPOS="1203" WIDTH="1" HEIGHT="37">
+          <String ID="s_e42_hausnr" CONTENT="124" HPOS="1001" VPOS="1203" WIDTH="1" HEIGHT="37" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e42_nachname" HPOS="1001" VPOS="1203" WIDTH="190" HEIGHT="37">
+          <String ID="s_e42_nachname" CONTENT="Noltemeier" HPOS="1001" VPOS="1203" WIDTH="190" HEIGHT="37" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e42_beruf" HPOS="1203" VPOS="1207" WIDTH="108" HEIGHT="34">
+          <String ID="s_e42_beruf" CONTENT="Lehrer." HPOS="1203" VPOS="1207" WIDTH="108" HEIGHT="34" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_43" HPOS="1030" VPOS="1236" WIDTH="594" HEIGHT="52">
+        <TextLine ID="e43_ort" HPOS="1030" VPOS="1236" WIDTH="1" HEIGHT="52">
+          <String ID="s_e43_ort" CONTENT="Amt Varenholz" HPOS="1030" VPOS="1236" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e43_text" HPOS="1030" VPOS="1236" WIDTH="594" HEIGHT="52">
+          <String ID="s_e43_text" CONTENT="Forsthaus Kirchberg.)" HPOS="1030" VPOS="1236" WIDTH="594" HEIGHT="52" WC="1.00" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_44" HPOS="998" VPOS="1275" WIDTH="377" HEIGHT="46">
+        <TextLine ID="e44_ort" HPOS="998" VPOS="1275" WIDTH="1" HEIGHT="44">
+          <String ID="s_e44_ort" CONTENT="Amt Varenholz" HPOS="998" VPOS="1275" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e44_gemeinde" HPOS="998" VPOS="1275" WIDTH="1" HEIGHT="44">
+          <String ID="s_e44_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="998" VPOS="1275" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e44_hausnr" HPOS="998" VPOS="1275" WIDTH="1" HEIGHT="44">
+          <String ID="s_e44_hausnr" CONTENT="124" HPOS="998" VPOS="1275" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e44_nachname" HPOS="998" VPOS="1275" WIDTH="198" HEIGHT="42">
+          <String ID="s_e44_nachname" CONTENT="Brakemeier" HPOS="998" VPOS="1275" WIDTH="198" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e44_vorname" HPOS="1207" VPOS="1277" WIDTH="168" HEIGHT="44">
+          <String ID="s_e44_vorname" CONTENT="K. Förster." HPOS="1207" VPOS="1277" WIDTH="168" HEIGHT="44" WC="0.90" TAGREFS="SP_vorname"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_45" HPOS="366" VPOS="1438" WIDTH="166" HEIGHT="8">
+        <TextLine ID="e45_ort" HPOS="366" VPOS="1438" WIDTH="1" HEIGHT="8">
+          <String ID="s_e45_ort" CONTENT="Amt Varenholz" HPOS="366" VPOS="1438" WIDTH="1" HEIGHT="8" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e45_text" HPOS="366" VPOS="1438" WIDTH="166" HEIGHT="8">
+          <String ID="s_e45_text" CONTENT="- --" HPOS="366" VPOS="1438" WIDTH="166" HEIGHT="8" WC="0.69" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_46" HPOS="694" VPOS="1462" WIDTH="333" HEIGHT="66">
+        <TextLine ID="e46_ort" HPOS="694" VPOS="1462" WIDTH="1" HEIGHT="66">
+          <String ID="s_e46_ort" CONTENT="Amt Varenholz" HPOS="694" VPOS="1462" WIDTH="1" HEIGHT="66" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e46_text" HPOS="694" VPOS="1462" WIDTH="333" HEIGHT="66">
+          <String ID="s_e46_text" CONTENT="aue * i" HPOS="694" VPOS="1462" WIDTH="333" HEIGHT="66" WC="0.56" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_47" HPOS="172" VPOS="1533" WIDTH="694" HEIGHT="89">
+        <TextLine ID="e47_ort" HPOS="172" VPOS="1533" WIDTH="1" HEIGHT="56">
+          <String ID="s_e47_ort" CONTENT="Amt Varenholz" HPOS="172" VPOS="1533" WIDTH="1" HEIGHT="56" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e47_gemeinde" HPOS="172" VPOS="1533" WIDTH="1" HEIGHT="56">
+          <String ID="s_e47_gemeinde" CONTENT="auler 11" HPOS="172" VPOS="1533" WIDTH="1" HEIGHT="56" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e47_zusatz" HPOS="172" VPOS="1566" WIDTH="694" HEIGHT="56">
+          <String ID="s_e47_zusatz" CONTENT="vertreter: Schnare Nr. 1, Homeier Nr. 5," HPOS="172" VPOS="1566" WIDTH="694" HEIGHT="56" WC="1.00" TAGREFS="SP_zusatz"/>
+        </TextLine>
+        <TextLine ID="e47_text" HPOS="205" VPOS="1533" WIDTH="654" HEIGHT="50">
+          <String ID="s_e47_text" CONTENT="Vorsteher: Beckmeier Nr. 4. - Gemeinde-" HPOS="205" VPOS="1533" WIDTH="654" HEIGHT="50" WC="1.00" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_48" HPOS="167" VPOS="1601" WIDTH="699" HEIGHT="94">
+        <TextLine ID="e48_ort" HPOS="167" VPOS="1601" WIDTH="1" HEIGHT="58">
+          <String ID="s_e48_ort" CONTENT="Amt Varenholz" HPOS="167" VPOS="1601" WIDTH="1" HEIGHT="58" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e48_gemeinde" HPOS="167" VPOS="1601" WIDTH="1" HEIGHT="58">
+          <String ID="s_e48_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="167" VPOS="1601" WIDTH="1" HEIGHT="58" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e48_hausnr" HPOS="167" VPOS="1601" WIDTH="1" HEIGHT="58">
+          <String ID="s_e48_hausnr" CONTENT="124" HPOS="167" VPOS="1601" WIDTH="1" HEIGHT="58" WC="0.55" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e48_nachname" HPOS="172" VPOS="1601" WIDTH="205" HEIGHT="45">
+          <String ID="s_e48_nachname" CONTENT="Hake Nr. 15" HPOS="172" VPOS="1601" WIDTH="205" HEIGHT="45" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e48_vorname" HPOS="388" VPOS="1608" WIDTH="250" HEIGHT="45">
+          <String ID="s_e48_vorname" CONTENT="Eikmeier Nr. 3" HPOS="388" VPOS="1608" WIDTH="250" HEIGHT="45" WC="0.90" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e48_beruf" HPOS="650" VPOS="1613" WIDTH="215" HEIGHT="44">
+          <String ID="s_e48_beruf" CONTENT="Meier Nr. 55." HPOS="650" VPOS="1613" WIDTH="215" HEIGHT="44" WC="0.45" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e48_zusatz" HPOS="167" VPOS="1637" WIDTH="699" HEIGHT="58">
+          <String ID="s_e48_zusatz" CONTENT="Weber Nr. 71. - Kirchenvorst.: Homeier," HPOS="167" VPOS="1637" WIDTH="699" HEIGHT="58" WC="0.89" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_49" HPOS="166" VPOS="1673" WIDTH="697" HEIGHT="57">
+        <TextLine ID="e49_ort" HPOS="166" VPOS="1673" WIDTH="1" HEIGHT="45">
+          <String ID="s_e49_ort" CONTENT="Amt Varenholz" HPOS="166" VPOS="1673" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e49_gemeinde" HPOS="166" VPOS="1673" WIDTH="1" HEIGHT="45">
+          <String ID="s_e49_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="166" VPOS="1673" WIDTH="1" HEIGHT="45" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e49_hausnr" HPOS="166" VPOS="1673" WIDTH="1" HEIGHT="45">
+          <String ID="s_e49_hausnr" CONTENT="124" HPOS="166" VPOS="1673" WIDTH="1" HEIGHT="45" WC="0.55" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e49_nachname" HPOS="166" VPOS="1673" WIDTH="154" HEIGHT="43">
+          <String ID="s_e49_nachname" CONTENT="Eikmeier" HPOS="166" VPOS="1673" WIDTH="154" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e49_vorname" HPOS="328" VPOS="1678" WIDTH="135" HEIGHT="45">
+          <String ID="s_e49_vorname" CONTENT="Büscher" HPOS="328" VPOS="1678" WIDTH="135" HEIGHT="45" WC="0.90" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e49_beruf" HPOS="475" VPOS="1685" WIDTH="140" HEIGHT="42">
+          <String ID="s_e49_beruf" CONTENT="Klemme." HPOS="475" VPOS="1685" WIDTH="140" HEIGHT="42" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e49_zusatz" HPOS="686" VPOS="1686" WIDTH="177" HEIGHT="44">
+          <String ID="s_e49_zusatz" CONTENT="Schulvorst.:" HPOS="686" VPOS="1686" WIDTH="177" HEIGHT="44" WC="0.99" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_50" HPOS="169" VPOS="1711" WIDTH="519" HEIGHT="286">
+        <TextLine ID="e50_ort" HPOS="169" VPOS="1711" WIDTH="1" HEIGHT="53">
+          <String ID="s_e50_ort" CONTENT="Amt Varenholz" HPOS="169" VPOS="1711" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e50_gemeinde" HPOS="169" VPOS="1711" WIDTH="1" HEIGHT="53">
+          <String ID="s_e50_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="169" VPOS="1711" WIDTH="1" HEIGHT="53" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e50_hausnr" HPOS="169" VPOS="1711" WIDTH="1" HEIGHT="53">
+          <String ID="s_e50_hausnr" CONTENT="124" HPOS="169" VPOS="1711" WIDTH="1" HEIGHT="53" WC="0.55" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e50_nachname" HPOS="169" VPOS="1711" WIDTH="90" HEIGHT="40">
+          <String ID="s_e50_nachname" CONTENT="Hake" HPOS="169" VPOS="1711" WIDTH="90" HEIGHT="40" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e50_vorname" HPOS="268" VPOS="1713" WIDTH="117" HEIGHT="45">
+          <String ID="s_e50_vorname" CONTENT="Kappe" HPOS="268" VPOS="1713" WIDTH="117" HEIGHT="45" WC="0.90" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e50_beruf" HPOS="396" VPOS="1718" WIDTH="292" HEIGHT="44">
+          <String ID="s_e50_beruf" CONTENT="Eikmeier Nr. 36." HPOS="396" VPOS="1718" WIDTH="292" HEIGHT="44" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e50_zusatz" HPOS="222" VPOS="1944" WIDTH="436" HEIGHT="53">
+          <String ID="s_e50_zusatz" CONTENT="Bauerrichter: Simonsmeier-Almena - PoliZeidiener: Osterhage -Varenholz. Post: Rinteln. - Amtsgericht: Hohenhausen. Standesamt: Tischler WeseSchnare, Anton, Landwirth." HPOS="222" VPOS="1944" WIDTH="436" HEIGHT="53" WC="1.00" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_51" HPOS="220" VPOS="1982" WIDTH="481" HEIGHT="54">
+        <TextLine ID="e51_ort" HPOS="220" VPOS="1982" WIDTH="1" HEIGHT="46">
+          <String ID="s_e51_ort" CONTENT="Amt Varenholz" HPOS="220" VPOS="1982" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e51_gemeinde" HPOS="220" VPOS="1982" WIDTH="1" HEIGHT="46">
+          <String ID="s_e51_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="220" VPOS="1982" WIDTH="1" HEIGHT="46" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e51_hausnr" HPOS="220" VPOS="1982" WIDTH="1" HEIGHT="46">
+          <String ID="s_e51_hausnr" CONTENT="2" HPOS="220" VPOS="1982" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e51_nachname" HPOS="220" VPOS="1982" WIDTH="148" HEIGHT="46">
+          <String ID="s_e51_nachname" CONTENT="Homeier" HPOS="220" VPOS="1982" WIDTH="148" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e51_vorname" HPOS="378" VPOS="1989" WIDTH="143" HEIGHT="42">
+          <String ID="s_e51_vorname" CONTENT="Heinrich" HPOS="378" VPOS="1989" WIDTH="143" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e51_beruf" HPOS="536" VPOS="1990" WIDTH="165" HEIGHT="46">
+          <String ID="s_e51_beruf" CONTENT="Landwirth." HPOS="536" VPOS="1990" WIDTH="165" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_52" HPOS="219" VPOS="2020" WIDTH="500" HEIGHT="52">
+        <TextLine ID="e52_ort" HPOS="219" VPOS="2020" WIDTH="1" HEIGHT="46">
+          <String ID="s_e52_ort" CONTENT="Amt Varenholz" HPOS="219" VPOS="2020" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e52_gemeinde" HPOS="219" VPOS="2020" WIDTH="1" HEIGHT="46">
+          <String ID="s_e52_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="219" VPOS="2020" WIDTH="1" HEIGHT="46" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e52_hausnr" HPOS="219" VPOS="2020" WIDTH="1" HEIGHT="46">
+          <String ID="s_e52_hausnr" CONTENT="2" HPOS="219" VPOS="2020" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e52_nachname" HPOS="219" VPOS="2020" WIDTH="156" HEIGHT="46">
+          <String ID="s_e52_nachname" CONTENT="Eikmeier" HPOS="219" VPOS="2020" WIDTH="156" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e52_vorname" HPOS="384" VPOS="2026" WIDTH="154" HEIGHT="42">
+          <String ID="s_e52_vorname" CONTENT="Friedrich" HPOS="384" VPOS="2026" WIDTH="154" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e52_beruf" HPOS="552" VPOS="2029" WIDTH="167" HEIGHT="43">
+          <String ID="s_e52_beruf" CONTENT="Landwirth." HPOS="552" VPOS="2029" WIDTH="167" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_53" HPOS="219" VPOS="2054" WIDTH="541" HEIGHT="55">
+        <TextLine ID="e53_ort" HPOS="219" VPOS="2054" WIDTH="1" HEIGHT="48">
+          <String ID="s_e53_ort" CONTENT="Amt Varenholz" HPOS="219" VPOS="2054" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e53_gemeinde" HPOS="219" VPOS="2054" WIDTH="1" HEIGHT="48">
+          <String ID="s_e53_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="219" VPOS="2054" WIDTH="1" HEIGHT="48" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e53_hausnr" HPOS="219" VPOS="2054" WIDTH="1" HEIGHT="48">
+          <String ID="s_e53_hausnr" CONTENT="2" HPOS="219" VPOS="2054" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e53_nachname" HPOS="219" VPOS="2054" WIDTH="150" HEIGHT="48">
+          <String ID="s_e53_nachname" CONTENT="Eikmeier" HPOS="219" VPOS="2054" WIDTH="150" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e53_vorname" HPOS="381" VPOS="2059" WIDTH="162" HEIGHT="46">
+          <String ID="s_e53_vorname" CONTENT="Charlotte" HPOS="381" VPOS="2059" WIDTH="162" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e53_beruf" HPOS="554" VPOS="2064" WIDTH="206" HEIGHT="45">
+          <String ID="s_e53_beruf" CONTENT="Leibzüchterin." HPOS="554" VPOS="2064" WIDTH="206" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_54" HPOS="218" VPOS="2090" WIDTH="377" HEIGHT="55">
+        <TextLine ID="e54_ort" HPOS="218" VPOS="2090" WIDTH="1" HEIGHT="47">
+          <String ID="s_e54_ort" CONTENT="Amt Varenholz" HPOS="218" VPOS="2090" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e54_gemeinde" HPOS="218" VPOS="2090" WIDTH="1" HEIGHT="47">
+          <String ID="s_e54_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="218" VPOS="2090" WIDTH="1" HEIGHT="47" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e54_hausnr" HPOS="218" VPOS="2090" WIDTH="1" HEIGHT="47">
+          <String ID="s_e54_hausnr" CONTENT="2" HPOS="218" VPOS="2090" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e54_nachname" HPOS="218" VPOS="2090" WIDTH="115" HEIGHT="47">
+          <String ID="s_e54_nachname" CONTENT="Gräbe" HPOS="218" VPOS="2090" WIDTH="115" HEIGHT="47" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e54_vorname" HPOS="342" VPOS="2096" WIDTH="126" HEIGHT="44">
+          <String ID="s_e54_vorname" CONTENT="August" HPOS="342" VPOS="2096" WIDTH="126" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e54_beruf" HPOS="479" VPOS="2099" WIDTH="116" HEIGHT="46">
+          <String ID="s_e54_beruf" CONTENT="Ziegler." HPOS="479" VPOS="2099" WIDTH="116" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_55" HPOS="220" VPOS="2128" WIDTH="522" HEIGHT="53">
+        <TextLine ID="e55_ort" HPOS="220" VPOS="2128" WIDTH="1" HEIGHT="46">
+          <String ID="s_e55_ort" CONTENT="Amt Varenholz" HPOS="220" VPOS="2128" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e55_gemeinde" HPOS="220" VPOS="2128" WIDTH="1" HEIGHT="46">
+          <String ID="s_e55_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="220" VPOS="2128" WIDTH="1" HEIGHT="46" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e55_hausnr" HPOS="220" VPOS="2128" WIDTH="1" HEIGHT="46">
+          <String ID="s_e55_hausnr" CONTENT="2" HPOS="220" VPOS="2128" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e55_nachname" HPOS="220" VPOS="2128" WIDTH="172" HEIGHT="46">
+          <String ID="s_e55_nachname" CONTENT="Beckmeier" HPOS="220" VPOS="2128" WIDTH="172" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e55_vorname" HPOS="405" VPOS="2135" WIDTH="159" HEIGHT="43">
+          <String ID="s_e55_vorname" CONTENT="Friedrich" HPOS="405" VPOS="2135" WIDTH="159" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e55_beruf" HPOS="575" VPOS="2138" WIDTH="167" HEIGHT="43">
+          <String ID="s_e55_beruf" CONTENT="Landwirth." HPOS="575" VPOS="2138" WIDTH="167" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_56" HPOS="220" VPOS="2165" WIDTH="489" HEIGHT="50">
+        <TextLine ID="e56_ort" HPOS="220" VPOS="2165" WIDTH="1" HEIGHT="45">
+          <String ID="s_e56_ort" CONTENT="Amt Varenholz" HPOS="220" VPOS="2165" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e56_gemeinde" HPOS="220" VPOS="2165" WIDTH="1" HEIGHT="45">
+          <String ID="s_e56_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="220" VPOS="2165" WIDTH="1" HEIGHT="45" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e56_hausnr" HPOS="220" VPOS="2165" WIDTH="1" HEIGHT="45">
+          <String ID="s_e56_hausnr" CONTENT="2" HPOS="220" VPOS="2165" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e56_nachname" HPOS="220" VPOS="2165" WIDTH="144" HEIGHT="45">
+          <String ID="s_e56_nachname" CONTENT="Homeier" HPOS="220" VPOS="2165" WIDTH="144" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e56_vorname" HPOS="377" VPOS="2171" WIDTH="151" HEIGHT="42">
+          <String ID="s_e56_vorname" CONTENT="Friedrich" HPOS="377" VPOS="2171" WIDTH="151" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e56_beruf" HPOS="542" VPOS="2171" WIDTH="167" HEIGHT="44">
+          <String ID="s_e56_beruf" CONTENT="Landwirth." HPOS="542" VPOS="2171" WIDTH="167" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_57" HPOS="221" VPOS="2199" WIDTH="541" HEIGHT="56">
+        <TextLine ID="e57_ort" HPOS="221" VPOS="2199" WIDTH="1" HEIGHT="47">
+          <String ID="s_e57_ort" CONTENT="Amt Varenholz" HPOS="221" VPOS="2199" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e57_gemeinde" HPOS="221" VPOS="2199" WIDTH="1" HEIGHT="47">
+          <String ID="s_e57_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="221" VPOS="2199" WIDTH="1" HEIGHT="47" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e57_hausnr" HPOS="221" VPOS="2199" WIDTH="1" HEIGHT="47">
+          <String ID="s_e57_hausnr" CONTENT="2" HPOS="221" VPOS="2199" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e57_nachname" HPOS="221" VPOS="2199" WIDTH="193" HEIGHT="47">
+          <String ID="s_e57_nachname" CONTENT="Wallenstein" HPOS="221" VPOS="2199" WIDTH="193" HEIGHT="47" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e57_vorname" HPOS="425" VPOS="2207" WIDTH="147" HEIGHT="42">
+          <String ID="s_e57_vorname" CONTENT="Wilhelm" HPOS="425" VPOS="2207" WIDTH="147" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e57_beruf" HPOS="584" VPOS="2209" WIDTH="178" HEIGHT="46">
+          <String ID="s_e57_beruf" CONTENT="Tagelöhner." HPOS="584" VPOS="2209" WIDTH="178" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_58" HPOS="218" VPOS="2237" WIDTH="538" HEIGHT="56">
+        <TextLine ID="e58_ort" HPOS="218" VPOS="2237" WIDTH="1" HEIGHT="46">
+          <String ID="s_e58_ort" CONTENT="Amt Varenholz" HPOS="218" VPOS="2237" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e58_gemeinde" HPOS="218" VPOS="2237" WIDTH="1" HEIGHT="46">
+          <String ID="s_e58_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="218" VPOS="2237" WIDTH="1" HEIGHT="46" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e58_hausnr" HPOS="218" VPOS="2237" WIDTH="1" HEIGHT="46">
+          <String ID="s_e58_hausnr" CONTENT="2" HPOS="218" VPOS="2237" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e58_nachname" HPOS="218" VPOS="2237" WIDTH="190" HEIGHT="46">
+          <String ID="s_e58_nachname" CONTENT="Buschmeier" HPOS="218" VPOS="2237" WIDTH="190" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e58_vorname" HPOS="418" VPOS="2242" WIDTH="156" HEIGHT="46">
+          <String ID="s_e58_vorname" CONTENT="Friedrich" HPOS="418" VPOS="2242" WIDTH="156" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e58_beruf" HPOS="586" VPOS="2247" WIDTH="170" HEIGHT="46">
+          <String ID="s_e58_beruf" CONTENT="Landwirth." HPOS="586" VPOS="2247" WIDTH="170" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_59" HPOS="224" VPOS="2271" WIDTH="352" HEIGHT="53">
+        <TextLine ID="e59_ort" HPOS="224" VPOS="2271" WIDTH="1" HEIGHT="47">
+          <String ID="s_e59_ort" CONTENT="Amt Varenholz" HPOS="224" VPOS="2271" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e59_gemeinde" HPOS="224" VPOS="2271" WIDTH="1" HEIGHT="47">
+          <String ID="s_e59_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="224" VPOS="2271" WIDTH="1" HEIGHT="47" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e59_hausnr" HPOS="224" VPOS="2271" WIDTH="1" HEIGHT="47">
+          <String ID="s_e59_hausnr" CONTENT="2" HPOS="224" VPOS="2271" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e59_nachname" HPOS="224" VPOS="2271" WIDTH="110" HEIGHT="47">
+          <String ID="s_e59_nachname" CONTENT="Mische" HPOS="224" VPOS="2271" WIDTH="110" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e59_vorname" HPOS="350" VPOS="2278" WIDTH="98" HEIGHT="44">
+          <String ID="s_e59_vorname" CONTENT="Ernst" HPOS="350" VPOS="2278" WIDTH="98" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e59_beruf" HPOS="459" VPOS="2278" WIDTH="117" HEIGHT="46">
+          <String ID="s_e59_beruf" CONTENT="Ziegler." HPOS="459" VPOS="2278" WIDTH="117" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_60" HPOS="217" VPOS="2310" WIDTH="572" HEIGHT="54">
+        <TextLine ID="e60_ort" HPOS="217" VPOS="2310" WIDTH="1" HEIGHT="46">
+          <String ID="s_e60_ort" CONTENT="Amt Varenholz" HPOS="217" VPOS="2310" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e60_gemeinde" HPOS="217" VPOS="2310" WIDTH="1" HEIGHT="46">
+          <String ID="s_e60_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="217" VPOS="2310" WIDTH="1" HEIGHT="46" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e60_hausnr" HPOS="217" VPOS="2310" WIDTH="1" HEIGHT="46">
+          <String ID="s_e60_hausnr" CONTENT="2" HPOS="217" VPOS="2310" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e60_nachname" HPOS="217" VPOS="2310" WIDTH="149" HEIGHT="46">
+          <String ID="s_e60_nachname" CONTENT="Homeier" HPOS="217" VPOS="2310" WIDTH="149" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e60_vorname" HPOS="378" VPOS="2315" WIDTH="198" HEIGHT="44">
+          <String ID="s_e60_vorname" CONTENT="Wilhelmine" HPOS="378" VPOS="2315" WIDTH="198" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e60_beruf" HPOS="591" VPOS="2318" WIDTH="198" HEIGHT="46">
+          <String ID="s_e60_beruf" CONTENT="Landwirthin." HPOS="591" VPOS="2318" WIDTH="198" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_61" HPOS="218" VPOS="2346" WIDTH="507" HEIGHT="53">
+        <TextLine ID="e61_ort" HPOS="218" VPOS="2346" WIDTH="1" HEIGHT="46">
+          <String ID="s_e61_ort" CONTENT="Amt Varenholz" HPOS="218" VPOS="2346" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e61_gemeinde" HPOS="218" VPOS="2346" WIDTH="1" HEIGHT="46">
+          <String ID="s_e61_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="218" VPOS="2346" WIDTH="1" HEIGHT="46" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e61_hausnr" HPOS="218" VPOS="2346" WIDTH="1" HEIGHT="46">
+          <String ID="s_e61_hausnr" CONTENT="2" HPOS="218" VPOS="2346" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e61_nachname" HPOS="218" VPOS="2346" WIDTH="162" HEIGHT="46">
+          <String ID="s_e61_nachname" CONTENT="Schwarze" HPOS="218" VPOS="2346" WIDTH="162" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e61_vorname" HPOS="389" VPOS="2350" WIDTH="142" HEIGHT="46">
+          <String ID="s_e61_vorname" CONTENT="Heinrich" HPOS="389" VPOS="2350" WIDTH="142" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e61_beruf" HPOS="545" VPOS="2355" WIDTH="180" HEIGHT="44">
+          <String ID="s_e61_beruf" CONTENT="Tagelöhner." HPOS="545" VPOS="2355" WIDTH="180" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_62" HPOS="217" VPOS="2382" WIDTH="518" HEIGHT="54">
+        <TextLine ID="e62_ort" HPOS="217" VPOS="2382" WIDTH="1" HEIGHT="47">
+          <String ID="s_e62_ort" CONTENT="Amt Varenholz" HPOS="217" VPOS="2382" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e62_gemeinde" HPOS="217" VPOS="2382" WIDTH="1" HEIGHT="47">
+          <String ID="s_e62_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="217" VPOS="2382" WIDTH="1" HEIGHT="47" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e62_hausnr" HPOS="217" VPOS="2382" WIDTH="1" HEIGHT="47">
+          <String ID="s_e62_hausnr" CONTENT="2" HPOS="217" VPOS="2382" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e62_nachname" HPOS="217" VPOS="2382" WIDTH="183" HEIGHT="47">
+          <String ID="s_e62_nachname" CONTENT="Hagemann" HPOS="217" VPOS="2382" WIDTH="183" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e62_vorname" HPOS="415" VPOS="2387" WIDTH="141" HEIGHT="46">
+          <String ID="s_e62_vorname" CONTENT="Theodor" HPOS="415" VPOS="2387" WIDTH="141" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e62_beruf" HPOS="570" VPOS="2390" WIDTH="165" HEIGHT="46">
+          <String ID="s_e62_beruf" CONTENT="Landwirth." HPOS="570" VPOS="2390" WIDTH="165" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_63" HPOS="172" VPOS="2419" WIDTH="456" HEIGHT="60">
+        <TextLine ID="e63_ort" HPOS="172" VPOS="2419" WIDTH="1" HEIGHT="44">
+          <String ID="s_e63_ort" CONTENT="Amt Varenholz" HPOS="172" VPOS="2419" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e63_gemeinde" HPOS="172" VPOS="2419" WIDTH="1" HEIGHT="44">
+          <String ID="s_e63_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="172" VPOS="2419" WIDTH="1" HEIGHT="44" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e63_hausnr" HPOS="172" VPOS="2441" WIDTH="18" HEIGHT="38">
+          <String ID="s_e63_hausnr" CONTENT="10" HPOS="172" VPOS="2441" WIDTH="18" HEIGHT="38" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e63_nachname" HPOS="219" VPOS="2419" WIDTH="128" HEIGHT="44">
+          <String ID="s_e63_nachname" CONTENT="Frevert" HPOS="219" VPOS="2419" WIDTH="128" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e63_vorname" HPOS="358" VPOS="2426" WIDTH="142" HEIGHT="44">
+          <String ID="s_e63_vorname" CONTENT="Heinrich" HPOS="358" VPOS="2426" WIDTH="142" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e63_beruf" HPOS="510" VPOS="2426" WIDTH="118" HEIGHT="44">
+          <String ID="s_e63_beruf" CONTENT="Ziegier." HPOS="510" VPOS="2426" WIDTH="118" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_64" HPOS="220" VPOS="2454" WIDTH="419" HEIGHT="51">
+        <TextLine ID="e64_ort" HPOS="220" VPOS="2454" WIDTH="1" HEIGHT="45">
+          <String ID="s_e64_ort" CONTENT="Amt Varenholz" HPOS="220" VPOS="2454" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e64_gemeinde" HPOS="220" VPOS="2454" WIDTH="1" HEIGHT="45">
+          <String ID="s_e64_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="220" VPOS="2454" WIDTH="1" HEIGHT="45" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e64_hausnr" HPOS="220" VPOS="2454" WIDTH="1" HEIGHT="45">
+          <String ID="s_e64_hausnr" CONTENT="10" HPOS="220" VPOS="2454" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e64_nachname" HPOS="220" VPOS="2454" WIDTH="86" HEIGHT="45">
+          <String ID="s_e64_nachname" CONTENT="Böke" HPOS="220" VPOS="2454" WIDTH="86" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e64_vorname" HPOS="315" VPOS="2459" WIDTH="150" HEIGHT="43">
+          <String ID="s_e64_vorname" CONTENT="Wilhelm" HPOS="315" VPOS="2459" WIDTH="150" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e64_beruf" HPOS="477" VPOS="2462" WIDTH="162" HEIGHT="43">
+          <String ID="s_e64_beruf" CONTENT="Gastwirth." HPOS="477" VPOS="2462" WIDTH="162" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_65" HPOS="222" VPOS="2490" WIDTH="476" HEIGHT="53">
+        <TextLine ID="e65_ort" HPOS="222" VPOS="2490" WIDTH="1" HEIGHT="46">
+          <String ID="s_e65_ort" CONTENT="Amt Varenholz" HPOS="222" VPOS="2490" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e65_gemeinde" HPOS="222" VPOS="2490" WIDTH="1" HEIGHT="46">
+          <String ID="s_e65_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="222" VPOS="2490" WIDTH="1" HEIGHT="46" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e65_hausnr" HPOS="222" VPOS="2490" WIDTH="1" HEIGHT="46">
+          <String ID="s_e65_hausnr" CONTENT="1" HPOS="222" VPOS="2490" WIDTH="1" HEIGHT="46" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e65_nachname" HPOS="222" VPOS="2490" WIDTH="143" HEIGHT="46">
+          <String ID="s_e65_nachname" CONTENT="Wächter" HPOS="222" VPOS="2490" WIDTH="143" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e65_vorname" HPOS="374" VPOS="2498" WIDTH="144" HEIGHT="41">
+          <String ID="s_e65_vorname" CONTENT="Heinrich" HPOS="374" VPOS="2498" WIDTH="144" HEIGHT="41" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e65_beruf" HPOS="530" VPOS="2500" WIDTH="168" HEIGHT="43">
+          <String ID="s_e65_beruf" CONTENT="Landwirth." HPOS="530" VPOS="2500" WIDTH="168" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_66" HPOS="220" VPOS="2528" WIDTH="397" HEIGHT="51">
+        <TextLine ID="e66_ort" HPOS="220" VPOS="2528" WIDTH="1" HEIGHT="45">
+          <String ID="s_e66_ort" CONTENT="Amt Varenholz" HPOS="220" VPOS="2528" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e66_gemeinde" HPOS="220" VPOS="2528" WIDTH="1" HEIGHT="45">
+          <String ID="s_e66_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="220" VPOS="2528" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e66_hausnr" HPOS="220" VPOS="2528" WIDTH="1" HEIGHT="45">
+          <String ID="s_e66_hausnr" CONTENT="1" HPOS="220" VPOS="2528" WIDTH="1" HEIGHT="45" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e66_nachname" HPOS="220" VPOS="2528" WIDTH="107" HEIGHT="45">
+          <String ID="s_e66_nachname" CONTENT="Böger" HPOS="220" VPOS="2528" WIDTH="107" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e66_vorname" HPOS="339" VPOS="2532" WIDTH="150" HEIGHT="43">
+          <String ID="s_e66_vorname" CONTENT="Friedrich" HPOS="339" VPOS="2532" WIDTH="150" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e66_beruf" HPOS="501" VPOS="2536" WIDTH="116" HEIGHT="43">
+          <String ID="s_e66_beruf" CONTENT="Ziegler." HPOS="501" VPOS="2536" WIDTH="116" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_67" HPOS="338" VPOS="2570" WIDTH="321" HEIGHT="48">
+        <TextLine ID="e67_ort" HPOS="338" VPOS="2570" WIDTH="1" HEIGHT="46">
+          <String ID="s_e67_ort" CONTENT="Amt Varenholz" HPOS="338" VPOS="2570" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e67_gemeinde" HPOS="338" VPOS="2570" WIDTH="1" HEIGHT="46">
+          <String ID="s_e67_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="338" VPOS="2570" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e67_hausnr" HPOS="338" VPOS="2570" WIDTH="1" HEIGHT="46">
+          <String ID="s_e67_hausnr" CONTENT="1" HPOS="338" VPOS="2570" WIDTH="1" HEIGHT="46" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e67_nachname" HPOS="338" VPOS="2570" WIDTH="1" HEIGHT="46">
+          <String ID="s_e67_nachname" CONTENT="12 12 Kappe" HPOS="338" VPOS="2570" WIDTH="1" HEIGHT="46" WC="0.50" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e67_vorname" HPOS="338" VPOS="2570" WIDTH="142" HEIGHT="42">
+          <String ID="s_e67_vorname" CONTENT="Heinrich" HPOS="338" VPOS="2570" WIDTH="142" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e67_beruf" HPOS="494" VPOS="2572" WIDTH="165" HEIGHT="46">
+          <String ID="s_e67_beruf" CONTENT="Landwirth." HPOS="494" VPOS="2572" WIDTH="165" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_68" HPOS="218" VPOS="2603" WIDTH="484" HEIGHT="51">
+        <TextLine ID="e68_ort" HPOS="218" VPOS="2603" WIDTH="1" HEIGHT="45">
+          <String ID="s_e68_ort" CONTENT="Amt Varenholz" HPOS="218" VPOS="2603" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e68_gemeinde" HPOS="218" VPOS="2603" WIDTH="1" HEIGHT="45">
+          <String ID="s_e68_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="218" VPOS="2603" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e68_hausnr" HPOS="218" VPOS="2603" WIDTH="1" HEIGHT="45">
+          <String ID="s_e68_hausnr" CONTENT="1" HPOS="218" VPOS="2603" WIDTH="1" HEIGHT="45" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e68_nachname" HPOS="218" VPOS="2603" WIDTH="147" HEIGHT="43">
+          <String ID="s_e68_nachname" CONTENT="Homeier" HPOS="218" VPOS="2603" WIDTH="147" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e68_vorname" HPOS="376" VPOS="2607" WIDTH="146" HEIGHT="42">
+          <String ID="s_e68_vorname" CONTENT="Heinrich" HPOS="376" VPOS="2607" WIDTH="146" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e68_beruf" HPOS="533" VPOS="2609" WIDTH="169" HEIGHT="45">
+          <String ID="s_e68_beruf" CONTENT="Landwirth." HPOS="533" VPOS="2609" WIDTH="169" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_69" HPOS="170" VPOS="2639" WIDTH="541" HEIGHT="61">
+        <TextLine ID="e69_ort" HPOS="170" VPOS="2639" WIDTH="1" HEIGHT="46">
+          <String ID="s_e69_ort" CONTENT="Amt Varenholz" HPOS="170" VPOS="2639" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e69_gemeinde" HPOS="170" VPOS="2639" WIDTH="1" HEIGHT="46">
+          <String ID="s_e69_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="170" VPOS="2639" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e69_hausnr" HPOS="170" VPOS="2658" WIDTH="18" HEIGHT="42">
+          <String ID="s_e69_hausnr" CONTENT="14" HPOS="170" VPOS="2658" WIDTH="18" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e69_nachname" HPOS="225" VPOS="2639" WIDTH="129" HEIGHT="44">
+          <String ID="s_e69_nachname" CONTENT="Schnare" HPOS="225" VPOS="2639" WIDTH="129" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e69_vorname" HPOS="366" VPOS="2642" WIDTH="147" HEIGHT="42">
+          <String ID="s_e69_vorname" CONTENT="Wilhelm" HPOS="366" VPOS="2642" WIDTH="147" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e69_beruf" HPOS="522" VPOS="2644" WIDTH="189" HEIGHT="46">
+          <String ID="s_e69_beruf" CONTENT="Schuhmacher" HPOS="522" VPOS="2644" WIDTH="189" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_70" HPOS="221" VPOS="2674" WIDTH="477" HEIGHT="54">
+        <TextLine ID="e70_ort" HPOS="221" VPOS="2674" WIDTH="1" HEIGHT="49">
+          <String ID="s_e70_ort" CONTENT="Amt Varenholz" HPOS="221" VPOS="2674" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e70_gemeinde" HPOS="221" VPOS="2674" WIDTH="1" HEIGHT="49">
+          <String ID="s_e70_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="221" VPOS="2674" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e70_hausnr" HPOS="221" VPOS="2674" WIDTH="1" HEIGHT="49">
+          <String ID="s_e70_hausnr" CONTENT="14" HPOS="221" VPOS="2674" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e70_nachname" HPOS="221" VPOS="2674" WIDTH="130" HEIGHT="48">
+          <String ID="s_e70_nachname" CONTENT="Nolting" HPOS="221" VPOS="2674" WIDTH="130" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e70_vorname" HPOS="366" VPOS="2677" WIDTH="152" HEIGHT="46">
+          <String ID="s_e70_vorname" CONTENT="Friedrich" HPOS="366" VPOS="2677" WIDTH="152" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e70_beruf" HPOS="534" VPOS="2679" WIDTH="164" HEIGHT="49">
+          <String ID="s_e70_beruf" CONTENT="Landwirth." HPOS="534" VPOS="2679" WIDTH="164" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_71" HPOS="221" VPOS="2710" WIDTH="430" HEIGHT="55">
+        <TextLine ID="e71_ort" HPOS="221" VPOS="2710" WIDTH="1" HEIGHT="46">
+          <String ID="s_e71_ort" CONTENT="Amt Varenholz" HPOS="221" VPOS="2710" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e71_gemeinde" HPOS="221" VPOS="2710" WIDTH="1" HEIGHT="46">
+          <String ID="s_e71_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="221" VPOS="2710" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e71_hausnr" HPOS="221" VPOS="2710" WIDTH="1" HEIGHT="46">
+          <String ID="s_e71_hausnr" CONTENT="15" HPOS="221" VPOS="2710" WIDTH="1" HEIGHT="46" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e71_nachname" HPOS="221" VPOS="2710" WIDTH="86" HEIGHT="44">
+          <String ID="s_e71_nachname" CONTENT="Hake" HPOS="221" VPOS="2710" WIDTH="86" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e71_vorname" HPOS="319" VPOS="2716" WIDTH="153" HEIGHT="46">
+          <String ID="s_e71_vorname" CONTENT="Friedrich" HPOS="319" VPOS="2716" WIDTH="153" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e71_beruf" HPOS="484" VPOS="2720" WIDTH="167" HEIGHT="45">
+          <String ID="s_e71_beruf" CONTENT="Landwirth." HPOS="484" VPOS="2720" WIDTH="167" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_72" HPOS="241" VPOS="2750" WIDTH="400" HEIGHT="49">
+        <TextLine ID="e72_ort" HPOS="241" VPOS="2750" WIDTH="1" HEIGHT="49">
+          <String ID="s_e72_ort" CONTENT="Amt Varenholz" HPOS="241" VPOS="2750" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e72_gemeinde" HPOS="241" VPOS="2750" WIDTH="1" HEIGHT="49">
+          <String ID="s_e72_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="241" VPOS="2750" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e72_hausnr" HPOS="241" VPOS="2750" WIDTH="1" HEIGHT="49">
+          <String ID="s_e72_hausnr" CONTENT="16" HPOS="241" VPOS="2750" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e72_nachname" HPOS="241" VPOS="2750" WIDTH="400" HEIGHT="49">
+          <String ID="s_e72_nachname" CONTENT="Friedrich Eikmeier Nr. 31" HPOS="241" VPOS="2750" WIDTH="400" HEIGHT="49" WC="0.80" TAGREFS="SP_nachname"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_73" HPOS="211" VPOS="2783" WIDTH="435" HEIGHT="58">
+        <TextLine ID="e73_ort" HPOS="211" VPOS="2783" WIDTH="1" HEIGHT="48">
+          <String ID="s_e73_ort" CONTENT="Amt Varenholz" HPOS="211" VPOS="2783" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e73_gemeinde" HPOS="211" VPOS="2783" WIDTH="1" HEIGHT="48">
+          <String ID="s_e73_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="211" VPOS="2783" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e73_hausnr" HPOS="211" VPOS="2783" WIDTH="1" HEIGHT="48">
+          <String ID="s_e73_hausnr" CONTENT="16" HPOS="211" VPOS="2783" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e73_nachname" HPOS="211" VPOS="2783" WIDTH="135" HEIGHT="48">
+          <String ID="s_e73_nachname" CONTENT="Krüger" HPOS="211" VPOS="2783" WIDTH="135" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e73_vorname" HPOS="355" VPOS="2790" WIDTH="164" HEIGHT="46">
+          <String ID="s_e73_vorname" CONTENT="Friedrich" HPOS="355" VPOS="2790" WIDTH="164" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e73_beruf" HPOS="532" VPOS="2796" WIDTH="114" HEIGHT="45">
+          <String ID="s_e73_beruf" CONTENT="Ziegler." HPOS="532" VPOS="2796" WIDTH="114" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_74" HPOS="212" VPOS="2819" WIDTH="347" HEIGHT="58">
+        <TextLine ID="e74_ort" HPOS="212" VPOS="2819" WIDTH="1" HEIGHT="50">
+          <String ID="s_e74_ort" CONTENT="Amt Varenholz" HPOS="212" VPOS="2819" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e74_gemeinde" HPOS="212" VPOS="2819" WIDTH="1" HEIGHT="50">
+          <String ID="s_e74_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="212" VPOS="2819" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e74_hausnr" HPOS="212" VPOS="2819" WIDTH="1" HEIGHT="50">
+          <String ID="s_e74_hausnr" CONTENT="16" HPOS="212" VPOS="2819" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e74_nachname" HPOS="212" VPOS="2819" WIDTH="122" HEIGHT="50">
+          <String ID="s_e74_nachname" CONTENT="Krüger" HPOS="212" VPOS="2819" WIDTH="122" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e74_vorname" HPOS="345" VPOS="2826" WIDTH="88" HEIGHT="45">
+          <String ID="s_e74_vorname" CONTENT="Karl" HPOS="345" VPOS="2826" WIDTH="88" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e74_beruf" HPOS="445" VPOS="2829" WIDTH="114" HEIGHT="48">
+          <String ID="s_e74_beruf" CONTENT="Ziegler." HPOS="445" VPOS="2829" WIDTH="114" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_75" HPOS="926" VPOS="1549" WIDTH="694" HEIGHT="122">
+        <TextLine ID="e75_ort" HPOS="926" VPOS="1549" WIDTH="1" HEIGHT="53">
+          <String ID="s_e75_ort" CONTENT="Amt Varenholz" HPOS="926" VPOS="1549" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e75_gemeinde" HPOS="926" VPOS="1549" WIDTH="1" HEIGHT="53">
+          <String ID="s_e75_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="926" VPOS="1549" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e75_hausnr" HPOS="926" VPOS="1549" WIDTH="1" HEIGHT="53">
+          <String ID="s_e75_hausnr" CONTENT="16" HPOS="926" VPOS="1549" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e75_nachname" HPOS="929" VPOS="1549" WIDTH="269" HEIGHT="40">
+          <String ID="s_e75_nachname" CONTENT="mann Nr. 17." HPOS="929" VPOS="1549" WIDTH="269" HEIGHT="40" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e75_zusatz" HPOS="926" VPOS="1618" WIDTH="694" HEIGHT="53">
+          <String ID="s_e75_zusatz" CONTENT="Schiedsmann: Pastor Priester. - Pfarrbezirk: Silixen, Pastor Priester. - Schulbezirk: Silixen, Kister" HPOS="926" VPOS="1618" WIDTH="694" HEIGHT="53" WC="1.00" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_76" HPOS="924" VPOS="1656" WIDTH="705" HEIGHT="267">
+        <TextLine ID="e76_ort" HPOS="924" VPOS="1656" WIDTH="1" HEIGHT="50">
+          <String ID="s_e76_ort" CONTENT="Amt Varenholz" HPOS="924" VPOS="1656" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e76_zusatz" HPOS="924" VPOS="1873" WIDTH="399" HEIGHT="50">
+          <String ID="s_e76_zusatz" CONTENT="Kriegerberein. Vors.: Frdr. Homeier. Vereinslok.: Böke. Gesangverein. Vors.: Wiegand-Laßbruch. Vereinslok: Eikmeier. Zieglerverein. Vors.: Stille. Vereinslok.: Eikmeier. Einwohnerzahl 714. (- 4). - Wohnplätze: Silixen, Süllberg." HPOS="924" VPOS="1873" WIDTH="399" HEIGHT="50" WC="0.99" TAGREFS="SP_zusatz"/>
+        </TextLine>
+        <TextLine ID="e76_text" HPOS="928" VPOS="1656" WIDTH="701" HEIGHT="50">
+          <String ID="s_e76_text" CONTENT="Weber, Nebenlehrer Gröne. - Vereine." HPOS="928" VPOS="1656" WIDTH="701" HEIGHT="50" WC="0.99" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_77" HPOS="931" VPOS="1962" WIDTH="641" HEIGHT="53">
+        <TextLine ID="e77_ort" HPOS="931" VPOS="1962" WIDTH="1" HEIGHT="48">
+          <String ID="s_e77_ort" CONTENT="Amt Varenholz" HPOS="931" VPOS="1962" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e77_gemeinde" HPOS="931" VPOS="1962" WIDTH="1" HEIGHT="48">
+          <String ID="s_e77_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="931" VPOS="1962" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e77_hausnr" HPOS="931" VPOS="1962" WIDTH="19" HEIGHT="38">
+          <String ID="s_e77_hausnr" CONTENT="17" HPOS="931" VPOS="1962" WIDTH="19" HEIGHT="38" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e77_nachname" HPOS="983" VPOS="1965" WIDTH="181" HEIGHT="45">
+          <String ID="s_e77_nachname" CONTENT="Wesemann" HPOS="983" VPOS="1965" WIDTH="181" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e77_vorname" HPOS="1179" VPOS="1965" WIDTH="149" HEIGHT="46">
+          <String ID="s_e77_vorname" CONTENT="Wilhelm" HPOS="1179" VPOS="1965" WIDTH="149" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e77_beruf" HPOS="1340" VPOS="1967" WIDTH="232" HEIGHT="48">
+          <String ID="s_e77_beruf" CONTENT="Tischlermeister." HPOS="1340" VPOS="1967" WIDTH="232" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_78" HPOS="930" VPOS="1999" WIDTH="501" HEIGHT="44">
+        <TextLine ID="e78_ort" HPOS="930" VPOS="1999" WIDTH="1" HEIGHT="41">
+          <String ID="s_e78_ort" CONTENT="Amt Varenholz" HPOS="930" VPOS="1999" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e78_gemeinde" HPOS="930" VPOS="1999" WIDTH="1" HEIGHT="41">
+          <String ID="s_e78_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="930" VPOS="1999" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e78_hausnr" HPOS="930" VPOS="1999" WIDTH="17" HEIGHT="38">
+          <String ID="s_e78_hausnr" CONTENT="18" HPOS="930" VPOS="1999" WIDTH="17" HEIGHT="38" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e78_nachname" HPOS="985" VPOS="2000" WIDTH="142" HEIGHT="41">
+          <String ID="s_e78_nachname" CONTENT="Klemme" HPOS="985" VPOS="2000" WIDTH="142" HEIGHT="41" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e78_vorname" HPOS="1137" VPOS="2002" WIDTH="112" HEIGHT="41">
+          <String ID="s_e78_vorname" CONTENT="Anton" HPOS="1137" VPOS="2002" WIDTH="112" HEIGHT="41" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e78_beruf" HPOS="1263" VPOS="2004" WIDTH="168" HEIGHT="39">
+          <String ID="s_e78_beruf" CONTENT="Landwirth." HPOS="1263" VPOS="2004" WIDTH="168" HEIGHT="39" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_79" HPOS="929" VPOS="2035" WIDTH="506" HEIGHT="49">
+        <TextLine ID="e79_ort" HPOS="929" VPOS="2035" WIDTH="1" HEIGHT="44">
+          <String ID="s_e79_ort" CONTENT="Amt Varenholz" HPOS="929" VPOS="2035" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e79_gemeinde" HPOS="929" VPOS="2035" WIDTH="1" HEIGHT="44">
+          <String ID="s_e79_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="929" VPOS="2035" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e79_hausnr" HPOS="929" VPOS="2035" WIDTH="18" HEIGHT="41">
+          <String ID="s_e79_hausnr" CONTENT="19" HPOS="929" VPOS="2035" WIDTH="18" HEIGHT="41" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e79_nachname" HPOS="982" VPOS="2036" WIDTH="95" HEIGHT="42">
+          <String ID="s_e79_nachname" CONTENT="Stock" HPOS="982" VPOS="2036" WIDTH="95" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e79_vorname" HPOS="1089" VPOS="2039" WIDTH="130" HEIGHT="40">
+          <String ID="s_e79_vorname" CONTENT="Konrad" HPOS="1089" VPOS="2039" WIDTH="130" HEIGHT="40" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e79_beruf" HPOS="1230" VPOS="2040" WIDTH="205" HEIGHT="44">
+          <String ID="s_e79_beruf" CONTENT="Schuhmacher." HPOS="1230" VPOS="2040" WIDTH="205" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_80" HPOS="925" VPOS="2070" WIDTH="474" HEIGHT="48">
+        <TextLine ID="e80_ort" HPOS="925" VPOS="2070" WIDTH="1" HEIGHT="43">
+          <String ID="s_e80_ort" CONTENT="Amt Varenholz" HPOS="925" VPOS="2070" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e80_gemeinde" HPOS="925" VPOS="2070" WIDTH="1" HEIGHT="43">
+          <String ID="s_e80_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="925" VPOS="2070" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e80_hausnr" HPOS="925" VPOS="2070" WIDTH="22" HEIGHT="42">
+          <String ID="s_e80_hausnr" CONTENT="20" HPOS="925" VPOS="2070" WIDTH="22" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e80_nachname" HPOS="985" VPOS="2071" WIDTH="114" HEIGHT="43">
+          <String ID="s_e80_nachname" CONTENT="Blome" HPOS="985" VPOS="2071" WIDTH="114" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e80_vorname" HPOS="1111" VPOS="2074" WIDTH="142" HEIGHT="43">
+          <String ID="s_e80_vorname" CONTENT="Heinrich" HPOS="1111" VPOS="2074" WIDTH="142" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e80_beruf" HPOS="1265" VPOS="2076" WIDTH="134" HEIGHT="42">
+          <String ID="s_e80_beruf" CONTENT="Arbeiter." HPOS="1265" VPOS="2076" WIDTH="134" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_81" HPOS="978" VPOS="2110" WIDTH="363" HEIGHT="45">
+        <TextLine ID="e81_ort" HPOS="978" VPOS="2110" WIDTH="1" HEIGHT="42">
+          <String ID="s_e81_ort" CONTENT="Amt Varenholz" HPOS="978" VPOS="2110" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e81_gemeinde" HPOS="978" VPOS="2110" WIDTH="1" HEIGHT="42">
+          <String ID="s_e81_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="978" VPOS="2110" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e81_hausnr" HPOS="978" VPOS="2110" WIDTH="1" HEIGHT="42">
+          <String ID="s_e81_hausnr" CONTENT="20" HPOS="978" VPOS="2110" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e81_nachname" HPOS="978" VPOS="2110" WIDTH="110" HEIGHT="42">
+          <String ID="s_e81_nachname" CONTENT="Bauer" HPOS="978" VPOS="2110" WIDTH="110" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e81_vorname" HPOS="1100" VPOS="2114" WIDTH="111" HEIGHT="41">
+          <String ID="s_e81_vorname" CONTENT="Georg" HPOS="1100" VPOS="2114" WIDTH="111" HEIGHT="41" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e81_beruf" HPOS="1225" VPOS="2113" WIDTH="116" HEIGHT="42">
+          <String ID="s_e81_beruf" CONTENT="Ziegler." HPOS="1225" VPOS="2113" WIDTH="116" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_82" HPOS="923" VPOS="2143" WIDTH="493" HEIGHT="49">
+        <TextLine ID="e82_ort" HPOS="923" VPOS="2143" WIDTH="1" HEIGHT="44">
+          <String ID="s_e82_ort" CONTENT="Amt Varenholz" HPOS="923" VPOS="2143" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e82_gemeinde" HPOS="923" VPOS="2143" WIDTH="1" HEIGHT="44">
+          <String ID="s_e82_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="923" VPOS="2143" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e82_hausnr" HPOS="923" VPOS="2143" WIDTH="24" HEIGHT="41">
+          <String ID="s_e82_hausnr" CONTENT="21" HPOS="923" VPOS="2143" WIDTH="24" HEIGHT="41" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e82_nachname" HPOS="979" VPOS="2145" WIDTH="197" HEIGHT="44">
+          <String ID="s_e82_nachname" CONTENT="Steinmeier" HPOS="979" VPOS="2145" WIDTH="197" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e82_vorname" HPOS="1191" VPOS="2147" WIDTH="91" HEIGHT="43">
+          <String ID="s_e82_vorname" CONTENT="Karl" HPOS="1191" VPOS="2147" WIDTH="91" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e82_beruf" HPOS="1293" VPOS="2149" WIDTH="123" HEIGHT="43">
+          <String ID="s_e82_beruf" CONTENT="Tischler." HPOS="1293" VPOS="2149" WIDTH="123" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_83" HPOS="924" VPOS="2178" WIDTH="499" HEIGHT="53">
+        <TextLine ID="e83_ort" HPOS="924" VPOS="2178" WIDTH="1" HEIGHT="46">
+          <String ID="s_e83_ort" CONTENT="Amt Varenholz" HPOS="924" VPOS="2178" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e83_gemeinde" HPOS="924" VPOS="2178" WIDTH="1" HEIGHT="46">
+          <String ID="s_e83_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="924" VPOS="2178" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e83_hausnr" HPOS="924" VPOS="2178" WIDTH="22" HEIGHT="40">
+          <String ID="s_e83_hausnr" CONTENT="22" HPOS="924" VPOS="2178" WIDTH="22" HEIGHT="40" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e83_nachname" HPOS="984" VPOS="2180" WIDTH="99" HEIGHT="44">
+          <String ID="s_e83_nachname" CONTENT="Reese" HPOS="984" VPOS="2180" WIDTH="99" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e83_vorname" HPOS="1094" VPOS="2181" WIDTH="147" HEIGHT="45">
+          <String ID="s_e83_vorname" CONTENT="Wilhelm" HPOS="1094" VPOS="2181" WIDTH="147" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e83_beruf" HPOS="1253" VPOS="2185" WIDTH="170" HEIGHT="46">
+          <String ID="s_e83_beruf" CONTENT="Landwirth." HPOS="1253" VPOS="2185" WIDTH="170" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_84" HPOS="983" VPOS="2220" WIDTH="484" HEIGHT="45">
+        <TextLine ID="e84_ort" HPOS="983" VPOS="2220" WIDTH="1" HEIGHT="41">
+          <String ID="s_e84_ort" CONTENT="Amt Varenholz" HPOS="983" VPOS="2220" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e84_gemeinde" HPOS="983" VPOS="2220" WIDTH="1" HEIGHT="41">
+          <String ID="s_e84_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="983" VPOS="2220" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e84_hausnr" HPOS="983" VPOS="2220" WIDTH="1" HEIGHT="41">
+          <String ID="s_e84_hausnr" CONTENT="22" HPOS="983" VPOS="2220" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e84_nachname" HPOS="983" VPOS="2220" WIDTH="78" HEIGHT="41">
+          <String ID="s_e84_nachname" CONTENT="Katz" HPOS="983" VPOS="2220" WIDTH="78" HEIGHT="41" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e84_vorname" HPOS="1073" VPOS="2222" WIDTH="163" HEIGHT="39">
+          <String ID="s_e84_vorname" CONTENT="Hermann" HPOS="1073" VPOS="2222" WIDTH="163" HEIGHT="39" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e84_beruf" HPOS="1247" VPOS="2224" WIDTH="220" HEIGHT="41">
+          <String ID="s_e84_beruf" CONTENT="Handelsmann." HPOS="1247" VPOS="2224" WIDTH="220" HEIGHT="41" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_85" HPOS="978" VPOS="2292" WIDTH="474" HEIGHT="46">
+        <TextLine ID="e85_ort" HPOS="978" VPOS="2292" WIDTH="1" HEIGHT="43">
+          <String ID="s_e85_ort" CONTENT="Amt Varenholz" HPOS="978" VPOS="2292" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e85_gemeinde" HPOS="978" VPOS="2292" WIDTH="1" HEIGHT="43">
+          <String ID="s_e85_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="978" VPOS="2292" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e85_hausnr" HPOS="978" VPOS="2292" WIDTH="1" HEIGHT="43">
+          <String ID="s_e85_hausnr" CONTENT="23" HPOS="978" VPOS="2292" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e85_eigentuemer" HPOS="978" VPOS="2292" WIDTH="1" HEIGHT="43">
+          <String ID="s_e85_eigentuemer" CONTENT="Landwirth Heinrich Lutter" HPOS="978" VPOS="2292" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e85_nachname" HPOS="978" VPOS="2292" WIDTH="182" HEIGHT="42">
+          <String ID="s_e85_nachname" CONTENT="Hagemann" HPOS="978" VPOS="2292" WIDTH="182" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e85_vorname" HPOS="1171" VPOS="2294" WIDTH="154" HEIGHT="43">
+          <String ID="s_e85_vorname" CONTENT="Friedrich" HPOS="1171" VPOS="2294" WIDTH="154" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e85_beruf" HPOS="1339" VPOS="2296" WIDTH="113" HEIGHT="42">
+          <String ID="s_e85_beruf" CONTENT="Ziegler." HPOS="1339" VPOS="2296" WIDTH="113" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_86" HPOS="924" VPOS="2326" WIDTH="490" HEIGHT="49">
+        <TextLine ID="e86_ort" HPOS="924" VPOS="2326" WIDTH="1" HEIGHT="45">
+          <String ID="s_e86_ort" CONTENT="Amt Varenholz" HPOS="924" VPOS="2326" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e86_gemeinde" HPOS="924" VPOS="2326" WIDTH="1" HEIGHT="45">
+          <String ID="s_e86_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="924" VPOS="2326" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e86_hausnr" HPOS="924" VPOS="2326" WIDTH="22" HEIGHT="39">
+          <String ID="s_e86_hausnr" CONTENT="24" HPOS="924" VPOS="2326" WIDTH="22" HEIGHT="39" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e86_nachname" HPOS="981" VPOS="2326" WIDTH="93" HEIGHT="45">
+          <String ID="s_e86_nachname" CONTENT="Vogt" HPOS="981" VPOS="2326" WIDTH="93" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e86_vorname" HPOS="1082" VPOS="2329" WIDTH="134" HEIGHT="43">
+          <String ID="s_e86_vorname" CONTENT="Johann" HPOS="1082" VPOS="2329" WIDTH="134" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e86_beruf" HPOS="1229" VPOS="2331" WIDTH="185" HEIGHT="44">
+          <String ID="s_e86_beruf" CONTENT="Tagelöhner." HPOS="1229" VPOS="2331" WIDTH="185" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_87" HPOS="977" VPOS="2364" WIDTH="438" HEIGHT="46">
+        <TextLine ID="e87_ort" HPOS="977" VPOS="2364" WIDTH="1" HEIGHT="44">
+          <String ID="s_e87_ort" CONTENT="Amt Varenholz" HPOS="977" VPOS="2364" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e87_gemeinde" HPOS="977" VPOS="2364" WIDTH="1" HEIGHT="44">
+          <String ID="s_e87_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="977" VPOS="2364" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e87_hausnr" HPOS="977" VPOS="2364" WIDTH="1" HEIGHT="44">
+          <String ID="s_e87_hausnr" CONTENT="24" HPOS="977" VPOS="2364" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e87_nachname" HPOS="977" VPOS="2364" WIDTH="144" HEIGHT="44">
+          <String ID="s_e87_nachname" CONTENT="Behrens" HPOS="977" VPOS="2364" WIDTH="144" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e87_vorname" HPOS="1133" VPOS="2365" WIDTH="156" HEIGHT="44">
+          <String ID="s_e87_vorname" CONTENT="Friedrich" HPOS="1133" VPOS="2365" WIDTH="156" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e87_beruf" HPOS="1300" VPOS="2368" WIDTH="115" HEIGHT="42">
+          <String ID="s_e87_beruf" CONTENT="Ziegler." HPOS="1300" VPOS="2368" WIDTH="115" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_88" HPOS="976" VPOS="2401" WIDTH="405" HEIGHT="44">
+        <TextLine ID="e88_ort" HPOS="976" VPOS="2401" WIDTH="1" HEIGHT="42">
+          <String ID="s_e88_ort" CONTENT="Amt Varenholz" HPOS="976" VPOS="2401" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e88_gemeinde" HPOS="976" VPOS="2401" WIDTH="1" HEIGHT="42">
+          <String ID="s_e88_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="976" VPOS="2401" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e88_hausnr" HPOS="976" VPOS="2401" WIDTH="1" HEIGHT="42">
+          <String ID="s_e88_hausnr" CONTENT="24" HPOS="976" VPOS="2401" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e88_nachname" HPOS="976" VPOS="2401" WIDTH="114" HEIGHT="40">
+          <String ID="s_e88_nachname" CONTENT="Brand" HPOS="976" VPOS="2401" WIDTH="114" HEIGHT="40" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e88_vorname" HPOS="1101" VPOS="2402" WIDTH="150" HEIGHT="42">
+          <String ID="s_e88_vorname" CONTENT="Friedrich" HPOS="1101" VPOS="2402" WIDTH="150" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e88_beruf" HPOS="1263" VPOS="2403" WIDTH="118" HEIGHT="42">
+          <String ID="s_e88_beruf" CONTENT="Ziegler." HPOS="1263" VPOS="2403" WIDTH="118" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_89" HPOS="923" VPOS="2436" WIDTH="469" HEIGHT="44">
+        <TextLine ID="e89_ort" HPOS="923" VPOS="2436" WIDTH="1" HEIGHT="42">
+          <String ID="s_e89_ort" CONTENT="Amt Varenholz" HPOS="923" VPOS="2436" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e89_gemeinde" HPOS="923" VPOS="2436" WIDTH="1" HEIGHT="42">
+          <String ID="s_e89_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="923" VPOS="2436" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e89_hausnr" HPOS="923" VPOS="2436" WIDTH="22" HEIGHT="39">
+          <String ID="s_e89_hausnr" CONTENT="25" HPOS="923" VPOS="2436" WIDTH="22" HEIGHT="39" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e89_nachname" HPOS="980" VPOS="2437" WIDTH="112" HEIGHT="41">
+          <String ID="s_e89_nachname" CONTENT="Hanke" HPOS="980" VPOS="2437" WIDTH="112" HEIGHT="41" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e89_vorname" HPOS="1105" VPOS="2438" WIDTH="142" HEIGHT="42">
+          <String ID="s_e89_vorname" CONTENT="Heinrich" HPOS="1105" VPOS="2438" WIDTH="142" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e89_beruf" HPOS="1259" VPOS="2438" WIDTH="133" HEIGHT="42">
+          <String ID="s_e89_beruf" CONTENT="Arbeiter." HPOS="1259" VPOS="2438" WIDTH="133" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_90" HPOS="924" VPOS="2471" WIDTH="496" HEIGHT="49">
+        <TextLine ID="e90_ort" HPOS="924" VPOS="2471" WIDTH="1" HEIGHT="46">
+          <String ID="s_e90_ort" CONTENT="Amt Varenholz" HPOS="924" VPOS="2471" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e90_gemeinde" HPOS="924" VPOS="2471" WIDTH="1" HEIGHT="46">
+          <String ID="s_e90_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="924" VPOS="2471" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e90_hausnr" HPOS="924" VPOS="2471" WIDTH="21" HEIGHT="37">
+          <String ID="s_e90_hausnr" CONTENT="26" HPOS="924" VPOS="2471" WIDTH="21" HEIGHT="37" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e90_nachname" HPOS="981" VPOS="2472" WIDTH="132" HEIGHT="43">
+          <String ID="s_e90_nachname" CONTENT="Büscher" HPOS="981" VPOS="2472" WIDTH="132" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e90_vorname" HPOS="1125" VPOS="2473" WIDTH="150" HEIGHT="46">
+          <String ID="s_e90_vorname" CONTENT="Friedrich" HPOS="1125" VPOS="2473" WIDTH="150" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e90_beruf" HPOS="1286" VPOS="2474" WIDTH="134" HEIGHT="46">
+          <String ID="s_e90_beruf" CONTENT="Arbeiter." HPOS="1286" VPOS="2474" WIDTH="134" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_91" HPOS="925" VPOS="2507" WIDTH="395" HEIGHT="45">
+        <TextLine ID="e91_ort" HPOS="925" VPOS="2507" WIDTH="1" HEIGHT="42">
+          <String ID="s_e91_ort" CONTENT="Amt Varenholz" HPOS="925" VPOS="2507" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e91_gemeinde" HPOS="925" VPOS="2507" WIDTH="1" HEIGHT="42">
+          <String ID="s_e91_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="925" VPOS="2507" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e91_hausnr" HPOS="925" VPOS="2507" WIDTH="26" HEIGHT="42">
+          <String ID="s_e91_hausnr" CONTENT="27" HPOS="925" VPOS="2507" WIDTH="26" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e91_nachname" HPOS="981" VPOS="2508" WIDTH="94" HEIGHT="41">
+          <String ID="s_e91_nachname" CONTENT="Stock" HPOS="981" VPOS="2508" WIDTH="94" HEIGHT="41" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e91_vorname" HPOS="1086" VPOS="2512" WIDTH="85" HEIGHT="37">
+          <String ID="s_e91_vorname" CONTENT="Karl" HPOS="1086" VPOS="2512" WIDTH="85" HEIGHT="37" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e91_beruf" HPOS="1185" VPOS="2511" WIDTH="135" HEIGHT="41">
+          <String ID="s_e91_beruf" CONTENT="Arbeiter." HPOS="1185" VPOS="2511" WIDTH="135" HEIGHT="41" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_92" HPOS="976" VPOS="2546" WIDTH="441" HEIGHT="45">
+        <TextLine ID="e92_ort" HPOS="976" VPOS="2546" WIDTH="1" HEIGHT="43">
+          <String ID="s_e92_ort" CONTENT="Amt Varenholz" HPOS="976" VPOS="2546" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e92_gemeinde" HPOS="976" VPOS="2546" WIDTH="1" HEIGHT="43">
+          <String ID="s_e92_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="976" VPOS="2546" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e92_hausnr" HPOS="976" VPOS="2546" WIDTH="1" HEIGHT="43">
+          <String ID="s_e92_hausnr" CONTENT="27" HPOS="976" VPOS="2546" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e92_nachname" HPOS="976" VPOS="2546" WIDTH="127" HEIGHT="39">
+          <String ID="s_e92_nachname" CONTENT="Knöner" HPOS="976" VPOS="2546" WIDTH="127" HEIGHT="39" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e92_vorname" HPOS="1114" VPOS="2547" WIDTH="107" HEIGHT="42">
+          <String ID="s_e92_vorname" CONTENT="Anton" HPOS="1114" VPOS="2547" WIDTH="107" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e92_beruf" HPOS="1236" VPOS="2548" WIDTH="181" HEIGHT="43">
+          <String ID="s_e92_beruf" CONTENT="Tagelöhner." HPOS="1236" VPOS="2548" WIDTH="181" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_93" HPOS="922" VPOS="2582" WIDTH="422" HEIGHT="46">
+        <TextLine ID="e93_ort" HPOS="922" VPOS="2582" WIDTH="1" HEIGHT="44">
+          <String ID="s_e93_ort" CONTENT="Amt Varenholz" HPOS="922" VPOS="2582" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e93_gemeinde" HPOS="922" VPOS="2582" WIDTH="1" HEIGHT="44">
+          <String ID="s_e93_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="922" VPOS="2582" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e93_hausnr" HPOS="922" VPOS="2582" WIDTH="21" HEIGHT="38">
+          <String ID="s_e93_hausnr" CONTENT="28" HPOS="922" VPOS="2582" WIDTH="21" HEIGHT="38" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e93_nachname" HPOS="981" VPOS="2582" WIDTH="115" HEIGHT="44">
+          <String ID="s_e93_nachname" CONTENT="Brand" HPOS="981" VPOS="2582" WIDTH="115" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e93_vorname" HPOS="1108" VPOS="2584" WIDTH="113" HEIGHT="41">
+          <String ID="s_e93_vorname" CONTENT="Anton" HPOS="1108" VPOS="2584" WIDTH="113" HEIGHT="41" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e93_beruf" HPOS="1232" VPOS="2586" WIDTH="112" HEIGHT="42">
+          <String ID="s_e93_beruf" CONTENT="Ziegler." HPOS="1232" VPOS="2586" WIDTH="112" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_94" HPOS="975" VPOS="2618" WIDTH="368" HEIGHT="44">
+        <TextLine ID="e94_ort" HPOS="975" VPOS="2618" WIDTH="1" HEIGHT="43">
+          <String ID="s_e94_ort" CONTENT="Amt Varenholz" HPOS="975" VPOS="2618" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e94_gemeinde" HPOS="975" VPOS="2618" WIDTH="1" HEIGHT="43">
+          <String ID="s_e94_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="975" VPOS="2618" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e94_hausnr" HPOS="975" VPOS="2618" WIDTH="1" HEIGHT="43">
+          <String ID="s_e94_hausnr" CONTENT="28" HPOS="975" VPOS="2618" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e94_nachname" HPOS="975" VPOS="2618" WIDTH="142" HEIGHT="43">
+          <String ID="s_e94_nachname" CONTENT="Schnare" HPOS="975" VPOS="2618" WIDTH="142" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e94_vorname" HPOS="1129" VPOS="2619" WIDTH="87" HEIGHT="42">
+          <String ID="s_e94_vorname" CONTENT="Karl" HPOS="1129" VPOS="2619" WIDTH="87" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e94_beruf" HPOS="1225" VPOS="2620" WIDTH="118" HEIGHT="42">
+          <String ID="s_e94_beruf" CONTENT="Ziegler." HPOS="1225" VPOS="2620" WIDTH="118" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_95" HPOS="977" VPOS="2655" WIDTH="441" HEIGHT="45">
+        <TextLine ID="e95_ort" HPOS="977" VPOS="2655" WIDTH="1" HEIGHT="44">
+          <String ID="s_e95_ort" CONTENT="Amt Varenholz" HPOS="977" VPOS="2655" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e95_gemeinde" HPOS="977" VPOS="2655" WIDTH="1" HEIGHT="44">
+          <String ID="s_e95_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="977" VPOS="2655" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e95_hausnr" HPOS="977" VPOS="2655" WIDTH="1" HEIGHT="44">
+          <String ID="s_e95_hausnr" CONTENT="28" HPOS="977" VPOS="2655" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e95_nachname" HPOS="977" VPOS="2655" WIDTH="145" HEIGHT="43">
+          <String ID="s_e95_nachname" CONTENT="Rehling" HPOS="977" VPOS="2655" WIDTH="145" HEIGHT="43" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e95_vorname" HPOS="1133" VPOS="2655" WIDTH="159" HEIGHT="44">
+          <String ID="s_e95_vorname" CONTENT="Friedrich" HPOS="1133" VPOS="2655" WIDTH="159" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e95_beruf" HPOS="1304" VPOS="2658" WIDTH="114" HEIGHT="42">
+          <String ID="s_e95_beruf" CONTENT="Ziegler." HPOS="1304" VPOS="2658" WIDTH="114" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_96" HPOS="922" VPOS="2689" WIDTH="553" HEIGHT="49">
+        <TextLine ID="e96_ort" HPOS="922" VPOS="2689" WIDTH="1" HEIGHT="46">
+          <String ID="s_e96_ort" CONTENT="Amt Varenholz" HPOS="922" VPOS="2689" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e96_gemeinde" HPOS="922" VPOS="2689" WIDTH="1" HEIGHT="46">
+          <String ID="s_e96_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="922" VPOS="2689" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e96_hausnr" HPOS="922" VPOS="2689" WIDTH="20" HEIGHT="38">
+          <String ID="s_e96_hausnr" CONTENT="29" HPOS="922" VPOS="2689" WIDTH="20" HEIGHT="38" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e96_nachname" HPOS="979" VPOS="2690" WIDTH="206" HEIGHT="44">
+          <String ID="s_e96_nachname" CONTENT="Diestelmeier" HPOS="979" VPOS="2690" WIDTH="206" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e96_vorname" HPOS="1197" VPOS="2691" WIDTH="150" HEIGHT="46">
+          <String ID="s_e96_vorname" CONTENT="Friedrich" HPOS="1197" VPOS="2691" WIDTH="150" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e96_beruf" HPOS="1361" VPOS="2694" WIDTH="114" HEIGHT="44">
+          <String ID="s_e96_beruf" CONTENT="Ziegler." HPOS="1361" VPOS="2694" WIDTH="114" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_97" HPOS="973" VPOS="2726" WIDTH="397" HEIGHT="46">
+        <TextLine ID="e97_ort" HPOS="973" VPOS="2726" WIDTH="1" HEIGHT="46">
+          <String ID="s_e97_ort" CONTENT="Amt Varenholz" HPOS="973" VPOS="2726" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e97_gemeinde" HPOS="973" VPOS="2726" WIDTH="1" HEIGHT="46">
+          <String ID="s_e97_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="973" VPOS="2726" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e97_hausnr" HPOS="973" VPOS="2726" WIDTH="1" HEIGHT="46">
+          <String ID="s_e97_hausnr" CONTENT="29" HPOS="973" VPOS="2726" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e97_nachname" HPOS="973" VPOS="2726" WIDTH="105" HEIGHT="43">
+          <String ID="s_e97_nachname" CONTENT="Falke" HPOS="973" VPOS="2726" WIDTH="105" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e97_beruf" HPOS="1093" VPOS="2726" WIDTH="277" HEIGHT="46">
+          <String ID="s_e97_beruf" CONTENT="Wilhelm, Ziegler." HPOS="1093" VPOS="2726" WIDTH="277" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_98" HPOS="923" VPOS="2764" WIDTH="494" HEIGHT="48">
+        <TextLine ID="e98_ort" HPOS="923" VPOS="2764" WIDTH="1" HEIGHT="43">
+          <String ID="s_e98_ort" CONTENT="Amt Varenholz" HPOS="923" VPOS="2764" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e98_gemeinde" HPOS="923" VPOS="2764" WIDTH="1" HEIGHT="43">
+          <String ID="s_e98_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="923" VPOS="2764" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e98_hausnr" HPOS="923" VPOS="2764" WIDTH="19" HEIGHT="38">
+          <String ID="s_e98_hausnr" CONTENT="30" HPOS="923" VPOS="2764" WIDTH="19" HEIGHT="38" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e98_nachname" HPOS="981" VPOS="2765" WIDTH="141" HEIGHT="43">
+          <String ID="s_e98_nachname" CONTENT="Helmert" HPOS="981" VPOS="2765" WIDTH="141" HEIGHT="43" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e98_vorname" HPOS="1133" VPOS="2768" WIDTH="153" HEIGHT="42">
+          <String ID="s_e98_vorname" CONTENT="Friedrich" HPOS="1133" VPOS="2768" WIDTH="153" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e98_beruf" HPOS="1300" VPOS="2769" WIDTH="117" HEIGHT="43">
+          <String ID="s_e98_beruf" CONTENT="Ziegler." HPOS="1300" VPOS="2769" WIDTH="117" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_99" HPOS="979" VPOS="2802" WIDTH="443" HEIGHT="46">
+        <TextLine ID="e99_ort" HPOS="979" VPOS="2802" WIDTH="1" HEIGHT="43">
+          <String ID="s_e99_ort" CONTENT="Amt Varenholz" HPOS="979" VPOS="2802" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e99_gemeinde" HPOS="979" VPOS="2802" WIDTH="1" HEIGHT="43">
+          <String ID="s_e99_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="979" VPOS="2802" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e99_hausnr" HPOS="979" VPOS="2802" WIDTH="1" HEIGHT="43">
+          <String ID="s_e99_hausnr" CONTENT="30" HPOS="979" VPOS="2802" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e99_nachname" HPOS="979" VPOS="2802" WIDTH="193" HEIGHT="42">
+          <String ID="s_e99_nachname" CONTENT="Wallenstein" HPOS="979" VPOS="2802" WIDTH="193" HEIGHT="42" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e99_vorname" HPOS="1186" VPOS="2804" WIDTH="110" HEIGHT="43">
+          <String ID="s_e99_vorname" CONTENT="Anton" HPOS="1186" VPOS="2804" WIDTH="110" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e99_beruf" HPOS="1308" VPOS="2806" WIDTH="114" HEIGHT="42">
+          <String ID="s_e99_beruf" CONTENT="Ziegler." HPOS="1308" VPOS="2806" WIDTH="114" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_100" HPOS="923" VPOS="2836" WIDTH="543" HEIGHT="52">
+        <TextLine ID="e100_ort" HPOS="923" VPOS="2836" WIDTH="1" HEIGHT="48">
+          <String ID="s_e100_ort" CONTENT="Amt Varenholz" HPOS="923" VPOS="2836" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e100_gemeinde" HPOS="923" VPOS="2836" WIDTH="1" HEIGHT="48">
+          <String ID="s_e100_gemeinde" CONTENT="Bauerschaft Langenholzhausen" HPOS="923" VPOS="2836" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e100_hausnr" HPOS="923" VPOS="2836" WIDTH="24" HEIGHT="43">
+          <String ID="s_e100_hausnr" CONTENT="31" HPOS="923" VPOS="2836" WIDTH="24" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e100_nachname" HPOS="979" VPOS="2838" WIDTH="109" HEIGHT="45">
+          <String ID="s_e100_nachname" CONTENT="Hanke" HPOS="979" VPOS="2838" WIDTH="109" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e100_vorname" HPOS="1101" VPOS="2838" WIDTH="149" HEIGHT="48">
+          <String ID="s_e100_vorname" CONTENT="Friedrich" HPOS="1101" VPOS="2838" WIDTH="149" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e100_beruf" HPOS="1265" VPOS="2840" WIDTH="201" HEIGHT="48">
+          <String ID="s_e100_beruf" CONTENT="Wegaufseher." HPOS="1265" VPOS="2840" WIDTH="201" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      </PrintSpace>
+    </Page>
+  </Layout>
+</alto>

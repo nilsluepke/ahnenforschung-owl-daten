@@ -1,0 +1,2203 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alto xmlns="http://www.loc.gov/standards/alto/ns-v4#"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v4# http://www.loc.gov/standards/alto/v4/alto-4-2.xsd">
+  <Description>
+    <MeasurementUnit>pixel</MeasurementUnit>
+    <sourceImageInformation>
+      <fileName>https://s2w.hbz-nrw.de/download/webcache/0/985251</fileName>
+    </sourceImageInformation>
+    <Processing ID="P1">
+      <processingCategory>contentGeneration</processingCategory>
+      <processingAgency>Nils Lüpke</processingAgency>
+      <processingStepDescription>Satzspiegel automatisch erkannt, Fraktur durch Kraken gelesen (hausliste), Korrektur gegen den Band</processingStepDescription>
+      <processingStepSettings>Engine: Kraken (austriannewspapers)</processingStepSettings>
+      <processingSoftware>
+        <softwareCreator>Nils Lüpke</softwareCreator>
+        <softwareName>ahnenforschung-owl.nilsluepke.de</softwareName>
+        <softwareVersion>Kraken</softwareVersion>
+        <applicationDescription>ahnenforschung-owl.nilsluepke.de</applicationDescription>
+      </processingSoftware>
+    </Processing>
+  </Description>
+  <Tags>
+    <OtherTag ID="SP_ort" TYPE="column" LABEL="Ort"/>
+    <OtherTag ID="SP_gemeinde" TYPE="column" LABEL="Gemeinde"/>
+    <OtherTag ID="SP_strasse" TYPE="column" LABEL="Straße"/>
+    <OtherTag ID="SP_hausnr" TYPE="column" LABEL="Haus-Nr."/>
+    <OtherTag ID="SP_ortsteil" TYPE="column" LABEL="Ortsteil"/>
+    <OtherTag ID="SP_eigentuemer" TYPE="column" LABEL="Eigentümer"/>
+    <OtherTag ID="SP_nachname" TYPE="column" LABEL="Name"/>
+    <OtherTag ID="SP_vorname" TYPE="column" LABEL="Vorname"/>
+    <OtherTag ID="SP_beruf" TYPE="column" LABEL="Stand oder Gewerbe"/>
+    <OtherTag ID="SP_zusatz" TYPE="column" LABEL="Zusatz"/>
+    <OtherTag ID="SP_text" TYPE="column" LABEL="Text"/>
+    <NamedEntityTag ID="ORT_h_01cbf3846e" TYPE="location" LABEL="Gartenstraße 12, Schötmar" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Gartenstraße 12; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.081177,8.752433"/>
+    <NamedEntityTag ID="ORT_h_145a8a5f33" TYPE="location" LABEL="Gartenstraße 14, Schötmar" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Gartenstraße 14; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.081153,8.752514"/>
+    <NamedEntityTag ID="ORT_h_367fb5ea98" TYPE="location" LABEL="Kirchweg 4, Schötmar" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Kirchweg 4; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.050745,8.798507"/>
+    <NamedEntityTag ID="ORT_h_45179566b5" TYPE="location" LABEL="Gartenstraße 11, Schötmar" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Gartenstraße 11; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.081309,8.752909"/>
+    <NamedEntityTag ID="ORT_h_48d861510f" TYPE="location" LABEL="Kirchweg 22, Schötmar" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Kirchweg 22; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.053639,8.798562"/>
+    <NamedEntityTag ID="ORT_h_80b0fe26df" TYPE="location" LABEL="Kirchweg 2, Schötmar" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Kirchweg 2; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.049946,8.798254"/>
+    <NamedEntityTag ID="ORT_h_8e5d1271f8" TYPE="location" LABEL="Gartenstraße 10, Schötmar" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Gartenstraße 10; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.081201,8.752354"/>
+    <NamedEntityTag ID="ORT_h_99d3eab8c4" TYPE="location" LABEL="Gartenstraße 13, Schötmar" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Gartenstraße 13; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.081269,8.753159"/>
+    <NamedEntityTag ID="ORT_h_9adf39505a" TYPE="location" LABEL="Kirchweg 7, Schötmar" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Kirchweg 7; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.052886,8.798071"/>
+    <NamedEntityTag ID="ORT_h_a4ba6f7b37" TYPE="location" LABEL="Gartenstraße 15, Schötmar" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Gartenstraße 15; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.081223,8.753823"/>
+    <NamedEntityTag ID="ORT_h_b57cb5fc68" TYPE="location" LABEL="Kirchweg 6, Schötmar" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Kirchweg 6; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.051669,8.798906"/>
+    <NamedEntityTag ID="ORT_h_b9a7fe1fb9" TYPE="location" LABEL="Gartenstraße 8, Schötmar" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Gartenstraße 8; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.081280,8.752157"/>
+    <NamedEntityTag ID="ORT_h_d6cbf1e571" TYPE="location" LABEL="Gartenstraße 9, Schötmar" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Gartenstraße 9; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.081575,8.752671"/>
+    <NamedEntityTag ID="ORT_h_e31d630059" TYPE="location" LABEL="Kirchweg 8, Schötmar" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Kirchweg 8; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.052318,8.799134"/>
+    <NamedEntityTag ID="ORT_h_f1ce99806e" TYPE="location" LABEL="Kirchweg 1, Schötmar" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Kirchweg 1; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.050126,8.797909"/>
+    <NamedEntityTag ID="ORT_s_1996bc16af" TYPE="location" LABEL="Kirchweg, Schötmar" DESCRIPTION="nur Straße; 1901: Kirchweg 5; Hausnummer nicht gefunden; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.052484,8.798252"/>
+    <NamedEntityTag ID="ORT_s_59d9da7780" TYPE="location" LABEL="Kirchweg, Schötmar" DESCRIPTION="nur Straße; 1901: Kirchweg 3; Hausnummer nicht gefunden; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.052484,8.798252"/>
+    <NamedEntityTag ID="ORT_s_6ac29aa1e5" TYPE="location" LABEL="Heerser Weg, Schötmar" DESCRIPTION="nur Straße; 1901: Heerserweg; ohne Hausnummer; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.061455,8.759137"/>
+    <NamedEntityTag ID="ORT_s_7f3704e847" TYPE="location" LABEL="Breder Straße, Schötmar" DESCRIPTION="nur Straße; 1901: Brederstraße; ohne Hausnummer; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.071562,8.783359"/>
+    <NamedEntityTag ID="ORT_s_81d068325a" TYPE="location" LABEL="Gartenstraße, Schötmar" DESCRIPTION="nur Straße; 1901: Gartenstraße 1; Hausnummer nicht gefunden; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.081085,8.753714"/>
+    <NamedEntityTag ID="ORT_s_992ac940cb" TYPE="location" LABEL="Gartenstraße, Schötmar" DESCRIPTION="nur Straße; 1901: Gartenstraße 4; Hausnummer nicht gefunden; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.081085,8.753714"/>
+    <NamedEntityTag ID="ORT_s_99f1f7e5d9" TYPE="location" LABEL="Heerser Weg, Schötmar" DESCRIPTION="nur Straße; 1901: Heerserweg 16; Hausnummer nicht gefunden; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.061455,8.759137"/>
+    <NamedEntityTag ID="ORT_s_ae87c273f1" TYPE="location" LABEL="Heerser Weg, Schötmar" DESCRIPTION="nur Straße; 1901: Heerserweg 22; Hausnummer nicht gefunden; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.061455,8.759137"/>
+    <NamedEntityTag ID="ORT_s_c060fb810b" TYPE="location" LABEL="Breder Straße, Schötmar" DESCRIPTION="nur Straße; 1901: Brederstraße 10; Hausnummer nicht gefunden; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.071562,8.783359"/>
+    <NamedEntityTag ID="ORT_s_e4b92ed28d" TYPE="location" LABEL="Heerser Weg, Schötmar" DESCRIPTION="nur Straße; 1901: Heerserweg 18; Hausnummer nicht gefunden; Koordinate: OpenStreetMap über OpenCage" URI="geo:52.061455,8.759137"/>
+    <OtherTag ID="CERTAINTY_HOUSE_LEVEL" TYPE="certainty" LABEL="HOUSE_LEVEL"/>
+    <OtherTag ID="CERTAINTY_STREET_LEVEL" TYPE="certainty" LABEL="STREET_LEVEL"/>
+  </Tags>
+  <Layout>
+    <Page ID="seite_331" PRINTED_IMG_NR="321" PHYSICAL_IMG_NR="331" WIDTH="2315" HEIGHT="3060"
+          ACCURACY="97.2">
+      <PrintSpace HPOS="0" VPOS="0" WIDTH="2315" HEIGHT="3060">
+      <TextBlock ID="eintrag_0" TAGREFS="ORT_s_c060fb810b CERTAINTY_STREET_LEVEL" HPOS="251" VPOS="372" WIDTH="574" HEIGHT="60">
+        <TextLine ID="e0_ort" HPOS="251" VPOS="372" WIDTH="1" HEIGHT="51">
+          <String ID="s_e0_ort" CONTENT="Amt Schötmar" HPOS="251" VPOS="372" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e0_gemeinde" HPOS="251" VPOS="372" WIDTH="1" HEIGHT="51">
+          <String ID="s_e0_gemeinde" CONTENT="Bauerschaft Oberwüsten" HPOS="251" VPOS="372" WIDTH="1" HEIGHT="51" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e0_strasse" HPOS="251" VPOS="372" WIDTH="1" HEIGHT="51">
+          <String ID="s_e0_strasse" CONTENT="Brederstraße" HPOS="251" VPOS="372" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e0_hausnr" HPOS="251" VPOS="372" WIDTH="1" HEIGHT="51">
+          <String ID="s_e0_hausnr" CONTENT="10" HPOS="251" VPOS="372" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e0_eigentuemer" HPOS="251" VPOS="372" WIDTH="1" HEIGHT="51">
+          <String ID="s_e0_eigentuemer" CONTENT="Kaufmann August Schormann." HPOS="251" VPOS="372" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e0_nachname" HPOS="251" VPOS="372" WIDTH="155" HEIGHT="51">
+          <String ID="s_e0_nachname" CONTENT="Stölting" HPOS="251" VPOS="372" WIDTH="155" HEIGHT="51" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e0_vorname" HPOS="418" VPOS="378" WIDTH="166" HEIGHT="48">
+          <String ID="s_e0_vorname" CONTENT="Hermann" HPOS="418" VPOS="378" WIDTH="166" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e0_beruf" HPOS="599" VPOS="382" WIDTH="226" HEIGHT="50">
+          <String ID="s_e0_beruf" CONTENT="Fabrikarbeiter." HPOS="599" VPOS="382" WIDTH="226" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_1" TAGREFS="ORT_s_c060fb810b CERTAINTY_STREET_LEVEL" HPOS="246" VPOS="411" WIDTH="495" HEIGHT="54">
+        <TextLine ID="e1_ort" HPOS="246" VPOS="411" WIDTH="1" HEIGHT="50">
+          <String ID="s_e1_ort" CONTENT="Amt Schötmar" HPOS="246" VPOS="411" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e1_gemeinde" HPOS="246" VPOS="411" WIDTH="1" HEIGHT="50">
+          <String ID="s_e1_gemeinde" CONTENT="Bauerschaft Oberwüsten" HPOS="246" VPOS="411" WIDTH="1" HEIGHT="50" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e1_strasse" HPOS="246" VPOS="411" WIDTH="1" HEIGHT="50">
+          <String ID="s_e1_strasse" CONTENT="Brederstraße" HPOS="246" VPOS="411" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e1_hausnr" HPOS="246" VPOS="411" WIDTH="1" HEIGHT="50">
+          <String ID="s_e1_hausnr" CONTENT="10" HPOS="246" VPOS="411" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e1_eigentuemer" HPOS="246" VPOS="411" WIDTH="1" HEIGHT="50">
+          <String ID="s_e1_eigentuemer" CONTENT="Kaufmann August Schormann." HPOS="246" VPOS="411" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e1_nachname" HPOS="246" VPOS="411" WIDTH="148" HEIGHT="48">
+          <String ID="s_e1_nachname" CONTENT="Stölting" HPOS="246" VPOS="411" WIDTH="148" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e1_vorname" HPOS="411" VPOS="414" WIDTH="87" HEIGHT="48">
+          <String ID="s_e1_vorname" CONTENT="Fritz" HPOS="411" VPOS="414" WIDTH="87" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e1_beruf" HPOS="511" VPOS="415" WIDTH="230" HEIGHT="50">
+          <String ID="s_e1_beruf" CONTENT="Fabrikarbeiter." HPOS="511" VPOS="415" WIDTH="230" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_2" TAGREFS="ORT_s_c060fb810b CERTAINTY_STREET_LEVEL" HPOS="243" VPOS="449" WIDTH="566" HEIGHT="54">
+        <TextLine ID="e2_ort" HPOS="243" VPOS="449" WIDTH="1" HEIGHT="49">
+          <String ID="s_e2_ort" CONTENT="Amt Schötmar" HPOS="243" VPOS="449" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e2_gemeinde" HPOS="243" VPOS="449" WIDTH="1" HEIGHT="49">
+          <String ID="s_e2_gemeinde" CONTENT="Bauerschaft Oberwüsten" HPOS="243" VPOS="449" WIDTH="1" HEIGHT="49" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e2_strasse" HPOS="243" VPOS="449" WIDTH="1" HEIGHT="49">
+          <String ID="s_e2_strasse" CONTENT="Brederstraße" HPOS="243" VPOS="449" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e2_hausnr" HPOS="243" VPOS="449" WIDTH="1" HEIGHT="49">
+          <String ID="s_e2_hausnr" CONTENT="10" HPOS="243" VPOS="449" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e2_eigentuemer" HPOS="243" VPOS="449" WIDTH="1" HEIGHT="49">
+          <String ID="s_e2_eigentuemer" CONTENT="Kaufmann August Schormann." HPOS="243" VPOS="449" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e2_nachname" HPOS="243" VPOS="449" WIDTH="166" HEIGHT="47">
+          <String ID="s_e2_nachname" CONTENT="Remmert" HPOS="243" VPOS="449" WIDTH="166" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e2_vorname" HPOS="421" VPOS="453" WIDTH="145" HEIGHT="49">
+          <String ID="s_e2_vorname" CONTENT="Heinrich" HPOS="421" VPOS="453" WIDTH="145" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e2_beruf" HPOS="582" VPOS="454" WIDTH="227" HEIGHT="49">
+          <String ID="s_e2_beruf" CONTENT="Fabrikarbeiter." HPOS="582" VPOS="454" WIDTH="227" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_3" TAGREFS="ORT_s_c060fb810b CERTAINTY_STREET_LEVEL" HPOS="252" VPOS="486" WIDTH="477" HEIGHT="54">
+        <TextLine ID="e3_ort" HPOS="252" VPOS="486" WIDTH="1" HEIGHT="49">
+          <String ID="s_e3_ort" CONTENT="Amt Schötmar" HPOS="252" VPOS="486" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e3_gemeinde" HPOS="252" VPOS="486" WIDTH="1" HEIGHT="49">
+          <String ID="s_e3_gemeinde" CONTENT="Bauerschaft Oberwüsten" HPOS="252" VPOS="486" WIDTH="1" HEIGHT="49" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e3_strasse" HPOS="252" VPOS="486" WIDTH="1" HEIGHT="49">
+          <String ID="s_e3_strasse" CONTENT="Brederstraße" HPOS="252" VPOS="486" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e3_hausnr" HPOS="252" VPOS="486" WIDTH="1" HEIGHT="49">
+          <String ID="s_e3_hausnr" CONTENT="10" HPOS="252" VPOS="486" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e3_eigentuemer" HPOS="252" VPOS="486" WIDTH="1" HEIGHT="49">
+          <String ID="s_e3_eigentuemer" CONTENT="Kaufmann August Schormann." HPOS="252" VPOS="486" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e3_nachname" HPOS="252" VPOS="486" WIDTH="157" HEIGHT="49">
+          <String ID="s_e3_nachname" CONTENT="Eickmeier" HPOS="252" VPOS="486" WIDTH="157" HEIGHT="49" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e3_vorname" HPOS="422" VPOS="489" WIDTH="151" HEIGHT="47">
+          <String ID="s_e3_vorname" CONTENT="Friedrich" HPOS="422" VPOS="489" WIDTH="151" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e3_beruf" HPOS="586" VPOS="492" WIDTH="143" HEIGHT="48">
+          <String ID="s_e3_beruf" CONTENT="Aufseher." HPOS="586" VPOS="492" WIDTH="143" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_4" TAGREFS="ORT_s_c060fb810b CERTAINTY_STREET_LEVEL" HPOS="244" VPOS="522" WIDTH="522" HEIGHT="52">
+        <TextLine ID="e4_ort" HPOS="244" VPOS="522" WIDTH="1" HEIGHT="52">
+          <String ID="s_e4_ort" CONTENT="Amt Schötmar" HPOS="244" VPOS="522" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e4_gemeinde" HPOS="244" VPOS="522" WIDTH="1" HEIGHT="52">
+          <String ID="s_e4_gemeinde" CONTENT="Bauerschaft Oberwüsten" HPOS="244" VPOS="522" WIDTH="1" HEIGHT="52" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e4_strasse" HPOS="244" VPOS="522" WIDTH="1" HEIGHT="52">
+          <String ID="s_e4_strasse" CONTENT="Brederstraße" HPOS="244" VPOS="522" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e4_hausnr" HPOS="244" VPOS="522" WIDTH="1" HEIGHT="52">
+          <String ID="s_e4_hausnr" CONTENT="10" HPOS="244" VPOS="522" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e4_eigentuemer" HPOS="244" VPOS="522" WIDTH="1" HEIGHT="52">
+          <String ID="s_e4_eigentuemer" CONTENT="Kaufmann August Schormann." HPOS="244" VPOS="522" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e4_nachname" HPOS="244" VPOS="522" WIDTH="168" HEIGHT="52">
+          <String ID="s_e4_nachname" CONTENT="Overhage" HPOS="244" VPOS="522" WIDTH="168" HEIGHT="52" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e4_vorname" HPOS="426" VPOS="525" WIDTH="184" HEIGHT="49">
+          <String ID="s_e4_vorname" CONTENT="Ferdinand" HPOS="426" VPOS="525" WIDTH="184" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e4_beruf" HPOS="624" VPOS="527" WIDTH="142" HEIGHT="47">
+          <String ID="s_e4_beruf" CONTENT="Konditor." HPOS="624" VPOS="527" WIDTH="142" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_5" TAGREFS="ORT_s_c060fb810b CERTAINTY_STREET_LEVEL" HPOS="250" VPOS="558" WIDTH="471" HEIGHT="55">
+        <TextLine ID="e5_ort" HPOS="250" VPOS="558" WIDTH="1" HEIGHT="50">
+          <String ID="s_e5_ort" CONTENT="Amt Schötmar" HPOS="250" VPOS="558" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e5_gemeinde" HPOS="250" VPOS="558" WIDTH="1" HEIGHT="50">
+          <String ID="s_e5_gemeinde" CONTENT="Bauerschaft Oberwüsten" HPOS="250" VPOS="558" WIDTH="1" HEIGHT="50" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e5_strasse" HPOS="250" VPOS="558" WIDTH="1" HEIGHT="50">
+          <String ID="s_e5_strasse" CONTENT="Brederstraße" HPOS="250" VPOS="558" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e5_hausnr" HPOS="250" VPOS="558" WIDTH="1" HEIGHT="50">
+          <String ID="s_e5_hausnr" CONTENT="10" HPOS="250" VPOS="558" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e5_eigentuemer" HPOS="250" VPOS="558" WIDTH="1" HEIGHT="50">
+          <String ID="s_e5_eigentuemer" CONTENT="Kaufmann August Schormann." HPOS="250" VPOS="558" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e5_nachname" HPOS="250" VPOS="558" WIDTH="122" HEIGHT="48">
+          <String ID="s_e5_nachname" CONTENT="Beiner" HPOS="250" VPOS="558" WIDTH="122" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e5_vorname" HPOS="386" VPOS="562" WIDTH="142" HEIGHT="49">
+          <String ID="s_e5_vorname" CONTENT="Heinrich" HPOS="386" VPOS="562" WIDTH="142" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e5_beruf" HPOS="542" VPOS="563" WIDTH="179" HEIGHT="50">
+          <String ID="s_e5_beruf" CONTENT="Fuhrmann." HPOS="542" VPOS="563" WIDTH="179" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_6" TAGREFS="ORT_s_c060fb810b CERTAINTY_STREET_LEVEL" HPOS="246" VPOS="593" WIDTH="303" HEIGHT="55">
+        <TextLine ID="e6_ort" HPOS="246" VPOS="593" WIDTH="1" HEIGHT="54">
+          <String ID="s_e6_ort" CONTENT="Amt Schötmar" HPOS="246" VPOS="593" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e6_gemeinde" HPOS="246" VPOS="593" WIDTH="1" HEIGHT="54">
+          <String ID="s_e6_gemeinde" CONTENT="Bauerschaft Oberwüsten" HPOS="246" VPOS="593" WIDTH="1" HEIGHT="54" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e6_strasse" HPOS="246" VPOS="593" WIDTH="1" HEIGHT="54">
+          <String ID="s_e6_strasse" CONTENT="Brederstraße" HPOS="246" VPOS="593" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e6_hausnr" HPOS="246" VPOS="593" WIDTH="1" HEIGHT="54">
+          <String ID="s_e6_hausnr" CONTENT="10" HPOS="246" VPOS="593" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e6_eigentuemer" HPOS="246" VPOS="593" WIDTH="1" HEIGHT="54">
+          <String ID="s_e6_eigentuemer" CONTENT="Kaufmann August Schormann." HPOS="246" VPOS="593" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e6_nachname" HPOS="246" VPOS="593" WIDTH="105" HEIGHT="54">
+          <String ID="s_e6_nachname" CONTENT="Sasse" HPOS="246" VPOS="593" WIDTH="105" HEIGHT="54" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e6_vorname" HPOS="365" VPOS="595" WIDTH="86" HEIGHT="53">
+          <String ID="s_e6_vorname" CONTENT="Fritz" HPOS="365" VPOS="595" WIDTH="86" HEIGHT="53" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e6_beruf" HPOS="465" VPOS="601" WIDTH="84" HEIGHT="45">
+          <String ID="s_e6_beruf" CONTENT="Wwe." HPOS="465" VPOS="601" WIDTH="84" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_7" TAGREFS="ORT_s_7f3704e847 CERTAINTY_STREET_LEVEL" HPOS="399" VPOS="675" WIDTH="1" HEIGHT="62">
+        <TextLine ID="e7_ort" HPOS="399" VPOS="675" WIDTH="1" HEIGHT="62">
+          <String ID="s_e7_ort" CONTENT="Amt Schötmar" HPOS="399" VPOS="675" WIDTH="1" HEIGHT="62" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e7_gemeinde" HPOS="399" VPOS="675" WIDTH="1" HEIGHT="62">
+          <String ID="s_e7_gemeinde" CONTENT="Brederstraße" HPOS="399" VPOS="675" WIDTH="1" HEIGHT="62" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_8" TAGREFS="ORT_s_81d068325a CERTAINTY_STREET_LEVEL" HPOS="214" VPOS="721" WIDTH="625" HEIGHT="95">
+        <TextLine ID="e8_ort" HPOS="214" VPOS="721" WIDTH="1" HEIGHT="59">
+          <String ID="s_e8_ort" CONTENT="Amt Schötmar" HPOS="214" VPOS="721" WIDTH="1" HEIGHT="59" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e8_gemeinde" HPOS="214" VPOS="721" WIDTH="1" HEIGHT="59">
+          <String ID="s_e8_gemeinde" CONTENT="Bauerschaft Oberwüsten" HPOS="214" VPOS="721" WIDTH="1" HEIGHT="59" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e8_strasse" HPOS="214" VPOS="721" WIDTH="1" HEIGHT="59">
+          <String ID="s_e8_strasse" CONTENT="Gartenstraße" HPOS="214" VPOS="721" WIDTH="1" HEIGHT="59" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e8_hausnr" HPOS="214" VPOS="721" WIDTH="2" HEIGHT="47">
+          <String ID="s_e8_hausnr" CONTENT="1" HPOS="214" VPOS="721" WIDTH="2" HEIGHT="47" WC="0.55" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e8_nachname" HPOS="248" VPOS="722" WIDTH="196" HEIGHT="57">
+          <String ID="s_e8_nachname" CONTENT="Ridderbusch" HPOS="248" VPOS="722" WIDTH="196" HEIGHT="57" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e8_vorname" HPOS="459" VPOS="727" WIDTH="149" HEIGHT="57">
+          <String ID="s_e8_vorname" CONTENT="Wilhelm" HPOS="459" VPOS="727" WIDTH="149" HEIGHT="57" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e8_beruf" HPOS="623" VPOS="729" WIDTH="216" HEIGHT="59">
+          <String ID="s_e8_beruf" CONTENT="Malermeister." HPOS="623" VPOS="729" WIDTH="216" HEIGHT="59" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e8_zusatz" HPOS="280" VPOS="765" WIDTH="290" HEIGHT="51">
+          <String ID="s_e8_zusatz" CONTENT="Siehe Inserat." HPOS="280" VPOS="765" WIDTH="290" HEIGHT="51" WC="0.93" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_9" TAGREFS="ORT_s_81d068325a CERTAINTY_STREET_LEVEL" HPOS="212" VPOS="798" WIDTH="498" HEIGHT="96">
+        <TextLine ID="e9_ort" HPOS="212" VPOS="798" WIDTH="1" HEIGHT="62">
+          <String ID="s_e9_ort" CONTENT="Amt Schötmar" HPOS="212" VPOS="798" WIDTH="1" HEIGHT="62" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e9_gemeinde" HPOS="212" VPOS="798" WIDTH="1" HEIGHT="62">
+          <String ID="s_e9_gemeinde" CONTENT="Bauerschaft Oberwüsten" HPOS="212" VPOS="798" WIDTH="1" HEIGHT="62" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e9_strasse" HPOS="212" VPOS="798" WIDTH="1" HEIGHT="62">
+          <String ID="s_e9_strasse" CONTENT="Gartenstraße" HPOS="212" VPOS="798" WIDTH="1" HEIGHT="62" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e9_hausnr" HPOS="212" VPOS="798" WIDTH="1" HEIGHT="62">
+          <String ID="s_e9_hausnr" CONTENT="1" HPOS="212" VPOS="798" WIDTH="1" HEIGHT="62" WC="0.55" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e9_nachname" HPOS="214" VPOS="798" WIDTH="147" HEIGHT="49">
+          <String ID="s_e9_nachname" CONTENT="la Wind" HPOS="214" VPOS="798" WIDTH="147" HEIGHT="49" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e9_vorname" HPOS="372" VPOS="805" WIDTH="135" HEIGHT="49">
+          <String ID="s_e9_vorname" CONTENT="Eduard" HPOS="372" VPOS="805" WIDTH="135" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e9_beruf" HPOS="519" VPOS="804" WIDTH="191" HEIGHT="52">
+          <String ID="s_e9_beruf" CONTENT="Sattlermstr." HPOS="519" VPOS="804" WIDTH="191" HEIGHT="52" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e9_zusatz" HPOS="212" VPOS="832" WIDTH="488" HEIGHT="62">
+          <String ID="s_e9_zusatz" CONTENT="lb (Maurermstr. Fritz Grefe)." HPOS="212" VPOS="832" WIDTH="488" HEIGHT="62" WC="1.00" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_10" TAGREFS="ORT_s_81d068325a CERTAINTY_STREET_LEVEL" HPOS="244" VPOS="869" WIDTH="326" HEIGHT="58">
+        <TextLine ID="e10_ort" HPOS="244" VPOS="869" WIDTH="1" HEIGHT="50">
+          <String ID="s_e10_ort" CONTENT="Amt Schötmar" HPOS="244" VPOS="869" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e10_gemeinde" HPOS="244" VPOS="869" WIDTH="1" HEIGHT="50">
+          <String ID="s_e10_gemeinde" CONTENT="Bauerschaft Oberwüsten" HPOS="244" VPOS="869" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e10_strasse" HPOS="244" VPOS="869" WIDTH="1" HEIGHT="50">
+          <String ID="s_e10_strasse" CONTENT="Gartenstraße" HPOS="244" VPOS="869" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e10_hausnr" HPOS="244" VPOS="869" WIDTH="1" HEIGHT="50">
+          <String ID="s_e10_hausnr" CONTENT="1" HPOS="244" VPOS="869" WIDTH="1" HEIGHT="50" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e10_eigentuemer" HPOS="244" VPOS="869" WIDTH="1" HEIGHT="50">
+          <String ID="s_e10_eigentuemer" CONTENT="Maurermstr. Fritz Grefe" HPOS="244" VPOS="869" WIDTH="1" HEIGHT="50" WC="0.60" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e10_nachname" HPOS="244" VPOS="869" WIDTH="115" HEIGHT="50">
+          <String ID="s_e10_nachname" CONTENT="Meyer" HPOS="244" VPOS="869" WIDTH="115" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e10_vorname" HPOS="371" VPOS="875" WIDTH="128" HEIGHT="48">
+          <String ID="s_e10_vorname" CONTENT="Bertha" HPOS="371" VPOS="875" WIDTH="128" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e10_beruf" HPOS="511" VPOS="878" WIDTH="59" HEIGHT="49">
+          <String ID="s_e10_beruf" CONTENT="Frl." HPOS="511" VPOS="878" WIDTH="59" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_11" TAGREFS="ORT_h_d6cbf1e571 CERTAINTY_HOUSE_LEVEL" HPOS="211" VPOS="910" WIDTH="435" HEIGHT="70">
+        <TextLine ID="e11_ort" HPOS="211" VPOS="910" WIDTH="1" HEIGHT="51">
+          <String ID="s_e11_ort" CONTENT="Amt Schötmar" HPOS="211" VPOS="910" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e11_gemeinde" HPOS="211" VPOS="910" WIDTH="1" HEIGHT="51">
+          <String ID="s_e11_gemeinde" CONTENT="Bauerschaft Oberwüsten" HPOS="211" VPOS="910" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e11_strasse" HPOS="211" VPOS="910" WIDTH="1" HEIGHT="51">
+          <String ID="s_e11_strasse" CONTENT="Gartenstraße" HPOS="211" VPOS="910" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e11_hausnr" HPOS="211" VPOS="933" WIDTH="13" HEIGHT="47">
+          <String ID="s_e11_hausnr" CONTENT="9" HPOS="211" VPOS="933" WIDTH="13" HEIGHT="47" WC="0.40" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e11_nachname" HPOS="243" VPOS="910" WIDTH="190" HEIGHT="51">
+          <String ID="s_e11_nachname" CONTENT="Thiesmeier" HPOS="243" VPOS="910" WIDTH="190" HEIGHT="51" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e11_vorname" HPOS="447" VPOS="912" WIDTH="96" HEIGHT="51">
+          <String ID="s_e11_vorname" CONTENT="Julie" HPOS="447" VPOS="912" WIDTH="96" HEIGHT="51" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e11_beruf" HPOS="557" VPOS="914" WIDTH="89" HEIGHT="51">
+          <String ID="s_e11_beruf" CONTENT="Wwe." HPOS="557" VPOS="914" WIDTH="89" HEIGHT="51" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_12" TAGREFS="ORT_h_d6cbf1e571 CERTAINTY_HOUSE_LEVEL" HPOS="204" VPOS="946" WIDTH="565" HEIGHT="82">
+        <TextLine ID="e12_ort" HPOS="204" VPOS="946" WIDTH="1" HEIGHT="58">
+          <String ID="s_e12_ort" CONTENT="Amt Schötmar" HPOS="204" VPOS="946" WIDTH="1" HEIGHT="58" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e12_gemeinde" HPOS="204" VPOS="946" WIDTH="1" HEIGHT="58">
+          <String ID="s_e12_gemeinde" CONTENT="Bauerschaft Oberwüsten" HPOS="204" VPOS="946" WIDTH="1" HEIGHT="58" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e12_strasse" HPOS="204" VPOS="946" WIDTH="1" HEIGHT="58">
+          <String ID="s_e12_strasse" CONTENT="Gartenstraße" HPOS="204" VPOS="946" WIDTH="1" HEIGHT="58" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e12_hausnr" HPOS="204" VPOS="970" WIDTH="8" HEIGHT="58">
+          <String ID="s_e12_hausnr" CONTENT="9" HPOS="204" VPOS="970" WIDTH="8" HEIGHT="58" WC="0.40" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e12_nachname" HPOS="241" VPOS="946" WIDTH="151" HEIGHT="52">
+          <String ID="s_e12_nachname" CONTENT="Bertram" HPOS="241" VPOS="946" WIDTH="151" HEIGHT="52" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e12_vorname" HPOS="404" VPOS="947" WIDTH="125" HEIGHT="51">
+          <String ID="s_e12_vorname" CONTENT="August" HPOS="404" VPOS="947" WIDTH="125" HEIGHT="51" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e12_beruf" HPOS="543" VPOS="952" WIDTH="226" HEIGHT="51">
+          <String ID="s_e12_beruf" CONTENT="Schneidermstr." HPOS="543" VPOS="952" WIDTH="226" HEIGHT="51" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_13" TAGREFS="ORT_s_992ac940cb CERTAINTY_STREET_LEVEL" HPOS="206" VPOS="981" WIDTH="436" HEIGHT="55">
+        <TextLine ID="e13_ort" HPOS="206" VPOS="981" WIDTH="1" HEIGHT="49">
+          <String ID="s_e13_ort" CONTENT="Amt Schötmar" HPOS="206" VPOS="981" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e13_gemeinde" HPOS="206" VPOS="981" WIDTH="1" HEIGHT="49">
+          <String ID="s_e13_gemeinde" CONTENT="Bauerschaft Oberwüsten" HPOS="206" VPOS="981" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e13_strasse" HPOS="206" VPOS="981" WIDTH="1" HEIGHT="49">
+          <String ID="s_e13_strasse" CONTENT="Gartenstraße" HPOS="206" VPOS="981" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e13_hausnr" HPOS="206" VPOS="981" WIDTH="1" HEIGHT="49">
+          <String ID="s_e13_hausnr" CONTENT="4" HPOS="206" VPOS="981" WIDTH="1" HEIGHT="49" WC="0.40" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e13_nachname" HPOS="206" VPOS="981" WIDTH="155" HEIGHT="46">
+          <String ID="s_e13_nachname" CONTENT="Brand" HPOS="206" VPOS="981" WIDTH="155" HEIGHT="46" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e13_vorname" HPOS="368" VPOS="985" WIDTH="174" HEIGHT="49">
+          <String ID="s_e13_vorname" CONTENT="Friederike" HPOS="368" VPOS="985" WIDTH="174" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e13_beruf" HPOS="555" VPOS="987" WIDTH="87" HEIGHT="49">
+          <String ID="s_e13_beruf" CONTENT="Wwe." HPOS="555" VPOS="987" WIDTH="87" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_14" TAGREFS="ORT_s_81d068325a CERTAINTY_STREET_LEVEL" HPOS="213" VPOS="1019" WIDTH="565" HEIGHT="74">
+        <TextLine ID="e14_ort" HPOS="213" VPOS="1019" WIDTH="1" HEIGHT="52">
+          <String ID="s_e14_ort" CONTENT="Amt Schötmar" HPOS="213" VPOS="1019" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e14_gemeinde" HPOS="213" VPOS="1019" WIDTH="1" HEIGHT="52">
+          <String ID="s_e14_gemeinde" CONTENT="Bauerschaft Oberwüsten" HPOS="213" VPOS="1019" WIDTH="1" HEIGHT="52" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e14_strasse" HPOS="213" VPOS="1019" WIDTH="1" HEIGHT="52">
+          <String ID="s_e14_strasse" CONTENT="Gartenstraße" HPOS="213" VPOS="1019" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e14_hausnr" HPOS="213" VPOS="1041" WIDTH="11" HEIGHT="52">
+          <String ID="s_e14_hausnr" CONTENT="1" HPOS="213" VPOS="1041" WIDTH="11" HEIGHT="52" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e14_nachname" HPOS="238" VPOS="1019" WIDTH="121" HEIGHT="49">
+          <String ID="s_e14_nachname" CONTENT="Brand" HPOS="238" VPOS="1019" WIDTH="121" HEIGHT="49" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e14_vorname" HPOS="370" VPOS="1024" WIDTH="130" HEIGHT="45">
+          <String ID="s_e14_vorname" CONTENT="August" HPOS="370" VPOS="1024" WIDTH="130" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e14_beruf" HPOS="512" VPOS="1023" WIDTH="266" HEIGHT="50">
+          <String ID="s_e14_beruf" CONTENT="Schneidermeister." HPOS="512" VPOS="1023" WIDTH="266" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_15" TAGREFS="ORT_s_81d068325a CERTAINTY_STREET_LEVEL" HPOS="243" VPOS="1055" WIDTH="490" HEIGHT="54">
+        <TextLine ID="e15_ort" HPOS="243" VPOS="1055" WIDTH="1" HEIGHT="50">
+          <String ID="s_e15_ort" CONTENT="Amt Schötmar" HPOS="243" VPOS="1055" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e15_gemeinde" HPOS="243" VPOS="1055" WIDTH="1" HEIGHT="50">
+          <String ID="s_e15_gemeinde" CONTENT="Bauerschaft Oberwüsten" HPOS="243" VPOS="1055" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e15_strasse" HPOS="243" VPOS="1055" WIDTH="1" HEIGHT="50">
+          <String ID="s_e15_strasse" CONTENT="Gartenstraße" HPOS="243" VPOS="1055" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e15_hausnr" HPOS="243" VPOS="1055" WIDTH="1" HEIGHT="50">
+          <String ID="s_e15_hausnr" CONTENT="1" HPOS="243" VPOS="1055" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e15_nachname" HPOS="243" VPOS="1055" WIDTH="126" HEIGHT="50">
+          <String ID="s_e15_nachname" CONTENT="Strunk" HPOS="243" VPOS="1055" WIDTH="126" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e15_vorname" HPOS="381" VPOS="1058" WIDTH="126" HEIGHT="50">
+          <String ID="s_e15_vorname" CONTENT="August" HPOS="381" VPOS="1058" WIDTH="126" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e15_beruf" HPOS="521" VPOS="1060" WIDTH="212" HEIGHT="49">
+          <String ID="s_e15_beruf" CONTENT="Ziegelmeister." HPOS="521" VPOS="1060" WIDTH="212" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_16" TAGREFS="ORT_s_81d068325a CERTAINTY_STREET_LEVEL" HPOS="238" VPOS="1092" WIDTH="536" HEIGHT="56">
+        <TextLine ID="e16_ort" HPOS="238" VPOS="1092" WIDTH="1" HEIGHT="53">
+          <String ID="s_e16_ort" CONTENT="Amt Schötmar" HPOS="238" VPOS="1092" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e16_gemeinde" HPOS="238" VPOS="1092" WIDTH="1" HEIGHT="53">
+          <String ID="s_e16_gemeinde" CONTENT="Bauerschaft Oberwüsten" HPOS="238" VPOS="1092" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e16_strasse" HPOS="238" VPOS="1092" WIDTH="1" HEIGHT="53">
+          <String ID="s_e16_strasse" CONTENT="Gartenstraße" HPOS="238" VPOS="1092" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e16_hausnr" HPOS="238" VPOS="1092" WIDTH="1" HEIGHT="53">
+          <String ID="s_e16_hausnr" CONTENT="1" HPOS="238" VPOS="1092" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e16_nachname" HPOS="238" VPOS="1092" WIDTH="100" HEIGHT="45">
+          <String ID="s_e16_nachname" CONTENT="Kuhn" HPOS="238" VPOS="1092" WIDTH="100" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e16_vorname" HPOS="349" VPOS="1093" WIDTH="138" HEIGHT="48">
+          <String ID="s_e16_vorname" CONTENT="Auguste" HPOS="349" VPOS="1093" WIDTH="138" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e16_beruf" HPOS="500" VPOS="1095" WIDTH="274" HEIGHT="53">
+          <String ID="s_e16_beruf" CONTENT="Wwe., Plätterin." HPOS="500" VPOS="1095" WIDTH="274" HEIGHT="53" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_17" TAGREFS="ORT_h_b9a7fe1fb9 CERTAINTY_HOUSE_LEVEL" HPOS="206" VPOS="1129" WIDTH="560" HEIGHT="75">
+        <TextLine ID="e17_ort" HPOS="206" VPOS="1129" WIDTH="1" HEIGHT="60">
+          <String ID="s_e17_ort" CONTENT="Amt Schötmar" HPOS="206" VPOS="1129" WIDTH="1" HEIGHT="60" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e17_gemeinde" HPOS="206" VPOS="1129" WIDTH="1" HEIGHT="60">
+          <String ID="s_e17_gemeinde" CONTENT="Bauerschaft Oberwüsten" HPOS="206" VPOS="1129" WIDTH="1" HEIGHT="60" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e17_strasse" HPOS="206" VPOS="1129" WIDTH="1" HEIGHT="60">
+          <String ID="s_e17_strasse" CONTENT="Gartenstraße" HPOS="206" VPOS="1129" WIDTH="1" HEIGHT="60" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e17_hausnr" HPOS="206" VPOS="1144" WIDTH="0" HEIGHT="60">
+          <String ID="s_e17_hausnr" CONTENT="8" HPOS="206" VPOS="1144" WIDTH="0" HEIGHT="60" WC="0.40" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e17_nachname" HPOS="238" VPOS="1129" WIDTH="171" HEIGHT="50">
+          <String ID="s_e17_nachname" CONTENT="Lohrengel" HPOS="238" VPOS="1129" WIDTH="171" HEIGHT="50" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e17_vorname" HPOS="421" VPOS="1134" WIDTH="92" HEIGHT="47">
+          <String ID="s_e17_vorname" CONTENT="Karl" HPOS="421" VPOS="1134" WIDTH="92" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e17_beruf" HPOS="525" VPOS="1133" WIDTH="241" HEIGHT="48">
+          <String ID="s_e17_beruf" CONTENT="Dachdeckermstr." HPOS="525" VPOS="1133" WIDTH="241" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_18" TAGREFS="ORT_h_b9a7fe1fb9 CERTAINTY_HOUSE_LEVEL" HPOS="239" VPOS="1166" WIDTH="525" HEIGHT="51">
+        <TextLine ID="e18_ort" HPOS="239" VPOS="1166" WIDTH="1" HEIGHT="48">
+          <String ID="s_e18_ort" CONTENT="Amt Schötmar" HPOS="239" VPOS="1166" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e18_gemeinde" HPOS="239" VPOS="1166" WIDTH="1" HEIGHT="48">
+          <String ID="s_e18_gemeinde" CONTENT="Bauerschaft Oberwüsten" HPOS="239" VPOS="1166" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e18_strasse" HPOS="239" VPOS="1166" WIDTH="1" HEIGHT="48">
+          <String ID="s_e18_strasse" CONTENT="Gartenstraße" HPOS="239" VPOS="1166" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e18_hausnr" HPOS="239" VPOS="1166" WIDTH="1" HEIGHT="48">
+          <String ID="s_e18_hausnr" CONTENT="8" HPOS="239" VPOS="1166" WIDTH="1" HEIGHT="48" WC="0.40" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e18_nachname" HPOS="239" VPOS="1166" WIDTH="122" HEIGHT="48">
+          <String ID="s_e18_nachname" CONTENT="Bröker" HPOS="239" VPOS="1166" WIDTH="122" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e18_vorname" HPOS="373" VPOS="1169" WIDTH="144" HEIGHT="48">
+          <String ID="s_e18_vorname" CONTENT="Heinrich" HPOS="373" VPOS="1169" WIDTH="144" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e18_beruf" HPOS="534" VPOS="1169" WIDTH="230" HEIGHT="48">
+          <String ID="s_e18_beruf" CONTENT="Fabrikarbeiter." HPOS="534" VPOS="1169" WIDTH="230" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_19" TAGREFS="ORT_h_b9a7fe1fb9 CERTAINTY_HOUSE_LEVEL" HPOS="241" VPOS="1200" WIDTH="468" HEIGHT="53">
+        <TextLine ID="e19_ort" HPOS="241" VPOS="1200" WIDTH="1" HEIGHT="52">
+          <String ID="s_e19_ort" CONTENT="Amt Schötmar" HPOS="241" VPOS="1200" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e19_gemeinde" HPOS="241" VPOS="1200" WIDTH="1" HEIGHT="52">
+          <String ID="s_e19_gemeinde" CONTENT="Bauerschaft Oberwüsten" HPOS="241" VPOS="1200" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e19_strasse" HPOS="241" VPOS="1200" WIDTH="1" HEIGHT="52">
+          <String ID="s_e19_strasse" CONTENT="Gartenstraße" HPOS="241" VPOS="1200" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e19_hausnr" HPOS="241" VPOS="1200" WIDTH="1" HEIGHT="52">
+          <String ID="s_e19_hausnr" CONTENT="8" HPOS="241" VPOS="1200" WIDTH="1" HEIGHT="52" WC="0.40" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e19_nachname" HPOS="241" VPOS="1200" WIDTH="187" HEIGHT="52">
+          <String ID="s_e19_nachname" CONTENT="Sielemann" HPOS="241" VPOS="1200" WIDTH="187" HEIGHT="52" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e19_vorname" HPOS="441" VPOS="1207" WIDTH="171" HEIGHT="46">
+          <String ID="s_e19_vorname" CONTENT="Friederike" HPOS="441" VPOS="1207" WIDTH="171" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e19_beruf" HPOS="625" VPOS="1211" WIDTH="84" HEIGHT="41">
+          <String ID="s_e19_beruf" CONTENT="Wwe." HPOS="625" VPOS="1211" WIDTH="84" HEIGHT="41" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_20" TAGREFS="ORT_h_b9a7fe1fb9 CERTAINTY_HOUSE_LEVEL" HPOS="239" VPOS="1238" WIDTH="444" HEIGHT="56">
+        <TextLine ID="e20_ort" HPOS="239" VPOS="1238" WIDTH="1" HEIGHT="51">
+          <String ID="s_e20_ort" CONTENT="Amt Schötmar" HPOS="239" VPOS="1238" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e20_gemeinde" HPOS="239" VPOS="1238" WIDTH="1" HEIGHT="51">
+          <String ID="s_e20_gemeinde" CONTENT="Bauerschaft Oberwüsten" HPOS="239" VPOS="1238" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e20_strasse" HPOS="239" VPOS="1238" WIDTH="1" HEIGHT="51">
+          <String ID="s_e20_strasse" CONTENT="Gartenstraße" HPOS="239" VPOS="1238" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e20_hausnr" HPOS="239" VPOS="1238" WIDTH="1" HEIGHT="51">
+          <String ID="s_e20_hausnr" CONTENT="8" HPOS="239" VPOS="1238" WIDTH="1" HEIGHT="51" WC="0.40" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e20_nachname" HPOS="239" VPOS="1238" WIDTH="121" HEIGHT="47">
+          <String ID="s_e20_nachname" CONTENT="Meyer" HPOS="239" VPOS="1238" WIDTH="121" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e20_vorname" HPOS="372" VPOS="1240" WIDTH="155" HEIGHT="51">
+          <String ID="s_e20_vorname" CONTENT="Wilhelm" HPOS="372" VPOS="1240" WIDTH="155" HEIGHT="51" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e20_beruf" HPOS="540" VPOS="1244" WIDTH="143" HEIGHT="50">
+          <String ID="s_e20_beruf" CONTENT="Aufseher." HPOS="540" VPOS="1244" WIDTH="143" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_21" TAGREFS="ORT_h_b9a7fe1fb9 CERTAINTY_HOUSE_LEVEL" HPOS="241" VPOS="1274" WIDTH="421" HEIGHT="53">
+        <TextLine ID="e21_ort" HPOS="241" VPOS="1274" WIDTH="1" HEIGHT="51">
+          <String ID="s_e21_ort" CONTENT="Amt Schötmar" HPOS="241" VPOS="1274" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e21_gemeinde" HPOS="241" VPOS="1274" WIDTH="1" HEIGHT="51">
+          <String ID="s_e21_gemeinde" CONTENT="Bauerschaft Oberwüsten" HPOS="241" VPOS="1274" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e21_strasse" HPOS="241" VPOS="1274" WIDTH="1" HEIGHT="51">
+          <String ID="s_e21_strasse" CONTENT="Gartenstraße" HPOS="241" VPOS="1274" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e21_hausnr" HPOS="241" VPOS="1274" WIDTH="1" HEIGHT="51">
+          <String ID="s_e21_hausnr" CONTENT="8" HPOS="241" VPOS="1274" WIDTH="1" HEIGHT="51" WC="0.40" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e21_nachname" HPOS="241" VPOS="1274" WIDTH="194" HEIGHT="51">
+          <String ID="s_e21_nachname" CONTENT="Westerwelle" HPOS="241" VPOS="1274" WIDTH="194" HEIGHT="51" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e21_vorname" HPOS="452" VPOS="1279" WIDTH="110" HEIGHT="48">
+          <String ID="s_e21_vorname" CONTENT="Louise" HPOS="452" VPOS="1279" WIDTH="110" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e21_beruf" HPOS="576" VPOS="1283" WIDTH="86" HEIGHT="42">
+          <String ID="s_e21_beruf" CONTENT="Wwe." HPOS="576" VPOS="1283" WIDTH="86" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_22" TAGREFS="ORT_h_b9a7fe1fb9 CERTAINTY_HOUSE_LEVEL" HPOS="237" VPOS="1311" WIDTH="445" HEIGHT="50">
+        <TextLine ID="e22_ort" HPOS="237" VPOS="1311" WIDTH="1" HEIGHT="45">
+          <String ID="s_e22_ort" CONTENT="Amt Schötmar" HPOS="237" VPOS="1311" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e22_gemeinde" HPOS="237" VPOS="1311" WIDTH="1" HEIGHT="45">
+          <String ID="s_e22_gemeinde" CONTENT="Bauerschaft Oberwüsten" HPOS="237" VPOS="1311" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e22_strasse" HPOS="237" VPOS="1311" WIDTH="1" HEIGHT="45">
+          <String ID="s_e22_strasse" CONTENT="Gartenstraße" HPOS="237" VPOS="1311" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e22_hausnr" HPOS="237" VPOS="1311" WIDTH="1" HEIGHT="45">
+          <String ID="s_e22_hausnr" CONTENT="8" HPOS="237" VPOS="1311" WIDTH="1" HEIGHT="45" WC="0.40" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e22_nachname" HPOS="237" VPOS="1311" WIDTH="113" HEIGHT="43">
+          <String ID="s_e22_nachname" CONTENT="Poppe" HPOS="237" VPOS="1311" WIDTH="113" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e22_vorname" HPOS="361" VPOS="1313" WIDTH="87" HEIGHT="43">
+          <String ID="s_e22_vorname" CONTENT="Karl" HPOS="361" VPOS="1313" WIDTH="87" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e22_beruf" HPOS="463" VPOS="1316" WIDTH="219" HEIGHT="45">
+          <String ID="s_e22_beruf" CONTENT="Bahnbeamter." HPOS="463" VPOS="1316" WIDTH="219" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_23" TAGREFS="ORT_h_b9a7fe1fb9 CERTAINTY_HOUSE_LEVEL" HPOS="204" VPOS="1345" WIDTH="537" HEIGHT="75">
+        <TextLine ID="e23_ort" HPOS="204" VPOS="1345" WIDTH="1" HEIGHT="51">
+          <String ID="s_e23_ort" CONTENT="Amt Schötmar" HPOS="204" VPOS="1345" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e23_gemeinde" HPOS="204" VPOS="1345" WIDTH="1" HEIGHT="51">
+          <String ID="s_e23_gemeinde" CONTENT="Bauerschaft Oberwüsten" HPOS="204" VPOS="1345" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e23_strasse" HPOS="204" VPOS="1345" WIDTH="1" HEIGHT="51">
+          <String ID="s_e23_strasse" CONTENT="Gartenstraße" HPOS="204" VPOS="1345" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e23_hausnr" HPOS="204" VPOS="1373" WIDTH="0" HEIGHT="47">
+          <String ID="s_e23_hausnr" CONTENT="8" HPOS="204" VPOS="1373" WIDTH="0" HEIGHT="47" WC="1.00" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e23_nachname" HPOS="235" VPOS="1345" WIDTH="103" HEIGHT="51">
+          <String ID="s_e23_nachname" CONTENT="Reker" HPOS="235" VPOS="1345" WIDTH="103" HEIGHT="51" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e23_vorname" HPOS="350" VPOS="1351" WIDTH="155" HEIGHT="48">
+          <String ID="s_e23_vorname" CONTENT="Wilhelm" HPOS="350" VPOS="1351" WIDTH="155" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e23_beruf" HPOS="519" VPOS="1353" WIDTH="222" HEIGHT="50">
+          <String ID="s_e23_beruf" CONTENT="Schneidermstr." HPOS="519" VPOS="1353" WIDTH="222" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_24" TAGREFS="ORT_h_b9a7fe1fb9 CERTAINTY_HOUSE_LEVEL" HPOS="237" VPOS="1384" WIDTH="524" HEIGHT="56">
+        <TextLine ID="e24_ort" HPOS="237" VPOS="1384" WIDTH="1" HEIGHT="51">
+          <String ID="s_e24_ort" CONTENT="Amt Schötmar" HPOS="237" VPOS="1384" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e24_gemeinde" HPOS="237" VPOS="1384" WIDTH="1" HEIGHT="51">
+          <String ID="s_e24_gemeinde" CONTENT="Bauerschaft Oberwüsten" HPOS="237" VPOS="1384" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e24_strasse" HPOS="237" VPOS="1384" WIDTH="1" HEIGHT="51">
+          <String ID="s_e24_strasse" CONTENT="Gartenstraße" HPOS="237" VPOS="1384" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e24_hausnr" HPOS="237" VPOS="1384" WIDTH="1" HEIGHT="51">
+          <String ID="s_e24_hausnr" CONTENT="8" HPOS="237" VPOS="1384" WIDTH="1" HEIGHT="51" WC="1.00" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e24_nachname" HPOS="237" VPOS="1384" WIDTH="105" HEIGHT="49">
+          <String ID="s_e24_nachname" CONTENT="Grefe" HPOS="237" VPOS="1384" WIDTH="105" HEIGHT="49" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e24_vorname" HPOS="354" VPOS="1388" WIDTH="114" HEIGHT="49">
+          <String ID="s_e24_vorname" CONTENT="Louise" HPOS="354" VPOS="1388" WIDTH="114" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e24_beruf" HPOS="481" VPOS="1389" WIDTH="280" HEIGHT="51">
+          <String ID="s_e24_beruf" CONTENT="Wwe., Hebamme." HPOS="481" VPOS="1389" WIDTH="280" HEIGHT="51" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_25" TAGREFS="ORT_h_d6cbf1e571 CERTAINTY_HOUSE_LEVEL" HPOS="203" VPOS="1420" WIDTH="458" HEIGHT="67">
+        <TextLine ID="e25_ort" HPOS="203" VPOS="1420" WIDTH="1" HEIGHT="51">
+          <String ID="s_e25_ort" CONTENT="Amt Schötmar" HPOS="203" VPOS="1420" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e25_gemeinde" HPOS="203" VPOS="1420" WIDTH="1" HEIGHT="51">
+          <String ID="s_e25_gemeinde" CONTENT="Bauerschaft Oberwüsten" HPOS="203" VPOS="1420" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e25_strasse" HPOS="203" VPOS="1420" WIDTH="1" HEIGHT="51">
+          <String ID="s_e25_strasse" CONTENT="Gartenstraße" HPOS="203" VPOS="1420" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e25_hausnr" HPOS="203" VPOS="1447" WIDTH="0" HEIGHT="40">
+          <String ID="s_e25_hausnr" CONTENT="9" HPOS="203" VPOS="1447" WIDTH="0" HEIGHT="40" WC="1.00" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e25_nachname" HPOS="236" VPOS="1420" WIDTH="161" HEIGHT="49">
+          <String ID="s_e25_nachname" CONTENT="Lindheim" HPOS="236" VPOS="1420" WIDTH="161" HEIGHT="49" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e25_vorname" HPOS="405" VPOS="1424" WIDTH="125" HEIGHT="51">
+          <String ID="s_e25_vorname" CONTENT="August" HPOS="405" VPOS="1424" WIDTH="125" HEIGHT="51" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e25_beruf" HPOS="542" VPOS="1427" WIDTH="119" HEIGHT="51">
+          <String ID="s_e25_beruf" CONTENT="Ziegler." HPOS="542" VPOS="1427" WIDTH="119" HEIGHT="51" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_26" TAGREFS="ORT_h_d6cbf1e571 CERTAINTY_HOUSE_LEVEL" HPOS="237" VPOS="1455" WIDTH="401" HEIGHT="56">
+        <TextLine ID="e26_ort" HPOS="237" VPOS="1455" WIDTH="1" HEIGHT="52">
+          <String ID="s_e26_ort" CONTENT="Amt Schötmar" HPOS="237" VPOS="1455" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e26_gemeinde" HPOS="237" VPOS="1455" WIDTH="1" HEIGHT="52">
+          <String ID="s_e26_gemeinde" CONTENT="Bauerschaft Oberwüsten" HPOS="237" VPOS="1455" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e26_strasse" HPOS="237" VPOS="1455" WIDTH="1" HEIGHT="52">
+          <String ID="s_e26_strasse" CONTENT="Gartenstraße" HPOS="237" VPOS="1455" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e26_hausnr" HPOS="237" VPOS="1455" WIDTH="1" HEIGHT="52">
+          <String ID="s_e26_hausnr" CONTENT="9" HPOS="237" VPOS="1455" WIDTH="1" HEIGHT="52" WC="1.00" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e26_nachname" HPOS="237" VPOS="1455" WIDTH="132" HEIGHT="52">
+          <String ID="s_e26_nachname" CONTENT="Göhner" HPOS="237" VPOS="1455" WIDTH="132" HEIGHT="52" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e26_vorname" HPOS="381" VPOS="1461" WIDTH="125" HEIGHT="50">
+          <String ID="s_e26_vorname" CONTENT="August" HPOS="381" VPOS="1461" WIDTH="125" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e26_beruf" HPOS="518" VPOS="1462" WIDTH="120" HEIGHT="49">
+          <String ID="s_e26_beruf" CONTENT="Ziegler." HPOS="518" VPOS="1462" WIDTH="120" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_27" TAGREFS="ORT_h_8e5d1271f8 CERTAINTY_HOUSE_LEVEL" HPOS="191" VPOS="1489" WIDTH="484" HEIGHT="76">
+        <TextLine ID="e27_ort" HPOS="191" VPOS="1489" WIDTH="1" HEIGHT="52">
+          <String ID="s_e27_ort" CONTENT="Amt Schötmar" HPOS="191" VPOS="1489" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e27_gemeinde" HPOS="191" VPOS="1489" WIDTH="1" HEIGHT="52">
+          <String ID="s_e27_gemeinde" CONTENT="Bauerschaft Oberwüsten" HPOS="191" VPOS="1489" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e27_strasse" HPOS="191" VPOS="1489" WIDTH="1" HEIGHT="52">
+          <String ID="s_e27_strasse" CONTENT="Gartenstraße" HPOS="191" VPOS="1489" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e27_hausnr" HPOS="191" VPOS="1513" WIDTH="14" HEIGHT="52">
+          <String ID="s_e27_hausnr" CONTENT="10" HPOS="191" VPOS="1513" WIDTH="14" HEIGHT="52" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e27_nachname" HPOS="237" VPOS="1489" WIDTH="120" HEIGHT="52">
+          <String ID="s_e27_nachname" CONTENT="Lüdeke" HPOS="237" VPOS="1489" WIDTH="120" HEIGHT="52" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e27_vorname" HPOS="372" VPOS="1494" WIDTH="159" HEIGHT="51">
+          <String ID="s_e27_vorname" CONTENT="Wilhelm" HPOS="372" VPOS="1494" WIDTH="159" HEIGHT="51" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e27_beruf" HPOS="543" VPOS="1498" WIDTH="132" HEIGHT="51">
+          <String ID="s_e27_beruf" CONTENT="Maurer." HPOS="543" VPOS="1498" WIDTH="132" HEIGHT="51" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_28" TAGREFS="ORT_h_45179566b5 CERTAINTY_HOUSE_LEVEL" HPOS="189" VPOS="1529" WIDTH="625" HEIGHT="75">
+        <TextLine ID="e28_ort" HPOS="189" VPOS="1529" WIDTH="1" HEIGHT="52">
+          <String ID="s_e28_ort" CONTENT="Amt Schötmar" HPOS="189" VPOS="1529" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e28_gemeinde" HPOS="189" VPOS="1529" WIDTH="1" HEIGHT="52">
+          <String ID="s_e28_gemeinde" CONTENT="Bauerschaft Oberwüsten" HPOS="189" VPOS="1529" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e28_strasse" HPOS="189" VPOS="1529" WIDTH="1" HEIGHT="52">
+          <String ID="s_e28_strasse" CONTENT="Gartenstraße" HPOS="189" VPOS="1529" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e28_hausnr" HPOS="189" VPOS="1554" WIDTH="27" HEIGHT="50">
+          <String ID="s_e28_hausnr" CONTENT="11" HPOS="189" VPOS="1554" WIDTH="27" HEIGHT="50" WC="1.00" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e28_nachname" HPOS="240" VPOS="1529" WIDTH="171" HEIGHT="52">
+          <String ID="s_e28_nachname" CONTENT="Siekmann" HPOS="240" VPOS="1529" WIDTH="171" HEIGHT="52" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e28_vorname" HPOS="424" VPOS="1533" WIDTH="153" HEIGHT="49">
+          <String ID="s_e28_vorname" CONTENT="Wilhelm" HPOS="424" VPOS="1533" WIDTH="153" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e28_beruf" HPOS="591" VPOS="1536" WIDTH="223" HEIGHT="49">
+          <String ID="s_e28_beruf" CONTENT="Handelsmann." HPOS="591" VPOS="1536" WIDTH="223" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_29" TAGREFS="ORT_h_45179566b5 CERTAINTY_HOUSE_LEVEL" HPOS="237" VPOS="1566" WIDTH="389" HEIGHT="50">
+        <TextLine ID="e29_ort" HPOS="237" VPOS="1566" WIDTH="1" HEIGHT="48">
+          <String ID="s_e29_ort" CONTENT="Amt Schötmar" HPOS="237" VPOS="1566" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e29_gemeinde" HPOS="237" VPOS="1566" WIDTH="1" HEIGHT="48">
+          <String ID="s_e29_gemeinde" CONTENT="Bauerschaft Oberwüsten" HPOS="237" VPOS="1566" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e29_strasse" HPOS="237" VPOS="1566" WIDTH="1" HEIGHT="48">
+          <String ID="s_e29_strasse" CONTENT="Gartenstraße" HPOS="237" VPOS="1566" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e29_hausnr" HPOS="237" VPOS="1566" WIDTH="1" HEIGHT="48">
+          <String ID="s_e29_hausnr" CONTENT="11" HPOS="237" VPOS="1566" WIDTH="1" HEIGHT="48" WC="1.00" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e29_nachname" HPOS="237" VPOS="1566" WIDTH="130" HEIGHT="48">
+          <String ID="s_e29_nachname" CONTENT="Göhner" HPOS="237" VPOS="1566" WIDTH="130" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e29_vorname" HPOS="378" VPOS="1569" WIDTH="146" HEIGHT="47">
+          <String ID="s_e29_vorname" CONTENT="Pauline" HPOS="378" VPOS="1569" WIDTH="146" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e29_beruf" HPOS="535" VPOS="1576" WIDTH="91" HEIGHT="39">
+          <String ID="s_e29_beruf" CONTENT="Wwe." HPOS="535" VPOS="1576" WIDTH="91" HEIGHT="39" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_30" TAGREFS="ORT_h_01cbf3846e CERTAINTY_HOUSE_LEVEL" HPOS="189" VPOS="1600" WIDTH="553" HEIGHT="69">
+        <TextLine ID="e30_ort" HPOS="189" VPOS="1600" WIDTH="1" HEIGHT="54">
+          <String ID="s_e30_ort" CONTENT="Amt Schötmar" HPOS="189" VPOS="1600" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e30_gemeinde" HPOS="189" VPOS="1600" WIDTH="1" HEIGHT="54">
+          <String ID="s_e30_gemeinde" CONTENT="Bauerschaft Oberwüsten" HPOS="189" VPOS="1600" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e30_strasse" HPOS="189" VPOS="1600" WIDTH="1" HEIGHT="54">
+          <String ID="s_e30_strasse" CONTENT="Gartenstraße" HPOS="189" VPOS="1600" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e30_hausnr" HPOS="189" VPOS="1627" WIDTH="17" HEIGHT="42">
+          <String ID="s_e30_hausnr" CONTENT="12" HPOS="189" VPOS="1627" WIDTH="17" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e30_nachname" HPOS="235" VPOS="1600" WIDTH="216" HEIGHT="54">
+          <String ID="s_e30_nachname" CONTENT="Meierjohann" HPOS="235" VPOS="1600" WIDTH="216" HEIGHT="54" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e30_vorname" HPOS="465" VPOS="1606" WIDTH="101" HEIGHT="49">
+          <String ID="s_e30_vorname" CONTENT="Adolf" HPOS="465" VPOS="1606" WIDTH="101" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e30_beruf" HPOS="580" VPOS="1607" WIDTH="162" HEIGHT="50">
+          <String ID="s_e30_beruf" CONTENT="Schneider." HPOS="580" VPOS="1607" WIDTH="162" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_31" TAGREFS="ORT_h_99d3eab8c4 CERTAINTY_HOUSE_LEVEL" HPOS="189" VPOS="1637" WIDTH="585" HEIGHT="70">
+        <TextLine ID="e31_ort" HPOS="189" VPOS="1637" WIDTH="1" HEIGHT="51">
+          <String ID="s_e31_ort" CONTENT="Amt Schötmar" HPOS="189" VPOS="1637" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e31_gemeinde" HPOS="189" VPOS="1637" WIDTH="1" HEIGHT="51">
+          <String ID="s_e31_gemeinde" CONTENT="Bauerschaft Oberwüsten" HPOS="189" VPOS="1637" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e31_strasse" HPOS="189" VPOS="1637" WIDTH="1" HEIGHT="51">
+          <String ID="s_e31_strasse" CONTENT="Gartenstraße" HPOS="189" VPOS="1637" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e31_hausnr" HPOS="189" VPOS="1663" WIDTH="21" HEIGHT="44">
+          <String ID="s_e31_hausnr" CONTENT="13" HPOS="189" VPOS="1663" WIDTH="21" HEIGHT="44" WC="0.85" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e31_nachname" HPOS="237" VPOS="1637" WIDTH="159" HEIGHT="50">
+          <String ID="s_e31_nachname" CONTENT="Fismann" HPOS="237" VPOS="1637" WIDTH="159" HEIGHT="50" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e31_vorname" HPOS="408" VPOS="1642" WIDTH="154" HEIGHT="50">
+          <String ID="s_e31_vorname" CONTENT="Wilhelm" HPOS="408" VPOS="1642" WIDTH="154" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e31_beruf" HPOS="576" VPOS="1643" WIDTH="198" HEIGHT="51">
+          <String ID="s_e31_beruf" CONTENT="Viehhändler." HPOS="576" VPOS="1643" WIDTH="198" HEIGHT="51" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_32" TAGREFS="ORT_h_99d3eab8c4 CERTAINTY_HOUSE_LEVEL" HPOS="236" VPOS="1676" WIDTH="595" HEIGHT="57">
+        <TextLine ID="e32_ort" HPOS="236" VPOS="1676" WIDTH="1" HEIGHT="54">
+          <String ID="s_e32_ort" CONTENT="Amt Schötmar" HPOS="236" VPOS="1676" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e32_gemeinde" HPOS="236" VPOS="1676" WIDTH="1" HEIGHT="54">
+          <String ID="s_e32_gemeinde" CONTENT="Bauerschaft Oberwüsten" HPOS="236" VPOS="1676" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e32_strasse" HPOS="236" VPOS="1676" WIDTH="1" HEIGHT="54">
+          <String ID="s_e32_strasse" CONTENT="Gartenstraße" HPOS="236" VPOS="1676" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e32_hausnr" HPOS="236" VPOS="1676" WIDTH="1" HEIGHT="54">
+          <String ID="s_e32_hausnr" CONTENT="13" HPOS="236" VPOS="1676" WIDTH="1" HEIGHT="54" WC="0.85" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e32_nachname" HPOS="236" VPOS="1676" WIDTH="181" HEIGHT="51">
+          <String ID="s_e32_nachname" CONTENT="Kusemeyer" HPOS="236" VPOS="1676" WIDTH="181" HEIGHT="51" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e32_vorname" HPOS="431" VPOS="1679" WIDTH="121" HEIGHT="51">
+          <String ID="s_e32_vorname" CONTENT="Gustav" HPOS="431" VPOS="1679" WIDTH="121" HEIGHT="51" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e32_beruf" HPOS="566" VPOS="1679" WIDTH="265" HEIGHT="54">
+          <String ID="s_e32_beruf" CONTENT="Schneidermeister." HPOS="566" VPOS="1679" WIDTH="265" HEIGHT="54" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_33" TAGREFS="ORT_h_145a8a5f33 CERTAINTY_HOUSE_LEVEL" HPOS="191" VPOS="1711" WIDTH="612" HEIGHT="72">
+        <TextLine ID="e33_ort" HPOS="191" VPOS="1711" WIDTH="1" HEIGHT="48">
+          <String ID="s_e33_ort" CONTENT="Amt Schötmar" HPOS="191" VPOS="1711" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e33_gemeinde" HPOS="191" VPOS="1711" WIDTH="1" HEIGHT="48">
+          <String ID="s_e33_gemeinde" CONTENT="Bauerschaft Oberwüsten" HPOS="191" VPOS="1711" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e33_strasse" HPOS="191" VPOS="1711" WIDTH="1" HEIGHT="48">
+          <String ID="s_e33_strasse" CONTENT="Gartenstraße" HPOS="191" VPOS="1711" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e33_hausnr" HPOS="191" VPOS="1735" WIDTH="20" HEIGHT="48">
+          <String ID="s_e33_hausnr" CONTENT="14" HPOS="191" VPOS="1735" WIDTH="20" HEIGHT="48" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e33_nachname" HPOS="235" VPOS="1711" WIDTH="134" HEIGHT="47">
+          <String ID="s_e33_nachname" CONTENT="Sieweke" HPOS="235" VPOS="1711" WIDTH="134" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e33_vorname" HPOS="386" VPOS="1716" WIDTH="130" HEIGHT="47">
+          <String ID="s_e33_vorname" CONTENT="Ludwig" HPOS="386" VPOS="1716" WIDTH="130" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e33_beruf" HPOS="529" VPOS="1719" WIDTH="274" HEIGHT="44">
+          <String ID="s_e33_beruf" CONTENT="Cigarrenarbeiter." HPOS="529" VPOS="1719" WIDTH="274" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_34" TAGREFS="ORT_h_a4ba6f7b37 CERTAINTY_HOUSE_LEVEL" HPOS="187" VPOS="1748" WIDTH="626" HEIGHT="78">
+        <TextLine ID="e34_ort" HPOS="187" VPOS="1748" WIDTH="1" HEIGHT="52">
+          <String ID="s_e34_ort" CONTENT="Amt Schötmar" HPOS="187" VPOS="1748" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e34_gemeinde" HPOS="187" VPOS="1748" WIDTH="1" HEIGHT="52">
+          <String ID="s_e34_gemeinde" CONTENT="Bauerschaft Oberwüsten" HPOS="187" VPOS="1748" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e34_strasse" HPOS="187" VPOS="1748" WIDTH="1" HEIGHT="52">
+          <String ID="s_e34_strasse" CONTENT="Gartenstraße" HPOS="187" VPOS="1748" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e34_hausnr" HPOS="187" VPOS="1774" WIDTH="22" HEIGHT="52">
+          <String ID="s_e34_hausnr" CONTENT="15" HPOS="187" VPOS="1774" WIDTH="22" HEIGHT="52" WC="1.00" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e34_nachname" HPOS="239" VPOS="1748" WIDTH="185" HEIGHT="52">
+          <String ID="s_e34_nachname" CONTENT="Volkhausen" HPOS="239" VPOS="1748" WIDTH="185" HEIGHT="52" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e34_vorname" HPOS="442" VPOS="1752" WIDTH="104" HEIGHT="51">
+          <String ID="s_e34_vorname" CONTENT="Ulrich" HPOS="442" VPOS="1752" WIDTH="104" HEIGHT="51" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e34_beruf" HPOS="560" VPOS="1755" WIDTH="253" HEIGHT="51">
+          <String ID="s_e34_beruf" CONTENT="Dr. med., Arzt." HPOS="560" VPOS="1755" WIDTH="253" HEIGHT="51" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_35" TAGREFS="ORT_h_a4ba6f7b37 CERTAINTY_HOUSE_LEVEL" HPOS="235" VPOS="1782" WIDTH="444" HEIGHT="54">
+        <TextLine ID="e35_ort" HPOS="235" VPOS="1782" WIDTH="1" HEIGHT="50">
+          <String ID="s_e35_ort" CONTENT="Amt Schötmar" HPOS="235" VPOS="1782" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e35_gemeinde" HPOS="235" VPOS="1782" WIDTH="1" HEIGHT="50">
+          <String ID="s_e35_gemeinde" CONTENT="Bauerschaft Oberwüsten" HPOS="235" VPOS="1782" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e35_strasse" HPOS="235" VPOS="1782" WIDTH="1" HEIGHT="50">
+          <String ID="s_e35_strasse" CONTENT="Gartenstraße" HPOS="235" VPOS="1782" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e35_hausnr" HPOS="235" VPOS="1782" WIDTH="1" HEIGHT="50">
+          <String ID="s_e35_hausnr" CONTENT="15" HPOS="235" VPOS="1782" WIDTH="1" HEIGHT="50" WC="0.98" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e35_nachname" HPOS="235" VPOS="1782" WIDTH="115" HEIGHT="50">
+          <String ID="s_e35_nachname" CONTENT="Kohen" HPOS="235" VPOS="1782" WIDTH="115" HEIGHT="50" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e35_vorname" HPOS="362" VPOS="1788" WIDTH="141" HEIGHT="48">
+          <String ID="s_e35_vorname" CONTENT="Nathan" HPOS="362" VPOS="1788" WIDTH="141" HEIGHT="48" WC="0.90" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e35_beruf" HPOS="516" VPOS="1790" WIDTH="163" HEIGHT="45">
+          <String ID="s_e35_beruf" CONTENT="Schlachier." HPOS="516" VPOS="1790" WIDTH="163" HEIGHT="45" WC="0.70" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_36" HPOS="188" VPOS="1821" WIDTH="511" HEIGHT="75">
+        <TextLine ID="e36_ort" HPOS="188" VPOS="1821" WIDTH="1" HEIGHT="52">
+          <String ID="s_e36_ort" CONTENT="Amt Schötmar" HPOS="188" VPOS="1821" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e36_hausnr" HPOS="188" VPOS="1844" WIDTH="18" HEIGHT="52">
+          <String ID="s_e36_hausnr" CONTENT="16" HPOS="188" VPOS="1844" WIDTH="18" HEIGHT="52" WC="0.96" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e36_nachname" HPOS="236" VPOS="1821" WIDTH="171" HEIGHT="51">
+          <String ID="s_e36_nachname" CONTENT="Silberbach" HPOS="236" VPOS="1821" WIDTH="171" HEIGHT="51" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e36_vorname" HPOS="421" VPOS="1827" WIDTH="102" HEIGHT="48">
+          <String ID="s_e36_vorname" CONTENT="Jakob" HPOS="421" VPOS="1827" WIDTH="102" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e36_beruf" HPOS="534" VPOS="1827" WIDTH="165" HEIGHT="52">
+          <String ID="s_e36_beruf" CONTENT="Schlachter." HPOS="534" VPOS="1827" WIDTH="165" HEIGHT="52" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_37" TAGREFS="ORT_s_99f1f7e5d9 CERTAINTY_STREET_LEVEL" HPOS="236" VPOS="1854" WIDTH="387" HEIGHT="57">
+        <TextLine ID="e37_ort" HPOS="236" VPOS="1854" WIDTH="1" HEIGHT="54">
+          <String ID="s_e37_ort" CONTENT="Amt Schötmar" HPOS="236" VPOS="1854" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e37_gemeinde" HPOS="236" VPOS="1854" WIDTH="1" HEIGHT="54">
+          <String ID="s_e37_gemeinde" CONTENT="Bauerschaft Oberwüsten" HPOS="236" VPOS="1854" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e37_strasse" HPOS="236" VPOS="1854" WIDTH="1" HEIGHT="54">
+          <String ID="s_e37_strasse" CONTENT="Heerserweg" HPOS="236" VPOS="1854" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e37_hausnr" HPOS="236" VPOS="1854" WIDTH="1" HEIGHT="54">
+          <String ID="s_e37_hausnr" CONTENT="16" HPOS="236" VPOS="1854" WIDTH="1" HEIGHT="54" WC="0.87" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e37_nachname" HPOS="236" VPOS="1854" WIDTH="153" HEIGHT="54">
+          <String ID="s_e37_nachname" CONTENT="Grotequt" HPOS="236" VPOS="1854" WIDTH="153" HEIGHT="54" WC="0.45" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e37_vorname" HPOS="404" VPOS="1863" WIDTH="90" HEIGHT="47">
+          <String ID="s_e37_vorname" CONTENT="Karl" HPOS="404" VPOS="1863" WIDTH="90" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e37_beruf" HPOS="507" VPOS="1865" WIDTH="116" HEIGHT="46">
+          <String ID="s_e37_beruf" CONTENT="Ziegler." HPOS="507" VPOS="1865" WIDTH="116" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_38" TAGREFS="ORT_s_99f1f7e5d9 CERTAINTY_STREET_LEVEL" HPOS="232" VPOS="1896" WIDTH="413" HEIGHT="55">
+        <TextLine ID="e38_ort" HPOS="232" VPOS="1896" WIDTH="1" HEIGHT="49">
+          <String ID="s_e38_ort" CONTENT="Amt Schötmar" HPOS="232" VPOS="1896" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e38_gemeinde" HPOS="232" VPOS="1896" WIDTH="1" HEIGHT="49">
+          <String ID="s_e38_gemeinde" CONTENT="Bauerschaft Oberwüsten" HPOS="232" VPOS="1896" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e38_strasse" HPOS="232" VPOS="1896" WIDTH="1" HEIGHT="49">
+          <String ID="s_e38_strasse" CONTENT="Heerserweg" HPOS="232" VPOS="1896" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e38_hausnr" HPOS="232" VPOS="1896" WIDTH="1" HEIGHT="49">
+          <String ID="s_e38_hausnr" CONTENT="16" HPOS="232" VPOS="1896" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e38_nachname" HPOS="232" VPOS="1896" WIDTH="77" HEIGHT="46">
+          <String ID="s_e38_nachname" CONTENT="Heil" HPOS="232" VPOS="1896" WIDTH="77" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e38_vorname" HPOS="317" VPOS="1898" WIDTH="100" HEIGHT="49">
+          <String ID="s_e38_vorname" CONTENT="Ernst" HPOS="317" VPOS="1898" WIDTH="100" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e38_beruf" HPOS="431" VPOS="1902" WIDTH="214" HEIGHT="49">
+          <String ID="s_e38_beruf" CONTENT="Kammmacher." HPOS="431" VPOS="1902" WIDTH="214" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_39" TAGREFS="ORT_s_99f1f7e5d9 CERTAINTY_STREET_LEVEL" HPOS="237" VPOS="1932" WIDTH="385" HEIGHT="55">
+        <TextLine ID="e39_ort" HPOS="237" VPOS="1932" WIDTH="1" HEIGHT="49">
+          <String ID="s_e39_ort" CONTENT="Amt Schötmar" HPOS="237" VPOS="1932" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e39_gemeinde" HPOS="237" VPOS="1932" WIDTH="1" HEIGHT="49">
+          <String ID="s_e39_gemeinde" CONTENT="Bauerschaft Oberwüsten" HPOS="237" VPOS="1932" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e39_strasse" HPOS="237" VPOS="1932" WIDTH="1" HEIGHT="49">
+          <String ID="s_e39_strasse" CONTENT="Heerserweg" HPOS="237" VPOS="1932" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e39_hausnr" HPOS="237" VPOS="1932" WIDTH="1" HEIGHT="49">
+          <String ID="s_e39_hausnr" CONTENT="16" HPOS="237" VPOS="1932" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e39_nachname" HPOS="237" VPOS="1932" WIDTH="137" HEIGHT="49">
+          <String ID="s_e39_nachname" CONTENT="Sieweke" HPOS="237" VPOS="1932" WIDTH="137" HEIGHT="49" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e39_vorname" HPOS="382" VPOS="1939" WIDTH="120" HEIGHT="48">
+          <String ID="s_e39_vorname" CONTENT="August" HPOS="382" VPOS="1939" WIDTH="120" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e39_beruf" HPOS="516" VPOS="1938" WIDTH="106" HEIGHT="48">
+          <String ID="s_e39_beruf" CONTENT="Seiler." HPOS="516" VPOS="1938" WIDTH="106" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_40" TAGREFS="ORT_s_e4b92ed28d CERTAINTY_STREET_LEVEL" HPOS="186" VPOS="1969" WIDTH="438" HEIGHT="76">
+        <TextLine ID="e40_ort" HPOS="186" VPOS="1969" WIDTH="1" HEIGHT="53">
+          <String ID="s_e40_ort" CONTENT="Amt Schötmar" HPOS="186" VPOS="1969" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e40_gemeinde" HPOS="186" VPOS="1969" WIDTH="1" HEIGHT="53">
+          <String ID="s_e40_gemeinde" CONTENT="Bauerschaft Oberwüsten" HPOS="186" VPOS="1969" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e40_strasse" HPOS="186" VPOS="1969" WIDTH="1" HEIGHT="53">
+          <String ID="s_e40_strasse" CONTENT="Heerserweg" HPOS="186" VPOS="1969" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e40_hausnr" HPOS="186" VPOS="1992" WIDTH="22" HEIGHT="53">
+          <String ID="s_e40_hausnr" CONTENT="18" HPOS="186" VPOS="1992" WIDTH="22" HEIGHT="53" WC="0.67" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e40_nachname" HPOS="230" VPOS="1969" WIDTH="101" HEIGHT="49">
+          <String ID="s_e40_nachname" CONTENT="Riebe" HPOS="230" VPOS="1969" WIDTH="101" HEIGHT="49" WC="0.45" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e40_vorname" HPOS="341" VPOS="1971" WIDTH="133" HEIGHT="51">
+          <String ID="s_e40_vorname" CONTENT="Ludwig" HPOS="341" VPOS="1971" WIDTH="133" HEIGHT="51" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e40_beruf" HPOS="487" VPOS="1975" WIDTH="137" HEIGHT="47">
+          <String ID="s_e40_beruf" CONTENT="Arbeiter." HPOS="487" VPOS="1975" WIDTH="137" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_41" HPOS="235" VPOS="2003" WIDTH="411" HEIGHT="56">
+        <TextLine ID="e41_ort" HPOS="235" VPOS="2003" WIDTH="1" HEIGHT="52">
+          <String ID="s_e41_ort" CONTENT="Amt Schötmar" HPOS="235" VPOS="2003" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e41_hausnr" HPOS="235" VPOS="2003" WIDTH="1" HEIGHT="52">
+          <String ID="s_e41_hausnr" CONTENT="18" HPOS="235" VPOS="2003" WIDTH="1" HEIGHT="52" WC="0.97" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e41_nachname" HPOS="235" VPOS="2003" WIDTH="140" HEIGHT="52">
+          <String ID="s_e41_nachname" CONTENT="Meinert" HPOS="235" VPOS="2003" WIDTH="140" HEIGHT="52" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e41_vorname" HPOS="387" VPOS="2008" WIDTH="127" HEIGHT="51">
+          <String ID="s_e41_vorname" CONTENT="August" HPOS="387" VPOS="2008" WIDTH="127" HEIGHT="51" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e41_beruf" HPOS="528" VPOS="2011" WIDTH="118" HEIGHT="48">
+          <String ID="s_e41_beruf" CONTENT="Ziegler." HPOS="528" VPOS="2011" WIDTH="118" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_42" HPOS="229" VPOS="2042" WIDTH="553" HEIGHT="57">
+        <TextLine ID="e42_ort" HPOS="229" VPOS="2042" WIDTH="1" HEIGHT="51">
+          <String ID="s_e42_ort" CONTENT="Amt Schötmar" HPOS="229" VPOS="2042" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e42_gemeinde" HPOS="229" VPOS="2042" WIDTH="1" HEIGHT="51">
+          <String ID="s_e42_gemeinde" CONTENT="Kahlenberg" HPOS="229" VPOS="2042" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e42_hausnr" HPOS="229" VPOS="2042" WIDTH="1" HEIGHT="51">
+          <String ID="s_e42_hausnr" CONTENT="18" HPOS="229" VPOS="2042" WIDTH="1" HEIGHT="51" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e42_nachname" HPOS="229" VPOS="2042" WIDTH="204" HEIGHT="51">
+          <String ID="s_e42_nachname" CONTENT="Klostermeier" HPOS="229" VPOS="2042" WIDTH="204" HEIGHT="51" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e42_vorname" HPOS="444" VPOS="2052" WIDTH="122" HEIGHT="46">
+          <String ID="s_e42_vorname" CONTENT="August" HPOS="444" VPOS="2052" WIDTH="122" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e42_beruf" HPOS="576" VPOS="2050" WIDTH="206" HEIGHT="49">
+          <String ID="s_e42_beruf" CONTENT="Schuhmacher." HPOS="576" VPOS="2050" WIDTH="206" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_43" HPOS="181" VPOS="2078" WIDTH="574" HEIGHT="70">
+        <TextLine ID="e43_ort" HPOS="181" VPOS="2078" WIDTH="1" HEIGHT="55">
+          <String ID="s_e43_ort" CONTENT="Amt Schötmar" HPOS="181" VPOS="2078" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e43_gemeinde" HPOS="181" VPOS="2078" WIDTH="1" HEIGHT="55">
+          <String ID="s_e43_gemeinde" CONTENT="Kahlenberg" HPOS="181" VPOS="2078" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e43_hausnr" HPOS="181" VPOS="2101" WIDTH="16" HEIGHT="47">
+          <String ID="s_e43_hausnr" CONTENT="10" HPOS="181" VPOS="2101" WIDTH="16" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e43_nachname" HPOS="232" VPOS="2078" WIDTH="251" HEIGHT="55">
+          <String ID="s_e43_nachname" CONTENT="Schneidermann" HPOS="232" VPOS="2078" WIDTH="251" HEIGHT="55" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e43_vorname" HPOS="496" VPOS="2085" WIDTH="123" HEIGHT="50">
+          <String ID="s_e43_vorname" CONTENT="August" HPOS="496" VPOS="2085" WIDTH="123" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e43_beruf" HPOS="635" VPOS="2086" WIDTH="120" HEIGHT="52">
+          <String ID="s_e43_beruf" CONTENT="Ziegler." HPOS="635" VPOS="2086" WIDTH="120" HEIGHT="52" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_44" HPOS="232" VPOS="2118" WIDTH="574" HEIGHT="56">
+        <TextLine ID="e44_ort" HPOS="232" VPOS="2118" WIDTH="1" HEIGHT="52">
+          <String ID="s_e44_ort" CONTENT="Amt Schötmar" HPOS="232" VPOS="2118" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e44_hausnr" HPOS="232" VPOS="2118" WIDTH="1" HEIGHT="52">
+          <String ID="s_e44_hausnr" CONTENT="10" HPOS="232" VPOS="2118" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e44_nachname" HPOS="232" VPOS="2118" WIDTH="178" HEIGHT="52">
+          <String ID="s_e44_nachname" CONTENT="Lambracht" HPOS="232" VPOS="2118" WIDTH="178" HEIGHT="52" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e44_vorname" HPOS="422" VPOS="2125" WIDTH="165" HEIGHT="45">
+          <String ID="s_e44_vorname" CONTENT="Hermann" HPOS="422" VPOS="2125" WIDTH="165" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e44_beruf" HPOS="599" VPOS="2124" WIDTH="207" HEIGHT="50">
+          <String ID="s_e44_beruf" CONTENT="Schuhmacher." HPOS="599" VPOS="2124" WIDTH="207" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_45" HPOS="181" VPOS="2153" WIDTH="577" HEIGHT="68">
+        <TextLine ID="e45_ort" HPOS="181" VPOS="2153" WIDTH="1" HEIGHT="52">
+          <String ID="s_e45_ort" CONTENT="Amt Schötmar" HPOS="181" VPOS="2153" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e45_gemeinde" HPOS="181" VPOS="2153" WIDTH="1" HEIGHT="52">
+          <String ID="s_e45_gemeinde" CONTENT="Kahlenberg" HPOS="181" VPOS="2153" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e45_strasse" HPOS="181" VPOS="2153" WIDTH="1" HEIGHT="52">
+          <String ID="s_e45_strasse" CONTENT="Kirchplatz" HPOS="181" VPOS="2153" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e45_hausnr" HPOS="181" VPOS="2173" WIDTH="21" HEIGHT="48">
+          <String ID="s_e45_hausnr" CONTENT="20" HPOS="181" VPOS="2173" WIDTH="21" HEIGHT="48" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e45_nachname" HPOS="228" VPOS="2153" WIDTH="176" HEIGHT="49">
+          <String ID="s_e45_nachname" CONTENT="Lambracht" HPOS="228" VPOS="2153" WIDTH="176" HEIGHT="49" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e45_vorname" HPOS="416" VPOS="2159" WIDTH="122" HEIGHT="48">
+          <String ID="s_e45_vorname" CONTENT="August" HPOS="416" VPOS="2159" WIDTH="122" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e45_beruf" HPOS="547" VPOS="2159" WIDTH="211" HEIGHT="52">
+          <String ID="s_e45_beruf" CONTENT="Schuhmacher." HPOS="547" VPOS="2159" WIDTH="211" HEIGHT="52" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_46" HPOS="178" VPOS="2190" WIDTH="556" HEIGHT="69">
+        <TextLine ID="e46_ort" HPOS="178" VPOS="2190" WIDTH="1" HEIGHT="49">
+          <String ID="s_e46_ort" CONTENT="Amt Schötmar" HPOS="178" VPOS="2190" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e46_gemeinde" HPOS="178" VPOS="2190" WIDTH="1" HEIGHT="49">
+          <String ID="s_e46_gemeinde" CONTENT="Kahlenberg" HPOS="178" VPOS="2190" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e46_strasse" HPOS="178" VPOS="2190" WIDTH="1" HEIGHT="49">
+          <String ID="s_e46_strasse" CONTENT="Kirchplatz" HPOS="178" VPOS="2190" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e46_hausnr" HPOS="178" VPOS="2211" WIDTH="26" HEIGHT="48">
+          <String ID="s_e46_hausnr" CONTENT="21" HPOS="178" VPOS="2211" WIDTH="26" HEIGHT="48" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e46_nachname" HPOS="231" VPOS="2190" WIDTH="100" HEIGHT="48">
+          <String ID="s_e46_nachname" CONTENT="Linke" HPOS="231" VPOS="2190" WIDTH="100" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e46_vorname" HPOS="341" VPOS="2194" WIDTH="144" HEIGHT="49">
+          <String ID="s_e46_vorname" CONTENT="Heinrich" HPOS="341" VPOS="2194" WIDTH="144" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e46_beruf" HPOS="499" VPOS="2196" WIDTH="235" HEIGHT="47">
+          <String ID="s_e46_beruf" CONTENT="Fabrikarbeiter." HPOS="499" VPOS="2196" WIDTH="235" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_47" HPOS="180" VPOS="2226" WIDTH="610" HEIGHT="68">
+        <TextLine ID="e47_ort" HPOS="180" VPOS="2226" WIDTH="1" HEIGHT="53">
+          <String ID="s_e47_ort" CONTENT="Amt Schötmar" HPOS="180" VPOS="2226" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e47_gemeinde" HPOS="180" VPOS="2226" WIDTH="1" HEIGHT="53">
+          <String ID="s_e47_gemeinde" CONTENT="Kahlenberg" HPOS="180" VPOS="2226" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e47_strasse" HPOS="180" VPOS="2226" WIDTH="1" HEIGHT="53">
+          <String ID="s_e47_strasse" CONTENT="Kirchplatz" HPOS="180" VPOS="2226" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e47_hausnr" HPOS="180" VPOS="2247" WIDTH="20" HEIGHT="47">
+          <String ID="s_e47_hausnr" CONTENT="22" HPOS="180" VPOS="2247" WIDTH="20" HEIGHT="47" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e47_nachname" HPOS="230" VPOS="2226" WIDTH="174" HEIGHT="53">
+          <String ID="s_e47_nachname" CONTENT="Kochmeier" HPOS="230" VPOS="2226" WIDTH="174" HEIGHT="53" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e47_vorname" HPOS="414" VPOS="2235" WIDTH="145" HEIGHT="46">
+          <String ID="s_e47_vorname" CONTENT="Heinrich" HPOS="414" VPOS="2235" WIDTH="145" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e47_beruf" HPOS="571" VPOS="2235" WIDTH="219" HEIGHT="50">
+          <String ID="s_e47_beruf" CONTENT="Bahnarbeiter." HPOS="571" VPOS="2235" WIDTH="219" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_48" HPOS="228" VPOS="2262" WIDTH="577" HEIGHT="64">
+        <TextLine ID="e48_ort" HPOS="228" VPOS="2262" WIDTH="1" HEIGHT="59">
+          <String ID="s_e48_ort" CONTENT="Amt Schötmar" HPOS="228" VPOS="2262" WIDTH="1" HEIGHT="59" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e48_gemeinde" HPOS="228" VPOS="2262" WIDTH="1" HEIGHT="59">
+          <String ID="s_e48_gemeinde" CONTENT="Kahlenberg" HPOS="228" VPOS="2262" WIDTH="1" HEIGHT="59" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e48_strasse" HPOS="228" VPOS="2262" WIDTH="1" HEIGHT="59">
+          <String ID="s_e48_strasse" CONTENT="Kirchplatz" HPOS="228" VPOS="2262" WIDTH="1" HEIGHT="59" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e48_hausnr" HPOS="228" VPOS="2262" WIDTH="1" HEIGHT="59">
+          <String ID="s_e48_hausnr" CONTENT="22" HPOS="228" VPOS="2262" WIDTH="1" HEIGHT="59" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e48_nachname" HPOS="228" VPOS="2262" WIDTH="152" HEIGHT="59">
+          <String ID="s_e48_nachname" CONTENT="Vehrling" HPOS="228" VPOS="2262" WIDTH="152" HEIGHT="59" WC="0.50" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e48_vorname" HPOS="394" VPOS="2268" WIDTH="151" HEIGHT="55">
+          <String ID="s_e48_vorname" CONTENT="Wilhelm" HPOS="394" VPOS="2268" WIDTH="151" HEIGHT="55" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e48_beruf" HPOS="559" VPOS="2269" WIDTH="246" HEIGHT="57">
+          <String ID="s_e48_beruf" CONTENT="Dr. med., Arzt." HPOS="559" VPOS="2269" WIDTH="246" HEIGHT="57" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_49" HPOS="395" VPOS="2348" WIDTH="1" HEIGHT="60">
+        <TextLine ID="e49_ort" HPOS="395" VPOS="2348" WIDTH="1" HEIGHT="60">
+          <String ID="s_e49_ort" CONTENT="Amt Schötmar" HPOS="395" VPOS="2348" WIDTH="1" HEIGHT="60" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_50" TAGREFS="ORT_s_ae87c273f1 CERTAINTY_STREET_LEVEL" HPOS="1009" VPOS="390" WIDTH="373" HEIGHT="45">
+        <TextLine ID="e50_ort" HPOS="1009" VPOS="390" WIDTH="1" HEIGHT="45">
+          <String ID="s_e50_ort" CONTENT="Amt Schötmar" HPOS="1009" VPOS="390" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e50_gemeinde" HPOS="1009" VPOS="390" WIDTH="1" HEIGHT="45">
+          <String ID="s_e50_gemeinde" CONTENT="Heerserweg" HPOS="1009" VPOS="390" WIDTH="1" HEIGHT="45" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e50_hausnr" HPOS="1009" VPOS="390" WIDTH="1" HEIGHT="45">
+          <String ID="s_e50_hausnr" CONTENT="22" HPOS="1009" VPOS="390" WIDTH="1" HEIGHT="45" WC="0.55" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e50_nachname" HPOS="1009" VPOS="390" WIDTH="159" HEIGHT="45">
+          <String ID="s_e50_nachname" CONTENT="Bollhöfer" HPOS="1009" VPOS="390" WIDTH="159" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e50_vorname" HPOS="1180" VPOS="391" WIDTH="85" HEIGHT="44">
+          <String ID="s_e50_vorname" CONTENT="Fritz" HPOS="1180" VPOS="391" WIDTH="85" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e50_beruf" HPOS="1274" VPOS="392" WIDTH="108" HEIGHT="42">
+          <String ID="s_e50_beruf" CONTENT="Knecht." HPOS="1274" VPOS="392" WIDTH="108" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_51" TAGREFS="ORT_h_48d861510f CERTAINTY_HOUSE_LEVEL" HPOS="1010" VPOS="423" WIDTH="386" HEIGHT="45">
+        <TextLine ID="e51_ort" HPOS="1010" VPOS="423" WIDTH="1" HEIGHT="45">
+          <String ID="s_e51_ort" CONTENT="Amt Schötmar" HPOS="1010" VPOS="423" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e51_gemeinde" HPOS="1010" VPOS="423" WIDTH="1" HEIGHT="45">
+          <String ID="s_e51_gemeinde" CONTENT="Kahlenberg" HPOS="1010" VPOS="423" WIDTH="1" HEIGHT="45" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e51_strasse" HPOS="1010" VPOS="423" WIDTH="1" HEIGHT="45">
+          <String ID="s_e51_strasse" CONTENT="Kirchweg" HPOS="1010" VPOS="423" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e51_hausnr" HPOS="1010" VPOS="423" WIDTH="1" HEIGHT="45">
+          <String ID="s_e51_hausnr" CONTENT="22" HPOS="1010" VPOS="423" WIDTH="1" HEIGHT="45" WC="0.55" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e51_nachname" HPOS="1010" VPOS="423" WIDTH="99" HEIGHT="45">
+          <String ID="s_e51_nachname" CONTENT="Kraft" HPOS="1010" VPOS="423" WIDTH="99" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e51_vorname" HPOS="1121" VPOS="424" WIDTH="120" HEIGHT="44">
+          <String ID="s_e51_vorname" CONTENT="August" HPOS="1121" VPOS="424" WIDTH="120" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e51_beruf" HPOS="1250" VPOS="427" WIDTH="146" HEIGHT="41">
+          <String ID="s_e51_beruf" CONTENT="Invalide." HPOS="1250" VPOS="427" WIDTH="146" HEIGHT="41" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_52" TAGREFS="ORT_h_48d861510f CERTAINTY_HOUSE_LEVEL" HPOS="1014" VPOS="459" WIDTH="504" HEIGHT="54">
+        <TextLine ID="e52_ort" HPOS="1014" VPOS="459" WIDTH="1" HEIGHT="49">
+          <String ID="s_e52_ort" CONTENT="Amt Schötmar" HPOS="1014" VPOS="459" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e52_gemeinde" HPOS="1014" VPOS="459" WIDTH="1" HEIGHT="49">
+          <String ID="s_e52_gemeinde" CONTENT="Kahlenberg" HPOS="1014" VPOS="459" WIDTH="1" HEIGHT="49" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e52_strasse" HPOS="1014" VPOS="459" WIDTH="1" HEIGHT="49">
+          <String ID="s_e52_strasse" CONTENT="Kirchweg" HPOS="1014" VPOS="459" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e52_hausnr" HPOS="1014" VPOS="459" WIDTH="1" HEIGHT="49">
+          <String ID="s_e52_hausnr" CONTENT="22" HPOS="1014" VPOS="459" WIDTH="1" HEIGHT="49" WC="0.55" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e52_nachname" HPOS="1014" VPOS="459" WIDTH="119" HEIGHT="44">
+          <String ID="s_e52_nachname" CONTENT="Cordes" HPOS="1014" VPOS="459" WIDTH="119" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e52_vorname" HPOS="1146" VPOS="460" WIDTH="125" HEIGHT="48">
+          <String ID="s_e52_vorname" CONTENT="Gustav" HPOS="1146" VPOS="460" WIDTH="125" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e52_beruf" HPOS="1281" VPOS="464" WIDTH="237" HEIGHT="49">
+          <String ID="s_e52_beruf" CONTENT="Zimmermeister." HPOS="1281" VPOS="464" WIDTH="237" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_53" TAGREFS="ORT_h_48d861510f CERTAINTY_HOUSE_LEVEL" HPOS="1015" VPOS="496" WIDTH="548" HEIGHT="58">
+        <TextLine ID="e53_ort" HPOS="1015" VPOS="496" WIDTH="1" HEIGHT="54">
+          <String ID="s_e53_ort" CONTENT="Amt Schötmar" HPOS="1015" VPOS="496" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e53_gemeinde" HPOS="1015" VPOS="496" WIDTH="1" HEIGHT="54">
+          <String ID="s_e53_gemeinde" CONTENT="Kahlenberg" HPOS="1015" VPOS="496" WIDTH="1" HEIGHT="54" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e53_strasse" HPOS="1015" VPOS="496" WIDTH="1" HEIGHT="54">
+          <String ID="s_e53_strasse" CONTENT="Kirchweg" HPOS="1015" VPOS="496" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e53_hausnr" HPOS="1015" VPOS="496" WIDTH="1" HEIGHT="54">
+          <String ID="s_e53_hausnr" CONTENT="22" HPOS="1015" VPOS="496" WIDTH="1" HEIGHT="54" WC="0.55" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e53_nachname" HPOS="1015" VPOS="496" WIDTH="184" HEIGHT="54">
+          <String ID="s_e53_nachname" CONTENT="Hallerberg" HPOS="1015" VPOS="496" WIDTH="184" HEIGHT="54" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e53_vorname" HPOS="1214" VPOS="499" WIDTH="127" HEIGHT="50">
+          <String ID="s_e53_vorname" CONTENT="Gustav" HPOS="1214" VPOS="499" WIDTH="127" HEIGHT="50" WC="0.90" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e53_beruf" HPOS="1356" VPOS="502" WIDTH="207" HEIGHT="52">
+          <String ID="s_e53_beruf" CONTENT="Wachtmeister." HPOS="1356" VPOS="502" WIDTH="207" HEIGHT="52" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_54" TAGREFS="ORT_s_6ac29aa1e5 CERTAINTY_STREET_LEVEL" HPOS="1184" VPOS="572" WIDTH="260" HEIGHT="55">
+        <TextLine ID="e54_ort" HPOS="1184" VPOS="572" WIDTH="1" HEIGHT="55">
+          <String ID="s_e54_ort" CONTENT="Amt Schötmar" HPOS="1184" VPOS="572" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e54_gemeinde" HPOS="1184" VPOS="572" WIDTH="1" HEIGHT="55">
+          <String ID="s_e54_gemeinde" CONTENT="Heerserweg" HPOS="1184" VPOS="572" WIDTH="1" HEIGHT="55" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e54_text" HPOS="1184" VPOS="572" WIDTH="260" HEIGHT="55">
+          <String ID="s_e54_text" CONTENT="Kahlenberg" HPOS="1184" VPOS="572" WIDTH="260" HEIGHT="55" WC="1.00" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_55" TAGREFS="ORT_h_f1ce99806e CERTAINTY_HOUSE_LEVEL" HPOS="1008" VPOS="659" WIDTH="563" HEIGHT="56">
+        <TextLine ID="e55_ort" HPOS="1008" VPOS="659" WIDTH="1" HEIGHT="53">
+          <String ID="s_e55_ort" CONTENT="Amt Schötmar" HPOS="1008" VPOS="659" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e55_gemeinde" HPOS="1008" VPOS="659" WIDTH="1" HEIGHT="53">
+          <String ID="s_e55_gemeinde" CONTENT="Kahlenberg" HPOS="1008" VPOS="659" WIDTH="1" HEIGHT="53" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e55_strasse" HPOS="1008" VPOS="659" WIDTH="1" HEIGHT="53">
+          <String ID="s_e55_strasse" CONTENT="Kirchweg" HPOS="1008" VPOS="659" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e55_hausnr" HPOS="1008" VPOS="659" WIDTH="1" HEIGHT="53">
+          <String ID="s_e55_hausnr" CONTENT="1" HPOS="1008" VPOS="659" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e55_ortsteil" HPOS="1008" VPOS="659" WIDTH="1" HEIGHT="53">
+          <String ID="s_e55_ortsteil" CONTENT="zum Rittergut Schötmar" HPOS="1008" VPOS="659" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e55_nachname" HPOS="1008" VPOS="659" WIDTH="183" HEIGHT="53">
+          <String ID="s_e55_nachname" CONTENT="Brockmeier" HPOS="1008" VPOS="659" WIDTH="183" HEIGHT="53" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e55_vorname" HPOS="1206" VPOS="660" WIDTH="147" HEIGHT="53">
+          <String ID="s_e55_vorname" CONTENT="Wilhelm" HPOS="1206" VPOS="660" WIDTH="147" HEIGHT="53" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e55_beruf" HPOS="1368" VPOS="664" WIDTH="203" HEIGHT="51">
+          <String ID="s_e55_beruf" CONTENT="Holzaufseher." HPOS="1368" VPOS="664" WIDTH="203" HEIGHT="51" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_56" TAGREFS="ORT_s_6ac29aa1e5 CERTAINTY_STREET_LEVEL" HPOS="1203" VPOS="731" WIDTH="219" HEIGHT="58">
+        <TextLine ID="e56_ort" HPOS="1203" VPOS="731" WIDTH="1" HEIGHT="58">
+          <String ID="s_e56_ort" CONTENT="Amt Schötmar" HPOS="1203" VPOS="731" WIDTH="1" HEIGHT="58" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e56_gemeinde" HPOS="1203" VPOS="731" WIDTH="1" HEIGHT="58">
+          <String ID="s_e56_gemeinde" CONTENT="Heerserweg" HPOS="1203" VPOS="731" WIDTH="1" HEIGHT="58" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e56_text" HPOS="1203" VPOS="731" WIDTH="219" HEIGHT="58">
+          <String ID="s_e56_text" CONTENT="Kirchplatz" HPOS="1203" VPOS="731" WIDTH="219" HEIGHT="58" WC="1.00" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_57" TAGREFS="ORT_s_6ac29aa1e5 CERTAINTY_STREET_LEVEL" HPOS="976" VPOS="779" WIDTH="311" HEIGHT="48">
+        <TextLine ID="e57_ort" HPOS="976" VPOS="779" WIDTH="1" HEIGHT="48">
+          <String ID="s_e57_ort" CONTENT="Amt Schötmar" HPOS="976" VPOS="779" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e57_gemeinde" HPOS="976" VPOS="779" WIDTH="1" HEIGHT="48">
+          <String ID="s_e57_gemeinde" CONTENT="Heerserweg" HPOS="976" VPOS="779" WIDTH="1" HEIGHT="48" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e57_text" HPOS="976" VPOS="779" WIDTH="311" HEIGHT="48">
+          <String ID="s_e57_text" CONTENT="1 (Schulgemeinde)." HPOS="976" VPOS="779" WIDTH="311" HEIGHT="48" WC="1.00" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_58" TAGREFS="ORT_h_f1ce99806e CERTAINTY_HOUSE_LEVEL" HPOS="1005" VPOS="819" WIDTH="394" HEIGHT="52">
+        <TextLine ID="e58_ort" HPOS="1005" VPOS="819" WIDTH="1" HEIGHT="49">
+          <String ID="s_e58_ort" CONTENT="Amt Schötmar" HPOS="1005" VPOS="819" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e58_gemeinde" HPOS="1005" VPOS="819" WIDTH="1" HEIGHT="49">
+          <String ID="s_e58_gemeinde" CONTENT="Kahlenberg" HPOS="1005" VPOS="819" WIDTH="1" HEIGHT="49" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e58_strasse" HPOS="1005" VPOS="819" WIDTH="1" HEIGHT="49">
+          <String ID="s_e58_strasse" CONTENT="Kirchweg" HPOS="1005" VPOS="819" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e58_hausnr" HPOS="1005" VPOS="819" WIDTH="1" HEIGHT="49">
+          <String ID="s_e58_hausnr" CONTENT="1" HPOS="1005" VPOS="819" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e58_ortsteil" HPOS="1005" VPOS="819" WIDTH="1" HEIGHT="49">
+          <String ID="s_e58_ortsteil" CONTENT="zum Rittergut Schötmar" HPOS="1005" VPOS="819" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e58_nachname" HPOS="1005" VPOS="819" WIDTH="128" HEIGHT="47">
+          <String ID="s_e58_nachname" CONTENT="Krüger" HPOS="1005" VPOS="819" WIDTH="128" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e58_vorname" HPOS="1146" VPOS="821" WIDTH="122" HEIGHT="47">
+          <String ID="s_e58_vorname" CONTENT="August" HPOS="1146" VPOS="821" WIDTH="122" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e58_beruf" HPOS="1281" VPOS="822" WIDTH="118" HEIGHT="49">
+          <String ID="s_e58_beruf" CONTENT="Kantor." HPOS="1281" VPOS="822" WIDTH="118" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_59" TAGREFS="ORT_s_6ac29aa1e5 CERTAINTY_STREET_LEVEL" HPOS="970" VPOS="859" WIDTH="318" HEIGHT="49">
+        <TextLine ID="e59_ort" HPOS="970" VPOS="859" WIDTH="1" HEIGHT="49">
+          <String ID="s_e59_ort" CONTENT="Amt Schötmar" HPOS="970" VPOS="859" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e59_gemeinde" HPOS="970" VPOS="859" WIDTH="1" HEIGHT="49">
+          <String ID="s_e59_gemeinde" CONTENT="Heerserweg" HPOS="970" VPOS="859" WIDTH="1" HEIGHT="49" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e59_text" HPOS="970" VPOS="859" WIDTH="318" HEIGHT="49">
+          <String ID="s_e59_text" CONTENT="2 (Schulgemeinde)." HPOS="970" VPOS="859" WIDTH="318" HEIGHT="49" WC="1.00" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_60" TAGREFS="ORT_h_f1ce99806e CERTAINTY_HOUSE_LEVEL" HPOS="1007" VPOS="894" WIDTH="420" HEIGHT="53">
+        <TextLine ID="e60_ort" HPOS="1007" VPOS="894" WIDTH="1" HEIGHT="50">
+          <String ID="s_e60_ort" CONTENT="Amt Schötmar" HPOS="1007" VPOS="894" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e60_gemeinde" HPOS="1007" VPOS="894" WIDTH="1" HEIGHT="50">
+          <String ID="s_e60_gemeinde" CONTENT="Kahlenberg" HPOS="1007" VPOS="894" WIDTH="1" HEIGHT="50" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e60_strasse" HPOS="1007" VPOS="894" WIDTH="1" HEIGHT="50">
+          <String ID="s_e60_strasse" CONTENT="Kirchweg" HPOS="1007" VPOS="894" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e60_hausnr" HPOS="1007" VPOS="894" WIDTH="1" HEIGHT="50">
+          <String ID="s_e60_hausnr" CONTENT="1" HPOS="1007" VPOS="894" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e60_ortsteil" HPOS="1007" VPOS="894" WIDTH="1" HEIGHT="50">
+          <String ID="s_e60_ortsteil" CONTENT="zum Rittergut Schötmar" HPOS="1007" VPOS="894" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e60_nachname" HPOS="1007" VPOS="894" WIDTH="160" HEIGHT="50">
+          <String ID="s_e60_nachname" CONTENT="Grönnert" HPOS="1007" VPOS="894" WIDTH="160" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e60_vorname" HPOS="1181" VPOS="896" WIDTH="122" HEIGHT="49">
+          <String ID="s_e60_vorname" CONTENT="August" HPOS="1181" VPOS="896" WIDTH="122" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e60_beruf" HPOS="1317" VPOS="898" WIDTH="110" HEIGHT="49">
+          <String ID="s_e60_beruf" CONTENT="Lehrer." HPOS="1317" VPOS="898" WIDTH="110" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_61" TAGREFS="ORT_h_f1ce99806e CERTAINTY_HOUSE_LEVEL" HPOS="1003" VPOS="937" WIDTH="301" HEIGHT="45">
+        <TextLine ID="e61_ort" HPOS="1003" VPOS="937" WIDTH="1" HEIGHT="44">
+          <String ID="s_e61_ort" CONTENT="Amt Schötmar" HPOS="1003" VPOS="937" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e61_gemeinde" HPOS="1003" VPOS="937" WIDTH="1" HEIGHT="44">
+          <String ID="s_e61_gemeinde" CONTENT="Kahlenberg" HPOS="1003" VPOS="937" WIDTH="1" HEIGHT="44" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e61_strasse" HPOS="1003" VPOS="937" WIDTH="1" HEIGHT="44">
+          <String ID="s_e61_strasse" CONTENT="Kirchweg" HPOS="1003" VPOS="937" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e61_hausnr" HPOS="1003" VPOS="937" WIDTH="1" HEIGHT="44">
+          <String ID="s_e61_hausnr" CONTENT="1" HPOS="1003" VPOS="937" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e61_ortsteil" HPOS="1003" VPOS="937" WIDTH="1" HEIGHT="44">
+          <String ID="s_e61_ortsteil" CONTENT="zum Rittergut Schötmar" HPOS="1003" VPOS="937" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e61_nachname" HPOS="1003" VPOS="937" WIDTH="179" HEIGHT="44">
+          <String ID="s_e61_nachname" CONTENT="Corsmeier" HPOS="1003" VPOS="937" WIDTH="179" HEIGHT="44" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e61_beruf" HPOS="1194" VPOS="940" WIDTH="110" HEIGHT="42">
+          <String ID="s_e61_beruf" CONTENT="Lehrer." HPOS="1194" VPOS="940" WIDTH="110" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_62" TAGREFS="ORT_s_6ac29aa1e5 CERTAINTY_STREET_LEVEL" HPOS="1204" VPOS="1002" WIDTH="207" HEIGHT="60">
+        <TextLine ID="e62_ort" HPOS="1204" VPOS="1002" WIDTH="1" HEIGHT="60">
+          <String ID="s_e62_ort" CONTENT="Amt Schötmar" HPOS="1204" VPOS="1002" WIDTH="1" HEIGHT="60" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e62_gemeinde" HPOS="1204" VPOS="1002" WIDTH="1" HEIGHT="60">
+          <String ID="s_e62_gemeinde" CONTENT="Heerserweg" HPOS="1204" VPOS="1002" WIDTH="1" HEIGHT="60" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e62_text" HPOS="1204" VPOS="1002" WIDTH="207" HEIGHT="60">
+          <String ID="s_e62_text" CONTENT="Kirchweg" HPOS="1204" VPOS="1002" WIDTH="207" HEIGHT="60" WC="1.00" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_63" TAGREFS="ORT_h_f1ce99806e CERTAINTY_HOUSE_LEVEL" HPOS="975" VPOS="1054" WIDTH="577" HEIGHT="56">
+        <TextLine ID="e63_ort" HPOS="975" VPOS="1054" WIDTH="1" HEIGHT="53">
+          <String ID="s_e63_ort" CONTENT="Amt Schötmar" HPOS="975" VPOS="1054" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e63_gemeinde" HPOS="975" VPOS="1054" WIDTH="1" HEIGHT="53">
+          <String ID="s_e63_gemeinde" CONTENT="Kahlenberg" HPOS="975" VPOS="1054" WIDTH="1" HEIGHT="53" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e63_strasse" HPOS="975" VPOS="1054" WIDTH="1" HEIGHT="53">
+          <String ID="s_e63_strasse" CONTENT="Kirchweg" HPOS="975" VPOS="1054" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e63_hausnr" HPOS="975" VPOS="1056" WIDTH="0" HEIGHT="40">
+          <String ID="s_e63_hausnr" CONTENT="1" HPOS="975" VPOS="1056" WIDTH="0" HEIGHT="40" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e63_nachname" HPOS="1005" VPOS="1054" WIDTH="133" HEIGHT="46">
+          <String ID="s_e63_nachname" CONTENT="Sander" HPOS="1005" VPOS="1054" WIDTH="133" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e63_vorname" HPOS="1152" VPOS="1054" WIDTH="149" HEIGHT="50">
+          <String ID="s_e63_vorname" CONTENT="Wilhelm" HPOS="1152" VPOS="1054" WIDTH="149" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e63_beruf" HPOS="1315" VPOS="1057" WIDTH="237" HEIGHT="53">
+          <String ID="s_e63_beruf" CONTENT="Milchverkäufer." HPOS="1315" VPOS="1057" WIDTH="237" HEIGHT="53" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_64" TAGREFS="ORT_h_f1ce99806e CERTAINTY_HOUSE_LEVEL" HPOS="1004" VPOS="1092" WIDTH="534" HEIGHT="53">
+        <TextLine ID="e64_ort" HPOS="1004" VPOS="1092" WIDTH="1" HEIGHT="49">
+          <String ID="s_e64_ort" CONTENT="Amt Schötmar" HPOS="1004" VPOS="1092" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e64_gemeinde" HPOS="1004" VPOS="1092" WIDTH="1" HEIGHT="49">
+          <String ID="s_e64_gemeinde" CONTENT="Kahlenberg" HPOS="1004" VPOS="1092" WIDTH="1" HEIGHT="49" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e64_strasse" HPOS="1004" VPOS="1092" WIDTH="1" HEIGHT="49">
+          <String ID="s_e64_strasse" CONTENT="Kirchweg" HPOS="1004" VPOS="1092" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e64_hausnr" HPOS="1004" VPOS="1092" WIDTH="1" HEIGHT="49">
+          <String ID="s_e64_hausnr" CONTENT="1" HPOS="1004" VPOS="1092" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e64_nachname" HPOS="1004" VPOS="1092" WIDTH="130" HEIGHT="45">
+          <String ID="s_e64_nachname" CONTENT="Sander" HPOS="1004" VPOS="1092" WIDTH="130" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e64_vorname" HPOS="1144" VPOS="1094" WIDTH="151" HEIGHT="45">
+          <String ID="s_e64_vorname" CONTENT="Wilhelm" HPOS="1144" VPOS="1094" WIDTH="151" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e64_beruf" HPOS="1308" VPOS="1096" WIDTH="230" HEIGHT="49">
+          <String ID="s_e64_beruf" CONTENT="Fabrikarbeiter." HPOS="1308" VPOS="1096" WIDTH="230" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_65" TAGREFS="ORT_h_80b0fe26df CERTAINTY_HOUSE_LEVEL" HPOS="968" VPOS="1130" WIDTH="514" HEIGHT="53">
+        <TextLine ID="e65_ort" HPOS="968" VPOS="1130" WIDTH="1" HEIGHT="51">
+          <String ID="s_e65_ort" CONTENT="Amt Schötmar" HPOS="968" VPOS="1130" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e65_gemeinde" HPOS="968" VPOS="1130" WIDTH="1" HEIGHT="51">
+          <String ID="s_e65_gemeinde" CONTENT="Kahlenberg" HPOS="968" VPOS="1130" WIDTH="1" HEIGHT="51" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e65_strasse" HPOS="968" VPOS="1130" WIDTH="1" HEIGHT="51">
+          <String ID="s_e65_strasse" CONTENT="Kirchweg" HPOS="968" VPOS="1130" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e65_hausnr" HPOS="968" VPOS="1134" WIDTH="0" HEIGHT="37">
+          <String ID="s_e65_hausnr" CONTENT="2" HPOS="968" VPOS="1134" WIDTH="0" HEIGHT="37" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e65_nachname" HPOS="1002" VPOS="1130" WIDTH="92" HEIGHT="50">
+          <String ID="s_e65_nachname" CONTENT="Vogt" HPOS="1002" VPOS="1130" WIDTH="92" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e65_vorname" HPOS="1108" VPOS="1130" WIDTH="147" HEIGHT="51">
+          <String ID="s_e65_vorname" CONTENT="Heinrich" HPOS="1108" VPOS="1130" WIDTH="147" HEIGHT="51" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e65_beruf" HPOS="1268" VPOS="1133" WIDTH="214" HEIGHT="50">
+          <String ID="s_e65_beruf" CONTENT="Ziegelmeister." HPOS="1268" VPOS="1133" WIDTH="214" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_66" TAGREFS="ORT_h_80b0fe26df CERTAINTY_HOUSE_LEVEL" HPOS="1002" VPOS="1166" WIDTH="520" HEIGHT="48">
+        <TextLine ID="e66_ort" HPOS="1002" VPOS="1166" WIDTH="1" HEIGHT="47">
+          <String ID="s_e66_ort" CONTENT="Amt Schötmar" HPOS="1002" VPOS="1166" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e66_gemeinde" HPOS="1002" VPOS="1166" WIDTH="1" HEIGHT="47">
+          <String ID="s_e66_gemeinde" CONTENT="Kahlenberg" HPOS="1002" VPOS="1166" WIDTH="1" HEIGHT="47" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e66_strasse" HPOS="1002" VPOS="1166" WIDTH="1" HEIGHT="47">
+          <String ID="s_e66_strasse" CONTENT="Kirchweg" HPOS="1002" VPOS="1166" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e66_hausnr" HPOS="1002" VPOS="1166" WIDTH="1" HEIGHT="47">
+          <String ID="s_e66_hausnr" CONTENT="2" HPOS="1002" VPOS="1166" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e66_nachname" HPOS="1002" VPOS="1166" WIDTH="177" HEIGHT="47">
+          <String ID="s_e66_nachname" CONTENT="Beermann" HPOS="1002" VPOS="1166" WIDTH="177" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e66_vorname" HPOS="1192" VPOS="1168" WIDTH="86" HEIGHT="46">
+          <String ID="s_e66_vorname" CONTENT="Fritz" HPOS="1192" VPOS="1168" WIDTH="86" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e66_beruf" HPOS="1291" VPOS="1170" WIDTH="231" HEIGHT="44">
+          <String ID="s_e66_beruf" CONTENT="Fabrikarbeiter." HPOS="1291" VPOS="1170" WIDTH="231" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_67" TAGREFS="ORT_s_59d9da7780 CERTAINTY_STREET_LEVEL" HPOS="967" VPOS="1205" WIDTH="540" HEIGHT="45">
+        <TextLine ID="e67_ort" HPOS="967" VPOS="1205" WIDTH="1" HEIGHT="44">
+          <String ID="s_e67_ort" CONTENT="Amt Schötmar" HPOS="967" VPOS="1205" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e67_gemeinde" HPOS="967" VPOS="1205" WIDTH="1" HEIGHT="44">
+          <String ID="s_e67_gemeinde" CONTENT="Kahlenberg" HPOS="967" VPOS="1205" WIDTH="1" HEIGHT="44" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e67_strasse" HPOS="967" VPOS="1205" WIDTH="1" HEIGHT="44">
+          <String ID="s_e67_strasse" CONTENT="Kirchweg" HPOS="967" VPOS="1205" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e67_hausnr" HPOS="967" VPOS="1205" WIDTH="0" HEIGHT="39">
+          <String ID="s_e67_hausnr" CONTENT="3" HPOS="967" VPOS="1205" WIDTH="0" HEIGHT="39" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e67_nachname" HPOS="1004" VPOS="1206" WIDTH="115" HEIGHT="40">
+          <String ID="s_e67_nachname" CONTENT="Meyer" HPOS="1004" VPOS="1206" WIDTH="115" HEIGHT="40" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e67_vorname" HPOS="1131" VPOS="1205" WIDTH="129" HEIGHT="42">
+          <String ID="s_e67_vorname" CONTENT="Ludwig" HPOS="1131" VPOS="1205" WIDTH="129" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e67_beruf" HPOS="1272" VPOS="1206" WIDTH="235" HEIGHT="44">
+          <String ID="s_e67_beruf" CONTENT="Fabrikarbeiter." HPOS="1272" VPOS="1206" WIDTH="235" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_68" TAGREFS="ORT_s_59d9da7780 CERTAINTY_STREET_LEVEL" HPOS="999" VPOS="1240" WIDTH="656" HEIGHT="54">
+        <TextLine ID="e68_ort" HPOS="999" VPOS="1240" WIDTH="1" HEIGHT="51">
+          <String ID="s_e68_ort" CONTENT="Amt Schötmar" HPOS="999" VPOS="1240" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e68_gemeinde" HPOS="999" VPOS="1240" WIDTH="1" HEIGHT="51">
+          <String ID="s_e68_gemeinde" CONTENT="Kahlenberg" HPOS="999" VPOS="1240" WIDTH="1" HEIGHT="51" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e68_strasse" HPOS="999" VPOS="1240" WIDTH="1" HEIGHT="51">
+          <String ID="s_e68_strasse" CONTENT="Kirchweg" HPOS="999" VPOS="1240" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e68_hausnr" HPOS="999" VPOS="1240" WIDTH="1" HEIGHT="51">
+          <String ID="s_e68_hausnr" CONTENT="3" HPOS="999" VPOS="1240" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e68_nachname" HPOS="999" VPOS="1240" WIDTH="204" HEIGHT="49">
+          <String ID="s_e68_nachname" CONTENT="Sandrecksky" HPOS="999" VPOS="1240" WIDTH="204" HEIGHT="49" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e68_vorname" HPOS="1217" VPOS="1242" WIDTH="153" HEIGHT="51">
+          <String ID="s_e68_vorname" CONTENT="Wilhelm" HPOS="1217" VPOS="1242" WIDTH="153" HEIGHT="51" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e68_beruf" HPOS="1384" VPOS="1246" WIDTH="271" HEIGHT="48">
+          <String ID="s_e68_beruf" CONTENT="Cigarrenarbeiter." HPOS="1384" VPOS="1246" WIDTH="271" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_69" TAGREFS="ORT_h_367fb5ea98 CERTAINTY_HOUSE_LEVEL" HPOS="965" VPOS="1276" WIDTH="566" HEIGHT="56">
+        <TextLine ID="e69_ort" HPOS="965" VPOS="1276" WIDTH="1" HEIGHT="51">
+          <String ID="s_e69_ort" CONTENT="Amt Schötmar" HPOS="965" VPOS="1276" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e69_gemeinde" HPOS="965" VPOS="1276" WIDTH="1" HEIGHT="51">
+          <String ID="s_e69_gemeinde" CONTENT="Kahlenberg" HPOS="965" VPOS="1276" WIDTH="1" HEIGHT="51" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e69_strasse" HPOS="965" VPOS="1276" WIDTH="1" HEIGHT="51">
+          <String ID="s_e69_strasse" CONTENT="Kirchweg" HPOS="965" VPOS="1276" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e69_hausnr" HPOS="965" VPOS="1276" WIDTH="1" HEIGHT="43">
+          <String ID="s_e69_hausnr" CONTENT="4" HPOS="965" VPOS="1276" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e69_nachname" HPOS="1002" VPOS="1277" WIDTH="182" HEIGHT="49">
+          <String ID="s_e69_nachname" CONTENT="Wolfmeier" HPOS="1002" VPOS="1277" WIDTH="182" HEIGHT="49" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e69_vorname" HPOS="1197" VPOS="1279" WIDTH="133" HEIGHT="47">
+          <String ID="s_e69_vorname" CONTENT="Philipp" HPOS="1197" VPOS="1279" WIDTH="133" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e69_beruf" HPOS="1344" VPOS="1281" WIDTH="187" HEIGHT="51">
+          <String ID="s_e69_beruf" CONTENT="Handlanger." HPOS="1344" VPOS="1281" WIDTH="187" HEIGHT="51" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_70" TAGREFS="ORT_h_367fb5ea98 CERTAINTY_HOUSE_LEVEL" HPOS="1000" VPOS="1313" WIDTH="494" HEIGHT="53">
+        <TextLine ID="e70_ort" HPOS="1000" VPOS="1313" WIDTH="1" HEIGHT="50">
+          <String ID="s_e70_ort" CONTENT="Amt Schötmar" HPOS="1000" VPOS="1313" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e70_gemeinde" HPOS="1000" VPOS="1313" WIDTH="1" HEIGHT="50">
+          <String ID="s_e70_gemeinde" CONTENT="Kahlenberg" HPOS="1000" VPOS="1313" WIDTH="1" HEIGHT="50" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e70_strasse" HPOS="1000" VPOS="1313" WIDTH="1" HEIGHT="50">
+          <String ID="s_e70_strasse" CONTENT="Kirchweg" HPOS="1000" VPOS="1313" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e70_hausnr" HPOS="1000" VPOS="1313" WIDTH="1" HEIGHT="50">
+          <String ID="s_e70_hausnr" CONTENT="4" HPOS="1000" VPOS="1313" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e70_nachname" HPOS="1000" VPOS="1313" WIDTH="147" HEIGHT="49">
+          <String ID="s_e70_nachname" CONTENT="Schwein" HPOS="1000" VPOS="1313" WIDTH="147" HEIGHT="49" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e70_vorname" HPOS="1160" VPOS="1314" WIDTH="87" HEIGHT="50">
+          <String ID="s_e70_vorname" CONTENT="Fritz" HPOS="1160" VPOS="1314" WIDTH="87" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e70_beruf" HPOS="1261" VPOS="1316" WIDTH="233" HEIGHT="50">
+          <String ID="s_e70_beruf" CONTENT="Fabrikarbeiter." HPOS="1261" VPOS="1316" WIDTH="233" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_71" TAGREFS="ORT_s_1996bc16af CERTAINTY_STREET_LEVEL" HPOS="967" VPOS="1353" WIDTH="495" HEIGHT="52">
+        <TextLine ID="e71_ort" HPOS="967" VPOS="1353" WIDTH="1" HEIGHT="52">
+          <String ID="s_e71_ort" CONTENT="Amt Schötmar" HPOS="967" VPOS="1353" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e71_gemeinde" HPOS="967" VPOS="1353" WIDTH="1" HEIGHT="52">
+          <String ID="s_e71_gemeinde" CONTENT="Kahlenberg" HPOS="967" VPOS="1353" WIDTH="1" HEIGHT="52" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e71_strasse" HPOS="967" VPOS="1353" WIDTH="1" HEIGHT="52">
+          <String ID="s_e71_strasse" CONTENT="Kirchweg" HPOS="967" VPOS="1353" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e71_hausnr" HPOS="967" VPOS="1353" WIDTH="0" HEIGHT="43">
+          <String ID="s_e71_hausnr" CONTENT="5" HPOS="967" VPOS="1353" WIDTH="0" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e71_nachname" HPOS="1001" VPOS="1354" WIDTH="140" HEIGHT="49">
+          <String ID="s_e71_nachname" CONTENT="Kohring" HPOS="1001" VPOS="1354" WIDTH="140" HEIGHT="49" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e71_vorname" HPOS="1154" VPOS="1353" WIDTH="82" HEIGHT="50">
+          <String ID="s_e71_vorname" CONTENT="Fritz" HPOS="1154" VPOS="1353" WIDTH="82" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e71_beruf" HPOS="1250" VPOS="1353" WIDTH="212" HEIGHT="52">
+          <String ID="s_e71_beruf" CONTENT="Ziegelmeister." HPOS="1250" VPOS="1353" WIDTH="212" HEIGHT="52" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_72" TAGREFS="ORT_s_1996bc16af CERTAINTY_STREET_LEVEL" HPOS="1001" VPOS="1390" WIDTH="319" HEIGHT="50">
+        <TextLine ID="e72_ort" HPOS="1001" VPOS="1390" WIDTH="1" HEIGHT="49">
+          <String ID="s_e72_ort" CONTENT="Amt Schötmar" HPOS="1001" VPOS="1390" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e72_gemeinde" HPOS="1001" VPOS="1390" WIDTH="1" HEIGHT="49">
+          <String ID="s_e72_gemeinde" CONTENT="Kahlenberg" HPOS="1001" VPOS="1390" WIDTH="1" HEIGHT="49" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e72_strasse" HPOS="1001" VPOS="1390" WIDTH="1" HEIGHT="49">
+          <String ID="s_e72_strasse" CONTENT="Kirchweg" HPOS="1001" VPOS="1390" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e72_hausnr" HPOS="1001" VPOS="1390" WIDTH="1" HEIGHT="49">
+          <String ID="s_e72_hausnr" CONTENT="5" HPOS="1001" VPOS="1390" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e72_nachname" HPOS="1001" VPOS="1390" WIDTH="85" HEIGHT="44">
+          <String ID="s_e72_nachname" CONTENT="Vogt" HPOS="1001" VPOS="1390" WIDTH="85" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e72_vorname" HPOS="1102" VPOS="1390" WIDTH="85" HEIGHT="49">
+          <String ID="s_e72_vorname" CONTENT="Fritz" HPOS="1102" VPOS="1390" WIDTH="85" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e72_beruf" HPOS="1197" VPOS="1391" WIDTH="123" HEIGHT="49">
+          <String ID="s_e72_beruf" CONTENT="Ziegler." HPOS="1197" VPOS="1391" WIDTH="123" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_73" TAGREFS="ORT_s_1996bc16af CERTAINTY_STREET_LEVEL" HPOS="998" VPOS="1425" WIDTH="569" HEIGHT="47">
+        <TextLine ID="e73_ort" HPOS="998" VPOS="1425" WIDTH="1" HEIGHT="47">
+          <String ID="s_e73_ort" CONTENT="Amt Schötmar" HPOS="998" VPOS="1425" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e73_gemeinde" HPOS="998" VPOS="1425" WIDTH="1" HEIGHT="47">
+          <String ID="s_e73_gemeinde" CONTENT="Kahlenberg" HPOS="998" VPOS="1425" WIDTH="1" HEIGHT="47" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e73_strasse" HPOS="998" VPOS="1425" WIDTH="1" HEIGHT="47">
+          <String ID="s_e73_strasse" CONTENT="Kirchweg" HPOS="998" VPOS="1425" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e73_hausnr" HPOS="998" VPOS="1425" WIDTH="1" HEIGHT="47">
+          <String ID="s_e73_hausnr" CONTENT="5" HPOS="998" VPOS="1425" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e73_nachname" HPOS="998" VPOS="1427" WIDTH="192" HEIGHT="45">
+          <String ID="s_e73_nachname" CONTENT="Windmann" HPOS="998" VPOS="1427" WIDTH="192" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e73_vorname" HPOS="1202" VPOS="1425" WIDTH="122" HEIGHT="47">
+          <String ID="s_e73_vorname" CONTENT="August" HPOS="1202" VPOS="1425" WIDTH="122" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e73_beruf" HPOS="1337" VPOS="1425" WIDTH="230" HEIGHT="47">
+          <String ID="s_e73_beruf" CONTENT="Fabrikarbeiter." HPOS="1337" VPOS="1425" WIDTH="230" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_74" TAGREFS="ORT_h_b57cb5fc68 CERTAINTY_HOUSE_LEVEL" HPOS="963" VPOS="1463" WIDTH="589" HEIGHT="49">
+        <TextLine ID="e74_ort" HPOS="963" VPOS="1463" WIDTH="1" HEIGHT="45">
+          <String ID="s_e74_ort" CONTENT="Amt Schötmar" HPOS="963" VPOS="1463" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e74_gemeinde" HPOS="963" VPOS="1463" WIDTH="1" HEIGHT="45">
+          <String ID="s_e74_gemeinde" CONTENT="Kahlenberg" HPOS="963" VPOS="1463" WIDTH="1" HEIGHT="45" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e74_strasse" HPOS="963" VPOS="1463" WIDTH="1" HEIGHT="45">
+          <String ID="s_e74_strasse" CONTENT="Kirchweg" HPOS="963" VPOS="1463" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e74_hausnr" HPOS="963" VPOS="1463" WIDTH="0" HEIGHT="38">
+          <String ID="s_e74_hausnr" CONTENT="6" HPOS="963" VPOS="1463" WIDTH="0" HEIGHT="38" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e74_nachname" HPOS="1001" VPOS="1464" WIDTH="138" HEIGHT="44">
+          <String ID="s_e74_nachname" CONTENT="Pankoke" HPOS="1001" VPOS="1464" WIDTH="138" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e74_vorname" HPOS="1155" VPOS="1465" WIDTH="150" HEIGHT="45">
+          <String ID="s_e74_vorname" CONTENT="Wilhelm" HPOS="1155" VPOS="1465" WIDTH="150" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e74_beruf" HPOS="1318" VPOS="1467" WIDTH="234" HEIGHT="45">
+          <String ID="s_e74_beruf" CONTENT="Fabrikarbeiter." HPOS="1318" VPOS="1467" WIDTH="234" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_75" TAGREFS="ORT_h_9adf39505a CERTAINTY_HOUSE_LEVEL" HPOS="966" VPOS="1497" WIDTH="392" HEIGHT="80">
+        <TextLine ID="e75_ort" HPOS="966" VPOS="1497" WIDTH="1" HEIGHT="55">
+          <String ID="s_e75_ort" CONTENT="Amt Schötmar" HPOS="966" VPOS="1497" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e75_gemeinde" HPOS="966" VPOS="1497" WIDTH="1" HEIGHT="55">
+          <String ID="s_e75_gemeinde" CONTENT="Kahlenberg" HPOS="966" VPOS="1497" WIDTH="1" HEIGHT="55" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e75_strasse" HPOS="966" VPOS="1497" WIDTH="1" HEIGHT="55">
+          <String ID="s_e75_strasse" CONTENT="Kirchweg" HPOS="966" VPOS="1497" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e75_hausnr" HPOS="966" VPOS="1522" WIDTH="3" HEIGHT="55">
+          <String ID="s_e75_hausnr" CONTENT="7" HPOS="966" VPOS="1522" WIDTH="3" HEIGHT="55" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e75_nachname" HPOS="997" VPOS="1497" WIDTH="139" HEIGHT="50">
+          <String ID="s_e75_nachname" CONTENT="Pankoke" HPOS="997" VPOS="1497" WIDTH="139" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e75_vorname" HPOS="1150" VPOS="1499" WIDTH="84" HEIGHT="50">
+          <String ID="s_e75_vorname" CONTENT="Fritz" HPOS="1150" VPOS="1499" WIDTH="84" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e75_beruf" HPOS="1248" VPOS="1501" WIDTH="110" HEIGHT="47">
+          <String ID="s_e75_beruf" CONTENT="Knecht." HPOS="1248" VPOS="1501" WIDTH="110" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_76" TAGREFS="ORT_h_9adf39505a CERTAINTY_HOUSE_LEVEL" HPOS="1002" VPOS="1536" WIDTH="551" HEIGHT="49">
+        <TextLine ID="e76_ort" HPOS="1002" VPOS="1536" WIDTH="1" HEIGHT="48">
+          <String ID="s_e76_ort" CONTENT="Amt Schötmar" HPOS="1002" VPOS="1536" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e76_gemeinde" HPOS="1002" VPOS="1536" WIDTH="1" HEIGHT="48">
+          <String ID="s_e76_gemeinde" CONTENT="Kahlenberg" HPOS="1002" VPOS="1536" WIDTH="1" HEIGHT="48" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e76_strasse" HPOS="1002" VPOS="1536" WIDTH="1" HEIGHT="48">
+          <String ID="s_e76_strasse" CONTENT="Kirchweg" HPOS="1002" VPOS="1536" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e76_hausnr" HPOS="1002" VPOS="1536" WIDTH="1" HEIGHT="48">
+          <String ID="s_e76_hausnr" CONTENT="7" HPOS="1002" VPOS="1536" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e76_nachname" HPOS="1002" VPOS="1537" WIDTH="154" HEIGHT="46">
+          <String ID="s_e76_nachname" CONTENT="Wagener" HPOS="1002" VPOS="1537" WIDTH="154" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e76_vorname" HPOS="1166" VPOS="1536" WIDTH="144" HEIGHT="48">
+          <String ID="s_e76_vorname" CONTENT="Heinrich" HPOS="1166" VPOS="1536" WIDTH="144" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e76_beruf" HPOS="1323" VPOS="1537" WIDTH="230" HEIGHT="48">
+          <String ID="s_e76_beruf" CONTENT="Fabrikarbeiter." HPOS="1323" VPOS="1537" WIDTH="230" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_77" TAGREFS="ORT_h_9adf39505a CERTAINTY_HOUSE_LEVEL" HPOS="997" VPOS="1573" WIDTH="410" HEIGHT="51">
+        <TextLine ID="e77_ort" HPOS="997" VPOS="1573" WIDTH="1" HEIGHT="50">
+          <String ID="s_e77_ort" CONTENT="Amt Schötmar" HPOS="997" VPOS="1573" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e77_gemeinde" HPOS="997" VPOS="1573" WIDTH="1" HEIGHT="50">
+          <String ID="s_e77_gemeinde" CONTENT="Kahlenberg" HPOS="997" VPOS="1573" WIDTH="1" HEIGHT="50" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e77_strasse" HPOS="997" VPOS="1573" WIDTH="1" HEIGHT="50">
+          <String ID="s_e77_strasse" CONTENT="Kirchweg" HPOS="997" VPOS="1573" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e77_hausnr" HPOS="997" VPOS="1573" WIDTH="1" HEIGHT="50">
+          <String ID="s_e77_hausnr" CONTENT="7" HPOS="997" VPOS="1573" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e77_nachname" HPOS="997" VPOS="1575" WIDTH="138" HEIGHT="45">
+          <String ID="s_e77_nachname" CONTENT="Klöpper" HPOS="997" VPOS="1575" WIDTH="138" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e77_vorname" HPOS="1148" VPOS="1573" WIDTH="128" HEIGHT="50">
+          <String ID="s_e77_vorname" CONTENT="Gustav" HPOS="1148" VPOS="1573" WIDTH="128" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e77_beruf" HPOS="1290" VPOS="1575" WIDTH="117" HEIGHT="49">
+          <String ID="s_e77_beruf" CONTENT="Ziegler." HPOS="1290" VPOS="1575" WIDTH="117" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_78" TAGREFS="ORT_h_9adf39505a CERTAINTY_HOUSE_LEVEL" HPOS="998" VPOS="1609" WIDTH="353" HEIGHT="45">
+        <TextLine ID="e78_ort" HPOS="998" VPOS="1609" WIDTH="1" HEIGHT="45">
+          <String ID="s_e78_ort" CONTENT="Amt Schötmar" HPOS="998" VPOS="1609" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e78_gemeinde" HPOS="998" VPOS="1609" WIDTH="1" HEIGHT="45">
+          <String ID="s_e78_gemeinde" CONTENT="Kahlenberg" HPOS="998" VPOS="1609" WIDTH="1" HEIGHT="45" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e78_strasse" HPOS="998" VPOS="1609" WIDTH="1" HEIGHT="45">
+          <String ID="s_e78_strasse" CONTENT="Kirchweg" HPOS="998" VPOS="1609" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e78_hausnr" HPOS="998" VPOS="1609" WIDTH="1" HEIGHT="45">
+          <String ID="s_e78_hausnr" CONTENT="7" HPOS="998" VPOS="1609" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e78_nachname" HPOS="998" VPOS="1610" WIDTH="84" HEIGHT="44">
+          <String ID="s_e78_nachname" CONTENT="Rott" HPOS="998" VPOS="1610" WIDTH="84" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e78_vorname" HPOS="1094" VPOS="1609" WIDTH="123" HEIGHT="45">
+          <String ID="s_e78_vorname" CONTENT="Simon" HPOS="1094" VPOS="1609" WIDTH="123" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e78_beruf" HPOS="1229" VPOS="1612" WIDTH="122" HEIGHT="41">
+          <String ID="s_e78_beruf" CONTENT="Ziegler." HPOS="1229" VPOS="1612" WIDTH="122" HEIGHT="41" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_79" TAGREFS="ORT_h_e31d630059 CERTAINTY_HOUSE_LEVEL" HPOS="963" VPOS="1647" WIDTH="369" HEIGHT="44">
+        <TextLine ID="e79_ort" HPOS="963" VPOS="1647" WIDTH="1" HEIGHT="44">
+          <String ID="s_e79_ort" CONTENT="Amt Schötmar" HPOS="963" VPOS="1647" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e79_gemeinde" HPOS="963" VPOS="1647" WIDTH="1" HEIGHT="44">
+          <String ID="s_e79_gemeinde" CONTENT="Kahlenberg" HPOS="963" VPOS="1647" WIDTH="1" HEIGHT="44" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e79_strasse" HPOS="963" VPOS="1647" WIDTH="1" HEIGHT="44">
+          <String ID="s_e79_strasse" CONTENT="Kirchweg" HPOS="963" VPOS="1647" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e79_hausnr" HPOS="963" VPOS="1647" WIDTH="0" HEIGHT="44">
+          <String ID="s_e79_hausnr" CONTENT="8" HPOS="963" VPOS="1647" WIDTH="0" HEIGHT="44" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e79_nachname" HPOS="1002" VPOS="1649" WIDTH="129" HEIGHT="42">
+          <String ID="s_e79_nachname" CONTENT="Sander" HPOS="1002" VPOS="1649" WIDTH="129" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e79_vorname" HPOS="1146" VPOS="1648" WIDTH="108" HEIGHT="42">
+          <String ID="s_e79_vorname" CONTENT="Louise" HPOS="1146" VPOS="1648" WIDTH="108" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e79_beruf" HPOS="1269" VPOS="1647" WIDTH="63" HEIGHT="42">
+          <String ID="s_e79_beruf" CONTENT="Wwe" HPOS="1269" VPOS="1647" WIDTH="63" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_80" TAGREFS="ORT_h_e31d630059 CERTAINTY_HOUSE_LEVEL" HPOS="999" VPOS="1681" WIDTH="470" HEIGHT="52">
+        <TextLine ID="e80_ort" HPOS="999" VPOS="1681" WIDTH="1" HEIGHT="51">
+          <String ID="s_e80_ort" CONTENT="Amt Schötmar" HPOS="999" VPOS="1681" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e80_gemeinde" HPOS="999" VPOS="1681" WIDTH="1" HEIGHT="51">
+          <String ID="s_e80_gemeinde" CONTENT="Kahlenberg" HPOS="999" VPOS="1681" WIDTH="1" HEIGHT="51" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e80_strasse" HPOS="999" VPOS="1681" WIDTH="1" HEIGHT="51">
+          <String ID="s_e80_strasse" CONTENT="Kirchweg" HPOS="999" VPOS="1681" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e80_hausnr" HPOS="999" VPOS="1681" WIDTH="1" HEIGHT="51">
+          <String ID="s_e80_hausnr" CONTENT="8" HPOS="999" VPOS="1681" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e80_nachname" HPOS="999" VPOS="1681" WIDTH="160" HEIGHT="51">
+          <String ID="s_e80_nachname" CONTENT="Lindheim" HPOS="999" VPOS="1681" WIDTH="160" HEIGHT="51" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e80_vorname" HPOS="1177" VPOS="1683" WIDTH="143" HEIGHT="50">
+          <String ID="s_e80_vorname" CONTENT="Heinrich" HPOS="1177" VPOS="1683" WIDTH="143" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e80_beruf" HPOS="1334" VPOS="1684" WIDTH="135" HEIGHT="48">
+          <String ID="s_e80_beruf" CONTENT="Kutscher." HPOS="1334" VPOS="1684" WIDTH="135" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_81" TAGREFS="ORT_h_e31d630059 CERTAINTY_HOUSE_LEVEL" HPOS="996" VPOS="1718" WIDTH="655" HEIGHT="126">
+        <TextLine ID="e81_ort" HPOS="996" VPOS="1718" WIDTH="1" HEIGHT="54">
+          <String ID="s_e81_ort" CONTENT="Amt Schötmar" HPOS="996" VPOS="1718" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e81_gemeinde" HPOS="996" VPOS="1718" WIDTH="1" HEIGHT="54">
+          <String ID="s_e81_gemeinde" CONTENT="Kahlenberg" HPOS="996" VPOS="1718" WIDTH="1" HEIGHT="54" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e81_strasse" HPOS="996" VPOS="1718" WIDTH="1" HEIGHT="54">
+          <String ID="s_e81_strasse" CONTENT="Kirchweg" HPOS="996" VPOS="1718" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e81_hausnr" HPOS="996" VPOS="1718" WIDTH="1" HEIGHT="54">
+          <String ID="s_e81_hausnr" CONTENT="8" HPOS="996" VPOS="1718" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e81_nachname" HPOS="996" VPOS="1718" WIDTH="254" HEIGHT="54">
+          <String ID="s_e81_nachname" CONTENT="Schmiedeskamp" HPOS="996" VPOS="1718" WIDTH="254" HEIGHT="54" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e81_vorname" HPOS="1265" VPOS="1720" WIDTH="140" HEIGHT="53">
+          <String ID="s_e81_vorname" CONTENT="Heinrich" HPOS="1265" VPOS="1720" WIDTH="140" HEIGHT="53" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e81_beruf" HPOS="1424" VPOS="1721" WIDTH="227" HEIGHT="54">
+          <String ID="s_e81_beruf" CONTENT="Fabrikarbeiter." HPOS="1424" VPOS="1721" WIDTH="227" HEIGHT="54" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e81_zusatz" HPOS="1137" VPOS="1792" WIDTH="324" HEIGHT="52">
+          <String ID="s_e81_zusatz" CONTENT="Krummeweide." HPOS="1137" VPOS="1792" WIDTH="324" HEIGHT="52" WC="1.00" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_82" TAGREFS="ORT_h_f1ce99806e CERTAINTY_HOUSE_LEVEL" HPOS="966" VPOS="1840" WIDTH="529" HEIGHT="91">
+        <TextLine ID="e82_ort" HPOS="966" VPOS="1840" WIDTH="1" HEIGHT="57">
+          <String ID="s_e82_ort" CONTENT="Amt Schötmar" HPOS="966" VPOS="1840" WIDTH="1" HEIGHT="57" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e82_gemeinde" HPOS="966" VPOS="1840" WIDTH="1" HEIGHT="57">
+          <String ID="s_e82_gemeinde" CONTENT="Kahlenberg" HPOS="966" VPOS="1840" WIDTH="1" HEIGHT="57" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e82_strasse" HPOS="966" VPOS="1840" WIDTH="1" HEIGHT="57">
+          <String ID="s_e82_strasse" CONTENT="Kirchweg" HPOS="966" VPOS="1840" WIDTH="1" HEIGHT="57" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e82_hausnr" HPOS="966" VPOS="1847" WIDTH="0" HEIGHT="38">
+          <String ID="s_e82_hausnr" CONTENT="1" HPOS="966" VPOS="1847" WIDTH="0" HEIGHT="38" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e82_nachname" HPOS="1001" VPOS="1840" WIDTH="102" HEIGHT="53">
+          <String ID="s_e82_nachname" CONTENT="Räker" HPOS="1001" VPOS="1840" WIDTH="102" HEIGHT="53" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e82_vorname" HPOS="1115" VPOS="1844" WIDTH="148" HEIGHT="53">
+          <String ID="s_e82_vorname" CONTENT="Friedrich" HPOS="1115" VPOS="1844" WIDTH="148" HEIGHT="53" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e82_beruf" HPOS="1278" VPOS="1842" WIDTH="217" HEIGHT="57">
+          <String ID="s_e82_beruf" CONTENT="Lederhändler." HPOS="1278" VPOS="1842" WIDTH="217" HEIGHT="57" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e82_zusatz" HPOS="1032" VPOS="1885" WIDTH="184" HEIGHT="46">
+          <String ID="s_e82_zusatz" CONTENT="Siehe Inserat." HPOS="1032" VPOS="1885" WIDTH="184" HEIGHT="46" WC="0.88" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_83" TAGREFS="ORT_h_80b0fe26df CERTAINTY_HOUSE_LEVEL" HPOS="958" VPOS="1913" WIDTH="617" HEIGHT="62">
+        <TextLine ID="e83_ort" HPOS="958" VPOS="1913" WIDTH="1" HEIGHT="58">
+          <String ID="s_e83_ort" CONTENT="Amt Schötmar" HPOS="958" VPOS="1913" WIDTH="1" HEIGHT="58" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e83_gemeinde" HPOS="958" VPOS="1913" WIDTH="1" HEIGHT="58">
+          <String ID="s_e83_gemeinde" CONTENT="Kahlenberg" HPOS="958" VPOS="1913" WIDTH="1" HEIGHT="58" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e83_strasse" HPOS="958" VPOS="1913" WIDTH="1" HEIGHT="58">
+          <String ID="s_e83_strasse" CONTENT="Kirchweg" HPOS="958" VPOS="1913" WIDTH="1" HEIGHT="58" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e83_hausnr" HPOS="958" VPOS="1916" WIDTH="0" HEIGHT="43">
+          <String ID="s_e83_hausnr" CONTENT="2" HPOS="958" VPOS="1916" WIDTH="0" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e83_nachname" HPOS="997" VPOS="1913" WIDTH="124" HEIGHT="55">
+          <String ID="s_e83_nachname" CONTENT="Neuper" HPOS="997" VPOS="1913" WIDTH="124" HEIGHT="55" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e83_vorname" HPOS="1141" VPOS="1919" WIDTH="147" HEIGHT="50">
+          <String ID="s_e83_vorname" CONTENT="Wilhelm" HPOS="1141" VPOS="1919" WIDTH="147" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e83_beruf" HPOS="1304" VPOS="1917" WIDTH="271" HEIGHT="58">
+          <String ID="s_e83_beruf" CONTENT="Cigarrenarbeiter." HPOS="1304" VPOS="1917" WIDTH="271" HEIGHT="58" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_84" TAGREFS="ORT_s_59d9da7780 CERTAINTY_STREET_LEVEL" HPOS="958" VPOS="1952" WIDTH="430" HEIGHT="53">
+        <TextLine ID="e84_ort" HPOS="958" VPOS="1952" WIDTH="1" HEIGHT="50">
+          <String ID="s_e84_ort" CONTENT="Amt Schötmar" HPOS="958" VPOS="1952" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e84_gemeinde" HPOS="958" VPOS="1952" WIDTH="1" HEIGHT="50">
+          <String ID="s_e84_gemeinde" CONTENT="Kahlenberg" HPOS="958" VPOS="1952" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e84_strasse" HPOS="958" VPOS="1952" WIDTH="1" HEIGHT="50">
+          <String ID="s_e84_strasse" CONTENT="Kirchweg" HPOS="958" VPOS="1952" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e84_hausnr" HPOS="958" VPOS="1957" WIDTH="0" HEIGHT="41">
+          <String ID="s_e84_hausnr" CONTENT="3" HPOS="958" VPOS="1957" WIDTH="0" HEIGHT="41" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e84_nachname" HPOS="994" VPOS="1952" WIDTH="111" HEIGHT="50">
+          <String ID="s_e84_nachname" CONTENT="Althof" HPOS="994" VPOS="1952" WIDTH="111" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e84_vorname" HPOS="1118" VPOS="1954" WIDTH="147" HEIGHT="49">
+          <String ID="s_e84_vorname" CONTENT="Wilhelm" HPOS="1118" VPOS="1954" WIDTH="147" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e84_beruf" HPOS="1279" VPOS="1955" WIDTH="109" HEIGHT="50">
+          <String ID="s_e84_beruf" CONTENT="Seiler." HPOS="1279" VPOS="1955" WIDTH="109" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_85" TAGREFS="ORT_s_59d9da7780 CERTAINTY_STREET_LEVEL" HPOS="992" VPOS="1990" WIDTH="435" HEIGHT="52">
+        <TextLine ID="e85_ort" HPOS="992" VPOS="1990" WIDTH="1" HEIGHT="49">
+          <String ID="s_e85_ort" CONTENT="Amt Schötmar" HPOS="992" VPOS="1990" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e85_gemeinde" HPOS="992" VPOS="1990" WIDTH="1" HEIGHT="49">
+          <String ID="s_e85_gemeinde" CONTENT="Kahlenberg" HPOS="992" VPOS="1990" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e85_strasse" HPOS="992" VPOS="1990" WIDTH="1" HEIGHT="49">
+          <String ID="s_e85_strasse" CONTENT="Kirchweg" HPOS="992" VPOS="1990" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e85_hausnr" HPOS="992" VPOS="1990" WIDTH="1" HEIGHT="49">
+          <String ID="s_e85_hausnr" CONTENT="3" HPOS="992" VPOS="1990" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e85_nachname" HPOS="992" VPOS="1990" WIDTH="202" HEIGHT="47">
+          <String ID="s_e85_nachname" CONTENT="Gronemeier" HPOS="992" VPOS="1990" WIDTH="202" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e85_vorname" HPOS="1207" VPOS="1992" WIDTH="86" HEIGHT="47">
+          <String ID="s_e85_vorname" CONTENT="Fritz" HPOS="1207" VPOS="1992" WIDTH="86" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e85_beruf" HPOS="1306" VPOS="1993" WIDTH="121" HEIGHT="49">
+          <String ID="s_e85_beruf" CONTENT="Ziegler." HPOS="1306" VPOS="1993" WIDTH="121" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_86" TAGREFS="ORT_s_59d9da7780 CERTAINTY_STREET_LEVEL" HPOS="992" VPOS="2026" WIDTH="494" HEIGHT="55">
+        <TextLine ID="e86_ort" HPOS="992" VPOS="2026" WIDTH="1" HEIGHT="52">
+          <String ID="s_e86_ort" CONTENT="Amt Schötmar" HPOS="992" VPOS="2026" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e86_gemeinde" HPOS="992" VPOS="2026" WIDTH="1" HEIGHT="52">
+          <String ID="s_e86_gemeinde" CONTENT="Kahlenberg" HPOS="992" VPOS="2026" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e86_strasse" HPOS="992" VPOS="2026" WIDTH="1" HEIGHT="52">
+          <String ID="s_e86_strasse" CONTENT="Kirchweg" HPOS="992" VPOS="2026" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e86_hausnr" HPOS="992" VPOS="2026" WIDTH="1" HEIGHT="52">
+          <String ID="s_e86_hausnr" CONTENT="3" HPOS="992" VPOS="2026" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e86_nachname" HPOS="992" VPOS="2026" WIDTH="94" HEIGHT="49">
+          <String ID="s_e86_nachname" CONTENT="Kelle" HPOS="992" VPOS="2026" WIDTH="94" HEIGHT="49" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e86_vorname" HPOS="1097" VPOS="2028" WIDTH="143" HEIGHT="50">
+          <String ID="s_e86_vorname" CONTENT="Heinrich" HPOS="1097" VPOS="2028" WIDTH="143" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e86_beruf" HPOS="1254" VPOS="2029" WIDTH="232" HEIGHT="52">
+          <String ID="s_e86_beruf" CONTENT="Fabrikarbeiter." HPOS="1254" VPOS="2029" WIDTH="232" HEIGHT="52" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_87" TAGREFS="ORT_s_59d9da7780 CERTAINTY_STREET_LEVEL" HPOS="992" VPOS="2066" WIDTH="373" HEIGHT="49">
+        <TextLine ID="e87_ort" HPOS="992" VPOS="2066" WIDTH="1" HEIGHT="49">
+          <String ID="s_e87_ort" CONTENT="Amt Schötmar" HPOS="992" VPOS="2066" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e87_gemeinde" HPOS="992" VPOS="2066" WIDTH="1" HEIGHT="49">
+          <String ID="s_e87_gemeinde" CONTENT="Kahlenberg" HPOS="992" VPOS="2066" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e87_strasse" HPOS="992" VPOS="2066" WIDTH="1" HEIGHT="49">
+          <String ID="s_e87_strasse" CONTENT="Kirchweg" HPOS="992" VPOS="2066" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e87_hausnr" HPOS="992" VPOS="2066" WIDTH="1" HEIGHT="49">
+          <String ID="s_e87_hausnr" CONTENT="3" HPOS="992" VPOS="2066" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e87_nachname" HPOS="992" VPOS="2067" WIDTH="95" HEIGHT="47">
+          <String ID="s_e87_nachname" CONTENT="Kelle" HPOS="992" VPOS="2067" WIDTH="95" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e87_vorname" HPOS="1100" VPOS="2066" WIDTH="164" HEIGHT="49">
+          <String ID="s_e87_vorname" CONTENT="Henriette" HPOS="1100" VPOS="2066" WIDTH="164" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e87_beruf" HPOS="1277" VPOS="2068" WIDTH="88" HEIGHT="44">
+          <String ID="s_e87_beruf" CONTENT="Wwe." HPOS="1277" VPOS="2068" WIDTH="88" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_88" TAGREFS="ORT_h_367fb5ea98 CERTAINTY_HOUSE_LEVEL" HPOS="954" VPOS="2101" WIDTH="520" HEIGHT="55">
+        <TextLine ID="e88_ort" HPOS="954" VPOS="2101" WIDTH="1" HEIGHT="53">
+          <String ID="s_e88_ort" CONTENT="Amt Schötmar" HPOS="954" VPOS="2101" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e88_gemeinde" HPOS="954" VPOS="2101" WIDTH="1" HEIGHT="53">
+          <String ID="s_e88_gemeinde" CONTENT="Kahlenberg" HPOS="954" VPOS="2101" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e88_strasse" HPOS="954" VPOS="2101" WIDTH="1" HEIGHT="53">
+          <String ID="s_e88_strasse" CONTENT="Kirchweg" HPOS="954" VPOS="2101" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e88_hausnr" HPOS="954" VPOS="2106" WIDTH="0" HEIGHT="43">
+          <String ID="s_e88_hausnr" CONTENT="4" HPOS="954" VPOS="2106" WIDTH="0" HEIGHT="43" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e88_nachname" HPOS="993" VPOS="2101" WIDTH="170" HEIGHT="53">
+          <String ID="s_e88_nachname" CONTENT="Eichmann" HPOS="993" VPOS="2101" WIDTH="170" HEIGHT="53" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e88_vorname" HPOS="1177" VPOS="2102" WIDTH="82" HEIGHT="53">
+          <String ID="s_e88_vorname" CONTENT="Sal." HPOS="1177" VPOS="2102" WIDTH="82" HEIGHT="53" WC="0.90" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e88_beruf" HPOS="1273" VPOS="2103" WIDTH="201" HEIGHT="53">
+          <String ID="s_e88_beruf" CONTENT="Viehhändler." HPOS="1273" VPOS="2103" WIDTH="201" HEIGHT="53" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_89" TAGREFS="ORT_h_367fb5ea98 CERTAINTY_HOUSE_LEVEL" HPOS="991" VPOS="2140" WIDTH="398" HEIGHT="50">
+        <TextLine ID="e89_ort" HPOS="991" VPOS="2140" WIDTH="1" HEIGHT="47">
+          <String ID="s_e89_ort" CONTENT="Amt Schötmar" HPOS="991" VPOS="2140" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e89_gemeinde" HPOS="991" VPOS="2140" WIDTH="1" HEIGHT="47">
+          <String ID="s_e89_gemeinde" CONTENT="Kahlenberg" HPOS="991" VPOS="2140" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e89_strasse" HPOS="991" VPOS="2140" WIDTH="1" HEIGHT="47">
+          <String ID="s_e89_strasse" CONTENT="Kirchweg" HPOS="991" VPOS="2140" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e89_hausnr" HPOS="991" VPOS="2140" WIDTH="1" HEIGHT="47">
+          <String ID="s_e89_hausnr" CONTENT="4" HPOS="991" VPOS="2140" WIDTH="1" HEIGHT="47" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e89_nachname" HPOS="991" VPOS="2140" WIDTH="169" HEIGHT="47">
+          <String ID="s_e89_nachname" CONTENT="Eichmann" HPOS="991" VPOS="2140" WIDTH="169" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e89_vorname" HPOS="1173" VPOS="2143" WIDTH="115" HEIGHT="43">
+          <String ID="s_e89_vorname" CONTENT="Fannh" HPOS="1173" VPOS="2143" WIDTH="115" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e89_beruf" HPOS="1301" VPOS="2143" WIDTH="88" HEIGHT="47">
+          <String ID="s_e89_beruf" CONTENT="Wwe." HPOS="1301" VPOS="2143" WIDTH="88" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_90" TAGREFS="ORT_s_1996bc16af CERTAINTY_STREET_LEVEL" HPOS="953" VPOS="2176" WIDTH="609" HEIGHT="57">
+        <TextLine ID="e90_ort" HPOS="953" VPOS="2176" WIDTH="1" HEIGHT="55">
+          <String ID="s_e90_ort" CONTENT="Amt Schötmar" HPOS="953" VPOS="2176" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e90_gemeinde" HPOS="953" VPOS="2176" WIDTH="1" HEIGHT="55">
+          <String ID="s_e90_gemeinde" CONTENT="Kahlenberg" HPOS="953" VPOS="2176" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e90_strasse" HPOS="953" VPOS="2176" WIDTH="1" HEIGHT="55">
+          <String ID="s_e90_strasse" CONTENT="Kirchweg" HPOS="953" VPOS="2176" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e90_hausnr" HPOS="953" VPOS="2180" WIDTH="0" HEIGHT="42">
+          <String ID="s_e90_hausnr" CONTENT="5" HPOS="953" VPOS="2180" WIDTH="0" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e90_nachname" HPOS="994" VPOS="2176" WIDTH="176" HEIGHT="52">
+          <String ID="s_e90_nachname" CONTENT="Hündersen" HPOS="994" VPOS="2176" WIDTH="176" HEIGHT="52" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e90_vorname" HPOS="1181" VPOS="2177" WIDTH="151" HEIGHT="52">
+          <String ID="s_e90_vorname" CONTENT="Wilhelm" HPOS="1181" VPOS="2177" WIDTH="151" HEIGHT="52" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e90_beruf" HPOS="1346" VPOS="2178" WIDTH="216" HEIGHT="55">
+          <String ID="s_e90_beruf" CONTENT="Malermeister." HPOS="1346" VPOS="2178" WIDTH="216" HEIGHT="55" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_91" TAGREFS="ORT_s_1996bc16af CERTAINTY_STREET_LEVEL" HPOS="989" VPOS="2215" WIDTH="477" HEIGHT="51">
+        <TextLine ID="e91_ort" HPOS="989" VPOS="2215" WIDTH="1" HEIGHT="49">
+          <String ID="s_e91_ort" CONTENT="Amt Schötmar" HPOS="989" VPOS="2215" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e91_gemeinde" HPOS="989" VPOS="2215" WIDTH="1" HEIGHT="49">
+          <String ID="s_e91_gemeinde" CONTENT="Kahlenberg" HPOS="989" VPOS="2215" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e91_strasse" HPOS="989" VPOS="2215" WIDTH="1" HEIGHT="49">
+          <String ID="s_e91_strasse" CONTENT="Kirchweg" HPOS="989" VPOS="2215" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e91_hausnr" HPOS="989" VPOS="2215" WIDTH="1" HEIGHT="49">
+          <String ID="s_e91_hausnr" CONTENT="5" HPOS="989" VPOS="2215" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e91_nachname" HPOS="989" VPOS="2215" WIDTH="127" HEIGHT="47">
+          <String ID="s_e91_nachname" CONTENT="Walter" HPOS="989" VPOS="2215" WIDTH="127" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e91_vorname" HPOS="1129" VPOS="2215" WIDTH="91" HEIGHT="48">
+          <String ID="s_e91_vorname" CONTENT="Otto" HPOS="1129" VPOS="2215" WIDTH="91" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e91_beruf" HPOS="1230" VPOS="2217" WIDTH="236" HEIGHT="49">
+          <String ID="s_e91_beruf" CONTENT="Sattlermeister." HPOS="1230" VPOS="2217" WIDTH="236" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_92" TAGREFS="ORT_h_b57cb5fc68 CERTAINTY_HOUSE_LEVEL" HPOS="956" VPOS="2252" WIDTH="687" HEIGHT="57">
+        <TextLine ID="e92_ort" HPOS="956" VPOS="2252" WIDTH="1" HEIGHT="54">
+          <String ID="s_e92_ort" CONTENT="Amt Schötmar" HPOS="956" VPOS="2252" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e92_gemeinde" HPOS="956" VPOS="2252" WIDTH="1" HEIGHT="54">
+          <String ID="s_e92_gemeinde" CONTENT="Kahlenberg" HPOS="956" VPOS="2252" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e92_strasse" HPOS="956" VPOS="2252" WIDTH="1" HEIGHT="54">
+          <String ID="s_e92_strasse" CONTENT="Kirchweg" HPOS="956" VPOS="2252" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e92_hausnr" HPOS="956" VPOS="2252" WIDTH="0" HEIGHT="41">
+          <String ID="s_e92_hausnr" CONTENT="6" HPOS="956" VPOS="2252" WIDTH="0" HEIGHT="41" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e92_nachname" HPOS="994" VPOS="2255" WIDTH="129" HEIGHT="47">
+          <String ID="s_e92_nachname" CONTENT="Quent" HPOS="994" VPOS="2255" WIDTH="129" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e92_vorname" HPOS="1137" VPOS="2253" WIDTH="132" HEIGHT="50">
+          <String ID="s_e92_vorname" CONTENT="Emilie" HPOS="1137" VPOS="2253" WIDTH="132" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e92_beruf" HPOS="1283" VPOS="2255" WIDTH="360" HEIGHT="54">
+          <String ID="s_e92_beruf" CONTENT="Wwe., Kolonialwhdlg." HPOS="1283" VPOS="2255" WIDTH="360" HEIGHT="54" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_93" TAGREFS="ORT_h_b57cb5fc68 CERTAINTY_HOUSE_LEVEL" HPOS="988" VPOS="2290" WIDTH="552" HEIGHT="53">
+        <TextLine ID="e93_ort" HPOS="988" VPOS="2290" WIDTH="1" HEIGHT="51">
+          <String ID="s_e93_ort" CONTENT="Amt Schötmar" HPOS="988" VPOS="2290" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e93_gemeinde" HPOS="988" VPOS="2290" WIDTH="1" HEIGHT="51">
+          <String ID="s_e93_gemeinde" CONTENT="Kahlenberg" HPOS="988" VPOS="2290" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e93_strasse" HPOS="988" VPOS="2290" WIDTH="1" HEIGHT="51">
+          <String ID="s_e93_strasse" CONTENT="Kirchweg" HPOS="988" VPOS="2290" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e93_hausnr" HPOS="988" VPOS="2290" WIDTH="1" HEIGHT="51">
+          <String ID="s_e93_hausnr" CONTENT="6" HPOS="988" VPOS="2290" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e93_nachname" HPOS="988" VPOS="2291" WIDTH="113" HEIGHT="48">
+          <String ID="s_e93_nachname" CONTENT="Kracht" HPOS="988" VPOS="2291" WIDTH="113" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e93_vorname" HPOS="1114" VPOS="2290" WIDTH="161" HEIGHT="49">
+          <String ID="s_e93_vorname" CONTENT="Hermann" HPOS="1114" VPOS="2290" WIDTH="161" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e93_beruf" HPOS="1289" VPOS="2292" WIDTH="251" HEIGHT="51">
+          <String ID="s_e93_beruf" CONTENT="Schlossermeister." HPOS="1289" VPOS="2292" WIDTH="251" HEIGHT="51" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_94" TAGREFS="ORT_h_b57cb5fc68 CERTAINTY_HOUSE_LEVEL" HPOS="986" VPOS="2328" WIDTH="552" HEIGHT="51">
+        <TextLine ID="e94_ort" HPOS="986" VPOS="2328" WIDTH="1" HEIGHT="47">
+          <String ID="s_e94_ort" CONTENT="Amt Schötmar" HPOS="986" VPOS="2328" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e94_gemeinde" HPOS="986" VPOS="2328" WIDTH="1" HEIGHT="47">
+          <String ID="s_e94_gemeinde" CONTENT="Kahlenberg" HPOS="986" VPOS="2328" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e94_strasse" HPOS="986" VPOS="2328" WIDTH="1" HEIGHT="47">
+          <String ID="s_e94_strasse" CONTENT="Kirchweg" HPOS="986" VPOS="2328" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e94_hausnr" HPOS="986" VPOS="2328" WIDTH="1" HEIGHT="47">
+          <String ID="s_e94_hausnr" CONTENT="6" HPOS="986" VPOS="2328" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e94_nachname" HPOS="986" VPOS="2328" WIDTH="99" HEIGHT="47">
+          <String ID="s_e94_nachname" CONTENT="Pape" HPOS="986" VPOS="2328" WIDTH="99" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e94_vorname" HPOS="1099" VPOS="2332" WIDTH="160" HEIGHT="47">
+          <String ID="s_e94_vorname" CONTENT="Hermann" HPOS="1099" VPOS="2332" WIDTH="160" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e94_beruf" HPOS="1269" VPOS="2331" WIDTH="269" HEIGHT="47">
+          <String ID="s_e94_beruf" CONTENT="Schneidermeister." HPOS="1269" VPOS="2331" WIDTH="269" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_95" TAGREFS="ORT_h_9adf39505a CERTAINTY_HOUSE_LEVEL" HPOS="953" VPOS="2365" WIDTH="458" HEIGHT="47">
+        <TextLine ID="e95_ort" HPOS="953" VPOS="2365" WIDTH="1" HEIGHT="47">
+          <String ID="s_e95_ort" CONTENT="Amt Schötmar" HPOS="953" VPOS="2365" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e95_gemeinde" HPOS="953" VPOS="2365" WIDTH="1" HEIGHT="47">
+          <String ID="s_e95_gemeinde" CONTENT="Kahlenberg" HPOS="953" VPOS="2365" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e95_strasse" HPOS="953" VPOS="2365" WIDTH="1" HEIGHT="47">
+          <String ID="s_e95_strasse" CONTENT="Kirchweg" HPOS="953" VPOS="2365" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e95_hausnr" HPOS="953" VPOS="2365" WIDTH="3" HEIGHT="47">
+          <String ID="s_e95_hausnr" CONTENT="7" HPOS="953" VPOS="2365" WIDTH="3" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e95_nachname" HPOS="992" VPOS="2365" WIDTH="138" HEIGHT="47">
+          <String ID="s_e95_nachname" CONTENT="Bödeker" HPOS="992" VPOS="2365" WIDTH="138" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e95_vorname" HPOS="1143" VPOS="2367" WIDTH="167" HEIGHT="45">
+          <String ID="s_e95_vorname" CONTENT="Friederike" HPOS="1143" VPOS="2367" WIDTH="167" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e95_beruf" HPOS="1327" VPOS="2371" WIDTH="84" HEIGHT="41">
+          <String ID="s_e95_beruf" CONTENT="Wwe." HPOS="1327" VPOS="2371" WIDTH="84" HEIGHT="41" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      </PrintSpace>
+    </Page>
+  </Layout>
+</alto>

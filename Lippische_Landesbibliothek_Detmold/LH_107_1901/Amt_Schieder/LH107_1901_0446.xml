@@ -1,0 +1,2207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alto xmlns="http://www.loc.gov/standards/alto/ns-v4#"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v4# http://www.loc.gov/standards/alto/v4/alto-4-2.xsd">
+  <Description>
+    <MeasurementUnit>pixel</MeasurementUnit>
+    <sourceImageInformation>
+      <fileName>https://s2w.hbz-nrw.de/download/webcache/0/985368</fileName>
+    </sourceImageInformation>
+    <Processing ID="P1">
+      <processingCategory>contentGeneration</processingCategory>
+      <processingAgency>Nils Lüpke</processingAgency>
+      <processingStepDescription>Satzspiegel automatisch erkannt, Fraktur durch Kraken gelesen (hausliste), Korrektur gegen den Band</processingStepDescription>
+      <processingStepSettings>Engine: Kraken (austriannewspapers)</processingStepSettings>
+      <processingSoftware>
+        <softwareCreator>Nils Lüpke</softwareCreator>
+        <softwareName>ahnenforschung-owl.nilsluepke.de</softwareName>
+        <softwareVersion>Kraken</softwareVersion>
+        <applicationDescription>ahnenforschung-owl.nilsluepke.de</applicationDescription>
+      </processingSoftware>
+    </Processing>
+  </Description>
+  <Tags>
+    <OtherTag ID="SP_ort" TYPE="column" LABEL="Ort"/>
+    <OtherTag ID="SP_gemeinde" TYPE="column" LABEL="Gemeinde"/>
+    <OtherTag ID="SP_hausnr" TYPE="column" LABEL="Haus-Nr."/>
+    <OtherTag ID="SP_ortsteil" TYPE="column" LABEL="Ortsteil"/>
+    <OtherTag ID="SP_eigentuemer" TYPE="column" LABEL="Eigentümer"/>
+    <OtherTag ID="SP_nachname" TYPE="column" LABEL="Name"/>
+    <OtherTag ID="SP_vorname" TYPE="column" LABEL="Vorname"/>
+    <OtherTag ID="SP_beruf" TYPE="column" LABEL="Stand oder Gewerbe"/>
+    <OtherTag ID="SP_zusatz" TYPE="column" LABEL="Zusatz"/>
+    <OtherTag ID="SP_text" TYPE="column" LABEL="Text"/>
+  </Tags>
+  <Layout>
+    <Page ID="seite_446" PRINTED_IMG_NR="436" PHYSICAL_IMG_NR="446" WIDTH="2314" HEIGHT="3060"
+          ACCURACY="99.4">
+      <PrintSpace HPOS="0" VPOS="0" WIDTH="2314" HEIGHT="3060">
+      <TextBlock ID="eintrag_0" HPOS="728" VPOS="374" WIDTH="433" HEIGHT="53">
+        <TextLine ID="e0_ort" HPOS="728" VPOS="374" WIDTH="1" HEIGHT="50">
+          <String ID="s_e0_ort" CONTENT="Amt Schieder" HPOS="728" VPOS="374" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e0_gemeinde" HPOS="728" VPOS="374" WIDTH="1" HEIGHT="50">
+          <String ID="s_e0_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="728" VPOS="374" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e0_hausnr" HPOS="728" VPOS="379" WIDTH="0" HEIGHT="36">
+          <String ID="s_e0_hausnr" CONTENT="4" HPOS="728" VPOS="379" WIDTH="0" HEIGHT="36" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e0_nachname" HPOS="762" VPOS="374" WIDTH="114" HEIGHT="47">
+          <String ID="s_e0_nachname" CONTENT="Ehlert" HPOS="762" VPOS="374" WIDTH="114" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e0_vorname" HPOS="889" VPOS="375" WIDTH="88" HEIGHT="50">
+          <String ID="s_e0_vorname" CONTENT="Fritz" HPOS="889" VPOS="375" WIDTH="88" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e0_beruf" HPOS="991" VPOS="377" WIDTH="170" HEIGHT="50">
+          <String ID="s_e0_beruf" CONTENT="Landwirth." HPOS="991" VPOS="377" WIDTH="170" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_1" HPOS="727" VPOS="413" WIDTH="528" HEIGHT="51">
+        <TextLine ID="e1_ort" HPOS="727" VPOS="413" WIDTH="1" HEIGHT="48">
+          <String ID="s_e1_ort" CONTENT="Amt Schieder" HPOS="727" VPOS="413" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e1_gemeinde" HPOS="727" VPOS="413" WIDTH="1" HEIGHT="48">
+          <String ID="s_e1_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="727" VPOS="413" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e1_hausnr" HPOS="727" VPOS="415" WIDTH="4" HEIGHT="40">
+          <String ID="s_e1_hausnr" CONTENT="5" HPOS="727" VPOS="415" WIDTH="4" HEIGHT="40" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e1_nachname" HPOS="763" VPOS="413" WIDTH="212" HEIGHT="48">
+          <String ID="s_e1_nachname" CONTENT="Jakobsmeier" HPOS="763" VPOS="413" WIDTH="212" HEIGHT="48" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e1_vorname" HPOS="988" VPOS="415" WIDTH="86" HEIGHT="46">
+          <String ID="s_e1_vorname" CONTENT="Fritz" HPOS="988" VPOS="415" WIDTH="86" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e1_beruf" HPOS="1085" VPOS="417" WIDTH="170" HEIGHT="47">
+          <String ID="s_e1_beruf" CONTENT="Landwirth." HPOS="1085" VPOS="417" WIDTH="170" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_2" HPOS="724" VPOS="448" WIDTH="508" HEIGHT="51">
+        <TextLine ID="e2_ort" HPOS="724" VPOS="448" WIDTH="1" HEIGHT="49">
+          <String ID="s_e2_ort" CONTENT="Amt Schieder" HPOS="724" VPOS="448" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e2_gemeinde" HPOS="724" VPOS="448" WIDTH="1" HEIGHT="49">
+          <String ID="s_e2_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="724" VPOS="448" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e2_hausnr" HPOS="724" VPOS="455" WIDTH="4" HEIGHT="29">
+          <String ID="s_e2_hausnr" CONTENT="5" HPOS="724" VPOS="455" WIDTH="4" HEIGHT="29" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e2_nachname" HPOS="762" VPOS="448" WIDTH="193" HEIGHT="49">
+          <String ID="s_e2_nachname" CONTENT="Osterkrüger" HPOS="762" VPOS="448" WIDTH="193" HEIGHT="49" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e2_vorname" HPOS="967" VPOS="451" WIDTH="139" HEIGHT="48">
+          <String ID="s_e2_vorname" CONTENT="Heinrich" HPOS="967" VPOS="451" WIDTH="139" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e2_beruf" HPOS="1122" VPOS="451" WIDTH="110" HEIGHT="46">
+          <String ID="s_e2_beruf" CONTENT="Knecht." HPOS="1122" VPOS="451" WIDTH="110" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_3" HPOS="764" VPOS="484" WIDTH="522" HEIGHT="53">
+        <TextLine ID="e3_ort" HPOS="764" VPOS="484" WIDTH="1" HEIGHT="50">
+          <String ID="s_e3_ort" CONTENT="Amt Schieder" HPOS="764" VPOS="484" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e3_gemeinde" HPOS="764" VPOS="484" WIDTH="1" HEIGHT="50">
+          <String ID="s_e3_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="764" VPOS="484" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e3_hausnr" HPOS="764" VPOS="484" WIDTH="1" HEIGHT="50">
+          <String ID="s_e3_hausnr" CONTENT="5" HPOS="764" VPOS="484" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e3_nachname" HPOS="764" VPOS="484" WIDTH="150" HEIGHT="50">
+          <String ID="s_e3_nachname" CONTENT="Schröder" HPOS="764" VPOS="484" WIDTH="150" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e3_vorname" HPOS="928" VPOS="485" WIDTH="150" HEIGHT="49">
+          <String ID="s_e3_vorname" CONTENT="Wilhelm" HPOS="928" VPOS="485" WIDTH="150" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e3_beruf" HPOS="1091" VPOS="488" WIDTH="195" HEIGHT="49">
+          <String ID="s_e3_beruf" CONTENT="Wegarbeiter." HPOS="1091" VPOS="488" WIDTH="195" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_4" HPOS="725" VPOS="520" WIDTH="457" HEIGHT="53">
+        <TextLine ID="e4_ort" HPOS="725" VPOS="520" WIDTH="1" HEIGHT="49">
+          <String ID="s_e4_ort" CONTENT="Amt Schieder" HPOS="725" VPOS="520" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e4_gemeinde" HPOS="725" VPOS="520" WIDTH="1" HEIGHT="49">
+          <String ID="s_e4_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="725" VPOS="520" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e4_hausnr" HPOS="725" VPOS="520" WIDTH="1" HEIGHT="43">
+          <String ID="s_e4_hausnr" CONTENT="6" HPOS="725" VPOS="520" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e4_nachname" HPOS="764" VPOS="522" WIDTH="96" HEIGHT="46">
+          <String ID="s_e4_nachname" CONTENT="Falke" HPOS="764" VPOS="522" WIDTH="96" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e4_vorname" HPOS="872" VPOS="522" WIDTH="122" HEIGHT="49">
+          <String ID="s_e4_vorname" CONTENT="August" HPOS="872" VPOS="522" WIDTH="122" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e4_beruf" HPOS="1007" VPOS="525" WIDTH="175" HEIGHT="48">
+          <String ID="s_e4_beruf" CONTENT="Landwirth." HPOS="1007" VPOS="525" WIDTH="175" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_5" HPOS="734" VPOS="558" WIDTH="510" HEIGHT="49">
+        <TextLine ID="e5_ort" HPOS="734" VPOS="558" WIDTH="1" HEIGHT="49">
+          <String ID="s_e5_ort" CONTENT="Amt Schieder" HPOS="734" VPOS="558" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e5_gemeinde" HPOS="734" VPOS="558" WIDTH="1" HEIGHT="49">
+          <String ID="s_e5_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="734" VPOS="558" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e5_hausnr" HPOS="734" VPOS="571" WIDTH="4" HEIGHT="28">
+          <String ID="s_e5_hausnr" CONTENT="6" HPOS="734" VPOS="571" WIDTH="4" HEIGHT="28" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e5_nachname" HPOS="763" VPOS="558" WIDTH="236" HEIGHT="49">
+          <String ID="s_e5_nachname" CONTENT="Simonsmeier" HPOS="763" VPOS="558" WIDTH="236" HEIGHT="49" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e5_vorname" HPOS="1011" VPOS="561" WIDTH="102" HEIGHT="46">
+          <String ID="s_e5_vorname" CONTENT="Ernst" HPOS="1011" VPOS="561" WIDTH="102" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e5_beruf" HPOS="1128" VPOS="563" WIDTH="116" HEIGHT="43">
+          <String ID="s_e5_beruf" CONTENT="Ziegler." HPOS="1128" VPOS="563" WIDTH="116" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_6" HPOS="726" VPOS="592" WIDTH="506" HEIGHT="52">
+        <TextLine ID="e6_ort" HPOS="726" VPOS="592" WIDTH="1" HEIGHT="50">
+          <String ID="s_e6_ort" CONTENT="Amt Schieder" HPOS="726" VPOS="592" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e6_gemeinde" HPOS="726" VPOS="592" WIDTH="1" HEIGHT="50">
+          <String ID="s_e6_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="726" VPOS="592" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e6_hausnr" HPOS="726" VPOS="595" WIDTH="3" HEIGHT="38">
+          <String ID="s_e6_hausnr" CONTENT="7" HPOS="726" VPOS="595" WIDTH="3" HEIGHT="38" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e6_nachname" HPOS="764" VPOS="592" WIDTH="183" HEIGHT="50">
+          <String ID="s_e6_nachname" CONTENT="Niedertopp" HPOS="764" VPOS="592" WIDTH="183" HEIGHT="50" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e6_vorname" HPOS="960" VPOS="596" WIDTH="86" HEIGHT="47">
+          <String ID="s_e6_vorname" CONTENT="Fritz" HPOS="960" VPOS="596" WIDTH="86" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e6_beruf" HPOS="1063" VPOS="598" WIDTH="169" HEIGHT="46">
+          <String ID="s_e6_beruf" CONTENT="Landwirth." HPOS="1063" VPOS="598" WIDTH="169" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_7" HPOS="721" VPOS="631" WIDTH="492" HEIGHT="51">
+        <TextLine ID="e7_ort" HPOS="721" VPOS="631" WIDTH="1" HEIGHT="48">
+          <String ID="s_e7_ort" CONTENT="Amt Schieder" HPOS="721" VPOS="631" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e7_gemeinde" HPOS="721" VPOS="631" WIDTH="1" HEIGHT="48">
+          <String ID="s_e7_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="721" VPOS="631" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e7_hausnr" HPOS="721" VPOS="640" WIDTH="6" HEIGHT="31">
+          <String ID="s_e7_hausnr" CONTENT="7" HPOS="721" VPOS="640" WIDTH="6" HEIGHT="31" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e7_nachname" HPOS="761" VPOS="631" WIDTH="198" HEIGHT="46">
+          <String ID="s_e7_nachname" CONTENT="Herdemeier" HPOS="761" VPOS="631" WIDTH="198" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e7_vorname" HPOS="972" VPOS="633" WIDTH="111" HEIGHT="46">
+          <String ID="s_e7_vorname" CONTENT="Herm." HPOS="972" VPOS="633" WIDTH="111" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e7_beruf" HPOS="1096" VPOS="634" WIDTH="117" HEIGHT="48">
+          <String ID="s_e7_beruf" CONTENT="Ziegler." HPOS="1096" VPOS="634" WIDTH="117" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_8" HPOS="728" VPOS="665" WIDTH="522" HEIGHT="83">
+        <TextLine ID="e8_ort" HPOS="728" VPOS="665" WIDTH="1" HEIGHT="54">
+          <String ID="s_e8_ort" CONTENT="Amt Schieder" HPOS="728" VPOS="665" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e8_gemeinde" HPOS="728" VPOS="665" WIDTH="1" HEIGHT="54">
+          <String ID="s_e8_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="728" VPOS="665" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e8_hausnr" HPOS="728" VPOS="667" WIDTH="0" HEIGHT="47">
+          <String ID="s_e8_hausnr" CONTENT="8" HPOS="728" VPOS="667" WIDTH="0" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e8_nachname" HPOS="767" VPOS="665" WIDTH="176" HEIGHT="53">
+          <String ID="s_e8_nachname" CONTENT="Diekmann" HPOS="767" VPOS="665" WIDTH="176" HEIGHT="53" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e8_vorname" HPOS="957" VPOS="667" WIDTH="91" HEIGHT="54">
+          <String ID="s_e8_vorname" CONTENT="Fritz" HPOS="957" VPOS="667" WIDTH="91" HEIGHT="54" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e8_beruf" HPOS="1063" VPOS="669" WIDTH="187" HEIGHT="51">
+          <String ID="s_e8_beruf" CONTENT="Kaufmann." HPOS="1063" VPOS="669" WIDTH="187" HEIGHT="51" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e8_zusatz" HPOS="807" VPOS="706" WIDTH="170" HEIGHT="42">
+          <String ID="s_e8_zusatz" CONTENT="Siehe Inserat." HPOS="807" VPOS="706" WIDTH="170" HEIGHT="42" WC="1.00" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_9" HPOS="727" VPOS="735" WIDTH="470" HEIGHT="52">
+        <TextLine ID="e9_ort" HPOS="727" VPOS="735" WIDTH="1" HEIGHT="50">
+          <String ID="s_e9_ort" CONTENT="Amt Schieder" HPOS="727" VPOS="735" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e9_gemeinde" HPOS="727" VPOS="735" WIDTH="1" HEIGHT="50">
+          <String ID="s_e9_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="727" VPOS="735" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e9_hausnr" HPOS="727" VPOS="737" WIDTH="0" HEIGHT="40">
+          <String ID="s_e9_hausnr" CONTENT="9" HPOS="727" VPOS="737" WIDTH="0" HEIGHT="40" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e9_nachname" HPOS="764" VPOS="735" WIDTH="131" HEIGHT="50">
+          <String ID="s_e9_nachname" CONTENT="Schäfer" HPOS="764" VPOS="735" WIDTH="131" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e9_vorname" HPOS="912" VPOS="737" WIDTH="98" HEIGHT="49">
+          <String ID="s_e9_vorname" CONTENT="Ernst" HPOS="912" VPOS="737" WIDTH="98" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e9_beruf" HPOS="1023" VPOS="737" WIDTH="174" HEIGHT="50">
+          <String ID="s_e9_beruf" CONTENT="Landwirth." HPOS="1023" VPOS="737" WIDTH="174" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_10" HPOS="708" VPOS="774" WIDTH="407" HEIGHT="48">
+        <TextLine ID="e10_ort" HPOS="708" VPOS="774" WIDTH="1" HEIGHT="48">
+          <String ID="s_e10_ort" CONTENT="Amt Schieder" HPOS="708" VPOS="774" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e10_gemeinde" HPOS="708" VPOS="774" WIDTH="1" HEIGHT="48">
+          <String ID="s_e10_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="708" VPOS="774" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e10_hausnr" HPOS="708" VPOS="774" WIDTH="19" HEIGHT="41">
+          <String ID="s_e10_hausnr" CONTENT="10" HPOS="708" VPOS="774" WIDTH="19" HEIGHT="41" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e10_nachname" HPOS="763" VPOS="774" WIDTH="122" HEIGHT="48">
+          <String ID="s_e10_nachname" CONTENT="Tigges" HPOS="763" VPOS="774" WIDTH="122" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e10_vorname" HPOS="895" VPOS="775" WIDTH="126" HEIGHT="47">
+          <String ID="s_e10_vorname" CONTENT="Sophie" HPOS="895" VPOS="775" WIDTH="126" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e10_beruf" HPOS="1033" VPOS="776" WIDTH="82" HEIGHT="43">
+          <String ID="s_e10_beruf" CONTENT="Wwe." HPOS="1033" VPOS="776" WIDTH="82" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_11" HPOS="760" VPOS="811" WIDTH="467" HEIGHT="44">
+        <TextLine ID="e11_ort" HPOS="760" VPOS="811" WIDTH="1" HEIGHT="43">
+          <String ID="s_e11_ort" CONTENT="Amt Schieder" HPOS="760" VPOS="811" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e11_gemeinde" HPOS="760" VPOS="811" WIDTH="1" HEIGHT="43">
+          <String ID="s_e11_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="760" VPOS="811" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e11_hausnr" HPOS="760" VPOS="811" WIDTH="1" HEIGHT="43">
+          <String ID="s_e11_hausnr" CONTENT="10" HPOS="760" VPOS="811" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e11_nachname" HPOS="760" VPOS="811" WIDTH="186" HEIGHT="43">
+          <String ID="s_e11_nachname" CONTENT="Friedebold" HPOS="760" VPOS="811" WIDTH="186" HEIGHT="43" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e11_vorname" HPOS="959" VPOS="813" WIDTH="146" HEIGHT="42">
+          <String ID="s_e11_vorname" CONTENT="Heinrich" HPOS="959" VPOS="813" WIDTH="146" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e11_beruf" HPOS="1120" VPOS="813" WIDTH="107" HEIGHT="42">
+          <String ID="s_e11_beruf" CONTENT="Knecht." HPOS="1120" VPOS="813" WIDTH="107" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_12" HPOS="763" VPOS="883" WIDTH="519" HEIGHT="46">
+        <TextLine ID="e12_ort" HPOS="763" VPOS="883" WIDTH="1" HEIGHT="46">
+          <String ID="s_e12_ort" CONTENT="Amt Schieder" HPOS="763" VPOS="883" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e12_gemeinde" HPOS="763" VPOS="883" WIDTH="1" HEIGHT="46">
+          <String ID="s_e12_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="763" VPOS="883" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e12_hausnr" HPOS="763" VPOS="883" WIDTH="1" HEIGHT="46">
+          <String ID="s_e12_hausnr" CONTENT="11" HPOS="763" VPOS="883" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e12_eigentuemer" HPOS="763" VPOS="883" WIDTH="1" HEIGHT="46">
+          <String ID="s_e12_eigentuemer" CONTENT="Heinrich Diederichs" HPOS="763" VPOS="883" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e12_nachname" HPOS="763" VPOS="883" WIDTH="230" HEIGHT="46">
+          <String ID="s_e12_nachname" CONTENT="Schlingmann" HPOS="763" VPOS="883" WIDTH="230" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e12_vorname" HPOS="1008" VPOS="885" WIDTH="155" HEIGHT="43">
+          <String ID="s_e12_vorname" CONTENT="Wilhelm" HPOS="1008" VPOS="885" WIDTH="155" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e12_beruf" HPOS="1175" VPOS="887" WIDTH="107" HEIGHT="40">
+          <String ID="s_e12_beruf" CONTENT="Knecht." HPOS="1175" VPOS="887" WIDTH="107" HEIGHT="40" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_13" HPOS="758" VPOS="919" WIDTH="530" HEIGHT="50">
+        <TextLine ID="e13_ort" HPOS="758" VPOS="919" WIDTH="1" HEIGHT="49">
+          <String ID="s_e13_ort" CONTENT="Amt Schieder" HPOS="758" VPOS="919" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e13_gemeinde" HPOS="758" VPOS="919" WIDTH="1" HEIGHT="49">
+          <String ID="s_e13_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="758" VPOS="919" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e13_hausnr" HPOS="758" VPOS="919" WIDTH="1" HEIGHT="49">
+          <String ID="s_e13_hausnr" CONTENT="11" HPOS="758" VPOS="919" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e13_eigentuemer" HPOS="758" VPOS="919" WIDTH="1" HEIGHT="49">
+          <String ID="s_e13_eigentuemer" CONTENT="Heinrich Diederichs" HPOS="758" VPOS="919" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e13_nachname" HPOS="758" VPOS="919" WIDTH="228" HEIGHT="48">
+          <String ID="s_e13_nachname" CONTENT="Schlingmann" HPOS="758" VPOS="919" WIDTH="228" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e13_vorname" HPOS="999" VPOS="920" WIDTH="192" HEIGHT="49">
+          <String ID="s_e13_vorname" CONTENT="Wilhelmine" HPOS="999" VPOS="920" WIDTH="192" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e13_beruf" HPOS="1204" VPOS="923" WIDTH="84" HEIGHT="46">
+          <String ID="s_e13_beruf" CONTENT="Wwe." HPOS="1204" VPOS="923" WIDTH="84" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_14" HPOS="763" VPOS="958" WIDTH="465" HEIGHT="46">
+        <TextLine ID="e14_ort" HPOS="763" VPOS="958" WIDTH="1" HEIGHT="46">
+          <String ID="s_e14_ort" CONTENT="Amt Schieder" HPOS="763" VPOS="958" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e14_gemeinde" HPOS="763" VPOS="958" WIDTH="1" HEIGHT="46">
+          <String ID="s_e14_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="763" VPOS="958" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e14_hausnr" HPOS="763" VPOS="958" WIDTH="1" HEIGHT="46">
+          <String ID="s_e14_hausnr" CONTENT="11" HPOS="763" VPOS="958" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e14_eigentuemer" HPOS="763" VPOS="958" WIDTH="1" HEIGHT="46">
+          <String ID="s_e14_eigentuemer" CONTENT="Heinrich Diederichs" HPOS="763" VPOS="958" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e14_nachname" HPOS="763" VPOS="958" WIDTH="234" HEIGHT="45">
+          <String ID="s_e14_nachname" CONTENT="Simonsmeier" HPOS="763" VPOS="958" WIDTH="234" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e14_vorname" HPOS="1009" VPOS="958" WIDTH="88" HEIGHT="46">
+          <String ID="s_e14_vorname" CONTENT="Fritz" HPOS="1009" VPOS="958" WIDTH="88" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e14_beruf" HPOS="1113" VPOS="959" WIDTH="115" HEIGHT="45">
+          <String ID="s_e14_beruf" CONTENT="Ziegler." HPOS="1113" VPOS="959" WIDTH="115" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_15" HPOS="708" VPOS="990" WIDTH="474" HEIGHT="44">
+        <TextLine ID="e15_ort" HPOS="708" VPOS="990" WIDTH="1" HEIGHT="42">
+          <String ID="s_e15_ort" CONTENT="Amt Schieder" HPOS="708" VPOS="990" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e15_gemeinde" HPOS="708" VPOS="990" WIDTH="1" HEIGHT="42">
+          <String ID="s_e15_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="708" VPOS="990" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e15_hausnr" HPOS="708" VPOS="990" WIDTH="18" HEIGHT="42">
+          <String ID="s_e15_hausnr" CONTENT="12" HPOS="708" VPOS="990" WIDTH="18" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e15_nachname" HPOS="763" VPOS="990" WIDTH="130" HEIGHT="42">
+          <String ID="s_e15_nachname" CONTENT="Trachte" HPOS="763" VPOS="990" WIDTH="130" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e15_vorname" HPOS="904" VPOS="991" WIDTH="156" HEIGHT="42">
+          <String ID="s_e15_vorname" CONTENT="Friedrich" HPOS="904" VPOS="991" WIDTH="156" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e15_beruf" HPOS="1075" VPOS="994" WIDTH="107" HEIGHT="40">
+          <String ID="s_e15_beruf" CONTENT="Maler." HPOS="1075" VPOS="994" WIDTH="107" HEIGHT="40" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_16" HPOS="761" VPOS="1027" WIDTH="441" HEIGHT="48">
+        <TextLine ID="e16_ort" HPOS="761" VPOS="1027" WIDTH="1" HEIGHT="48">
+          <String ID="s_e16_ort" CONTENT="Amt Schieder" HPOS="761" VPOS="1027" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e16_gemeinde" HPOS="761" VPOS="1027" WIDTH="1" HEIGHT="48">
+          <String ID="s_e16_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="761" VPOS="1027" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e16_hausnr" HPOS="761" VPOS="1027" WIDTH="1" HEIGHT="48">
+          <String ID="s_e16_hausnr" CONTENT="12" HPOS="761" VPOS="1027" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e16_nachname" HPOS="761" VPOS="1027" WIDTH="160" HEIGHT="48">
+          <String ID="s_e16_nachname" CONTENT="Haberbeck" HPOS="761" VPOS="1027" WIDTH="160" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e16_vorname" HPOS="934" VPOS="1027" WIDTH="170" HEIGHT="48">
+          <String ID="s_e16_vorname" CONTENT="Friederike" HPOS="934" VPOS="1027" WIDTH="170" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e16_beruf" HPOS="1116" VPOS="1032" WIDTH="86" HEIGHT="43">
+          <String ID="s_e16_beruf" CONTENT="Wwe." HPOS="1116" VPOS="1032" WIDTH="86" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_17" HPOS="760" VPOS="1062" WIDTH="454" HEIGHT="50">
+        <TextLine ID="e17_ort" HPOS="760" VPOS="1062" WIDTH="1" HEIGHT="49">
+          <String ID="s_e17_ort" CONTENT="Amt Schieder" HPOS="760" VPOS="1062" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e17_gemeinde" HPOS="760" VPOS="1062" WIDTH="1" HEIGHT="49">
+          <String ID="s_e17_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="760" VPOS="1062" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e17_hausnr" HPOS="760" VPOS="1062" WIDTH="1" HEIGHT="49">
+          <String ID="s_e17_hausnr" CONTENT="12" HPOS="760" VPOS="1062" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e17_nachname" HPOS="760" VPOS="1062" WIDTH="156" HEIGHT="49">
+          <String ID="s_e17_nachname" CONTENT="Schröder" HPOS="760" VPOS="1062" WIDTH="156" HEIGHT="49" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e17_vorname" HPOS="929" VPOS="1063" WIDTH="150" HEIGHT="49">
+          <String ID="s_e17_vorname" CONTENT="Wilhelm" HPOS="929" VPOS="1063" WIDTH="150" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e17_beruf" HPOS="1092" VPOS="1064" WIDTH="122" HEIGHT="48">
+          <String ID="s_e17_beruf" CONTENT="Ziegler." HPOS="1092" VPOS="1064" WIDTH="122" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_18" HPOS="712" VPOS="1100" WIDTH="590" HEIGHT="47">
+        <TextLine ID="e18_ort" HPOS="712" VPOS="1100" WIDTH="1" HEIGHT="46">
+          <String ID="s_e18_ort" CONTENT="Amt Schieder" HPOS="712" VPOS="1100" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e18_gemeinde" HPOS="712" VPOS="1100" WIDTH="1" HEIGHT="46">
+          <String ID="s_e18_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="712" VPOS="1100" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e18_hausnr" HPOS="712" VPOS="1101" WIDTH="15" HEIGHT="44">
+          <String ID="s_e18_hausnr" CONTENT="13" HPOS="712" VPOS="1101" WIDTH="15" HEIGHT="44" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e18_nachname" HPOS="760" VPOS="1100" WIDTH="165" HEIGHT="46">
+          <String ID="s_e18_nachname" CONTENT="Obertopp" HPOS="760" VPOS="1100" WIDTH="165" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e18_vorname" HPOS="937" VPOS="1101" WIDTH="106" HEIGHT="46">
+          <String ID="s_e18_vorname" CONTENT="Ernst" HPOS="937" VPOS="1101" WIDTH="106" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e18_beruf" HPOS="1056" VPOS="1101" WIDTH="246" HEIGHT="46">
+          <String ID="s_e18_beruf" CONTENT="Zimmermeister." HPOS="1056" VPOS="1101" WIDTH="246" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_19" HPOS="708" VPOS="1135" WIDTH="513" HEIGHT="44">
+        <TextLine ID="e19_ort" HPOS="708" VPOS="1135" WIDTH="1" HEIGHT="42">
+          <String ID="s_e19_ort" CONTENT="Amt Schieder" HPOS="708" VPOS="1135" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e19_gemeinde" HPOS="708" VPOS="1135" WIDTH="1" HEIGHT="42">
+          <String ID="s_e19_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="708" VPOS="1135" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e19_hausnr" HPOS="708" VPOS="1139" WIDTH="22" HEIGHT="37">
+          <String ID="s_e19_hausnr" CONTENT="14" HPOS="708" VPOS="1139" WIDTH="22" HEIGHT="37" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e19_nachname" HPOS="761" VPOS="1135" WIDTH="97" HEIGHT="42">
+          <String ID="s_e19_nachname" CONTENT="Micke" HPOS="761" VPOS="1135" WIDTH="97" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e19_vorname" HPOS="872" VPOS="1136" WIDTH="161" HEIGHT="42">
+          <String ID="s_e19_vorname" CONTENT="Christoph" HPOS="872" VPOS="1136" WIDTH="161" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e19_beruf" HPOS="1047" VPOS="1137" WIDTH="174" HEIGHT="42">
+          <String ID="s_e19_beruf" CONTENT="Landwirth." HPOS="1047" VPOS="1137" WIDTH="174" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_20" HPOS="708" VPOS="1171" WIDTH="634" HEIGHT="48">
+        <TextLine ID="e20_ort" HPOS="708" VPOS="1171" WIDTH="1" HEIGHT="46">
+          <String ID="s_e20_ort" CONTENT="Amt Schieder" HPOS="708" VPOS="1171" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e20_gemeinde" HPOS="708" VPOS="1171" WIDTH="1" HEIGHT="46">
+          <String ID="s_e20_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="708" VPOS="1171" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e20_hausnr" HPOS="708" VPOS="1175" WIDTH="18" HEIGHT="40">
+          <String ID="s_e20_hausnr" CONTENT="15" HPOS="708" VPOS="1175" WIDTH="18" HEIGHT="40" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e20_nachname" HPOS="760" VPOS="1171" WIDTH="141" HEIGHT="46">
+          <String ID="s_e20_nachname" CONTENT="Nölting" HPOS="760" VPOS="1171" WIDTH="141" HEIGHT="46" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e20_vorname" HPOS="915" VPOS="1171" WIDTH="153" HEIGHT="46">
+          <String ID="s_e20_vorname" CONTENT="Wilhelm" HPOS="915" VPOS="1171" WIDTH="153" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e20_beruf" HPOS="1080" VPOS="1173" WIDTH="262" HEIGHT="46">
+          <String ID="s_e20_beruf" CONTENT="Schmiedemeister." HPOS="1080" VPOS="1173" WIDTH="262" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_21" HPOS="712" VPOS="1210" WIDTH="553" HEIGHT="42">
+        <TextLine ID="e21_ort" HPOS="712" VPOS="1210" WIDTH="1" HEIGHT="42">
+          <String ID="s_e21_ort" CONTENT="Amt Schieder" HPOS="712" VPOS="1210" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e21_gemeinde" HPOS="712" VPOS="1210" WIDTH="1" HEIGHT="42">
+          <String ID="s_e21_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="712" VPOS="1210" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e21_hausnr" HPOS="712" VPOS="1211" WIDTH="11" HEIGHT="38">
+          <String ID="s_e21_hausnr" CONTENT="16" HPOS="712" VPOS="1211" WIDTH="11" HEIGHT="38" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e21_nachname" HPOS="760" VPOS="1210" WIDTH="178" HEIGHT="40">
+          <String ID="s_e21_nachname" CONTENT="Diekmann" HPOS="760" VPOS="1210" WIDTH="178" HEIGHT="40" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e21_vorname" HPOS="949" VPOS="1210" WIDTH="94" HEIGHT="41">
+          <String ID="s_e21_vorname" CONTENT="Karl" HPOS="949" VPOS="1210" WIDTH="94" HEIGHT="41" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e21_beruf" HPOS="1054" VPOS="1210" WIDTH="211" HEIGHT="42">
+          <String ID="s_e21_beruf" CONTENT="Schuhmacher." HPOS="1054" VPOS="1210" WIDTH="211" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_22" HPOS="761" VPOS="1244" WIDTH="540" HEIGHT="52">
+        <TextLine ID="e22_ort" HPOS="761" VPOS="1244" WIDTH="1" HEIGHT="49">
+          <String ID="s_e22_ort" CONTENT="Amt Schieder" HPOS="761" VPOS="1244" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e22_gemeinde" HPOS="761" VPOS="1244" WIDTH="1" HEIGHT="49">
+          <String ID="s_e22_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="761" VPOS="1244" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e22_hausnr" HPOS="761" VPOS="1244" WIDTH="1" HEIGHT="49">
+          <String ID="s_e22_hausnr" CONTENT="16" HPOS="761" VPOS="1244" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e22_nachname" HPOS="761" VPOS="1244" WIDTH="176" HEIGHT="48">
+          <String ID="s_e22_nachname" CONTENT="Diekmann" HPOS="761" VPOS="1244" WIDTH="176" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e22_vorname" HPOS="950" VPOS="1246" WIDTH="126" HEIGHT="48">
+          <String ID="s_e22_vorname" CONTENT="Sophie" HPOS="950" VPOS="1246" WIDTH="126" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e22_beruf" HPOS="1090" VPOS="1247" WIDTH="211" HEIGHT="49">
+          <String ID="s_e22_beruf" CONTENT="Putzmacherin." HPOS="1090" VPOS="1247" WIDTH="211" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_23" HPOS="710" VPOS="1279" WIDTH="406" HEIGHT="48">
+        <TextLine ID="e23_ort" HPOS="710" VPOS="1279" WIDTH="1" HEIGHT="47">
+          <String ID="s_e23_ort" CONTENT="Amt Schieder" HPOS="710" VPOS="1279" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e23_gemeinde" HPOS="710" VPOS="1279" WIDTH="1" HEIGHT="47">
+          <String ID="s_e23_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="710" VPOS="1279" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e23_hausnr" HPOS="710" VPOS="1282" WIDTH="18" HEIGHT="44">
+          <String ID="s_e23_hausnr" CONTENT="17" HPOS="710" VPOS="1282" WIDTH="18" HEIGHT="44" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e23_nachname" HPOS="760" VPOS="1279" WIDTH="110" HEIGHT="43">
+          <String ID="s_e23_nachname" CONTENT="Drifte" HPOS="760" VPOS="1279" WIDTH="110" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e23_vorname" HPOS="884" VPOS="1280" WIDTH="98" HEIGHT="47">
+          <String ID="s_e23_vorname" CONTENT="Ernst" HPOS="884" VPOS="1280" WIDTH="98" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e23_beruf" HPOS="997" VPOS="1282" WIDTH="119" HEIGHT="45">
+          <String ID="s_e23_beruf" CONTENT="Ziegler." HPOS="997" VPOS="1282" WIDTH="119" HEIGHT="45" WC="0.80" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_24" HPOS="710" VPOS="1315" WIDTH="511" HEIGHT="46">
+        <TextLine ID="e24_ort" HPOS="710" VPOS="1315" WIDTH="1" HEIGHT="45">
+          <String ID="s_e24_ort" CONTENT="Amt Schieder" HPOS="710" VPOS="1315" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e24_gemeinde" HPOS="710" VPOS="1315" WIDTH="1" HEIGHT="45">
+          <String ID="s_e24_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="710" VPOS="1315" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e24_hausnr" HPOS="710" VPOS="1318" WIDTH="13" HEIGHT="42">
+          <String ID="s_e24_hausnr" CONTENT="15" HPOS="710" VPOS="1318" WIDTH="13" HEIGHT="42" WC="0.40" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e24_nachname" HPOS="760" VPOS="1315" WIDTH="70" HEIGHT="45">
+          <String ID="s_e24_nachname" CONTENT="Rey" HPOS="760" VPOS="1315" WIDTH="70" HEIGHT="45" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e24_vorname" HPOS="846" VPOS="1316" WIDTH="148" HEIGHT="45">
+          <String ID="s_e24_vorname" CONTENT="Wilhelm" HPOS="846" VPOS="1316" WIDTH="148" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e24_beruf" HPOS="1007" VPOS="1316" WIDTH="214" HEIGHT="45">
+          <String ID="s_e24_beruf" CONTENT="Ziegelmeister." HPOS="1007" VPOS="1316" WIDTH="214" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_25" HPOS="709" VPOS="1351" WIDTH="426" HEIGHT="48">
+        <TextLine ID="e25_ort" HPOS="709" VPOS="1351" WIDTH="1" HEIGHT="48">
+          <String ID="s_e25_ort" CONTENT="Amt Schieder" HPOS="709" VPOS="1351" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e25_gemeinde" HPOS="709" VPOS="1351" WIDTH="1" HEIGHT="48">
+          <String ID="s_e25_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="709" VPOS="1351" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e25_hausnr" HPOS="709" VPOS="1354" WIDTH="16" HEIGHT="41">
+          <String ID="s_e25_hausnr" CONTENT="19" HPOS="709" VPOS="1354" WIDTH="16" HEIGHT="41" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e25_nachname" HPOS="760" VPOS="1351" WIDTH="106" HEIGHT="48">
+          <String ID="s_e25_nachname" CONTENT="König" HPOS="760" VPOS="1351" WIDTH="106" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e25_vorname" HPOS="880" VPOS="1352" WIDTH="158" HEIGHT="46">
+          <String ID="s_e25_vorname" CONTENT="Dorothee" HPOS="880" VPOS="1352" WIDTH="158" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e25_beruf" HPOS="1050" VPOS="1355" WIDTH="85" HEIGHT="43">
+          <String ID="s_e25_beruf" CONTENT="Wwe." HPOS="1050" VPOS="1355" WIDTH="85" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_26" HPOS="757" VPOS="1389" WIDTH="461" HEIGHT="47">
+        <TextLine ID="e26_ort" HPOS="757" VPOS="1389" WIDTH="1" HEIGHT="46">
+          <String ID="s_e26_ort" CONTENT="Amt Schieder" HPOS="757" VPOS="1389" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e26_gemeinde" HPOS="757" VPOS="1389" WIDTH="1" HEIGHT="46">
+          <String ID="s_e26_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="757" VPOS="1389" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e26_hausnr" HPOS="757" VPOS="1389" WIDTH="1" HEIGHT="46">
+          <String ID="s_e26_hausnr" CONTENT="19" HPOS="757" VPOS="1389" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e26_nachname" HPOS="757" VPOS="1389" WIDTH="109" HEIGHT="46">
+          <String ID="s_e26_nachname" CONTENT="König" HPOS="757" VPOS="1389" WIDTH="109" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e26_vorname" HPOS="882" VPOS="1390" WIDTH="96" HEIGHT="46">
+          <String ID="s_e26_vorname" CONTENT="Ernst" HPOS="882" VPOS="1390" WIDTH="96" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e26_beruf" HPOS="995" VPOS="1390" WIDTH="223" HEIGHT="46">
+          <String ID="s_e26_beruf" CONTENT="Maurerpolier." HPOS="995" VPOS="1390" WIDTH="223" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_27" HPOS="705" VPOS="1423" WIDTH="434" HEIGHT="46">
+        <TextLine ID="e27_ort" HPOS="705" VPOS="1423" WIDTH="1" HEIGHT="46">
+          <String ID="s_e27_ort" CONTENT="Amt Schieder" HPOS="705" VPOS="1423" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e27_gemeinde" HPOS="705" VPOS="1423" WIDTH="1" HEIGHT="46">
+          <String ID="s_e27_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="705" VPOS="1423" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e27_hausnr" HPOS="705" VPOS="1423" WIDTH="18" HEIGHT="43">
+          <String ID="s_e27_hausnr" CONTENT="20" HPOS="705" VPOS="1423" WIDTH="18" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e27_nachname" HPOS="762" VPOS="1423" WIDTH="82" HEIGHT="46">
+          <String ID="s_e27_nachname" CONTENT="Tegt" HPOS="762" VPOS="1423" WIDTH="82" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e27_vorname" HPOS="856" VPOS="1425" WIDTH="148" HEIGHT="44">
+          <String ID="s_e27_vorname" CONTENT="Wilhelm" HPOS="856" VPOS="1425" WIDTH="148" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e27_beruf" HPOS="1017" VPOS="1423" WIDTH="122" HEIGHT="45">
+          <String ID="s_e27_beruf" CONTENT="Ziegler." HPOS="1017" VPOS="1423" WIDTH="122" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_28" HPOS="759" VPOS="1459" WIDTH="649" HEIGHT="50">
+        <TextLine ID="e28_ort" HPOS="759" VPOS="1459" WIDTH="1" HEIGHT="48">
+          <String ID="s_e28_ort" CONTENT="Amt Schieder" HPOS="759" VPOS="1459" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e28_gemeinde" HPOS="759" VPOS="1459" WIDTH="1" HEIGHT="48">
+          <String ID="s_e28_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="759" VPOS="1459" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e28_hausnr" HPOS="759" VPOS="1459" WIDTH="1" HEIGHT="48">
+          <String ID="s_e28_hausnr" CONTENT="20" HPOS="759" VPOS="1459" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e28_nachname" HPOS="759" VPOS="1459" WIDTH="198" HEIGHT="48">
+          <String ID="s_e28_nachname" CONTENT="Tiggemeier" HPOS="759" VPOS="1459" WIDTH="198" HEIGHT="48" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e28_vorname" HPOS="973" VPOS="1462" WIDTH="202" HEIGHT="46">
+          <String ID="s_e28_vorname" CONTENT="Wilhelmine" HPOS="973" VPOS="1462" WIDTH="202" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e28_beruf" HPOS="1191" VPOS="1462" WIDTH="217" HEIGHT="47">
+          <String ID="s_e28_beruf" CONTENT="Tagelöhnerin." HPOS="1191" VPOS="1462" WIDTH="217" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_29" HPOS="762" VPOS="1495" WIDTH="482" HEIGHT="50">
+        <TextLine ID="e29_ort" HPOS="762" VPOS="1495" WIDTH="1" HEIGHT="49">
+          <String ID="s_e29_ort" CONTENT="Amt Schieder" HPOS="762" VPOS="1495" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e29_gemeinde" HPOS="762" VPOS="1495" WIDTH="1" HEIGHT="49">
+          <String ID="s_e29_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="762" VPOS="1495" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e29_hausnr" HPOS="762" VPOS="1495" WIDTH="1" HEIGHT="49">
+          <String ID="s_e29_hausnr" CONTENT="20" HPOS="762" VPOS="1495" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e29_nachname" HPOS="762" VPOS="1497" WIDTH="186" HEIGHT="42">
+          <String ID="s_e29_nachname" CONTENT="Tiggemeier" HPOS="762" VPOS="1497" WIDTH="186" HEIGHT="42" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e29_vorname" HPOS="961" VPOS="1495" WIDTH="148" HEIGHT="49">
+          <String ID="s_e29_vorname" CONTENT="Wilhelm" HPOS="961" VPOS="1495" WIDTH="148" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e29_beruf" HPOS="1122" VPOS="1496" WIDTH="122" HEIGHT="49">
+          <String ID="s_e29_beruf" CONTENT="Ziegler." HPOS="1122" VPOS="1496" WIDTH="122" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_30" HPOS="704" VPOS="1532" WIDTH="578" HEIGHT="43">
+        <TextLine ID="e30_ort" HPOS="704" VPOS="1532" WIDTH="1" HEIGHT="43">
+          <String ID="s_e30_ort" CONTENT="Amt Schieder" HPOS="704" VPOS="1532" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e30_gemeinde" HPOS="704" VPOS="1532" WIDTH="1" HEIGHT="43">
+          <String ID="s_e30_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="704" VPOS="1532" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e30_hausnr" HPOS="704" VPOS="1532" WIDTH="23" HEIGHT="43">
+          <String ID="s_e30_hausnr" CONTENT="21" HPOS="704" VPOS="1532" WIDTH="23" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e30_nachname" HPOS="760" VPOS="1532" WIDTH="114" HEIGHT="43">
+          <String ID="s_e30_nachname" CONTENT="Albert" HPOS="760" VPOS="1532" WIDTH="114" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e30_vorname" HPOS="888" VPOS="1533" WIDTH="168" HEIGHT="42">
+          <String ID="s_e30_vorname" CONTENT="Bernhard" HPOS="888" VPOS="1533" WIDTH="168" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e30_beruf" HPOS="1071" VPOS="1532" WIDTH="211" HEIGHT="43">
+          <String ID="s_e30_beruf" CONTENT="Ziegelmeister." HPOS="1071" VPOS="1532" WIDTH="211" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_31" HPOS="760" VPOS="1568" WIDTH="468" HEIGHT="49">
+        <TextLine ID="e31_ort" HPOS="760" VPOS="1568" WIDTH="1" HEIGHT="49">
+          <String ID="s_e31_ort" CONTENT="Amt Schieder" HPOS="760" VPOS="1568" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e31_gemeinde" HPOS="760" VPOS="1568" WIDTH="1" HEIGHT="49">
+          <String ID="s_e31_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="760" VPOS="1568" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e31_hausnr" HPOS="760" VPOS="1568" WIDTH="1" HEIGHT="49">
+          <String ID="s_e31_hausnr" CONTENT="21" HPOS="760" VPOS="1568" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e31_nachname" HPOS="760" VPOS="1569" WIDTH="113" HEIGHT="43">
+          <String ID="s_e31_nachname" CONTENT="Albert" HPOS="760" VPOS="1569" WIDTH="113" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e31_vorname" HPOS="889" VPOS="1569" WIDTH="113" HEIGHT="46">
+          <String ID="s_e31_vorname" CONTENT="Georg" HPOS="889" VPOS="1569" WIDTH="113" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e31_beruf" HPOS="1016" VPOS="1568" WIDTH="212" HEIGHT="49">
+          <String ID="s_e31_beruf" CONTENT="Ziegelmeister." HPOS="1016" VPOS="1568" WIDTH="212" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_32" HPOS="759" VPOS="1603" WIDTH="422" HEIGHT="49">
+        <TextLine ID="e32_ort" HPOS="759" VPOS="1603" WIDTH="1" HEIGHT="46">
+          <String ID="s_e32_ort" CONTENT="Amt Schieder" HPOS="759" VPOS="1603" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e32_gemeinde" HPOS="759" VPOS="1603" WIDTH="1" HEIGHT="46">
+          <String ID="s_e32_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="759" VPOS="1603" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e32_hausnr" HPOS="759" VPOS="1603" WIDTH="1" HEIGHT="46">
+          <String ID="s_e32_hausnr" CONTENT="21" HPOS="759" VPOS="1603" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e32_nachname" HPOS="759" VPOS="1603" WIDTH="148" HEIGHT="43">
+          <String ID="s_e32_nachname" CONTENT="Prüßner" HPOS="759" VPOS="1603" WIDTH="148" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e32_vorname" HPOS="920" VPOS="1604" WIDTH="126" HEIGHT="46">
+          <String ID="s_e32_vorname" CONTENT="Simon" HPOS="920" VPOS="1604" WIDTH="126" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e32_beruf" HPOS="1059" VPOS="1607" WIDTH="122" HEIGHT="45">
+          <String ID="s_e32_beruf" CONTENT="Ziegler." HPOS="1059" VPOS="1607" WIDTH="122" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_33" HPOS="702" VPOS="1638" WIDTH="631" HEIGHT="54">
+        <TextLine ID="e33_ort" HPOS="702" VPOS="1638" WIDTH="1" HEIGHT="52">
+          <String ID="s_e33_ort" CONTENT="Amt Schieder" HPOS="702" VPOS="1638" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e33_gemeinde" HPOS="702" VPOS="1638" WIDTH="1" HEIGHT="52">
+          <String ID="s_e33_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="702" VPOS="1638" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e33_hausnr" HPOS="702" VPOS="1638" WIDTH="21" HEIGHT="49">
+          <String ID="s_e33_hausnr" CONTENT="22" HPOS="702" VPOS="1638" WIDTH="21" HEIGHT="49" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e33_nachname" HPOS="757" VPOS="1638" WIDTH="87" HEIGHT="51">
+          <String ID="s_e33_nachname" CONTENT="Dur" HPOS="757" VPOS="1638" WIDTH="87" HEIGHT="51" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e33_vorname" HPOS="858" VPOS="1639" WIDTH="142" HEIGHT="51">
+          <String ID="s_e33_vorname" CONTENT="Heinrich" HPOS="858" VPOS="1639" WIDTH="142" HEIGHT="51" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e33_beruf" HPOS="1015" VPOS="1640" WIDTH="318" HEIGHT="52">
+          <String ID="s_e33_beruf" CONTENT="Schuhmachermeister." HPOS="1015" VPOS="1640" WIDTH="318" HEIGHT="52" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_34" HPOS="705" VPOS="1674" WIDTH="344" HEIGHT="49">
+        <TextLine ID="e34_ort" HPOS="705" VPOS="1674" WIDTH="1" HEIGHT="47">
+          <String ID="s_e34_ort" CONTENT="Amt Schieder" HPOS="705" VPOS="1674" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e34_gemeinde" HPOS="705" VPOS="1674" WIDTH="1" HEIGHT="47">
+          <String ID="s_e34_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="705" VPOS="1674" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e34_hausnr" HPOS="705" VPOS="1678" WIDTH="20" HEIGHT="41">
+          <String ID="s_e34_hausnr" CONTENT="23" HPOS="705" VPOS="1678" WIDTH="20" HEIGHT="41" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e34_nachname" HPOS="761" VPOS="1674" WIDTH="103" HEIGHT="46">
+          <String ID="s_e34_nachname" CONTENT="Meier" HPOS="761" VPOS="1674" WIDTH="103" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e34_vorname" HPOS="878" VPOS="1675" WIDTH="83" HEIGHT="47">
+          <String ID="s_e34_vorname" CONTENT="Fritz" HPOS="878" VPOS="1675" WIDTH="83" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e34_beruf" HPOS="974" VPOS="1677" WIDTH="75" HEIGHT="46">
+          <String ID="s_e34_beruf" CONTENT="Hirt." HPOS="974" VPOS="1677" WIDTH="75" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_35" HPOS="758" VPOS="1711" WIDTH="383" HEIGHT="44">
+        <TextLine ID="e35_ort" HPOS="758" VPOS="1711" WIDTH="1" HEIGHT="44">
+          <String ID="s_e35_ort" CONTENT="Amt Schieder" HPOS="758" VPOS="1711" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e35_gemeinde" HPOS="758" VPOS="1711" WIDTH="1" HEIGHT="44">
+          <String ID="s_e35_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="758" VPOS="1711" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e35_hausnr" HPOS="758" VPOS="1711" WIDTH="1" HEIGHT="44">
+          <String ID="s_e35_hausnr" CONTENT="23" HPOS="758" VPOS="1711" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e35_nachname" HPOS="758" VPOS="1711" WIDTH="134" HEIGHT="44">
+          <String ID="s_e35_nachname" CONTENT="Roscius" HPOS="758" VPOS="1711" WIDTH="134" HEIGHT="44" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e35_vorname" HPOS="904" VPOS="1713" WIDTH="111" HEIGHT="42">
+          <String ID="s_e35_vorname" CONTENT="Franz" HPOS="904" VPOS="1713" WIDTH="111" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e35_beruf" HPOS="1031" VPOS="1711" WIDTH="110" HEIGHT="42">
+          <String ID="s_e35_beruf" CONTENT="Knecht." HPOS="1031" VPOS="1711" WIDTH="110" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_36" HPOS="704" VPOS="1746" WIDTH="480" HEIGHT="46">
+        <TextLine ID="e36_ort" HPOS="704" VPOS="1746" WIDTH="1" HEIGHT="46">
+          <String ID="s_e36_ort" CONTENT="Amt Schieder" HPOS="704" VPOS="1746" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e36_gemeinde" HPOS="704" VPOS="1746" WIDTH="1" HEIGHT="46">
+          <String ID="s_e36_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="704" VPOS="1746" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e36_hausnr" HPOS="704" VPOS="1746" WIDTH="18" HEIGHT="46">
+          <String ID="s_e36_hausnr" CONTENT="24" HPOS="704" VPOS="1746" WIDTH="18" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e36_nachname" HPOS="760" VPOS="1747" WIDTH="124" HEIGHT="45">
+          <String ID="s_e36_nachname" CONTENT="Lieneke" HPOS="760" VPOS="1747" WIDTH="124" HEIGHT="45" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e36_vorname" HPOS="900" VPOS="1747" WIDTH="150" HEIGHT="45">
+          <String ID="s_e36_vorname" CONTENT="Wilhelm" HPOS="900" VPOS="1747" WIDTH="150" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e36_beruf" HPOS="1064" VPOS="1747" WIDTH="120" HEIGHT="44">
+          <String ID="s_e36_beruf" CONTENT="Ziegler." HPOS="1064" VPOS="1747" WIDTH="120" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_37" HPOS="703" VPOS="1784" WIDTH="494" HEIGHT="42">
+        <TextLine ID="e37_ort" HPOS="703" VPOS="1784" WIDTH="1" HEIGHT="42">
+          <String ID="s_e37_ort" CONTENT="Amt Schieder" HPOS="703" VPOS="1784" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e37_gemeinde" HPOS="703" VPOS="1784" WIDTH="1" HEIGHT="42">
+          <String ID="s_e37_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="703" VPOS="1784" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e37_hausnr" HPOS="703" VPOS="1784" WIDTH="20" HEIGHT="42">
+          <String ID="s_e37_hausnr" CONTENT="25" HPOS="703" VPOS="1784" WIDTH="20" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e37_nachname" HPOS="756" VPOS="1784" WIDTH="134" HEIGHT="42">
+          <String ID="s_e37_nachname" CONTENT="Sander" HPOS="756" VPOS="1784" WIDTH="134" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e37_vorname" HPOS="901" VPOS="1785" WIDTH="198" HEIGHT="41">
+          <String ID="s_e37_vorname" CONTENT="Wilhelmine" HPOS="901" VPOS="1785" WIDTH="198" HEIGHT="41" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e37_beruf" HPOS="1110" VPOS="1788" WIDTH="87" HEIGHT="38">
+          <String ID="s_e37_beruf" CONTENT="Wwe." HPOS="1110" VPOS="1788" WIDTH="87" HEIGHT="38" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_38" HPOS="756" VPOS="1820" WIDTH="490" HEIGHT="48">
+        <TextLine ID="e38_ort" HPOS="756" VPOS="1820" WIDTH="1" HEIGHT="46">
+          <String ID="s_e38_ort" CONTENT="Amt Schieder" HPOS="756" VPOS="1820" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e38_gemeinde" HPOS="756" VPOS="1820" WIDTH="1" HEIGHT="46">
+          <String ID="s_e38_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="756" VPOS="1820" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e38_hausnr" HPOS="756" VPOS="1820" WIDTH="1" HEIGHT="46">
+          <String ID="s_e38_hausnr" CONTENT="25" HPOS="756" VPOS="1820" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e38_nachname" HPOS="756" VPOS="1820" WIDTH="133" HEIGHT="44">
+          <String ID="s_e38_nachname" CONTENT="Sander" HPOS="756" VPOS="1820" WIDTH="133" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e38_vorname" HPOS="902" VPOS="1820" WIDTH="114" HEIGHT="45">
+          <String ID="s_e38_vorname" CONTENT="Marie" HPOS="902" VPOS="1820" WIDTH="114" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e38_beruf" HPOS="1028" VPOS="1822" WIDTH="218" HEIGHT="46">
+          <String ID="s_e38_beruf" CONTENT="Tagelöhnerin." HPOS="1028" VPOS="1822" WIDTH="218" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_39" HPOS="756" VPOS="1855" WIDTH="419" HEIGHT="49">
+        <TextLine ID="e39_ort" HPOS="756" VPOS="1855" WIDTH="1" HEIGHT="49">
+          <String ID="s_e39_ort" CONTENT="Amt Schieder" HPOS="756" VPOS="1855" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e39_gemeinde" HPOS="756" VPOS="1855" WIDTH="1" HEIGHT="49">
+          <String ID="s_e39_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="756" VPOS="1855" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e39_hausnr" HPOS="756" VPOS="1855" WIDTH="1" HEIGHT="49">
+          <String ID="s_e39_hausnr" CONTENT="25" HPOS="756" VPOS="1855" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e39_nachname" HPOS="756" VPOS="1857" WIDTH="134" HEIGHT="45">
+          <String ID="s_e39_nachname" CONTENT="Sander" HPOS="756" VPOS="1857" WIDTH="134" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e39_vorname" HPOS="903" VPOS="1855" WIDTH="124" HEIGHT="49">
+          <String ID="s_e39_vorname" CONTENT="Sophie" HPOS="903" VPOS="1855" WIDTH="124" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e39_beruf" HPOS="1040" VPOS="1855" WIDTH="135" HEIGHT="48">
+          <String ID="s_e39_beruf" CONTENT="Näherin." HPOS="1040" VPOS="1855" WIDTH="135" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_40" HPOS="704" VPOS="1892" WIDTH="494" HEIGHT="48">
+        <TextLine ID="e40_ort" HPOS="704" VPOS="1892" WIDTH="1" HEIGHT="47">
+          <String ID="s_e40_ort" CONTENT="Amt Schieder" HPOS="704" VPOS="1892" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e40_gemeinde" HPOS="704" VPOS="1892" WIDTH="1" HEIGHT="47">
+          <String ID="s_e40_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="704" VPOS="1892" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e40_hausnr" HPOS="704" VPOS="1892" WIDTH="16" HEIGHT="46">
+          <String ID="s_e40_hausnr" CONTENT="26" HPOS="704" VPOS="1892" WIDTH="16" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e40_nachname" HPOS="756" VPOS="1892" WIDTH="148" HEIGHT="46">
+          <String ID="s_e40_nachname" CONTENT="Wülfing" HPOS="756" VPOS="1892" WIDTH="148" HEIGHT="46" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e40_vorname" HPOS="916" VPOS="1897" WIDTH="86" HEIGHT="42">
+          <String ID="s_e40_vorname" CONTENT="Otto" HPOS="916" VPOS="1897" WIDTH="86" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e40_beruf" HPOS="1016" VPOS="1893" WIDTH="182" HEIGHT="47">
+          <String ID="s_e40_beruf" CONTENT="Kolporteur." HPOS="1016" VPOS="1893" WIDTH="182" HEIGHT="47" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_41" HPOS="755" VPOS="1927" WIDTH="486" HEIGHT="44">
+        <TextLine ID="e41_ort" HPOS="755" VPOS="1927" WIDTH="1" HEIGHT="44">
+          <String ID="s_e41_ort" CONTENT="Amt Schieder" HPOS="755" VPOS="1927" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e41_gemeinde" HPOS="755" VPOS="1927" WIDTH="1" HEIGHT="44">
+          <String ID="s_e41_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="755" VPOS="1927" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e41_hausnr" HPOS="755" VPOS="1927" WIDTH="1" HEIGHT="44">
+          <String ID="s_e41_hausnr" CONTENT="26" HPOS="755" VPOS="1927" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e41_nachname" HPOS="755" VPOS="1927" WIDTH="118" HEIGHT="44">
+          <String ID="s_e41_nachname" CONTENT="Albert" HPOS="755" VPOS="1927" WIDTH="118" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e41_vorname" HPOS="884" VPOS="1927" WIDTH="126" HEIGHT="44">
+          <String ID="s_e41_vorname" CONTENT="Sophie" HPOS="884" VPOS="1927" WIDTH="126" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e41_beruf" HPOS="1022" VPOS="1927" WIDTH="219" HEIGHT="43">
+          <String ID="s_e41_beruf" CONTENT="Tagelöhnerin." HPOS="1022" VPOS="1927" WIDTH="219" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_42" HPOS="754" VPOS="1963" WIDTH="492" HEIGHT="84">
+        <TextLine ID="e42_ort" HPOS="754" VPOS="1963" WIDTH="1" HEIGHT="51">
+          <String ID="s_e42_ort" CONTENT="Amt Schieder" HPOS="754" VPOS="1963" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e42_gemeinde" HPOS="754" VPOS="1963" WIDTH="1" HEIGHT="51">
+          <String ID="s_e42_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="754" VPOS="1963" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e42_hausnr" HPOS="754" VPOS="1963" WIDTH="1" HEIGHT="51">
+          <String ID="s_e42_hausnr" CONTENT="26" HPOS="754" VPOS="1963" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e42_nachname" HPOS="754" VPOS="1963" WIDTH="147" HEIGHT="50">
+          <String ID="s_e42_nachname" CONTENT="Schlüter" HPOS="754" VPOS="1963" WIDTH="147" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e42_vorname" HPOS="912" VPOS="1963" WIDTH="143" HEIGHT="51">
+          <String ID="s_e42_vorname" CONTENT="Heinrich" HPOS="912" VPOS="1963" WIDTH="143" HEIGHT="51" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e42_beruf" HPOS="1068" VPOS="1967" WIDTH="178" HEIGHT="48">
+          <String ID="s_e42_beruf" CONTENT="Kaufmann." HPOS="1068" VPOS="1967" WIDTH="178" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e42_zusatz" HPOS="792" VPOS="2003" WIDTH="181" HEIGHT="44">
+          <String ID="s_e42_zusatz" CONTENT="Siehe Inserat." HPOS="792" VPOS="2003" WIDTH="181" HEIGHT="44" WC="1.00" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_43" HPOS="756" VPOS="2033" WIDTH="421" HEIGHT="50">
+        <TextLine ID="e43_ort" HPOS="756" VPOS="2033" WIDTH="1" HEIGHT="50">
+          <String ID="s_e43_ort" CONTENT="Amt Schieder" HPOS="756" VPOS="2033" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e43_gemeinde" HPOS="756" VPOS="2033" WIDTH="1" HEIGHT="50">
+          <String ID="s_e43_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="756" VPOS="2033" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e43_hausnr" HPOS="756" VPOS="2033" WIDTH="1" HEIGHT="50">
+          <String ID="s_e43_hausnr" CONTENT="26" HPOS="756" VPOS="2033" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e43_nachname" HPOS="756" VPOS="2033" WIDTH="173" HEIGHT="50">
+          <String ID="s_e43_nachname" CONTENT="Schomeier" HPOS="756" VPOS="2033" WIDTH="173" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e43_vorname" HPOS="943" VPOS="2034" WIDTH="139" HEIGHT="46">
+          <String ID="s_e43_vorname" CONTENT="Pauline" HPOS="943" VPOS="2034" WIDTH="139" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e43_beruf" HPOS="1099" VPOS="2034" WIDTH="78" HEIGHT="45">
+          <String ID="s_e43_beruf" CONTENT="Wwe." HPOS="1099" VPOS="2034" WIDTH="78" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_44" HPOS="698" VPOS="2072" WIDTH="388" HEIGHT="47">
+        <TextLine ID="e44_ort" HPOS="698" VPOS="2072" WIDTH="1" HEIGHT="47">
+          <String ID="s_e44_ort" CONTENT="Amt Schieder" HPOS="698" VPOS="2072" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e44_gemeinde" HPOS="698" VPOS="2072" WIDTH="1" HEIGHT="47">
+          <String ID="s_e44_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="698" VPOS="2072" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e44_hausnr" HPOS="698" VPOS="2072" WIDTH="25" HEIGHT="42">
+          <String ID="s_e44_hausnr" CONTENT="27" HPOS="698" VPOS="2072" WIDTH="25" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e44_nachname" HPOS="753" VPOS="2072" WIDTH="109" HEIGHT="44">
+          <String ID="s_e44_nachname" CONTENT="Hilker" HPOS="753" VPOS="2072" WIDTH="109" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e44_vorname" HPOS="874" VPOS="2072" WIDTH="90" HEIGHT="46">
+          <String ID="s_e44_vorname" CONTENT="Karl" HPOS="874" VPOS="2072" WIDTH="90" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e44_beruf" HPOS="976" VPOS="2072" WIDTH="110" HEIGHT="47">
+          <String ID="s_e44_beruf" CONTENT="Knecht." HPOS="976" VPOS="2072" WIDTH="110" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_45" HPOS="754" VPOS="2107" WIDTH="339" HEIGHT="43">
+        <TextLine ID="e45_ort" HPOS="754" VPOS="2107" WIDTH="1" HEIGHT="43">
+          <String ID="s_e45_ort" CONTENT="Amt Schieder" HPOS="754" VPOS="2107" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e45_gemeinde" HPOS="754" VPOS="2107" WIDTH="1" HEIGHT="43">
+          <String ID="s_e45_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="754" VPOS="2107" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e45_hausnr" HPOS="754" VPOS="2107" WIDTH="1" HEIGHT="43">
+          <String ID="s_e45_hausnr" CONTENT="27" HPOS="754" VPOS="2107" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e45_nachname" HPOS="754" VPOS="2107" WIDTH="108" HEIGHT="42">
+          <String ID="s_e45_nachname" CONTENT="Hilker" HPOS="754" VPOS="2107" WIDTH="108" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e45_vorname" HPOS="873" VPOS="2107" WIDTH="122" HEIGHT="43">
+          <String ID="s_e45_vorname" CONTENT="Sophie" HPOS="873" VPOS="2107" WIDTH="122" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e45_beruf" HPOS="1007" VPOS="2112" WIDTH="86" HEIGHT="38">
+          <String ID="s_e45_beruf" CONTENT="Wwe." HPOS="1007" VPOS="2112" WIDTH="86" HEIGHT="38" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_46" HPOS="750" VPOS="2144" WIDTH="458" HEIGHT="45">
+        <TextLine ID="e46_ort" HPOS="750" VPOS="2144" WIDTH="1" HEIGHT="45">
+          <String ID="s_e46_ort" CONTENT="Amt Schieder" HPOS="750" VPOS="2144" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e46_gemeinde" HPOS="750" VPOS="2144" WIDTH="1" HEIGHT="45">
+          <String ID="s_e46_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="750" VPOS="2144" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e46_hausnr" HPOS="750" VPOS="2144" WIDTH="1" HEIGHT="45">
+          <String ID="s_e46_hausnr" CONTENT="27" HPOS="750" VPOS="2144" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e46_nachname" HPOS="750" VPOS="2145" WIDTH="110" HEIGHT="43">
+          <String ID="s_e46_nachname" CONTENT="Hilker" HPOS="750" VPOS="2145" WIDTH="110" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e46_vorname" HPOS="872" VPOS="2146" WIDTH="126" HEIGHT="42">
+          <String ID="s_e46_vorname" CONTENT="Sophie" HPOS="872" VPOS="2146" WIDTH="126" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e46_beruf" HPOS="1010" VPOS="2144" WIDTH="198" HEIGHT="45">
+          <String ID="s_e46_beruf" CONTENT="Verkäuferin." HPOS="1010" VPOS="2144" WIDTH="198" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_47" HPOS="699" VPOS="2179" WIDTH="444" HEIGHT="46">
+        <TextLine ID="e47_ort" HPOS="699" VPOS="2179" WIDTH="1" HEIGHT="46">
+          <String ID="s_e47_ort" CONTENT="Amt Schieder" HPOS="699" VPOS="2179" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e47_gemeinde" HPOS="699" VPOS="2179" WIDTH="1" HEIGHT="46">
+          <String ID="s_e47_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="699" VPOS="2179" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e47_hausnr" HPOS="699" VPOS="2179" WIDTH="18" HEIGHT="46">
+          <String ID="s_e47_hausnr" CONTENT="28" HPOS="699" VPOS="2179" WIDTH="18" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e47_nachname" HPOS="754" VPOS="2180" WIDTH="152" HEIGHT="45">
+          <String ID="s_e47_nachname" CONTENT="Schröder" HPOS="754" VPOS="2180" WIDTH="152" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e47_vorname" HPOS="918" VPOS="2181" WIDTH="128" HEIGHT="44">
+          <String ID="s_e47_vorname" CONTENT="Sophie" HPOS="918" VPOS="2181" WIDTH="128" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e47_beruf" HPOS="1058" VPOS="2181" WIDTH="85" HEIGHT="44">
+          <String ID="s_e47_beruf" CONTENT="Wwe." HPOS="1058" VPOS="2181" WIDTH="85" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_48" HPOS="751" VPOS="2215" WIDTH="462" HEIGHT="49">
+        <TextLine ID="e48_ort" HPOS="751" VPOS="2215" WIDTH="1" HEIGHT="49">
+          <String ID="s_e48_ort" CONTENT="Amt Schieder" HPOS="751" VPOS="2215" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e48_gemeinde" HPOS="751" VPOS="2215" WIDTH="1" HEIGHT="49">
+          <String ID="s_e48_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="751" VPOS="2215" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e48_hausnr" HPOS="751" VPOS="2215" WIDTH="1" HEIGHT="49">
+          <String ID="s_e48_hausnr" CONTENT="28" HPOS="751" VPOS="2215" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e48_nachname" HPOS="751" VPOS="2215" WIDTH="99" HEIGHT="47">
+          <String ID="s_e48_nachname" CONTENT="Geise" HPOS="751" VPOS="2215" WIDTH="99" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e48_vorname" HPOS="867" VPOS="2215" WIDTH="131" HEIGHT="49">
+          <String ID="s_e48_vorname" CONTENT="Ludwig" HPOS="867" VPOS="2215" WIDTH="131" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e48_beruf" HPOS="1011" VPOS="2218" WIDTH="202" HEIGHT="46">
+          <String ID="s_e48_beruf" CONTENT="Wegarbeiter." HPOS="1011" VPOS="2218" WIDTH="202" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_49" HPOS="754" VPOS="2251" WIDTH="562" HEIGHT="60">
+        <TextLine ID="e49_ort" HPOS="754" VPOS="2251" WIDTH="1" HEIGHT="58">
+          <String ID="s_e49_ort" CONTENT="Amt Schieder" HPOS="754" VPOS="2251" WIDTH="1" HEIGHT="58" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e49_gemeinde" HPOS="754" VPOS="2251" WIDTH="1" HEIGHT="58">
+          <String ID="s_e49_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="754" VPOS="2251" WIDTH="1" HEIGHT="58" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e49_hausnr" HPOS="754" VPOS="2251" WIDTH="1" HEIGHT="58">
+          <String ID="s_e49_hausnr" CONTENT="28" HPOS="754" VPOS="2251" WIDTH="1" HEIGHT="58" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e49_nachname" HPOS="754" VPOS="2252" WIDTH="97" HEIGHT="56">
+          <String ID="s_e49_nachname" CONTENT="Geise" HPOS="754" VPOS="2252" WIDTH="97" HEIGHT="56" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e49_vorname" HPOS="866" VPOS="2251" WIDTH="150" HEIGHT="56">
+          <String ID="s_e49_vorname" CONTENT="Wilhelm" HPOS="866" VPOS="2251" WIDTH="150" HEIGHT="56" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e49_beruf" HPOS="1032" VPOS="2253" WIDTH="284" HEIGHT="58">
+          <String ID="s_e49_beruf" CONTENT="Rentenempfänger." HPOS="1032" VPOS="2253" WIDTH="284" HEIGHT="58" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_50" HPOS="1523" VPOS="387" WIDTH="587" HEIGHT="54">
+        <TextLine ID="e50_ort" HPOS="1523" VPOS="387" WIDTH="1" HEIGHT="50">
+          <String ID="s_e50_ort" CONTENT="Amt Schieder" HPOS="1523" VPOS="387" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e50_gemeinde" HPOS="1523" VPOS="387" WIDTH="1" HEIGHT="50">
+          <String ID="s_e50_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="1523" VPOS="387" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e50_hausnr" HPOS="1523" VPOS="387" WIDTH="1" HEIGHT="50">
+          <String ID="s_e50_hausnr" CONTENT="28" HPOS="1523" VPOS="387" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e50_nachname" HPOS="1523" VPOS="387" WIDTH="170" HEIGHT="50">
+          <String ID="s_e50_nachname" CONTENT="Schneider" HPOS="1523" VPOS="387" WIDTH="170" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e50_vorname" HPOS="1706" VPOS="389" WIDTH="174" HEIGHT="50">
+          <String ID="s_e50_vorname" CONTENT="Friederike" HPOS="1706" VPOS="389" WIDTH="174" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e50_beruf" HPOS="1899" VPOS="394" WIDTH="211" HEIGHT="47">
+          <String ID="s_e50_beruf" CONTENT="Tagelöhnerin." HPOS="1899" VPOS="394" WIDTH="211" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_51" HPOS="1523" VPOS="426" WIDTH="456" HEIGHT="48">
+        <TextLine ID="e51_ort" HPOS="1523" VPOS="426" WIDTH="1" HEIGHT="46">
+          <String ID="s_e51_ort" CONTENT="Amt Schieder" HPOS="1523" VPOS="426" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e51_gemeinde" HPOS="1523" VPOS="426" WIDTH="1" HEIGHT="46">
+          <String ID="s_e51_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="1523" VPOS="426" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e51_hausnr" HPOS="1523" VPOS="426" WIDTH="1" HEIGHT="46">
+          <String ID="s_e51_hausnr" CONTENT="28" HPOS="1523" VPOS="426" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e51_nachname" HPOS="1523" VPOS="426" WIDTH="236" HEIGHT="46">
+          <String ID="s_e51_nachname" CONTENT="Simonsmeier" HPOS="1523" VPOS="426" WIDTH="236" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e51_vorname" HPOS="1771" VPOS="428" WIDTH="85" HEIGHT="46">
+          <String ID="s_e51_vorname" CONTENT="Fritz" HPOS="1771" VPOS="428" WIDTH="85" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e51_beruf" HPOS="1871" VPOS="430" WIDTH="108" HEIGHT="44">
+          <String ID="s_e51_beruf" CONTENT="Knecht." HPOS="1871" VPOS="430" WIDTH="108" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_52" HPOS="1470" VPOS="457" WIDTH="403" HEIGHT="49">
+        <TextLine ID="e52_ort" HPOS="1470" VPOS="457" WIDTH="1" HEIGHT="49">
+          <String ID="s_e52_ort" CONTENT="Amt Schieder" HPOS="1470" VPOS="457" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e52_gemeinde" HPOS="1470" VPOS="457" WIDTH="1" HEIGHT="49">
+          <String ID="s_e52_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="1470" VPOS="457" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e52_hausnr" HPOS="1470" VPOS="460" WIDTH="22" HEIGHT="38">
+          <String ID="s_e52_hausnr" CONTENT="20" HPOS="1470" VPOS="460" WIDTH="22" HEIGHT="38" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e52_nachname" HPOS="1526" VPOS="457" WIDTH="90" HEIGHT="49">
+          <String ID="s_e52_nachname" CONTENT="Liese" HPOS="1526" VPOS="457" WIDTH="90" HEIGHT="49" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e52_vorname" HPOS="1628" VPOS="459" WIDTH="101" HEIGHT="46">
+          <String ID="s_e52_vorname" CONTENT="Ernst" HPOS="1628" VPOS="459" WIDTH="101" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e52_beruf" HPOS="1743" VPOS="462" WIDTH="130" HEIGHT="43">
+          <String ID="s_e52_beruf" CONTENT="Maurer." HPOS="1743" VPOS="462" WIDTH="130" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_53" HPOS="1471" VPOS="495" WIDTH="704" HEIGHT="54">
+        <TextLine ID="e53_ort" HPOS="1471" VPOS="495" WIDTH="1" HEIGHT="50">
+          <String ID="s_e53_ort" CONTENT="Amt Schieder" HPOS="1471" VPOS="495" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e53_gemeinde" HPOS="1471" VPOS="495" WIDTH="1" HEIGHT="50">
+          <String ID="s_e53_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="1471" VPOS="495" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e53_hausnr" HPOS="1471" VPOS="495" WIDTH="18" HEIGHT="39">
+          <String ID="s_e53_hausnr" CONTENT="30" HPOS="1471" VPOS="495" WIDTH="18" HEIGHT="39" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e53_ortsteil" HPOS="1527" VPOS="495" WIDTH="175" HEIGHT="50">
+          <String ID="s_e53_ortsteil" CONTENT="Spielberg" HPOS="1527" VPOS="495" WIDTH="175" HEIGHT="50" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e53_nachname" HPOS="1735" VPOS="496" WIDTH="165" HEIGHT="50">
+          <String ID="s_e53_nachname" CONTENT="Gebhardt" HPOS="1735" VPOS="496" WIDTH="165" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e53_vorname" HPOS="1913" VPOS="499" WIDTH="128" HEIGHT="48">
+          <String ID="s_e53_vorname" CONTENT="Friedr." HPOS="1913" VPOS="499" WIDTH="128" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e53_beruf" HPOS="2058" VPOS="500" WIDTH="117" HEIGHT="49">
+          <String ID="s_e53_beruf" CONTENT="Ziegler." HPOS="2058" VPOS="500" WIDTH="117" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_54" HPOS="1524" VPOS="530" WIDTH="514" HEIGHT="50">
+        <TextLine ID="e54_ort" HPOS="1524" VPOS="530" WIDTH="1" HEIGHT="50">
+          <String ID="s_e54_ort" CONTENT="Amt Schieder" HPOS="1524" VPOS="530" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e54_gemeinde" HPOS="1524" VPOS="530" WIDTH="1" HEIGHT="50">
+          <String ID="s_e54_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="1524" VPOS="530" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e54_hausnr" HPOS="1524" VPOS="530" WIDTH="1" HEIGHT="50">
+          <String ID="s_e54_hausnr" CONTENT="30" HPOS="1524" VPOS="530" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e54_ortsteil" HPOS="1524" VPOS="530" WIDTH="1" HEIGHT="50">
+          <String ID="s_e54_ortsteil" CONTENT="Spielberg" HPOS="1524" VPOS="530" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e54_nachname" HPOS="1524" VPOS="530" WIDTH="156" HEIGHT="50">
+          <String ID="s_e54_nachname" CONTENT="Gebhardt" HPOS="1524" VPOS="530" WIDTH="156" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e54_vorname" HPOS="1697" VPOS="532" WIDTH="146" HEIGHT="48">
+          <String ID="s_e54_vorname" CONTENT="Wilhelm" HPOS="1697" VPOS="532" WIDTH="146" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e54_beruf" HPOS="1856" VPOS="535" WIDTH="182" HEIGHT="45">
+          <String ID="s_e54_beruf" CONTENT="Leibzüchter." HPOS="1856" VPOS="535" WIDTH="182" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_55" HPOS="1471" VPOS="567" WIDTH="703" HEIGHT="56">
+        <TextLine ID="e55_ort" HPOS="1471" VPOS="567" WIDTH="1" HEIGHT="50">
+          <String ID="s_e55_ort" CONTENT="Amt Schieder" HPOS="1471" VPOS="567" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e55_gemeinde" HPOS="1471" VPOS="567" WIDTH="1" HEIGHT="50">
+          <String ID="s_e55_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="1471" VPOS="567" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e55_hausnr" HPOS="1471" VPOS="568" WIDTH="20" HEIGHT="41">
+          <String ID="s_e55_hausnr" CONTENT="31" HPOS="1471" VPOS="568" WIDTH="20" HEIGHT="41" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e55_ortsteil" HPOS="1526" VPOS="567" WIDTH="176" HEIGHT="50">
+          <String ID="s_e55_ortsteil" CONTENT="Spielberg" HPOS="1526" VPOS="567" WIDTH="176" HEIGHT="50" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e55_nachname" HPOS="1735" VPOS="571" WIDTH="209" HEIGHT="50">
+          <String ID="s_e55_nachname" CONTENT="Linnemüller" HPOS="1735" VPOS="571" WIDTH="209" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e55_vorname" HPOS="1955" VPOS="572" WIDTH="85" HEIGHT="48">
+          <String ID="s_e55_vorname" CONTENT="Fritz" HPOS="1955" VPOS="572" WIDTH="85" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e55_beruf" HPOS="2056" VPOS="574" WIDTH="118" HEIGHT="49">
+          <String ID="s_e55_beruf" CONTENT="Ziegler." HPOS="2056" VPOS="574" WIDTH="118" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_56" HPOS="1470" VPOS="605" WIDTH="619" HEIGHT="51">
+        <TextLine ID="e56_ort" HPOS="1470" VPOS="605" WIDTH="1" HEIGHT="46">
+          <String ID="s_e56_ort" CONTENT="Amt Schieder" HPOS="1470" VPOS="605" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e56_gemeinde" HPOS="1470" VPOS="605" WIDTH="1" HEIGHT="46">
+          <String ID="s_e56_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="1470" VPOS="605" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e56_hausnr" HPOS="1470" VPOS="605" WIDTH="22" HEIGHT="41">
+          <String ID="s_e56_hausnr" CONTENT="32" HPOS="1470" VPOS="605" WIDTH="22" HEIGHT="41" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e56_ortsteil" HPOS="1527" VPOS="609" WIDTH="173" HEIGHT="42">
+          <String ID="s_e56_ortsteil" CONTENT="Spielberg" HPOS="1527" VPOS="609" WIDTH="173" HEIGHT="42" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e56_nachname" HPOS="1732" VPOS="608" WIDTH="113" HEIGHT="46">
+          <String ID="s_e56_nachname" CONTENT="Albert" HPOS="1732" VPOS="608" WIDTH="113" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e56_vorname" HPOS="1856" VPOS="610" WIDTH="90" HEIGHT="46">
+          <String ID="s_e56_vorname" CONTENT="Karl" HPOS="1856" VPOS="610" WIDTH="90" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e56_beruf" HPOS="1958" VPOS="612" WIDTH="131" HEIGHT="43">
+          <String ID="s_e56_beruf" CONTENT="Maurer." HPOS="1958" VPOS="612" WIDTH="131" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_57" HPOS="1469" VPOS="639" WIDTH="619" HEIGHT="57">
+        <TextLine ID="e57_ort" HPOS="1469" VPOS="639" WIDTH="1" HEIGHT="46">
+          <String ID="s_e57_ort" CONTENT="Amt Schieder" HPOS="1469" VPOS="639" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e57_gemeinde" HPOS="1469" VPOS="639" WIDTH="1" HEIGHT="46">
+          <String ID="s_e57_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="1469" VPOS="639" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e57_hausnr" HPOS="1469" VPOS="639" WIDTH="19" HEIGHT="44">
+          <String ID="s_e57_hausnr" CONTENT="33" HPOS="1469" VPOS="639" WIDTH="19" HEIGHT="44" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e57_ortsteil" HPOS="1527" VPOS="643" WIDTH="174" HEIGHT="46">
+          <String ID="s_e57_ortsteil" CONTENT="Spielberg" HPOS="1527" VPOS="643" WIDTH="174" HEIGHT="46" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e57_nachname" HPOS="1736" VPOS="647" WIDTH="82" HEIGHT="42">
+          <String ID="s_e57_nachname" CONTENT="Dux" HPOS="1736" VPOS="647" WIDTH="82" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e57_vorname" HPOS="1829" VPOS="647" WIDTH="123" HEIGHT="46">
+          <String ID="s_e57_vorname" CONTENT="August" HPOS="1829" VPOS="647" WIDTH="123" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e57_beruf" HPOS="1967" VPOS="650" WIDTH="121" HEIGHT="46">
+          <String ID="s_e57_beruf" CONTENT="Ziegler." HPOS="1967" VPOS="650" WIDTH="121" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_58" HPOS="1468" VPOS="675" WIDTH="707" HEIGHT="54">
+        <TextLine ID="e58_ort" HPOS="1468" VPOS="675" WIDTH="1" HEIGHT="49">
+          <String ID="s_e58_ort" CONTENT="Amt Schieder" HPOS="1468" VPOS="675" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e58_gemeinde" HPOS="1468" VPOS="675" WIDTH="1" HEIGHT="49">
+          <String ID="s_e58_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="1468" VPOS="675" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e58_hausnr" HPOS="1468" VPOS="675" WIDTH="26" HEIGHT="42">
+          <String ID="s_e58_hausnr" CONTENT="34" HPOS="1468" VPOS="675" WIDTH="26" HEIGHT="42" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e58_ortsteil" HPOS="1526" VPOS="678" WIDTH="177" HEIGHT="48">
+          <String ID="s_e58_ortsteil" CONTENT="Spielberg" HPOS="1526" VPOS="678" WIDTH="177" HEIGHT="48" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e58_nachname" HPOS="1732" VPOS="679" WIDTH="176" HEIGHT="47">
+          <String ID="s_e58_nachname" CONTENT="Diederichs" HPOS="1732" VPOS="679" WIDTH="176" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e58_vorname" HPOS="1921" VPOS="680" WIDTH="111" HEIGHT="49">
+          <String ID="s_e58_vorname" CONTENT="Heinr." HPOS="1921" VPOS="680" WIDTH="111" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e58_beruf" HPOS="2049" VPOS="683" WIDTH="126" HEIGHT="45">
+          <String ID="s_e58_beruf" CONTENT="Maurer." HPOS="2049" VPOS="683" WIDTH="126" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_59" HPOS="1523" VPOS="715" WIDTH="520" HEIGHT="51">
+        <TextLine ID="e59_ort" HPOS="1523" VPOS="715" WIDTH="1" HEIGHT="47">
+          <String ID="s_e59_ort" CONTENT="Amt Schieder" HPOS="1523" VPOS="715" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e59_gemeinde" HPOS="1523" VPOS="715" WIDTH="1" HEIGHT="47">
+          <String ID="s_e59_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="1523" VPOS="715" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e59_hausnr" HPOS="1523" VPOS="715" WIDTH="1" HEIGHT="47">
+          <String ID="s_e59_hausnr" CONTENT="34" HPOS="1523" VPOS="715" WIDTH="1" HEIGHT="47" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e59_ortsteil" HPOS="1523" VPOS="715" WIDTH="1" HEIGHT="47">
+          <String ID="s_e59_ortsteil" CONTENT="Spielberg" HPOS="1523" VPOS="715" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e59_nachname" HPOS="1523" VPOS="715" WIDTH="186" HEIGHT="44">
+          <String ID="s_e59_nachname" CONTENT="Steinmeier" HPOS="1523" VPOS="715" WIDTH="186" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e59_vorname" HPOS="1723" VPOS="717" WIDTH="118" HEIGHT="47">
+          <String ID="s_e59_vorname" CONTENT="August" HPOS="1723" VPOS="717" WIDTH="118" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e59_beruf" HPOS="1854" VPOS="719" WIDTH="189" HEIGHT="47">
+          <String ID="s_e59_beruf" CONTENT="Tagelöhner." HPOS="1854" VPOS="719" WIDTH="189" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_60" HPOS="1469" VPOS="746" WIDTH="690" HEIGHT="55">
+        <TextLine ID="e60_ort" HPOS="1469" VPOS="746" WIDTH="1" HEIGHT="47">
+          <String ID="s_e60_ort" CONTENT="Amt Schieder" HPOS="1469" VPOS="746" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e60_gemeinde" HPOS="1469" VPOS="746" WIDTH="1" HEIGHT="47">
+          <String ID="s_e60_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="1469" VPOS="746" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e60_hausnr" HPOS="1469" VPOS="746" WIDTH="23" HEIGHT="46">
+          <String ID="s_e60_hausnr" CONTENT="35" HPOS="1469" VPOS="746" WIDTH="23" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e60_ortsteil" HPOS="1527" VPOS="753" WIDTH="173" HEIGHT="47">
+          <String ID="s_e60_ortsteil" CONTENT="Spielberg" HPOS="1527" VPOS="753" WIDTH="173" HEIGHT="47" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e60_nachname" HPOS="1726" VPOS="755" WIDTH="157" HEIGHT="45">
+          <String ID="s_e60_nachname" CONTENT="Gebhardt" HPOS="1726" VPOS="755" WIDTH="157" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e60_vorname" HPOS="1895" VPOS="755" WIDTH="145" HEIGHT="46">
+          <String ID="s_e60_vorname" CONTENT="Wilhelm" HPOS="1895" VPOS="755" WIDTH="145" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e60_beruf" HPOS="2053" VPOS="757" WIDTH="106" HEIGHT="44">
+          <String ID="s_e60_beruf" CONTENT="Maurer" HPOS="2053" VPOS="757" WIDTH="106" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_61" HPOS="1523" VPOS="786" WIDTH="426" HEIGHT="46">
+        <TextLine ID="e61_ort" HPOS="1523" VPOS="786" WIDTH="1" HEIGHT="46">
+          <String ID="s_e61_ort" CONTENT="Amt Schieder" HPOS="1523" VPOS="786" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e61_gemeinde" HPOS="1523" VPOS="786" WIDTH="1" HEIGHT="46">
+          <String ID="s_e61_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="1523" VPOS="786" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e61_hausnr" HPOS="1523" VPOS="786" WIDTH="1" HEIGHT="46">
+          <String ID="s_e61_hausnr" CONTENT="35" HPOS="1523" VPOS="786" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e61_ortsteil" HPOS="1523" VPOS="786" WIDTH="1" HEIGHT="46">
+          <String ID="s_e61_ortsteil" CONTENT="Spielberg" HPOS="1523" VPOS="786" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e61_nachname" HPOS="1523" VPOS="786" WIDTH="158" HEIGHT="46">
+          <String ID="s_e61_nachname" CONTENT="Gebhardt" HPOS="1523" VPOS="786" WIDTH="158" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e61_vorname" HPOS="1694" VPOS="791" WIDTH="156" HEIGHT="41">
+          <String ID="s_e61_vorname" CONTENT="Dorothee" HPOS="1694" VPOS="791" WIDTH="156" HEIGHT="41" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e61_beruf" HPOS="1864" VPOS="791" WIDTH="85" HEIGHT="39">
+          <String ID="s_e61_beruf" CONTENT="Wwe." HPOS="1864" VPOS="791" WIDTH="85" HEIGHT="39" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_62" HPOS="1469" VPOS="823" WIDTH="674" HEIGHT="52">
+        <TextLine ID="e62_ort" HPOS="1469" VPOS="823" WIDTH="1" HEIGHT="50">
+          <String ID="s_e62_ort" CONTENT="Amt Schieder" HPOS="1469" VPOS="823" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e62_gemeinde" HPOS="1469" VPOS="823" WIDTH="1" HEIGHT="50">
+          <String ID="s_e62_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="1469" VPOS="823" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e62_hausnr" HPOS="1469" VPOS="823" WIDTH="18" HEIGHT="43">
+          <String ID="s_e62_hausnr" CONTENT="36" HPOS="1469" VPOS="823" WIDTH="18" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e62_ortsteil" HPOS="1527" VPOS="823" WIDTH="172" HEIGHT="49">
+          <String ID="s_e62_ortsteil" CONTENT="Spielberg" HPOS="1527" VPOS="823" WIDTH="172" HEIGHT="49" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e62_nachname" HPOS="1730" VPOS="825" WIDTH="134" HEIGHT="50">
+          <String ID="s_e62_nachname" CONTENT="Heering" HPOS="1730" VPOS="825" WIDTH="134" HEIGHT="50" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e62_vorname" HPOS="1878" VPOS="825" WIDTH="166" HEIGHT="50">
+          <String ID="s_e62_vorname" CONTENT="Friederike" HPOS="1878" VPOS="825" WIDTH="166" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e62_beruf" HPOS="2060" VPOS="828" WIDTH="83" HEIGHT="46">
+          <String ID="s_e62_beruf" CONTENT="Wwe." HPOS="2060" VPOS="828" WIDTH="83" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_63" HPOS="1522" VPOS="899" WIDTH="484" HEIGHT="48">
+        <TextLine ID="e63_ort" HPOS="1522" VPOS="899" WIDTH="1" HEIGHT="48">
+          <String ID="s_e63_ort" CONTENT="Amt Schieder" HPOS="1522" VPOS="899" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e63_gemeinde" HPOS="1522" VPOS="899" WIDTH="1" HEIGHT="48">
+          <String ID="s_e63_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="1522" VPOS="899" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e63_hausnr" HPOS="1522" VPOS="899" WIDTH="1" HEIGHT="48">
+          <String ID="s_e63_hausnr" CONTENT="37" HPOS="1522" VPOS="899" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e63_ortsteil" HPOS="1522" VPOS="899" WIDTH="1" HEIGHT="48">
+          <String ID="s_e63_ortsteil" CONTENT="Spielberg" HPOS="1522" VPOS="899" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e63_eigentuemer" HPOS="1522" VPOS="899" WIDTH="1" HEIGHT="48">
+          <String ID="s_e63_eigentuemer" CONTENT="Siekmann in Duisburg" HPOS="1522" VPOS="899" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e63_nachname" HPOS="1522" VPOS="899" WIDTH="186" HEIGHT="46">
+          <String ID="s_e63_nachname" CONTENT="Krugmann" HPOS="1522" VPOS="899" WIDTH="186" HEIGHT="46" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e63_vorname" HPOS="1720" VPOS="899" WIDTH="150" HEIGHT="48">
+          <String ID="s_e63_vorname" CONTENT="Wilhelm" HPOS="1720" VPOS="899" WIDTH="150" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e63_beruf" HPOS="1885" VPOS="899" WIDTH="121" HEIGHT="48">
+          <String ID="s_e63_beruf" CONTENT="Ziegler." HPOS="1885" VPOS="899" WIDTH="121" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_64" HPOS="1470" VPOS="931" WIDTH="703" HEIGHT="54">
+        <TextLine ID="e64_ort" HPOS="1470" VPOS="931" WIDTH="1" HEIGHT="50">
+          <String ID="s_e64_ort" CONTENT="Amt Schieder" HPOS="1470" VPOS="931" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e64_gemeinde" HPOS="1470" VPOS="931" WIDTH="1" HEIGHT="50">
+          <String ID="s_e64_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="1470" VPOS="931" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e64_hausnr" HPOS="1470" VPOS="931" WIDTH="17" HEIGHT="41">
+          <String ID="s_e64_hausnr" CONTENT="38" HPOS="1470" VPOS="931" WIDTH="17" HEIGHT="41" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e64_ortsteil" HPOS="1527" VPOS="931" WIDTH="172" HEIGHT="50">
+          <String ID="s_e64_ortsteil" CONTENT="Spielberg" HPOS="1527" VPOS="931" WIDTH="172" HEIGHT="50" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e64_nachname" HPOS="1729" VPOS="935" WIDTH="112" HEIGHT="47">
+          <String ID="s_e64_nachname" CONTENT="Budde" HPOS="1729" VPOS="935" WIDTH="112" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e64_vorname" HPOS="1854" VPOS="935" WIDTH="122" HEIGHT="50">
+          <String ID="s_e64_vorname" CONTENT="Simon" HPOS="1854" VPOS="935" WIDTH="122" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e64_beruf" HPOS="1989" VPOS="935" WIDTH="184" HEIGHT="48">
+          <String ID="s_e64_beruf" CONTENT="Tagelöhner." HPOS="1989" VPOS="935" WIDTH="184" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_65" HPOS="1471" VPOS="967" WIDTH="392" HEIGHT="50">
+        <TextLine ID="e65_ort" HPOS="1471" VPOS="967" WIDTH="1" HEIGHT="48">
+          <String ID="s_e65_ort" CONTENT="Amt Schieder" HPOS="1471" VPOS="967" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e65_gemeinde" HPOS="1471" VPOS="967" WIDTH="1" HEIGHT="48">
+          <String ID="s_e65_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="1471" VPOS="967" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e65_hausnr" HPOS="1471" VPOS="971" WIDTH="18" HEIGHT="42">
+          <String ID="s_e65_hausnr" CONTENT="39" HPOS="1471" VPOS="971" WIDTH="18" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e65_nachname" HPOS="1524" VPOS="967" WIDTH="105" HEIGHT="48">
+          <String ID="s_e65_nachname" CONTENT="Wiehe" HPOS="1524" VPOS="967" WIDTH="105" HEIGHT="48" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e65_vorname" HPOS="1642" VPOS="971" WIDTH="86" HEIGHT="44">
+          <String ID="s_e65_vorname" CONTENT="Fritz" HPOS="1642" VPOS="971" WIDTH="86" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e65_beruf" HPOS="1741" VPOS="970" WIDTH="122" HEIGHT="47">
+          <String ID="s_e65_beruf" CONTENT="Ziegler." HPOS="1741" VPOS="970" WIDTH="122" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_66" HPOS="1522" VPOS="1003" WIDTH="420" HEIGHT="50">
+        <TextLine ID="e66_ort" HPOS="1522" VPOS="1003" WIDTH="1" HEIGHT="47">
+          <String ID="s_e66_ort" CONTENT="Amt Schieder" HPOS="1522" VPOS="1003" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e66_gemeinde" HPOS="1522" VPOS="1003" WIDTH="1" HEIGHT="47">
+          <String ID="s_e66_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="1522" VPOS="1003" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e66_hausnr" HPOS="1522" VPOS="1003" WIDTH="1" HEIGHT="47">
+          <String ID="s_e66_hausnr" CONTENT="39" HPOS="1522" VPOS="1003" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e66_nachname" HPOS="1522" VPOS="1003" WIDTH="118" HEIGHT="43">
+          <String ID="s_e66_nachname" CONTENT="Nunne" HPOS="1522" VPOS="1003" WIDTH="118" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e66_vorname" HPOS="1656" VPOS="1005" WIDTH="150" HEIGHT="47">
+          <String ID="s_e66_vorname" CONTENT="Wilhelm" HPOS="1656" VPOS="1005" WIDTH="150" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e66_beruf" HPOS="1819" VPOS="1007" WIDTH="123" HEIGHT="46">
+          <String ID="s_e66_beruf" CONTENT="Ziegler." HPOS="1819" VPOS="1007" WIDTH="123" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_67" HPOS="1469" VPOS="1038" WIDTH="633" HEIGHT="49">
+        <TextLine ID="e67_ort" HPOS="1469" VPOS="1038" WIDTH="1" HEIGHT="44">
+          <String ID="s_e67_ort" CONTENT="Amt Schieder" HPOS="1469" VPOS="1038" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e67_gemeinde" HPOS="1469" VPOS="1038" WIDTH="1" HEIGHT="44">
+          <String ID="s_e67_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="1469" VPOS="1038" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e67_hausnr" HPOS="1469" VPOS="1038" WIDTH="18" HEIGHT="42">
+          <String ID="s_e67_hausnr" CONTENT="40" HPOS="1469" VPOS="1038" WIDTH="18" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e67_nachname" HPOS="1521" VPOS="1039" WIDTH="182" HEIGHT="43">
+          <String ID="s_e67_nachname" CONTENT="Diederichs" HPOS="1521" VPOS="1039" WIDTH="182" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e67_vorname" HPOS="1717" VPOS="1041" WIDTH="124" HEIGHT="43">
+          <String ID="s_e67_vorname" CONTENT="August" HPOS="1717" VPOS="1041" WIDTH="124" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e67_beruf" HPOS="1855" VPOS="1043" WIDTH="247" HEIGHT="44">
+          <String ID="s_e67_beruf" CONTENT="Maurermeister." HPOS="1855" VPOS="1043" WIDTH="247" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_68" HPOS="1468" VPOS="1077" WIDTH="676" HEIGHT="47">
+        <TextLine ID="e68_ort" HPOS="1468" VPOS="1077" WIDTH="1" HEIGHT="46">
+          <String ID="s_e68_ort" CONTENT="Amt Schieder" HPOS="1468" VPOS="1077" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e68_gemeinde" HPOS="1468" VPOS="1077" WIDTH="1" HEIGHT="46">
+          <String ID="s_e68_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="1468" VPOS="1077" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e68_hausnr" HPOS="1468" VPOS="1077" WIDTH="23" HEIGHT="42">
+          <String ID="s_e68_hausnr" CONTENT="41" HPOS="1468" VPOS="1077" WIDTH="23" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e68_ortsteil" HPOS="1525" VPOS="1078" WIDTH="174" HEIGHT="46">
+          <String ID="s_e68_ortsteil" CONTENT="Spielberg" HPOS="1525" VPOS="1078" WIDTH="174" HEIGHT="46" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e68_nachname" HPOS="1727" VPOS="1079" WIDTH="152" HEIGHT="43">
+          <String ID="s_e68_nachname" CONTENT="Ogmann" HPOS="1727" VPOS="1079" WIDTH="152" HEIGHT="43" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e68_vorname" HPOS="1891" VPOS="1080" WIDTH="118" HEIGHT="41">
+          <String ID="s_e68_vorname" CONTENT="August" HPOS="1891" VPOS="1080" WIDTH="118" HEIGHT="41" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e68_beruf" HPOS="2024" VPOS="1079" WIDTH="120" HEIGHT="41">
+          <String ID="s_e68_beruf" CONTENT="Ziegler." HPOS="2024" VPOS="1079" WIDTH="120" HEIGHT="41" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_69" HPOS="1522" VPOS="1116" WIDTH="651" HEIGHT="47">
+        <TextLine ID="e69_ort" HPOS="1522" VPOS="1116" WIDTH="1" HEIGHT="47">
+          <String ID="s_e69_ort" CONTENT="Amt Schieder" HPOS="1522" VPOS="1116" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e69_gemeinde" HPOS="1522" VPOS="1116" WIDTH="1" HEIGHT="47">
+          <String ID="s_e69_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="1522" VPOS="1116" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e69_hausnr" HPOS="1522" VPOS="1116" WIDTH="1" HEIGHT="47">
+          <String ID="s_e69_hausnr" CONTENT="41" HPOS="1522" VPOS="1116" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e69_ortsteil" HPOS="1522" VPOS="1116" WIDTH="1" HEIGHT="47">
+          <String ID="s_e69_ortsteil" CONTENT="Spielberg" HPOS="1522" VPOS="1116" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e69_nachname" HPOS="1522" VPOS="1117" WIDTH="198" HEIGHT="45">
+          <String ID="s_e69_nachname" CONTENT="Habermann" HPOS="1522" VPOS="1117" WIDTH="198" HEIGHT="45" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e69_vorname" HPOS="1733" VPOS="1116" WIDTH="142" HEIGHT="47">
+          <String ID="s_e69_vorname" CONTENT="Heinrich" HPOS="1733" VPOS="1116" WIDTH="142" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e69_beruf" HPOS="1887" VPOS="1117" WIDTH="286" HEIGHT="46">
+          <String ID="s_e69_beruf" CONTENT="Rentenempfänger." HPOS="1887" VPOS="1117" WIDTH="286" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_70" HPOS="1467" VPOS="1146" WIDTH="658" HEIGHT="55">
+        <TextLine ID="e70_ort" HPOS="1467" VPOS="1146" WIDTH="1" HEIGHT="50">
+          <String ID="s_e70_ort" CONTENT="Amt Schieder" HPOS="1467" VPOS="1146" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e70_gemeinde" HPOS="1467" VPOS="1146" WIDTH="1" HEIGHT="50">
+          <String ID="s_e70_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="1467" VPOS="1146" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e70_hausnr" HPOS="1467" VPOS="1146" WIDTH="18" HEIGHT="43">
+          <String ID="s_e70_hausnr" CONTENT="42" HPOS="1467" VPOS="1146" WIDTH="18" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e70_ortsteil" HPOS="1524" VPOS="1148" WIDTH="174" HEIGHT="50">
+          <String ID="s_e70_ortsteil" CONTENT="Spielberg" HPOS="1524" VPOS="1148" WIDTH="174" HEIGHT="50" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e70_nachname" HPOS="1730" VPOS="1151" WIDTH="195" HEIGHT="50">
+          <String ID="s_e70_nachname" CONTENT="Niggemann" HPOS="1730" VPOS="1151" WIDTH="195" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e70_vorname" HPOS="1939" VPOS="1152" WIDTH="86" HEIGHT="48">
+          <String ID="s_e70_vorname" CONTENT="Lina" HPOS="1939" VPOS="1152" WIDTH="86" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e70_beruf" HPOS="2038" VPOS="1155" WIDTH="87" HEIGHT="46">
+          <String ID="s_e70_beruf" CONTENT="Wwe." HPOS="2038" VPOS="1155" WIDTH="87" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_71" HPOS="1521" VPOS="1187" WIDTH="447" HEIGHT="52">
+        <TextLine ID="e71_ort" HPOS="1521" VPOS="1187" WIDTH="1" HEIGHT="50">
+          <String ID="s_e71_ort" CONTENT="Amt Schieder" HPOS="1521" VPOS="1187" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e71_gemeinde" HPOS="1521" VPOS="1187" WIDTH="1" HEIGHT="50">
+          <String ID="s_e71_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="1521" VPOS="1187" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e71_hausnr" HPOS="1521" VPOS="1187" WIDTH="1" HEIGHT="50">
+          <String ID="s_e71_hausnr" CONTENT="42" HPOS="1521" VPOS="1187" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e71_ortsteil" HPOS="1521" VPOS="1187" WIDTH="1" HEIGHT="50">
+          <String ID="s_e71_ortsteil" CONTENT="Spielberg" HPOS="1521" VPOS="1187" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e71_nachname" HPOS="1521" VPOS="1187" WIDTH="212" HEIGHT="49">
+          <String ID="s_e71_nachname" CONTENT="Jöstingmeier" HPOS="1521" VPOS="1187" WIDTH="212" HEIGHT="49" WC="0.85" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e71_vorname" HPOS="1747" VPOS="1188" WIDTH="84" HEIGHT="48">
+          <String ID="s_e71_vorname" CONTENT="Fritz" HPOS="1747" VPOS="1188" WIDTH="84" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e71_beruf" HPOS="1844" VPOS="1189" WIDTH="124" HEIGHT="50">
+          <String ID="s_e71_beruf" CONTENT="Ziegler." HPOS="1844" VPOS="1189" WIDTH="124" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_72" HPOS="1464" VPOS="1218" WIDTH="685" HEIGHT="54">
+        <TextLine ID="e72_ort" HPOS="1464" VPOS="1218" WIDTH="1" HEIGHT="48">
+          <String ID="s_e72_ort" CONTENT="Amt Schieder" HPOS="1464" VPOS="1218" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e72_gemeinde" HPOS="1464" VPOS="1218" WIDTH="1" HEIGHT="48">
+          <String ID="s_e72_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="1464" VPOS="1218" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e72_hausnr" HPOS="1464" VPOS="1218" WIDTH="22" HEIGHT="46">
+          <String ID="s_e72_hausnr" CONTENT="43" HPOS="1464" VPOS="1218" WIDTH="22" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e72_ortsteil" HPOS="1526" VPOS="1223" WIDTH="174" HEIGHT="47">
+          <String ID="s_e72_ortsteil" CONTENT="Spielberg" HPOS="1526" VPOS="1223" WIDTH="174" HEIGHT="47" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e72_nachname" HPOS="1727" VPOS="1223" WIDTH="186" HEIGHT="48">
+          <String ID="s_e72_nachname" CONTENT="Hausmann" HPOS="1727" VPOS="1223" WIDTH="186" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e72_vorname" HPOS="1926" VPOS="1225" WIDTH="89" HEIGHT="47">
+          <String ID="s_e72_vorname" CONTENT="Karl" HPOS="1926" VPOS="1225" WIDTH="89" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e72_beruf" HPOS="2027" VPOS="1226" WIDTH="122" HEIGHT="46">
+          <String ID="s_e72_beruf" CONTENT="Ziegler." HPOS="2027" VPOS="1226" WIDTH="122" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_73" HPOS="1521" VPOS="1259" WIDTH="532" HEIGHT="44">
+        <TextLine ID="e73_ort" HPOS="1521" VPOS="1259" WIDTH="1" HEIGHT="43">
+          <String ID="s_e73_ort" CONTENT="Amt Schieder" HPOS="1521" VPOS="1259" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e73_gemeinde" HPOS="1521" VPOS="1259" WIDTH="1" HEIGHT="43">
+          <String ID="s_e73_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="1521" VPOS="1259" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e73_hausnr" HPOS="1521" VPOS="1259" WIDTH="1" HEIGHT="43">
+          <String ID="s_e73_hausnr" CONTENT="43" HPOS="1521" VPOS="1259" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e73_ortsteil" HPOS="1521" VPOS="1259" WIDTH="1" HEIGHT="43">
+          <String ID="s_e73_ortsteil" CONTENT="Spielberg" HPOS="1521" VPOS="1259" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e73_nachname" HPOS="1521" VPOS="1259" WIDTH="193" HEIGHT="43">
+          <String ID="s_e73_nachname" CONTENT="Brinkmann" HPOS="1521" VPOS="1259" WIDTH="193" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e73_vorname" HPOS="1726" VPOS="1260" WIDTH="86" HEIGHT="42">
+          <String ID="s_e73_vorname" CONTENT="Fritz" HPOS="1726" VPOS="1260" WIDTH="86" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e73_beruf" HPOS="1823" VPOS="1261" WIDTH="230" HEIGHT="42">
+          <String ID="s_e73_beruf" CONTENT="Zimmermann." HPOS="1823" VPOS="1261" WIDTH="230" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_74" HPOS="1465" VPOS="1289" WIDTH="705" HEIGHT="58">
+        <TextLine ID="e74_ort" HPOS="1465" VPOS="1289" WIDTH="1" HEIGHT="53">
+          <String ID="s_e74_ort" CONTENT="Amt Schieder" HPOS="1465" VPOS="1289" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e74_gemeinde" HPOS="1465" VPOS="1289" WIDTH="1" HEIGHT="53">
+          <String ID="s_e74_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="1465" VPOS="1289" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e74_hausnr" HPOS="1465" VPOS="1289" WIDTH="23" HEIGHT="53">
+          <String ID="s_e74_hausnr" CONTENT="41" HPOS="1465" VPOS="1289" WIDTH="23" HEIGHT="53" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e74_ortsteil" HPOS="1523" VPOS="1295" WIDTH="176" HEIGHT="51">
+          <String ID="s_e74_ortsteil" CONTENT="Spielberg" HPOS="1523" VPOS="1295" WIDTH="176" HEIGHT="51" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e74_nachname" HPOS="1727" VPOS="1296" WIDTH="161" HEIGHT="50">
+          <String ID="s_e74_nachname" CONTENT="Gebhardt" HPOS="1727" VPOS="1296" WIDTH="161" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e74_vorname" HPOS="1903" VPOS="1295" WIDTH="86" HEIGHT="50">
+          <String ID="s_e74_vorname" CONTENT="Karl" HPOS="1903" VPOS="1295" WIDTH="86" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e74_beruf" HPOS="2003" VPOS="1295" WIDTH="167" HEIGHT="52">
+          <String ID="s_e74_beruf" CONTENT="Ziegelmstr." HPOS="2003" VPOS="1295" WIDTH="167" HEIGHT="52" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_75" HPOS="1521" VPOS="1334" WIDTH="413" HEIGHT="42">
+        <TextLine ID="e75_ort" HPOS="1521" VPOS="1334" WIDTH="1" HEIGHT="42">
+          <String ID="s_e75_ort" CONTENT="Amt Schieder" HPOS="1521" VPOS="1334" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e75_gemeinde" HPOS="1521" VPOS="1334" WIDTH="1" HEIGHT="42">
+          <String ID="s_e75_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="1521" VPOS="1334" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e75_hausnr" HPOS="1521" VPOS="1334" WIDTH="1" HEIGHT="42">
+          <String ID="s_e75_hausnr" CONTENT="41" HPOS="1521" VPOS="1334" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e75_ortsteil" HPOS="1521" VPOS="1334" WIDTH="1" HEIGHT="42">
+          <String ID="s_e75_ortsteil" CONTENT="Spielberg" HPOS="1521" VPOS="1334" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e75_nachname" HPOS="1521" VPOS="1334" WIDTH="104" HEIGHT="42">
+          <String ID="s_e75_nachname" CONTENT="Fiene" HPOS="1521" VPOS="1334" WIDTH="104" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e75_vorname" HPOS="1637" VPOS="1334" WIDTH="165" HEIGHT="42">
+          <String ID="s_e75_vorname" CONTENT="Christian" HPOS="1637" VPOS="1334" WIDTH="165" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e75_beruf" HPOS="1813" VPOS="1334" WIDTH="121" HEIGHT="42">
+          <String ID="s_e75_beruf" CONTENT="Ziegler." HPOS="1813" VPOS="1334" WIDTH="121" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_76" HPOS="1465" VPOS="1369" WIDTH="703" HEIGHT="83">
+        <TextLine ID="e76_ort" HPOS="1465" VPOS="1369" WIDTH="1" HEIGHT="51">
+          <String ID="s_e76_ort" CONTENT="Amt Schieder" HPOS="1465" VPOS="1369" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e76_gemeinde" HPOS="1465" VPOS="1369" WIDTH="1" HEIGHT="51">
+          <String ID="s_e76_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="1465" VPOS="1369" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e76_hausnr" HPOS="1465" VPOS="1370" WIDTH="21" HEIGHT="42">
+          <String ID="s_e76_hausnr" CONTENT="45" HPOS="1465" VPOS="1370" WIDTH="21" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e76_nachname" HPOS="1524" VPOS="1369" WIDTH="215" HEIGHT="50">
+          <String ID="s_e76_nachname" CONTENT="Linnemüller" HPOS="1524" VPOS="1369" WIDTH="215" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e76_vorname" HPOS="1754" VPOS="1371" WIDTH="136" HEIGHT="49">
+          <String ID="s_e76_vorname" CONTENT="August" HPOS="1754" VPOS="1371" WIDTH="136" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e76_beruf" HPOS="1903" VPOS="1369" WIDTH="265" HEIGHT="51">
+          <String ID="s_e76_beruf" CONTENT="Schneidermeister-" HPOS="1903" VPOS="1369" WIDTH="265" HEIGHT="51" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e76_zusatz" HPOS="1578" VPOS="1405" WIDTH="338" HEIGHT="47">
+          <String ID="s_e76_zusatz" CONTENT="Siehe Inserat." HPOS="1578" VPOS="1405" WIDTH="338" HEIGHT="47" WC="1.00" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_77" HPOS="1468" VPOS="1441" WIDTH="391" HEIGHT="49">
+        <TextLine ID="e77_ort" HPOS="1468" VPOS="1441" WIDTH="1" HEIGHT="49">
+          <String ID="s_e77_ort" CONTENT="Amt Schieder" HPOS="1468" VPOS="1441" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e77_gemeinde" HPOS="1468" VPOS="1441" WIDTH="1" HEIGHT="49">
+          <String ID="s_e77_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="1468" VPOS="1441" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e77_hausnr" HPOS="1468" VPOS="1441" WIDTH="17" HEIGHT="45">
+          <String ID="s_e77_hausnr" CONTENT="46" HPOS="1468" VPOS="1441" WIDTH="17" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e77_nachname" HPOS="1520" VPOS="1441" WIDTH="114" HEIGHT="48">
+          <String ID="s_e77_nachname" CONTENT="Drifte" HPOS="1520" VPOS="1441" WIDTH="114" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e77_vorname" HPOS="1648" VPOS="1441" WIDTH="85" HEIGHT="49">
+          <String ID="s_e77_vorname" CONTENT="Fritz" HPOS="1648" VPOS="1441" WIDTH="85" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e77_beruf" HPOS="1746" VPOS="1442" WIDTH="113" HEIGHT="48">
+          <String ID="s_e77_beruf" CONTENT="Knecht." HPOS="1746" VPOS="1442" WIDTH="113" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_78" HPOS="1520" VPOS="1477" WIDTH="581" HEIGHT="50">
+        <TextLine ID="e78_ort" HPOS="1520" VPOS="1477" WIDTH="1" HEIGHT="50">
+          <String ID="s_e78_ort" CONTENT="Amt Schieder" HPOS="1520" VPOS="1477" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e78_gemeinde" HPOS="1520" VPOS="1477" WIDTH="1" HEIGHT="50">
+          <String ID="s_e78_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="1520" VPOS="1477" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e78_hausnr" HPOS="1520" VPOS="1477" WIDTH="1" HEIGHT="50">
+          <String ID="s_e78_hausnr" CONTENT="46" HPOS="1520" VPOS="1477" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e78_nachname" HPOS="1520" VPOS="1477" WIDTH="135" HEIGHT="50">
+          <String ID="s_e78_nachname" CONTENT="Heering" HPOS="1520" VPOS="1477" WIDTH="135" HEIGHT="50" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e78_vorname" HPOS="1668" VPOS="1477" WIDTH="153" HEIGHT="50">
+          <String ID="s_e78_vorname" CONTENT="Wilhelm" HPOS="1668" VPOS="1477" WIDTH="153" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e78_beruf" HPOS="1831" VPOS="1477" WIDTH="270" HEIGHT="50">
+          <String ID="s_e78_beruf" CONTENT="Schneidermeister." HPOS="1831" VPOS="1477" WIDTH="270" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_79" HPOS="1467" VPOS="1514" WIDTH="586" HEIGHT="53">
+        <TextLine ID="e79_ort" HPOS="1467" VPOS="1514" WIDTH="1" HEIGHT="52">
+          <String ID="s_e79_ort" CONTENT="Amt Schieder" HPOS="1467" VPOS="1514" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e79_gemeinde" HPOS="1467" VPOS="1514" WIDTH="1" HEIGHT="52">
+          <String ID="s_e79_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="1467" VPOS="1514" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e79_hausnr" HPOS="1467" VPOS="1518" WIDTH="20" HEIGHT="42">
+          <String ID="s_e79_hausnr" CONTENT="47" HPOS="1467" VPOS="1518" WIDTH="20" HEIGHT="42" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e79_ortsteil" HPOS="1522" VPOS="1514" WIDTH="161" HEIGHT="52">
+          <String ID="s_e79_ortsteil" CONTENT="Steinsiek" HPOS="1522" VPOS="1514" WIDTH="161" HEIGHT="52" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e79_nachname" HPOS="1710" VPOS="1516" WIDTH="116" HEIGHT="48">
+          <String ID="s_e79_nachname" CONTENT="Möller" HPOS="1710" VPOS="1516" WIDTH="116" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e79_vorname" HPOS="1839" VPOS="1516" WIDTH="82" HEIGHT="51">
+          <String ID="s_e79_vorname" CONTENT="Fritz" HPOS="1839" VPOS="1516" WIDTH="82" HEIGHT="51" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e79_beruf" HPOS="1935" VPOS="1518" WIDTH="118" HEIGHT="49">
+          <String ID="s_e79_beruf" CONTENT="Ziegler." HPOS="1935" VPOS="1518" WIDTH="118" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_80" HPOS="1521" VPOS="1551" WIDTH="377" HEIGHT="50">
+        <TextLine ID="e80_ort" HPOS="1521" VPOS="1551" WIDTH="1" HEIGHT="49">
+          <String ID="s_e80_ort" CONTENT="Amt Schieder" HPOS="1521" VPOS="1551" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e80_gemeinde" HPOS="1521" VPOS="1551" WIDTH="1" HEIGHT="49">
+          <String ID="s_e80_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="1521" VPOS="1551" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e80_hausnr" HPOS="1521" VPOS="1551" WIDTH="1" HEIGHT="49">
+          <String ID="s_e80_hausnr" CONTENT="47" HPOS="1521" VPOS="1551" WIDTH="1" HEIGHT="49" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e80_ortsteil" HPOS="1521" VPOS="1551" WIDTH="1" HEIGHT="49">
+          <String ID="s_e80_ortsteil" CONTENT="Steinsiek" HPOS="1521" VPOS="1551" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e80_nachname" HPOS="1521" VPOS="1551" WIDTH="133" HEIGHT="49">
+          <String ID="s_e80_nachname" CONTENT="Schäfer" HPOS="1521" VPOS="1551" WIDTH="133" HEIGHT="49" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e80_vorname" HPOS="1664" VPOS="1553" WIDTH="99" HEIGHT="47">
+          <String ID="s_e80_vorname" CONTENT="Ernst" HPOS="1664" VPOS="1553" WIDTH="99" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e80_beruf" HPOS="1777" VPOS="1555" WIDTH="121" HEIGHT="46">
+          <String ID="s_e80_beruf" CONTENT="Ziegler." HPOS="1777" VPOS="1555" WIDTH="121" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_81" HPOS="1464" VPOS="1591" WIDTH="592" HEIGHT="52">
+        <TextLine ID="e81_ort" HPOS="1464" VPOS="1591" WIDTH="1" HEIGHT="51">
+          <String ID="s_e81_ort" CONTENT="Amt Schieder" HPOS="1464" VPOS="1591" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e81_gemeinde" HPOS="1464" VPOS="1591" WIDTH="1" HEIGHT="51">
+          <String ID="s_e81_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="1464" VPOS="1591" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e81_hausnr" HPOS="1464" VPOS="1591" WIDTH="21" HEIGHT="48">
+          <String ID="s_e81_hausnr" CONTENT="48" HPOS="1464" VPOS="1591" WIDTH="21" HEIGHT="48" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e81_ortsteil" HPOS="1523" VPOS="1592" WIDTH="160" HEIGHT="49">
+          <String ID="s_e81_ortsteil" CONTENT="Steinsiek" HPOS="1523" VPOS="1592" WIDTH="160" HEIGHT="49" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e81_nachname" HPOS="1710" VPOS="1593" WIDTH="90" HEIGHT="48">
+          <String ID="s_e81_nachname" CONTENT="Halle" HPOS="1710" VPOS="1593" WIDTH="90" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e81_vorname" HPOS="1815" VPOS="1595" WIDTH="118" HEIGHT="45">
+          <String ID="s_e81_vorname" CONTENT="Simon" HPOS="1815" VPOS="1595" WIDTH="118" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e81_beruf" HPOS="1946" VPOS="1592" WIDTH="110" HEIGHT="51">
+          <String ID="s_e81_beruf" CONTENT="Knecht." HPOS="1946" VPOS="1592" WIDTH="110" HEIGHT="51" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_82" HPOS="1519" VPOS="1631" WIDTH="413" HEIGHT="48">
+        <TextLine ID="e82_ort" HPOS="1519" VPOS="1631" WIDTH="1" HEIGHT="47">
+          <String ID="s_e82_ort" CONTENT="Amt Schieder" HPOS="1519" VPOS="1631" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e82_gemeinde" HPOS="1519" VPOS="1631" WIDTH="1" HEIGHT="47">
+          <String ID="s_e82_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="1519" VPOS="1631" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e82_hausnr" HPOS="1519" VPOS="1631" WIDTH="1" HEIGHT="47">
+          <String ID="s_e82_hausnr" CONTENT="48" HPOS="1519" VPOS="1631" WIDTH="1" HEIGHT="47" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e82_ortsteil" HPOS="1519" VPOS="1631" WIDTH="1" HEIGHT="47">
+          <String ID="s_e82_ortsteil" CONTENT="Steinsiek" HPOS="1519" VPOS="1631" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e82_nachname" HPOS="1519" VPOS="1631" WIDTH="153" HEIGHT="46">
+          <String ID="s_e82_nachname" CONTENT="Schröder" HPOS="1519" VPOS="1631" WIDTH="153" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e82_vorname" HPOS="1686" VPOS="1632" WIDTH="110" HEIGHT="47">
+          <String ID="s_e82_vorname" CONTENT="Herm." HPOS="1686" VPOS="1632" WIDTH="110" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e82_beruf" HPOS="1809" VPOS="1631" WIDTH="123" HEIGHT="47">
+          <String ID="s_e82_beruf" CONTENT="Ziegler." HPOS="1809" VPOS="1631" WIDTH="123" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_83" HPOS="1464" VPOS="1667" WIDTH="587" HEIGHT="52">
+        <TextLine ID="e83_ort" HPOS="1464" VPOS="1667" WIDTH="1" HEIGHT="51">
+          <String ID="s_e83_ort" CONTENT="Amt Schieder" HPOS="1464" VPOS="1667" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e83_gemeinde" HPOS="1464" VPOS="1667" WIDTH="1" HEIGHT="51">
+          <String ID="s_e83_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="1464" VPOS="1667" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e83_hausnr" HPOS="1464" VPOS="1671" WIDTH="17" HEIGHT="46">
+          <String ID="s_e83_hausnr" CONTENT="49" HPOS="1464" VPOS="1671" WIDTH="17" HEIGHT="46" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e83_ortsteil" HPOS="1523" VPOS="1667" WIDTH="156" HEIGHT="50">
+          <String ID="s_e83_ortsteil" CONTENT="Steinsiek" HPOS="1523" VPOS="1667" WIDTH="156" HEIGHT="50" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e83_nachname" HPOS="1711" VPOS="1667" WIDTH="108" HEIGHT="46">
+          <String ID="s_e83_nachname" CONTENT="Meier" HPOS="1711" VPOS="1667" WIDTH="108" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e83_vorname" HPOS="1832" VPOS="1667" WIDTH="84" HEIGHT="51">
+          <String ID="s_e83_vorname" CONTENT="Fritz" HPOS="1832" VPOS="1667" WIDTH="84" HEIGHT="51" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e83_beruf" HPOS="1930" VPOS="1670" WIDTH="121" HEIGHT="49">
+          <String ID="s_e83_beruf" CONTENT="Ziegler." HPOS="1930" VPOS="1670" WIDTH="121" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_84" HPOS="1519" VPOS="1703" WIDTH="404" HEIGHT="50">
+        <TextLine ID="e84_ort" HPOS="1519" VPOS="1703" WIDTH="1" HEIGHT="50">
+          <String ID="s_e84_ort" CONTENT="Amt Schieder" HPOS="1519" VPOS="1703" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e84_gemeinde" HPOS="1519" VPOS="1703" WIDTH="1" HEIGHT="50">
+          <String ID="s_e84_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="1519" VPOS="1703" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e84_hausnr" HPOS="1519" VPOS="1703" WIDTH="1" HEIGHT="50">
+          <String ID="s_e84_hausnr" CONTENT="49" HPOS="1519" VPOS="1703" WIDTH="1" HEIGHT="50" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e84_ortsteil" HPOS="1519" VPOS="1703" WIDTH="1" HEIGHT="50">
+          <String ID="s_e84_ortsteil" CONTENT="Steinsiek" HPOS="1519" VPOS="1703" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e84_nachname" HPOS="1519" VPOS="1703" WIDTH="106" HEIGHT="50">
+          <String ID="s_e84_nachname" CONTENT="Hilker" HPOS="1519" VPOS="1703" WIDTH="106" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e84_vorname" HPOS="1639" VPOS="1703" WIDTH="151" HEIGHT="50">
+          <String ID="s_e84_vorname" CONTENT="Wilhelm" HPOS="1639" VPOS="1703" WIDTH="151" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e84_beruf" HPOS="1805" VPOS="1703" WIDTH="118" HEIGHT="46">
+          <String ID="s_e84_beruf" CONTENT="Ziegler." HPOS="1805" VPOS="1703" WIDTH="118" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_85" HPOS="1464" VPOS="1739" WIDTH="611" HEIGHT="55">
+        <TextLine ID="e85_ort" HPOS="1464" VPOS="1739" WIDTH="1" HEIGHT="54">
+          <String ID="s_e85_ort" CONTENT="Amt Schieder" HPOS="1464" VPOS="1739" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e85_gemeinde" HPOS="1464" VPOS="1739" WIDTH="1" HEIGHT="54">
+          <String ID="s_e85_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="1464" VPOS="1739" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e85_hausnr" HPOS="1464" VPOS="1743" WIDTH="18" HEIGHT="42">
+          <String ID="s_e85_hausnr" CONTENT="50" HPOS="1464" VPOS="1743" WIDTH="18" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e85_ortsteil" HPOS="1522" VPOS="1740" WIDTH="161" HEIGHT="54">
+          <String ID="s_e85_ortsteil" CONTENT="Steinsiek" HPOS="1522" VPOS="1740" WIDTH="161" HEIGHT="54" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e85_nachname" HPOS="1707" VPOS="1739" WIDTH="142" HEIGHT="53">
+          <String ID="s_e85_nachname" CONTENT="Schlüter" HPOS="1707" VPOS="1739" WIDTH="142" HEIGHT="53" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e85_vorname" HPOS="1864" VPOS="1739" WIDTH="77" HEIGHT="53">
+          <String ID="s_e85_vorname" CONTENT="Fritz" HPOS="1864" VPOS="1739" WIDTH="77" HEIGHT="53" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e85_beruf" HPOS="1959" VPOS="1739" WIDTH="116" HEIGHT="53">
+          <String ID="s_e85_beruf" CONTENT="Ziegler." HPOS="1959" VPOS="1739" WIDTH="116" HEIGHT="53" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_86" HPOS="1516" VPOS="1779" WIDTH="383" HEIGHT="44">
+        <TextLine ID="e86_ort" HPOS="1516" VPOS="1779" WIDTH="1" HEIGHT="44">
+          <String ID="s_e86_ort" CONTENT="Amt Schieder" HPOS="1516" VPOS="1779" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e86_gemeinde" HPOS="1516" VPOS="1779" WIDTH="1" HEIGHT="44">
+          <String ID="s_e86_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="1516" VPOS="1779" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e86_hausnr" HPOS="1516" VPOS="1779" WIDTH="1" HEIGHT="44">
+          <String ID="s_e86_hausnr" CONTENT="50" HPOS="1516" VPOS="1779" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e86_ortsteil" HPOS="1516" VPOS="1779" WIDTH="1" HEIGHT="44">
+          <String ID="s_e86_ortsteil" CONTENT="Steinsiek" HPOS="1516" VPOS="1779" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e86_nachname" HPOS="1516" VPOS="1779" WIDTH="149" HEIGHT="43">
+          <String ID="s_e86_nachname" CONTENT="Schlüter" HPOS="1516" VPOS="1779" WIDTH="149" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e86_vorname" HPOS="1674" VPOS="1779" WIDTH="89" HEIGHT="44">
+          <String ID="s_e86_vorname" CONTENT="Karl" HPOS="1674" VPOS="1779" WIDTH="89" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e86_beruf" HPOS="1775" VPOS="1779" WIDTH="124" HEIGHT="44">
+          <String ID="s_e86_beruf" CONTENT="Ziegler." HPOS="1775" VPOS="1779" WIDTH="124" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_87" HPOS="1462" VPOS="1813" WIDTH="673" HEIGHT="87">
+        <TextLine ID="e87_ort" HPOS="1462" VPOS="1813" WIDTH="1" HEIGHT="49">
+          <String ID="s_e87_ort" CONTENT="Amt Schieder" HPOS="1462" VPOS="1813" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e87_gemeinde" HPOS="1462" VPOS="1813" WIDTH="1" HEIGHT="49">
+          <String ID="s_e87_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="1462" VPOS="1813" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e87_hausnr" HPOS="1462" VPOS="1815" WIDTH="23" HEIGHT="43">
+          <String ID="s_e87_hausnr" CONTENT="51" HPOS="1462" VPOS="1815" WIDTH="23" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e87_ortsteil" HPOS="1520" VPOS="1816" WIDTH="177" HEIGHT="42">
+          <String ID="s_e87_ortsteil" CONTENT="Spielberg" HPOS="1520" VPOS="1816" WIDTH="177" HEIGHT="42" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e87_nachname" HPOS="1723" VPOS="1815" WIDTH="120" HEIGHT="42">
+          <String ID="s_e87_nachname" CONTENT="Düwel" HPOS="1723" VPOS="1815" WIDTH="120" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e87_vorname" HPOS="1855" VPOS="1813" WIDTH="138" HEIGHT="43">
+          <String ID="s_e87_vorname" CONTENT="Heinrich" HPOS="1855" VPOS="1813" WIDTH="138" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e87_beruf" HPOS="2005" VPOS="1813" WIDTH="130" HEIGHT="42">
+          <String ID="s_e87_beruf" CONTENT="Maurer." HPOS="2005" VPOS="1813" WIDTH="130" HEIGHT="42" WC="0.85" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e87_zusatz" HPOS="1517" VPOS="1851" WIDTH="430" HEIGHT="49">
+          <String ID="s_e87_zusatz" CONTENT="Heinrich, Ziegler." HPOS="1517" VPOS="1851" WIDTH="430" HEIGHT="49" WC="0.93" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_88" HPOS="1462" VPOS="1886" WIDTH="607" HEIGHT="47">
+        <TextLine ID="e88_ort" HPOS="1462" VPOS="1886" WIDTH="1" HEIGHT="46">
+          <String ID="s_e88_ort" CONTENT="Amt Schieder" HPOS="1462" VPOS="1886" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e88_gemeinde" HPOS="1462" VPOS="1886" WIDTH="1" HEIGHT="46">
+          <String ID="s_e88_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="1462" VPOS="1886" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e88_hausnr" HPOS="1462" VPOS="1888" WIDTH="18" HEIGHT="44">
+          <String ID="s_e88_hausnr" CONTENT="52" HPOS="1462" VPOS="1888" WIDTH="18" HEIGHT="44" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e88_ortsteil" HPOS="1522" VPOS="1887" WIDTH="170" HEIGHT="45">
+          <String ID="s_e88_ortsteil" CONTENT="Spielberg" HPOS="1522" VPOS="1887" WIDTH="170" HEIGHT="45" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e88_nachname" HPOS="1723" VPOS="1887" WIDTH="114" HEIGHT="46">
+          <String ID="s_e88_nachname" CONTENT="Albert" HPOS="1723" VPOS="1887" WIDTH="114" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e88_vorname" HPOS="1849" VPOS="1886" WIDTH="85" HEIGHT="46">
+          <String ID="s_e88_vorname" CONTENT="Fritz" HPOS="1849" VPOS="1886" WIDTH="85" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e88_beruf" HPOS="1947" VPOS="1887" WIDTH="122" HEIGHT="46">
+          <String ID="s_e88_beruf" CONTENT="Ziegler." HPOS="1947" VPOS="1887" WIDTH="122" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_89" HPOS="1517" VPOS="1922" WIDTH="624" HEIGHT="48">
+        <TextLine ID="e89_ort" HPOS="1517" VPOS="1922" WIDTH="1" HEIGHT="46">
+          <String ID="s_e89_ort" CONTENT="Amt Schieder" HPOS="1517" VPOS="1922" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e89_gemeinde" HPOS="1517" VPOS="1922" WIDTH="1" HEIGHT="46">
+          <String ID="s_e89_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="1517" VPOS="1922" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e89_hausnr" HPOS="1517" VPOS="1922" WIDTH="1" HEIGHT="46">
+          <String ID="s_e89_hausnr" CONTENT="52" HPOS="1517" VPOS="1922" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e89_ortsteil" HPOS="1517" VPOS="1922" WIDTH="1" HEIGHT="46">
+          <String ID="s_e89_ortsteil" CONTENT="Spielberg" HPOS="1517" VPOS="1922" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e89_nachname" HPOS="1517" VPOS="1925" WIDTH="199" HEIGHT="45">
+          <String ID="s_e89_nachname" CONTENT="Düsterwald" HPOS="1517" VPOS="1925" WIDTH="199" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e89_vorname" HPOS="1729" VPOS="1924" WIDTH="78" HEIGHT="43">
+          <String ID="s_e89_vorname" CONTENT="Ida" HPOS="1729" VPOS="1924" WIDTH="78" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e89_beruf" HPOS="1823" VPOS="1922" WIDTH="318" HEIGHT="46">
+          <String ID="s_e89_beruf" CONTENT="Rentenempfängerin." HPOS="1823" VPOS="1922" WIDTH="318" HEIGHT="46" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_90" HPOS="1515" VPOS="1960" WIDTH="437" HEIGHT="49">
+        <TextLine ID="e90_ort" HPOS="1515" VPOS="1960" WIDTH="1" HEIGHT="48">
+          <String ID="s_e90_ort" CONTENT="Amt Schieder" HPOS="1515" VPOS="1960" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e90_gemeinde" HPOS="1515" VPOS="1960" WIDTH="1" HEIGHT="48">
+          <String ID="s_e90_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="1515" VPOS="1960" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e90_hausnr" HPOS="1515" VPOS="1960" WIDTH="1" HEIGHT="48">
+          <String ID="s_e90_hausnr" CONTENT="52" HPOS="1515" VPOS="1960" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e90_ortsteil" HPOS="1515" VPOS="1960" WIDTH="1" HEIGHT="48">
+          <String ID="s_e90_ortsteil" CONTENT="Spielberg" HPOS="1515" VPOS="1960" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e90_nachname" HPOS="1515" VPOS="1961" WIDTH="176" HEIGHT="48">
+          <String ID="s_e90_nachname" CONTENT="Rechmeier" HPOS="1515" VPOS="1961" WIDTH="176" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e90_vorname" HPOS="1705" VPOS="1961" WIDTH="122" HEIGHT="45">
+          <String ID="s_e90_vorname" CONTENT="August" HPOS="1705" VPOS="1961" WIDTH="122" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e90_beruf" HPOS="1841" VPOS="1960" WIDTH="111" HEIGHT="47">
+          <String ID="s_e90_beruf" CONTENT="Knecht." HPOS="1841" VPOS="1960" WIDTH="111" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_91" HPOS="1461" VPOS="1992" WIDTH="702" HEIGHT="50">
+        <TextLine ID="e91_ort" HPOS="1461" VPOS="1992" WIDTH="1" HEIGHT="49">
+          <String ID="s_e91_ort" CONTENT="Amt Schieder" HPOS="1461" VPOS="1992" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e91_gemeinde" HPOS="1461" VPOS="1992" WIDTH="1" HEIGHT="49">
+          <String ID="s_e91_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="1461" VPOS="1992" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e91_hausnr" HPOS="1461" VPOS="1995" WIDTH="21" HEIGHT="47">
+          <String ID="s_e91_hausnr" CONTENT="53" HPOS="1461" VPOS="1995" WIDTH="21" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e91_ortsteil" HPOS="1519" VPOS="1995" WIDTH="174" HEIGHT="47">
+          <String ID="s_e91_ortsteil" CONTENT="Spielberg" HPOS="1519" VPOS="1995" WIDTH="174" HEIGHT="47" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e91_nachname" HPOS="1723" VPOS="1995" WIDTH="158" HEIGHT="47">
+          <String ID="s_e91_nachname" CONTENT="Gebhardt" HPOS="1723" VPOS="1995" WIDTH="158" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e91_vorname" HPOS="1891" VPOS="1992" WIDTH="145" HEIGHT="49">
+          <String ID="s_e91_vorname" CONTENT="Heinrich" HPOS="1891" VPOS="1992" WIDTH="145" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e91_beruf" HPOS="2050" VPOS="1992" WIDTH="113" HEIGHT="49">
+          <String ID="s_e91_beruf" CONTENT="Ziegler-" HPOS="2050" VPOS="1992" WIDTH="113" HEIGHT="49" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_92" HPOS="1461" VPOS="2034" WIDTH="587" HEIGHT="46">
+        <TextLine ID="e92_ort" HPOS="1461" VPOS="2034" WIDTH="1" HEIGHT="46">
+          <String ID="s_e92_ort" CONTENT="Amt Schieder" HPOS="1461" VPOS="2034" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e92_gemeinde" HPOS="1461" VPOS="2034" WIDTH="1" HEIGHT="46">
+          <String ID="s_e92_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="1461" VPOS="2034" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e92_hausnr" HPOS="1461" VPOS="2038" WIDTH="22" HEIGHT="42">
+          <String ID="s_e92_hausnr" CONTENT="51" HPOS="1461" VPOS="2038" WIDTH="22" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e92_nachname" HPOS="1516" VPOS="2034" WIDTH="118" HEIGHT="46">
+          <String ID="s_e92_nachname" CONTENT="Leweke" HPOS="1516" VPOS="2034" WIDTH="118" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e92_vorname" HPOS="1647" VPOS="2034" WIDTH="146" HEIGHT="46">
+          <String ID="s_e92_vorname" CONTENT="Wilhelm" HPOS="1647" VPOS="2034" WIDTH="146" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e92_beruf" HPOS="1808" VPOS="2035" WIDTH="240" HEIGHT="43">
+          <String ID="s_e92_beruf" CONTENT="Maurermeister." HPOS="1808" VPOS="2035" WIDTH="240" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_93" HPOS="1515" VPOS="2070" WIDTH="370" HEIGHT="48">
+        <TextLine ID="e93_ort" HPOS="1515" VPOS="2070" WIDTH="1" HEIGHT="48">
+          <String ID="s_e93_ort" CONTENT="Amt Schieder" HPOS="1515" VPOS="2070" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e93_gemeinde" HPOS="1515" VPOS="2070" WIDTH="1" HEIGHT="48">
+          <String ID="s_e93_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="1515" VPOS="2070" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e93_hausnr" HPOS="1515" VPOS="2070" WIDTH="1" HEIGHT="48">
+          <String ID="s_e93_hausnr" CONTENT="51" HPOS="1515" VPOS="2070" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e93_nachname" HPOS="1515" VPOS="2070" WIDTH="109" HEIGHT="47">
+          <String ID="s_e93_nachname" CONTENT="Köller" HPOS="1515" VPOS="2070" WIDTH="109" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e93_vorname" HPOS="1637" VPOS="2070" WIDTH="122" HEIGHT="48">
+          <String ID="s_e93_vorname" CONTENT="August" HPOS="1637" VPOS="2070" WIDTH="122" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e93_beruf" HPOS="1771" VPOS="2071" WIDTH="114" HEIGHT="47">
+          <String ID="s_e93_beruf" CONTENT="Lehrer." HPOS="1771" VPOS="2071" WIDTH="114" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_94" HPOS="1519" VPOS="2104" WIDTH="639" HEIGHT="51">
+        <TextLine ID="e94_ort" HPOS="1519" VPOS="2104" WIDTH="1" HEIGHT="51">
+          <String ID="s_e94_ort" CONTENT="Amt Schieder" HPOS="1519" VPOS="2104" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e94_gemeinde" HPOS="1519" VPOS="2104" WIDTH="1" HEIGHT="51">
+          <String ID="s_e94_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="1519" VPOS="2104" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e94_hausnr" HPOS="1519" VPOS="2104" WIDTH="1" HEIGHT="51">
+          <String ID="s_e94_hausnr" CONTENT="51" HPOS="1519" VPOS="2104" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e94_eigentuemer" HPOS="1519" VPOS="2104" WIDTH="639" HEIGHT="51">
+          <String ID="s_e94_eigentuemer" CONTENT="Pfarre, Kirchengemeinde Reelkirchen" HPOS="1519" VPOS="2104" WIDTH="639" HEIGHT="51" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e94_nachname" HPOS="1966" VPOS="2104" WIDTH="192" HEIGHT="48">
+          <String ID="s_e94_nachname" CONTENT="-" HPOS="1966" VPOS="2104" WIDTH="192" HEIGHT="48" WC="0.80" TAGREFS="SP_nachname"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_95" HPOS="1513" VPOS="2144" WIDTH="512" HEIGHT="46">
+        <TextLine ID="e95_ort" HPOS="1513" VPOS="2144" WIDTH="1" HEIGHT="46">
+          <String ID="s_e95_ort" CONTENT="Amt Schieder" HPOS="1513" VPOS="2144" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e95_gemeinde" HPOS="1513" VPOS="2144" WIDTH="1" HEIGHT="46">
+          <String ID="s_e95_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="1513" VPOS="2144" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e95_hausnr" HPOS="1513" VPOS="2144" WIDTH="1" HEIGHT="46">
+          <String ID="s_e95_hausnr" CONTENT="51" HPOS="1513" VPOS="2144" WIDTH="1" HEIGHT="46" WC="1.00" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e95_eigentuemer" HPOS="1513" VPOS="2144" WIDTH="1" HEIGHT="46">
+          <String ID="s_e95_eigentuemer" CONTENT="Pfarre, Kirchengemeinde Reelkirchen" HPOS="1513" VPOS="2144" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e95_nachname" HPOS="1513" VPOS="2144" WIDTH="109" HEIGHT="45">
+          <String ID="s_e95_nachname" CONTENT="Weßel" HPOS="1513" VPOS="2144" WIDTH="109" HEIGHT="45" WC="0.70" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e95_vorname" HPOS="1634" VPOS="2144" WIDTH="131" HEIGHT="45">
+          <String ID="s_e95_vorname" CONTENT="Werner" HPOS="1634" VPOS="2144" WIDTH="131" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e95_beruf" HPOS="1777" VPOS="2144" WIDTH="248" HEIGHT="46">
+          <String ID="s_e95_beruf" CONTENT="Superintendent." HPOS="1777" VPOS="2144" WIDTH="248" HEIGHT="46" WC="0.70" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_96" HPOS="1513" VPOS="2213" WIDTH="452" HEIGHT="58">
+        <TextLine ID="e96_ort" HPOS="1513" VPOS="2213" WIDTH="1" HEIGHT="58">
+          <String ID="s_e96_ort" CONTENT="Amt Schieder" HPOS="1513" VPOS="2213" WIDTH="1" HEIGHT="58" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e96_gemeinde" HPOS="1513" VPOS="2213" WIDTH="1" HEIGHT="58">
+          <String ID="s_e96_gemeinde" CONTENT="Bauerschaft Höntrup" HPOS="1513" VPOS="2213" WIDTH="1" HEIGHT="58" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e96_hausnr" HPOS="1513" VPOS="2213" WIDTH="1" HEIGHT="58">
+          <String ID="s_e96_hausnr" CONTENT="51" HPOS="1513" VPOS="2213" WIDTH="1" HEIGHT="58" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e96_ortsteil" HPOS="1513" VPOS="2213" WIDTH="1" HEIGHT="58">
+          <String ID="s_e96_ortsteil" CONTENT="Schule" HPOS="1513" VPOS="2213" WIDTH="1" HEIGHT="58" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e96_eigentuemer" HPOS="1513" VPOS="2213" WIDTH="1" HEIGHT="58">
+          <String ID="s_e96_eigentuemer" CONTENT="Pfarre, Kirchengemeinde Reelkirchen" HPOS="1513" VPOS="2213" WIDTH="1" HEIGHT="58" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e96_nachname" HPOS="1513" VPOS="2213" WIDTH="162" HEIGHT="56">
+          <String ID="s_e96_nachname" CONTENT="Schöning" HPOS="1513" VPOS="2213" WIDTH="162" HEIGHT="56" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e96_vorname" HPOS="1689" VPOS="2213" WIDTH="154" HEIGHT="58">
+          <String ID="s_e96_vorname" CONTENT="Wilhelm" HPOS="1689" VPOS="2213" WIDTH="154" HEIGHT="58" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e96_beruf" HPOS="1858" VPOS="2216" WIDTH="107" HEIGHT="55">
+          <String ID="s_e96_beruf" CONTENT="Lehrer." HPOS="1858" VPOS="2216" WIDTH="107" HEIGHT="55" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_97" HPOS="1216" VPOS="2436" WIDTH="406" HEIGHT="69">
+        <TextLine ID="e97_ort" HPOS="1216" VPOS="2436" WIDTH="1" HEIGHT="69">
+          <String ID="s_e97_ort" CONTENT="Amt Schieder" HPOS="1216" VPOS="2436" WIDTH="1" HEIGHT="69" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e97_text" HPOS="1216" VPOS="2436" WIDTH="406" HEIGHT="69">
+          <String ID="s_e97_text" CONTENT="tter eelkirck" HPOS="1216" VPOS="2436" WIDTH="406" HEIGHT="69" WC="0.66" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_98" HPOS="890" VPOS="2510" WIDTH="466" HEIGHT="37">
+        <TextLine ID="e98_ort" HPOS="890" VPOS="2510" WIDTH="1" HEIGHT="37">
+          <String ID="s_e98_ort" CONTENT="Amt Schieder" HPOS="890" VPOS="2510" WIDTH="1" HEIGHT="37" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e98_gemeinde" HPOS="890" VPOS="2510" WIDTH="1" HEIGHT="37">
+          <String ID="s_e98_gemeinde" CONTENT="tter eelkircl" HPOS="890" VPOS="2510" WIDTH="1" HEIGHT="37" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e98_text" HPOS="890" VPOS="2510" WIDTH="466" HEIGHT="37">
+          <String ID="s_e98_text" CONTENT="desitzer: Overstleutnant rhr" HPOS="890" VPOS="2510" WIDTH="466" HEIGHT="37" WC="0.93" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_99" HPOS="764" VPOS="2580" WIDTH="588" HEIGHT="38">
+        <TextLine ID="e99_ort" HPOS="764" VPOS="2580" WIDTH="1" HEIGHT="38">
+          <String ID="s_e99_ort" CONTENT="Amt Schieder" HPOS="764" VPOS="2580" WIDTH="1" HEIGHT="38" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e99_gemeinde" HPOS="764" VPOS="2580" WIDTH="1" HEIGHT="38">
+          <String ID="s_e99_gemeinde" CONTENT="tter eelkircl" HPOS="764" VPOS="2580" WIDTH="1" HEIGHT="38" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e99_text" HPOS="764" VPOS="2580" WIDTH="588" HEIGHT="38">
+          <String ID="s_e99_text" CONTENT="orsteher: Vehmeyer. erre" HPOS="764" VPOS="2580" WIDTH="588" HEIGHT="38" WC="0.97" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_100" HPOS="696" VPOS="2617" WIDTH="697" HEIGHT="37">
+        <TextLine ID="e100_ort" HPOS="696" VPOS="2617" WIDTH="1" HEIGHT="37">
+          <String ID="s_e100_ort" CONTENT="Amt Schieder" HPOS="696" VPOS="2617" WIDTH="1" HEIGHT="37" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e100_gemeinde" HPOS="696" VPOS="2617" WIDTH="1" HEIGHT="37">
+          <String ID="s_e100_gemeinde" CONTENT="tter eelkircl" HPOS="696" VPOS="2617" WIDTH="1" HEIGHT="37" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e100_text" HPOS="696" VPOS="2617" WIDTH="697" HEIGHT="37">
+          <String ID="s_e100_text" CONTENT="trup. Amtsgericht: Blomber -" HPOS="696" VPOS="2617" WIDTH="697" HEIGHT="37" WC="0.97" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_101" HPOS="927" VPOS="2655" WIDTH="453" HEIGHT="85">
+        <TextLine ID="e101_ort" HPOS="927" VPOS="2655" WIDTH="1" HEIGHT="85">
+          <String ID="s_e101_ort" CONTENT="Amt Schieder" HPOS="927" VPOS="2655" WIDTH="1" HEIGHT="85" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e101_gemeinde" HPOS="927" VPOS="2655" WIDTH="1" HEIGHT="85">
+          <String ID="s_e101_gemeinde" CONTENT="tter eelkircl" HPOS="927" VPOS="2655" WIDTH="1" HEIGHT="85" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e101_text" HPOS="927" VPOS="2655" WIDTH="453" HEIGHT="85">
+          <String ID="s_e101_text" CONTENT="d emhiedelalnt" HPOS="927" VPOS="2655" WIDTH="453" HEIGHT="85" WC="0.11" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_102" HPOS="1471" VPOS="2512" WIDTH="458" HEIGHT="37">
+        <TextLine ID="e102_ort" HPOS="1471" VPOS="2512" WIDTH="1" HEIGHT="37">
+          <String ID="s_e102_ort" CONTENT="Amt Schieder" HPOS="1471" VPOS="2512" WIDTH="1" HEIGHT="37" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e102_gemeinde" HPOS="1471" VPOS="2512" WIDTH="1" HEIGHT="37">
+          <String ID="s_e102_gemeinde" CONTENT="tter eelkircl" HPOS="1471" VPOS="2512" WIDTH="1" HEIGHT="37" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e102_text" HPOS="1471" VPOS="2512" WIDTH="458" HEIGHT="37">
+          <String ID="s_e102_text" CONTENT="nann v. en ell- re bür" HPOS="1471" VPOS="2512" WIDTH="458" HEIGHT="37" WC="0.66" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_103" HPOS="1460" VPOS="2580" WIDTH="665" HEIGHT="41">
+        <TextLine ID="e103_ort" HPOS="1460" VPOS="2580" WIDTH="1" HEIGHT="41">
+          <String ID="s_e103_ort" CONTENT="Amt Schieder" HPOS="1460" VPOS="2580" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e103_gemeinde" HPOS="1460" VPOS="2580" WIDTH="1" HEIGHT="41">
+          <String ID="s_e103_gemeinde" CONTENT="tter eelkircl" HPOS="1460" VPOS="2580" WIDTH="1" HEIGHT="41" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e103_text" HPOS="1460" VPOS="2580" WIDTH="665" HEIGHT="41">
+          <String ID="s_e103_text" CONTENT="Reelkirchen r1 chulbe Ree" HPOS="1460" VPOS="2580" WIDTH="665" HEIGHT="41" WC="0.59" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_104" HPOS="1457" VPOS="2618" WIDTH="580" HEIGHT="54">
+        <TextLine ID="e104_ort" HPOS="1457" VPOS="2618" WIDTH="1" HEIGHT="54">
+          <String ID="s_e104_ort" CONTENT="Amt Schieder" HPOS="1457" VPOS="2618" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e104_gemeinde" HPOS="1457" VPOS="2618" WIDTH="1" HEIGHT="54">
+          <String ID="s_e104_gemeinde" CONTENT="tter eelkircl" HPOS="1457" VPOS="2618" WIDTH="1" HEIGHT="54" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e104_text" HPOS="1457" VPOS="2618" WIDTH="580" HEIGHT="54">
+          <String ID="s_e104_text" CONTENT="kirchen. einwohner ahl 1 - - * 11" HPOS="1457" VPOS="2618" WIDTH="580" HEIGHT="54" WC="0.34" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_105" HPOS="1198" VPOS="2741" WIDTH="419" HEIGHT="44">
+        <TextLine ID="e105_ort" HPOS="1198" VPOS="2741" WIDTH="1" HEIGHT="44">
+          <String ID="s_e105_ort" CONTENT="Amt Schieder" HPOS="1198" VPOS="2741" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e105_gemeinde" HPOS="1198" VPOS="2741" WIDTH="1" HEIGHT="44">
+          <String ID="s_e105_gemeinde" CONTENT="tter eelkircl" HPOS="1198" VPOS="2741" WIDTH="1" HEIGHT="44" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e105_text" HPOS="1198" VPOS="2741" WIDTH="419" HEIGHT="44">
+          <String ID="s_e105_text" CONTENT="neyer, darl, ldministrator" HPOS="1198" VPOS="2741" WIDTH="419" HEIGHT="44" WC="0.91" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      </PrintSpace>
+    </Page>
+  </Layout>
+</alto>

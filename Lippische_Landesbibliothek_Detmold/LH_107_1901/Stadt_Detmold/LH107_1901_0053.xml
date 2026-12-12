@@ -1,0 +1,2417 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alto xmlns="http://www.loc.gov/standards/alto/ns-v4#"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v4# http://www.loc.gov/standards/alto/v4/alto-4-2.xsd">
+  <Description>
+    <MeasurementUnit>pixel</MeasurementUnit>
+    <sourceImageInformation>
+      <fileName>https://s2w.hbz-nrw.de/download/webcache/0/984966</fileName>
+    </sourceImageInformation>
+    <Processing ID="P1">
+      <processingCategory>contentGeneration</processingCategory>
+      <processingAgency>Nils Lüpke</processingAgency>
+      <processingStepDescription>Satzspiegel automatisch erkannt, Fraktur durch Kraken gelesen (hausliste), Korrektur gegen den Band</processingStepDescription>
+      <processingStepSettings>Engine: Kraken (austriannewspapers)</processingStepSettings>
+      <processingSoftware>
+        <softwareCreator>Nils Lüpke</softwareCreator>
+        <softwareName>ahnenforschung-owl.nilsluepke.de</softwareName>
+        <softwareVersion>Kraken</softwareVersion>
+        <applicationDescription>ahnenforschung-owl.nilsluepke.de</applicationDescription>
+      </processingSoftware>
+    </Processing>
+  </Description>
+  <Tags>
+    <OtherTag ID="SP_ort" TYPE="column" LABEL="Ort"/>
+    <OtherTag ID="SP_strasse" TYPE="column" LABEL="Straße"/>
+    <OtherTag ID="SP_bauerschaft" TYPE="column" LABEL="Bauerschaft oder Bezirk"/>
+    <OtherTag ID="SP_hausnr" TYPE="column" LABEL="Haus-Nr."/>
+    <OtherTag ID="SP_eigentuemer" TYPE="column" LABEL="Eigentümer"/>
+    <OtherTag ID="SP_nachname" TYPE="column" LABEL="Name"/>
+    <OtherTag ID="SP_firma" TYPE="column" LABEL="Firma"/>
+    <OtherTag ID="SP_vorname" TYPE="column" LABEL="Vorname"/>
+    <OtherTag ID="SP_beruf" TYPE="column" LABEL="Stand oder Gewerbe"/>
+    <OtherTag ID="SP_zusatz" TYPE="column" LABEL="Zusatz"/>
+    <NamedEntityTag ID="ORT_h_1bcbead748" TYPE="location" LABEL="Thusneldastraße 15, Detmold" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Thusneldastraße 15; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.942808,8.874368"/>
+    <NamedEntityTag ID="ORT_h_38733a6f66" TYPE="location" LABEL="Schülerstraße 29, Detmold" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Schülerstraße 29; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.934202,8.880849"/>
+    <NamedEntityTag ID="ORT_h_3b66a90067" TYPE="location" LABEL="Schülerstraße 31, Detmold" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Schülerstraße 31; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.934157,8.880963"/>
+    <NamedEntityTag ID="ORT_h_5426289b79" TYPE="location" LABEL="Thusneldastraße 13, Detmold" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Thusneldastraße 13; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.942992,8.874499"/>
+    <NamedEntityTag ID="ORT_h_a35c9711d2" TYPE="location" LABEL="Thusneldastraße 11, Detmold" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Thusneldastraße 11; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.943148,8.874691"/>
+    <NamedEntityTag ID="ORT_h_b9e2c55705" TYPE="location" LABEL="Theaterplatz 1, Detmold" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Theaterplatz 1; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.937969,8.879042"/>
+    <NamedEntityTag ID="ORT_h_e0b3ae32b3" TYPE="location" LABEL="Schülerstraße 28, Detmold" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Schülerstraße 28; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.934049,8.882037"/>
+    <NamedEntityTag ID="ORT_h_e54779686d" TYPE="location" LABEL="Thusneldastraße 9, Detmold" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Thusneldastraße 9; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.943297,8.874847"/>
+    <NamedEntityTag ID="ORT_h_e59d475bee" TYPE="location" LABEL="Sylbeckestraße 13, Detmold" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Sylbeckestraße 13; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.948706,8.881514"/>
+    <NamedEntityTag ID="ORT_h_f778b6a933" TYPE="location" LABEL="Schülerstraße 35, Detmold" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Schülerstraße 35; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.934044,8.881253"/>
+    <NamedEntityTag ID="ORT_s_0b398cf627" TYPE="location" LABEL="Sylbeckestraße, Detmold" DESCRIPTION="nur Straße; 1901: Sylbeckestraße 88; Hausnummer nicht gefunden; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.948440,8.883665"/>
+    <NamedEntityTag ID="ORT_s_292a8fd42a" TYPE="location" LABEL="Schülerstraße, Detmold" DESCRIPTION="nur Straße; 1901: Schülerstraße 83; Hausnummer nicht gefunden; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.934387,8.880735"/>
+    <NamedEntityTag ID="ORT_s_2ff1563e9a" TYPE="location" LABEL="Theaterplatz, Detmold" DESCRIPTION="nur Straße; 1901: Theaterplatz 3; Hausnummer nicht gefunden; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.938141,8.879530"/>
+    <NamedEntityTag ID="ORT_s_6d06913003" TYPE="location" LABEL="Theaterplatz, Detmold" DESCRIPTION="nur Straße; 1901: Theaterplatz 2; Hausnummer nicht gefunden; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.938141,8.879530"/>
+    <NamedEntityTag ID="ORT_s_9ed1587bdd" TYPE="location" LABEL="Theaterplatz, Detmold" DESCRIPTION="nur Straße; 1901: Theaterplatz 6; Hausnummer nicht gefunden; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.938141,8.879530"/>
+    <NamedEntityTag ID="ORT_s_9efe46e5e0" TYPE="location" LABEL="Schülerstraße, Detmold" DESCRIPTION="nur Straße; 1901: Schülerstraße 87; Hausnummer nicht gefunden; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.934387,8.880735"/>
+    <NamedEntityTag ID="ORT_s_aabd8896c6" TYPE="location" LABEL="Thusneldastraße, Detmold" DESCRIPTION="nur Straße; 1901: Thusneldastraße; ohne Hausnummer; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.943384,8.875172"/>
+    <NamedEntityTag ID="ORT_s_bf8196f8df" TYPE="location" LABEL="Sylbeckestraße, Detmold" DESCRIPTION="nur Straße; 1901: Sylbeckestraße 22; Hausnummer nicht gefunden; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.948440,8.883665"/>
+    <NamedEntityTag ID="ORT_s_d16f687d2f" TYPE="location" LABEL="Theaterplatz, Detmold" DESCRIPTION="nur Straße; 1901: Theaterplatz 4; Hausnummer nicht gefunden; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.938141,8.879530"/>
+    <OtherTag ID="CERTAINTY_HOUSE_LEVEL" TYPE="certainty" LABEL="HOUSE_LEVEL"/>
+    <OtherTag ID="CERTAINTY_STREET_LEVEL" TYPE="certainty" LABEL="STREET_LEVEL"/>
+  </Tags>
+  <Layout>
+    <Page ID="seite_053" PRINTED_IMG_NR="43" PHYSICAL_IMG_NR="53" WIDTH="2315" HEIGHT="3060"
+          ACCURACY="97.5">
+      <PrintSpace HPOS="0" VPOS="0" WIDTH="2315" HEIGHT="3060">
+      <TextBlock ID="eintrag_0" TAGREFS="ORT_h_e0b3ae32b3 CERTAINTY_HOUSE_LEVEL" HPOS="196" VPOS="374" WIDTH="702" HEIGHT="63">
+        <TextLine ID="e0_ort" HPOS="196" VPOS="374" WIDTH="1" HEIGHT="59">
+          <String ID="s_e0_ort" CONTENT="Stadt Detmold" HPOS="196" VPOS="374" WIDTH="1" HEIGHT="59" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e0_strasse" HPOS="196" VPOS="374" WIDTH="1" HEIGHT="59">
+          <String ID="s_e0_strasse" CONTENT="Schülerstraße" HPOS="196" VPOS="374" WIDTH="1" HEIGHT="59" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e0_hausnr" HPOS="196" VPOS="374" WIDTH="20" HEIGHT="46">
+          <String ID="s_e0_hausnr" CONTENT="28" HPOS="196" VPOS="374" WIDTH="20" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e0_nachname" HPOS="251" VPOS="376" WIDTH="276" HEIGHT="50">
+          <String ID="s_e0_nachname" CONTENT="Wantrup Elise" HPOS="251" VPOS="376" WIDTH="276" HEIGHT="50" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e0_beruf" HPOS="542" VPOS="378" WIDTH="356" HEIGHT="59">
+          <String ID="s_e0_beruf" CONTENT="Wwe., in Firma: A." HPOS="542" VPOS="378" WIDTH="356" HEIGHT="59" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_1" TAGREFS="ORT_h_e0b3ae32b3 CERTAINTY_HOUSE_LEVEL" HPOS="281" VPOS="412" WIDTH="459" HEIGHT="82">
+        <TextLine ID="e1_ort" HPOS="281" VPOS="412" WIDTH="1" HEIGHT="55">
+          <String ID="s_e1_ort" CONTENT="Stadt Detmold" HPOS="281" VPOS="412" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e1_strasse" HPOS="281" VPOS="412" WIDTH="1" HEIGHT="55">
+          <String ID="s_e1_strasse" CONTENT="Schülerstraße" HPOS="281" VPOS="412" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e1_hausnr" HPOS="281" VPOS="412" WIDTH="1" HEIGHT="55">
+          <String ID="s_e1_hausnr" CONTENT="28" HPOS="281" VPOS="412" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e1_nachname" HPOS="281" VPOS="412" WIDTH="160" HEIGHT="51">
+          <String ID="s_e1_nachname" CONTENT="Wantrup" HPOS="281" VPOS="412" WIDTH="160" HEIGHT="51" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e1_beruf" HPOS="454" VPOS="415" WIDTH="286" HEIGHT="55">
+          <String ID="s_e1_beruf" CONTENT="Wwe., Hofmaler." HPOS="454" VPOS="415" WIDTH="286" HEIGHT="55" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e1_zusatz" HPOS="281" VPOS="453" WIDTH="184" HEIGHT="41">
+          <String ID="s_e1_zusatz" CONTENT="Siehe Inserat." HPOS="281" VPOS="453" WIDTH="184" HEIGHT="41" WC="1.00" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_2" TAGREFS="ORT_h_e0b3ae32b3 CERTAINTY_HOUSE_LEVEL" HPOS="247" VPOS="478" WIDTH="412" HEIGHT="54">
+        <TextLine ID="e2_ort" HPOS="247" VPOS="478" WIDTH="1" HEIGHT="49">
+          <String ID="s_e2_ort" CONTENT="Stadt Detmold" HPOS="247" VPOS="478" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e2_strasse" HPOS="247" VPOS="478" WIDTH="1" HEIGHT="49">
+          <String ID="s_e2_strasse" CONTENT="Schülerstraße" HPOS="247" VPOS="478" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e2_hausnr" HPOS="247" VPOS="478" WIDTH="1" HEIGHT="49">
+          <String ID="s_e2_hausnr" CONTENT="28" HPOS="247" VPOS="478" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e2_nachname" HPOS="247" VPOS="478" WIDTH="162" HEIGHT="49">
+          <String ID="s_e2_nachname" CONTENT="Wantrup" HPOS="247" VPOS="478" WIDTH="162" HEIGHT="49" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e2_vorname" HPOS="420" VPOS="484" WIDTH="118" HEIGHT="46">
+          <String ID="s_e2_vorname" CONTENT="Albert" HPOS="420" VPOS="484" WIDTH="118" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e2_beruf" HPOS="549" VPOS="486" WIDTH="110" HEIGHT="46">
+          <String ID="s_e2_beruf" CONTENT="Maler." HPOS="549" VPOS="486" WIDTH="110" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_3" TAGREFS="ORT_h_e0b3ae32b3 CERTAINTY_HOUSE_LEVEL" HPOS="245" VPOS="519" WIDTH="414" HEIGHT="50">
+        <TextLine ID="e3_ort" HPOS="245" VPOS="519" WIDTH="1" HEIGHT="46">
+          <String ID="s_e3_ort" CONTENT="Stadt Detmold" HPOS="245" VPOS="519" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e3_strasse" HPOS="245" VPOS="519" WIDTH="1" HEIGHT="46">
+          <String ID="s_e3_strasse" CONTENT="Schülerstraße" HPOS="245" VPOS="519" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e3_hausnr" HPOS="245" VPOS="519" WIDTH="1" HEIGHT="46">
+          <String ID="s_e3_hausnr" CONTENT="28" HPOS="245" VPOS="519" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e3_nachname" HPOS="245" VPOS="519" WIDTH="155" HEIGHT="45">
+          <String ID="s_e3_nachname" CONTENT="Wantrup" HPOS="245" VPOS="519" WIDTH="155" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e3_vorname" HPOS="413" VPOS="523" WIDTH="121" HEIGHT="44">
+          <String ID="s_e3_vorname" CONTENT="August" HPOS="413" VPOS="523" WIDTH="121" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e3_beruf" HPOS="549" VPOS="523" WIDTH="110" HEIGHT="46">
+          <String ID="s_e3_beruf" CONTENT="Maler." HPOS="549" VPOS="523" WIDTH="110" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_4" TAGREFS="ORT_h_e0b3ae32b3 CERTAINTY_HOUSE_LEVEL" HPOS="246" VPOS="551" WIDTH="618" HEIGHT="63">
+        <TextLine ID="e4_ort" HPOS="246" VPOS="551" WIDTH="1" HEIGHT="54">
+          <String ID="s_e4_ort" CONTENT="Stadt Detmold" HPOS="246" VPOS="551" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e4_strasse" HPOS="246" VPOS="551" WIDTH="1" HEIGHT="54">
+          <String ID="s_e4_strasse" CONTENT="Schülerstraße" HPOS="246" VPOS="551" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e4_hausnr" HPOS="246" VPOS="551" WIDTH="1" HEIGHT="54">
+          <String ID="s_e4_hausnr" CONTENT="28" HPOS="246" VPOS="551" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e4_nachname" HPOS="246" VPOS="551" WIDTH="102" HEIGHT="52">
+          <String ID="s_e4_nachname" CONTENT="Lüken" HPOS="246" VPOS="551" WIDTH="102" HEIGHT="52" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e4_vorname" HPOS="361" VPOS="555" WIDTH="120" HEIGHT="50">
+          <String ID="s_e4_vorname" CONTENT="Maria" HPOS="361" VPOS="555" WIDTH="120" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e4_beruf" HPOS="490" VPOS="560" WIDTH="374" HEIGHT="54">
+          <String ID="s_e4_beruf" CONTENT="Wwe. (Medizinalrath)." HPOS="490" VPOS="560" WIDTH="374" HEIGHT="54" WC="0.80" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_5" TAGREFS="ORT_h_e0b3ae32b3 CERTAINTY_HOUSE_LEVEL" HPOS="252" VPOS="590" WIDTH="631" HEIGHT="55">
+        <TextLine ID="e5_ort" HPOS="252" VPOS="590" WIDTH="1" HEIGHT="53">
+          <String ID="s_e5_ort" CONTENT="Stadt Detmold" HPOS="252" VPOS="590" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e5_strasse" HPOS="252" VPOS="590" WIDTH="1" HEIGHT="53">
+          <String ID="s_e5_strasse" CONTENT="Schülerstraße" HPOS="252" VPOS="590" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e5_hausnr" HPOS="252" VPOS="590" WIDTH="1" HEIGHT="53">
+          <String ID="s_e5_hausnr" CONTENT="28" HPOS="252" VPOS="590" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e5_nachname" HPOS="252" VPOS="590" WIDTH="227" HEIGHT="53">
+          <String ID="s_e5_nachname" CONTENT="v. Plettenberg" HPOS="252" VPOS="590" WIDTH="227" HEIGHT="53" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e5_vorname" HPOS="492" VPOS="596" WIDTH="181" HEIGHT="48">
+          <String ID="s_e5_vorname" CONTENT="Heidenreich" HPOS="492" VPOS="596" WIDTH="181" HEIGHT="48" WC="0.90" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e5_beruf" HPOS="683" VPOS="597" WIDTH="200" HEIGHT="48">
+          <String ID="s_e5_beruf" CONTENT="Frhr, Hptm." HPOS="683" VPOS="597" WIDTH="200" HEIGHT="48" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_6" TAGREFS="ORT_h_38733a6f66 CERTAINTY_HOUSE_LEVEL" HPOS="192" VPOS="626" WIDTH="704" HEIGHT="61">
+        <TextLine ID="e6_ort" HPOS="192" VPOS="626" WIDTH="1" HEIGHT="54">
+          <String ID="s_e6_ort" CONTENT="Stadt Detmold" HPOS="192" VPOS="626" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e6_strasse" HPOS="192" VPOS="626" WIDTH="1" HEIGHT="54">
+          <String ID="s_e6_strasse" CONTENT="Schülerstraße" HPOS="192" VPOS="626" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e6_hausnr" HPOS="192" VPOS="626" WIDTH="20" HEIGHT="42">
+          <String ID="s_e6_hausnr" CONTENT="29" HPOS="192" VPOS="626" WIDTH="20" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e6_nachname" HPOS="244" VPOS="628" WIDTH="188" HEIGHT="50">
+          <String ID="s_e6_nachname" CONTENT="Kotzenberg" HPOS="244" VPOS="628" WIDTH="188" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e6_vorname" HPOS="445" VPOS="631" WIDTH="158" HEIGHT="46">
+          <String ID="s_e6_vorname" CONTENT="Wilhelm" HPOS="445" VPOS="631" WIDTH="158" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e6_beruf" HPOS="615" VPOS="633" WIDTH="281" HEIGHT="54">
+          <String ID="s_e6_beruf" CONTENT="Schuhmachermstr." HPOS="615" VPOS="633" WIDTH="281" HEIGHT="54" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_7" TAGREFS="ORT_h_38733a6f66 CERTAINTY_HOUSE_LEVEL" HPOS="246" VPOS="663" WIDTH="471" HEIGHT="48">
+        <TextLine ID="e7_ort" HPOS="246" VPOS="663" WIDTH="1" HEIGHT="44">
+          <String ID="s_e7_ort" CONTENT="Stadt Detmold" HPOS="246" VPOS="663" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e7_strasse" HPOS="246" VPOS="663" WIDTH="1" HEIGHT="44">
+          <String ID="s_e7_strasse" CONTENT="Schülerstraße" HPOS="246" VPOS="663" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e7_hausnr" HPOS="246" VPOS="663" WIDTH="1" HEIGHT="44">
+          <String ID="s_e7_hausnr" CONTENT="29" HPOS="246" VPOS="663" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e7_nachname" HPOS="246" VPOS="663" WIDTH="125" HEIGHT="44">
+          <String ID="s_e7_nachname" CONTENT="Beiger" HPOS="246" VPOS="663" WIDTH="125" HEIGHT="44" WC="0.80" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e7_vorname" HPOS="381" VPOS="667" WIDTH="125" HEIGHT="42">
+          <String ID="s_e7_vorname" CONTENT="Minna" HPOS="381" VPOS="667" WIDTH="125" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e7_beruf" HPOS="521" VPOS="669" WIDTH="196" HEIGHT="42">
+          <String ID="s_e7_beruf" CONTENT="Schneiderin." HPOS="521" VPOS="669" WIDTH="196" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_8" TAGREFS="ORT_h_3b66a90067 CERTAINTY_HOUSE_LEVEL" HPOS="190" VPOS="701" WIDTH="706" HEIGHT="60">
+        <TextLine ID="e8_ort" HPOS="190" VPOS="701" WIDTH="1" HEIGHT="54">
+          <String ID="s_e8_ort" CONTENT="Stadt Detmold" HPOS="190" VPOS="701" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e8_strasse" HPOS="190" VPOS="701" WIDTH="1" HEIGHT="54">
+          <String ID="s_e8_strasse" CONTENT="Schülerstraße" HPOS="190" VPOS="701" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e8_hausnr" HPOS="190" VPOS="701" WIDTH="30" HEIGHT="46">
+          <String ID="s_e8_hausnr" CONTENT="31" HPOS="190" VPOS="701" WIDTH="30" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e8_eigentuemer" HPOS="251" VPOS="702" WIDTH="274" HEIGHT="52">
+          <String ID="s_e8_eigentuemer" CONTENT="Stadt Detmold" HPOS="251" VPOS="702" WIDTH="274" HEIGHT="52" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e8_nachname" HPOS="563" VPOS="707" WIDTH="333" HEIGHT="54">
+          <String ID="s_e8_nachname" CONTENT="Bürger-Töchterschule." HPOS="563" VPOS="707" WIDTH="333" HEIGHT="54" WC="0.90" TAGREFS="SP_firma"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_9" TAGREFS="ORT_h_3b66a90067 CERTAINTY_HOUSE_LEVEL" HPOS="244" VPOS="735" WIDTH="579" HEIGHT="56">
+        <TextLine ID="e9_ort" HPOS="244" VPOS="735" WIDTH="1" HEIGHT="51">
+          <String ID="s_e9_ort" CONTENT="Stadt Detmold" HPOS="244" VPOS="735" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e9_strasse" HPOS="244" VPOS="735" WIDTH="1" HEIGHT="51">
+          <String ID="s_e9_strasse" CONTENT="Schülerstraße" HPOS="244" VPOS="735" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e9_hausnr" HPOS="244" VPOS="735" WIDTH="1" HEIGHT="51">
+          <String ID="s_e9_hausnr" CONTENT="31" HPOS="244" VPOS="735" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e9_eigentuemer" HPOS="244" VPOS="735" WIDTH="1" HEIGHT="51">
+          <String ID="s_e9_eigentuemer" CONTENT="Stadt Detmold" HPOS="244" VPOS="735" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e9_nachname" HPOS="244" VPOS="735" WIDTH="148" HEIGHT="49">
+          <String ID="s_e9_nachname" CONTENT="Dubbert" HPOS="244" VPOS="735" WIDTH="148" HEIGHT="49" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e9_vorname" HPOS="405" VPOS="736" WIDTH="90" HEIGHT="49">
+          <String ID="s_e9_vorname" CONTENT="Karl" HPOS="405" VPOS="736" WIDTH="90" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e9_beruf" HPOS="507" VPOS="740" WIDTH="316" HEIGHT="51">
+          <String ID="s_e9_beruf" CONTENT="Kantor und Lehrer." HPOS="507" VPOS="740" WIDTH="316" HEIGHT="51" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_10" TAGREFS="ORT_h_3b66a90067 CERTAINTY_HOUSE_LEVEL" HPOS="245" VPOS="772" WIDTH="428" HEIGHT="51">
+        <TextLine ID="e10_ort" HPOS="245" VPOS="772" WIDTH="1" HEIGHT="47">
+          <String ID="s_e10_ort" CONTENT="Stadt Detmold" HPOS="245" VPOS="772" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e10_strasse" HPOS="245" VPOS="772" WIDTH="1" HEIGHT="47">
+          <String ID="s_e10_strasse" CONTENT="Schülerstraße" HPOS="245" VPOS="772" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e10_hausnr" HPOS="245" VPOS="772" WIDTH="1" HEIGHT="47">
+          <String ID="s_e10_hausnr" CONTENT="31" HPOS="245" VPOS="772" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e10_eigentuemer" HPOS="245" VPOS="772" WIDTH="1" HEIGHT="47">
+          <String ID="s_e10_eigentuemer" CONTENT="Stadt Detmold" HPOS="245" VPOS="772" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e10_nachname" HPOS="245" VPOS="772" WIDTH="132" HEIGHT="47">
+          <String ID="s_e10_nachname" CONTENT="Richter" HPOS="245" VPOS="772" WIDTH="132" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e10_vorname" HPOS="388" VPOS="776" WIDTH="159" HEIGHT="46">
+          <String ID="s_e10_vorname" CONTENT="Friedrich" HPOS="388" VPOS="776" WIDTH="159" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e10_beruf" HPOS="561" VPOS="776" WIDTH="112" HEIGHT="47">
+          <String ID="s_e10_beruf" CONTENT="Lehrer." HPOS="561" VPOS="776" WIDTH="112" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_11" TAGREFS="ORT_h_3b66a90067 CERTAINTY_HOUSE_LEVEL" HPOS="247" VPOS="807" WIDTH="329" HEIGHT="51">
+        <TextLine ID="e11_ort" HPOS="247" VPOS="807" WIDTH="1" HEIGHT="46">
+          <String ID="s_e11_ort" CONTENT="Stadt Detmold" HPOS="247" VPOS="807" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e11_strasse" HPOS="247" VPOS="807" WIDTH="1" HEIGHT="46">
+          <String ID="s_e11_strasse" CONTENT="Schülerstraße" HPOS="247" VPOS="807" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e11_hausnr" HPOS="247" VPOS="807" WIDTH="1" HEIGHT="46">
+          <String ID="s_e11_hausnr" CONTENT="31" HPOS="247" VPOS="807" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e11_eigentuemer" HPOS="247" VPOS="807" WIDTH="1" HEIGHT="46">
+          <String ID="s_e11_eigentuemer" CONTENT="Stadt Detmold" HPOS="247" VPOS="807" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e11_nachname" HPOS="247" VPOS="807" WIDTH="123" HEIGHT="46">
+          <String ID="s_e11_nachname" CONTENT="Richter" HPOS="247" VPOS="807" WIDTH="123" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e11_vorname" HPOS="382" VPOS="812" WIDTH="95" HEIGHT="44">
+          <String ID="s_e11_vorname" CONTENT="Luise" HPOS="382" VPOS="812" WIDTH="95" HEIGHT="44" WC="0.90" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e11_beruf" HPOS="493" VPOS="816" WIDTH="83" HEIGHT="42">
+          <String ID="s_e11_beruf" CONTENT="Wwe." HPOS="493" VPOS="816" WIDTH="83" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_12" TAGREFS="ORT_h_3b66a90067 CERTAINTY_HOUSE_LEVEL" HPOS="245" VPOS="848" WIDTH="472" HEIGHT="45">
+        <TextLine ID="e12_ort" HPOS="245" VPOS="848" WIDTH="1" HEIGHT="41">
+          <String ID="s_e12_ort" CONTENT="Stadt Detmold" HPOS="245" VPOS="848" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e12_strasse" HPOS="245" VPOS="848" WIDTH="1" HEIGHT="41">
+          <String ID="s_e12_strasse" CONTENT="Schülerstraße" HPOS="245" VPOS="848" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e12_hausnr" HPOS="245" VPOS="848" WIDTH="1" HEIGHT="41">
+          <String ID="s_e12_hausnr" CONTENT="31" HPOS="245" VPOS="848" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e12_eigentuemer" HPOS="245" VPOS="848" WIDTH="1" HEIGHT="41">
+          <String ID="s_e12_eigentuemer" CONTENT="Stadt Detmold" HPOS="245" VPOS="848" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e12_nachname" HPOS="245" VPOS="848" WIDTH="128" HEIGHT="40">
+          <String ID="s_e12_nachname" CONTENT="Richter" HPOS="245" VPOS="848" WIDTH="128" HEIGHT="40" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e12_vorname" HPOS="385" VPOS="851" WIDTH="100" HEIGHT="39">
+          <String ID="s_e12_vorname" CONTENT="Luise" HPOS="385" VPOS="851" WIDTH="100" HEIGHT="39" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e12_beruf" HPOS="496" VPOS="852" WIDTH="221" HEIGHT="41">
+          <String ID="s_e12_beruf" CONTENT="Haushälterin." HPOS="496" VPOS="852" WIDTH="221" HEIGHT="41" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_13" TAGREFS="ORT_h_3b66a90067 CERTAINTY_HOUSE_LEVEL" HPOS="246" VPOS="880" WIDTH="480" HEIGHT="53">
+        <TextLine ID="e13_ort" HPOS="246" VPOS="880" WIDTH="1" HEIGHT="50">
+          <String ID="s_e13_ort" CONTENT="Stadt Detmold" HPOS="246" VPOS="880" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e13_strasse" HPOS="246" VPOS="880" WIDTH="1" HEIGHT="50">
+          <String ID="s_e13_strasse" CONTENT="Schülerstraße" HPOS="246" VPOS="880" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e13_hausnr" HPOS="246" VPOS="880" WIDTH="1" HEIGHT="50">
+          <String ID="s_e13_hausnr" CONTENT="31" HPOS="246" VPOS="880" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e13_eigentuemer" HPOS="246" VPOS="880" WIDTH="1" HEIGHT="50">
+          <String ID="s_e13_eigentuemer" CONTENT="Stadt Detmold" HPOS="246" VPOS="880" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e13_nachname" HPOS="246" VPOS="880" WIDTH="119" HEIGHT="50">
+          <String ID="s_e13_nachname" CONTENT="Richter" HPOS="246" VPOS="880" WIDTH="119" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e13_vorname" HPOS="379" VPOS="884" WIDTH="136" HEIGHT="46">
+          <String ID="s_e13_vorname" CONTENT="Pauline" HPOS="379" VPOS="884" WIDTH="136" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e13_beruf" HPOS="528" VPOS="884" WIDTH="198" HEIGHT="49">
+          <String ID="s_e13_beruf" CONTENT="Verkäuferin." HPOS="528" VPOS="884" WIDTH="198" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_14" TAGREFS="ORT_s_292a8fd42a CERTAINTY_STREET_LEVEL" HPOS="244" VPOS="956" WIDTH="510" HEIGHT="50">
+        <TextLine ID="e14_ort" HPOS="244" VPOS="956" WIDTH="1" HEIGHT="49">
+          <String ID="s_e14_ort" CONTENT="Stadt Detmold" HPOS="244" VPOS="956" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e14_strasse" HPOS="244" VPOS="956" WIDTH="1" HEIGHT="49">
+          <String ID="s_e14_strasse" CONTENT="Schülerstraße" HPOS="244" VPOS="956" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e14_hausnr" HPOS="244" VPOS="956" WIDTH="1" HEIGHT="49">
+          <String ID="s_e14_hausnr" CONTENT="83" HPOS="244" VPOS="956" WIDTH="1" HEIGHT="49" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e14_eigentuemer" HPOS="244" VPOS="956" WIDTH="1" HEIGHT="49">
+          <String ID="s_e14_eigentuemer" CONTENT="Aug. Eller und W. Frevert." HPOS="244" VPOS="956" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e14_nachname" HPOS="244" VPOS="956" WIDTH="90" HEIGHT="48">
+          <String ID="s_e14_nachname" CONTENT="Eller" HPOS="244" VPOS="956" WIDTH="90" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e14_vorname" HPOS="347" VPOS="957" WIDTH="126" HEIGHT="49">
+          <String ID="s_e14_vorname" CONTENT="August" HPOS="347" VPOS="957" WIDTH="126" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e14_beruf" HPOS="483" VPOS="960" WIDTH="271" HEIGHT="46">
+          <String ID="s_e14_beruf" CONTENT="Schneidermeister." HPOS="483" VPOS="960" WIDTH="271" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_15" TAGREFS="ORT_s_292a8fd42a CERTAINTY_STREET_LEVEL" HPOS="245" VPOS="992" WIDTH="614" HEIGHT="56">
+        <TextLine ID="e15_ort" HPOS="245" VPOS="992" WIDTH="1" HEIGHT="53">
+          <String ID="s_e15_ort" CONTENT="Stadt Detmold" HPOS="245" VPOS="992" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e15_strasse" HPOS="245" VPOS="992" WIDTH="1" HEIGHT="53">
+          <String ID="s_e15_strasse" CONTENT="Schülerstraße" HPOS="245" VPOS="992" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e15_hausnr" HPOS="245" VPOS="992" WIDTH="1" HEIGHT="53">
+          <String ID="s_e15_hausnr" CONTENT="83" HPOS="245" VPOS="992" WIDTH="1" HEIGHT="53" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e15_eigentuemer" HPOS="245" VPOS="992" WIDTH="1" HEIGHT="53">
+          <String ID="s_e15_eigentuemer" CONTENT="Aug. Eller und W. Frevert." HPOS="245" VPOS="992" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e15_nachname" HPOS="245" VPOS="992" WIDTH="130" HEIGHT="46">
+          <String ID="s_e15_nachname" CONTENT="Frevert" HPOS="245" VPOS="992" WIDTH="130" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e15_vorname" HPOS="388" VPOS="993" WIDTH="150" HEIGHT="49">
+          <String ID="s_e15_vorname" CONTENT="Wilhelm" HPOS="388" VPOS="993" WIDTH="150" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e15_beruf" HPOS="549" VPOS="995" WIDTH="310" HEIGHT="53">
+          <String ID="s_e15_beruf" CONTENT="Bäcker u. Conditor." HPOS="549" VPOS="995" WIDTH="310" HEIGHT="53" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_16" TAGREFS="ORT_s_292a8fd42a CERTAINTY_STREET_LEVEL" HPOS="245" VPOS="1028" WIDTH="475" HEIGHT="48">
+        <TextLine ID="e16_ort" HPOS="245" VPOS="1028" WIDTH="1" HEIGHT="44">
+          <String ID="s_e16_ort" CONTENT="Stadt Detmold" HPOS="245" VPOS="1028" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e16_strasse" HPOS="245" VPOS="1028" WIDTH="1" HEIGHT="44">
+          <String ID="s_e16_strasse" CONTENT="Schülerstraße" HPOS="245" VPOS="1028" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e16_hausnr" HPOS="245" VPOS="1028" WIDTH="1" HEIGHT="44">
+          <String ID="s_e16_hausnr" CONTENT="83" HPOS="245" VPOS="1028" WIDTH="1" HEIGHT="44" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e16_eigentuemer" HPOS="245" VPOS="1028" WIDTH="1" HEIGHT="44">
+          <String ID="s_e16_eigentuemer" CONTENT="Aug. Eller und W. Frevert." HPOS="245" VPOS="1028" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e16_nachname" HPOS="245" VPOS="1028" WIDTH="202" HEIGHT="44">
+          <String ID="s_e16_nachname" CONTENT="Austermann" HPOS="245" VPOS="1028" WIDTH="202" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e16_vorname" HPOS="462" VPOS="1032" WIDTH="161" HEIGHT="43">
+          <String ID="s_e16_vorname" CONTENT="Charlotte" HPOS="462" VPOS="1032" WIDTH="161" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e16_beruf" HPOS="635" VPOS="1034" WIDTH="85" HEIGHT="42">
+          <String ID="s_e16_beruf" CONTENT="Wwe." HPOS="635" VPOS="1034" WIDTH="85" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_17" TAGREFS="ORT_s_292a8fd42a CERTAINTY_STREET_LEVEL" HPOS="245" VPOS="1064" WIDTH="441" HEIGHT="48">
+        <TextLine ID="e17_ort" HPOS="245" VPOS="1064" WIDTH="1" HEIGHT="46">
+          <String ID="s_e17_ort" CONTENT="Stadt Detmold" HPOS="245" VPOS="1064" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e17_strasse" HPOS="245" VPOS="1064" WIDTH="1" HEIGHT="46">
+          <String ID="s_e17_strasse" CONTENT="Schülerstraße" HPOS="245" VPOS="1064" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e17_hausnr" HPOS="245" VPOS="1064" WIDTH="1" HEIGHT="46">
+          <String ID="s_e17_hausnr" CONTENT="83" HPOS="245" VPOS="1064" WIDTH="1" HEIGHT="46" WC="0.50" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e17_eigentuemer" HPOS="245" VPOS="1064" WIDTH="1" HEIGHT="46">
+          <String ID="s_e17_eigentuemer" CONTENT="Aug. Eller und W. Frevert." HPOS="245" VPOS="1064" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e17_nachname" HPOS="245" VPOS="1064" WIDTH="94" HEIGHT="43">
+          <String ID="s_e17_nachname" CONTENT="Eller" HPOS="245" VPOS="1064" WIDTH="94" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e17_vorname" HPOS="354" VPOS="1065" WIDTH="156" HEIGHT="45">
+          <String ID="s_e17_vorname" CONTENT="Wilhelm" HPOS="354" VPOS="1065" WIDTH="156" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e17_beruf" HPOS="522" VPOS="1066" WIDTH="164" HEIGHT="46">
+          <String ID="s_e17_beruf" CONTENT="Schneider." HPOS="522" VPOS="1066" WIDTH="164" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_18" TAGREFS="ORT_s_292a8fd42a CERTAINTY_STREET_LEVEL" HPOS="245" VPOS="1100" WIDTH="403" HEIGHT="49">
+        <TextLine ID="e18_ort" HPOS="245" VPOS="1100" WIDTH="1" HEIGHT="49">
+          <String ID="s_e18_ort" CONTENT="Stadt Detmold" HPOS="245" VPOS="1100" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e18_strasse" HPOS="245" VPOS="1100" WIDTH="1" HEIGHT="49">
+          <String ID="s_e18_strasse" CONTENT="Schülerstraße" HPOS="245" VPOS="1100" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e18_hausnr" HPOS="245" VPOS="1100" WIDTH="1" HEIGHT="49">
+          <String ID="s_e18_hausnr" CONTENT="83" HPOS="245" VPOS="1100" WIDTH="1" HEIGHT="49" WC="0.50" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e18_eigentuemer" HPOS="245" VPOS="1100" WIDTH="1" HEIGHT="49">
+          <String ID="s_e18_eigentuemer" CONTENT="Aug. Eller und W. Frevert." HPOS="245" VPOS="1100" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e18_nachname" HPOS="245" VPOS="1100" WIDTH="94" HEIGHT="49">
+          <String ID="s_e18_nachname" CONTENT="Hahn" HPOS="245" VPOS="1100" WIDTH="94" HEIGHT="49" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e18_vorname" HPOS="356" VPOS="1101" WIDTH="192" HEIGHT="47">
+          <String ID="s_e18_vorname" CONTENT="Wilhelmine" HPOS="356" VPOS="1101" WIDTH="192" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e18_beruf" HPOS="565" VPOS="1104" WIDTH="83" HEIGHT="45">
+          <String ID="s_e18_beruf" CONTENT="Wwe." HPOS="565" VPOS="1104" WIDTH="83" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_19" TAGREFS="ORT_s_292a8fd42a CERTAINTY_STREET_LEVEL" HPOS="242" VPOS="1140" WIDTH="476" HEIGHT="51">
+        <TextLine ID="e19_ort" HPOS="242" VPOS="1140" WIDTH="1" HEIGHT="51">
+          <String ID="s_e19_ort" CONTENT="Stadt Detmold" HPOS="242" VPOS="1140" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e19_strasse" HPOS="242" VPOS="1140" WIDTH="1" HEIGHT="51">
+          <String ID="s_e19_strasse" CONTENT="Schülerstraße" HPOS="242" VPOS="1140" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e19_hausnr" HPOS="242" VPOS="1140" WIDTH="1" HEIGHT="51">
+          <String ID="s_e19_hausnr" CONTENT="83" HPOS="242" VPOS="1140" WIDTH="1" HEIGHT="51" WC="0.50" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e19_eigentuemer" HPOS="242" VPOS="1140" WIDTH="1" HEIGHT="51">
+          <String ID="s_e19_eigentuemer" CONTENT="Aug. Eller und W. Frevert." HPOS="242" VPOS="1140" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e19_nachname" HPOS="242" VPOS="1140" WIDTH="172" HEIGHT="46">
+          <String ID="s_e19_nachname" CONTENT="Heitmann" HPOS="242" VPOS="1140" WIDTH="172" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e19_vorname" HPOS="428" VPOS="1140" WIDTH="162" HEIGHT="51">
+          <String ID="s_e19_vorname" CONTENT="Hermann" HPOS="428" VPOS="1140" WIDTH="162" HEIGHT="51" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e19_beruf" HPOS="606" VPOS="1140" WIDTH="112" HEIGHT="48">
+          <String ID="s_e19_beruf" CONTENT="Maler." HPOS="606" VPOS="1140" WIDTH="112" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_20" TAGREFS="ORT_s_292a8fd42a CERTAINTY_STREET_LEVEL" HPOS="245" VPOS="1172" WIDTH="503" HEIGHT="52">
+        <TextLine ID="e20_ort" HPOS="245" VPOS="1172" WIDTH="1" HEIGHT="48">
+          <String ID="s_e20_ort" CONTENT="Stadt Detmold" HPOS="245" VPOS="1172" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e20_strasse" HPOS="245" VPOS="1172" WIDTH="1" HEIGHT="48">
+          <String ID="s_e20_strasse" CONTENT="Schülerstraße" HPOS="245" VPOS="1172" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e20_hausnr" HPOS="245" VPOS="1172" WIDTH="1" HEIGHT="48">
+          <String ID="s_e20_hausnr" CONTENT="83" HPOS="245" VPOS="1172" WIDTH="1" HEIGHT="48" WC="0.50" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e20_eigentuemer" HPOS="245" VPOS="1172" WIDTH="1" HEIGHT="48">
+          <String ID="s_e20_eigentuemer" CONTENT="Aug. Eller und W. Frevert." HPOS="245" VPOS="1172" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e20_nachname" HPOS="245" VPOS="1172" WIDTH="130" HEIGHT="48">
+          <String ID="s_e20_nachname" CONTENT="Kröpsch" HPOS="245" VPOS="1172" WIDTH="130" HEIGHT="48" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e20_vorname" HPOS="387" VPOS="1176" WIDTH="170" HEIGHT="46">
+          <String ID="s_e20_vorname" CONTENT="Johannes" HPOS="387" VPOS="1176" WIDTH="170" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e20_beruf" HPOS="570" VPOS="1176" WIDTH="178" HEIGHT="48">
+          <String ID="s_e20_beruf" CONTENT="Lithograph." HPOS="570" VPOS="1176" WIDTH="178" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_21" TAGREFS="ORT_h_f778b6a933 CERTAINTY_HOUSE_LEVEL" HPOS="241" VPOS="1249" WIDTH="425" HEIGHT="45">
+        <TextLine ID="e21_ort" HPOS="241" VPOS="1249" WIDTH="1" HEIGHT="43">
+          <String ID="s_e21_ort" CONTENT="Stadt Detmold" HPOS="241" VPOS="1249" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e21_strasse" HPOS="241" VPOS="1249" WIDTH="1" HEIGHT="43">
+          <String ID="s_e21_strasse" CONTENT="Schülerstraße" HPOS="241" VPOS="1249" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e21_hausnr" HPOS="241" VPOS="1249" WIDTH="1" HEIGHT="43">
+          <String ID="s_e21_hausnr" CONTENT="35" HPOS="241" VPOS="1249" WIDTH="1" HEIGHT="43" WC="0.85" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e21_eigentuemer" HPOS="241" VPOS="1249" WIDTH="1" HEIGHT="43">
+          <String ID="s_e21_eigentuemer" CONTENT="Rudolf Bögeholz, Meinberg" HPOS="241" VPOS="1249" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e21_nachname" HPOS="241" VPOS="1249" WIDTH="156" HEIGHT="43">
+          <String ID="s_e21_nachname" CONTENT="Bögeholz" HPOS="241" VPOS="1249" WIDTH="156" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e21_vorname" HPOS="409" VPOS="1253" WIDTH="162" HEIGHT="40">
+          <String ID="s_e21_vorname" CONTENT="Charlotte" HPOS="409" VPOS="1253" WIDTH="162" HEIGHT="40" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e21_beruf" HPOS="583" VPOS="1256" WIDTH="83" HEIGHT="38">
+          <String ID="s_e21_beruf" CONTENT="Wwe." HPOS="583" VPOS="1256" WIDTH="83" HEIGHT="38" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_22" TAGREFS="ORT_h_f778b6a933 CERTAINTY_HOUSE_LEVEL" HPOS="243" VPOS="1285" WIDTH="433" HEIGHT="45">
+        <TextLine ID="e22_ort" HPOS="243" VPOS="1285" WIDTH="1" HEIGHT="43">
+          <String ID="s_e22_ort" CONTENT="Stadt Detmold" HPOS="243" VPOS="1285" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e22_strasse" HPOS="243" VPOS="1285" WIDTH="1" HEIGHT="43">
+          <String ID="s_e22_strasse" CONTENT="Schülerstraße" HPOS="243" VPOS="1285" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e22_hausnr" HPOS="243" VPOS="1285" WIDTH="1" HEIGHT="43">
+          <String ID="s_e22_hausnr" CONTENT="35" HPOS="243" VPOS="1285" WIDTH="1" HEIGHT="43" WC="0.85" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e22_eigentuemer" HPOS="243" VPOS="1285" WIDTH="1" HEIGHT="43">
+          <String ID="s_e22_eigentuemer" CONTENT="Rudolf Bögeholz, Meinberg" HPOS="243" VPOS="1285" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e22_nachname" HPOS="243" VPOS="1285" WIDTH="111" HEIGHT="41">
+          <String ID="s_e22_nachname" CONTENT="Brand" HPOS="243" VPOS="1285" WIDTH="111" HEIGHT="41" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e22_vorname" HPOS="365" VPOS="1286" WIDTH="139" HEIGHT="42">
+          <String ID="s_e22_vorname" CONTENT="Pauline" HPOS="365" VPOS="1286" WIDTH="139" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e22_beruf" HPOS="518" VPOS="1287" WIDTH="158" HEIGHT="43">
+          <String ID="s_e22_beruf" CONTENT="Plätterin." HPOS="518" VPOS="1287" WIDTH="158" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_23" TAGREFS="ORT_h_f778b6a933 CERTAINTY_HOUSE_LEVEL" HPOS="241" VPOS="1320" WIDTH="468" HEIGHT="49">
+        <TextLine ID="e23_ort" HPOS="241" VPOS="1320" WIDTH="1" HEIGHT="46">
+          <String ID="s_e23_ort" CONTENT="Stadt Detmold" HPOS="241" VPOS="1320" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e23_strasse" HPOS="241" VPOS="1320" WIDTH="1" HEIGHT="46">
+          <String ID="s_e23_strasse" CONTENT="Schülerstraße" HPOS="241" VPOS="1320" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e23_hausnr" HPOS="241" VPOS="1320" WIDTH="1" HEIGHT="46">
+          <String ID="s_e23_hausnr" CONTENT="35" HPOS="241" VPOS="1320" WIDTH="1" HEIGHT="46" WC="0.85" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e23_eigentuemer" HPOS="241" VPOS="1320" WIDTH="1" HEIGHT="46">
+          <String ID="s_e23_eigentuemer" CONTENT="Rudolf Bögeholz, Meinberg" HPOS="241" VPOS="1320" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e23_nachname" HPOS="241" VPOS="1320" WIDTH="167" HEIGHT="46">
+          <String ID="s_e23_nachname" CONTENT="Brinkhoff" HPOS="241" VPOS="1320" WIDTH="167" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e23_vorname" HPOS="425" VPOS="1321" WIDTH="131" HEIGHT="46">
+          <String ID="s_e23_vorname" CONTENT="Amalie" HPOS="425" VPOS="1321" WIDTH="131" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e23_beruf" HPOS="569" VPOS="1323" WIDTH="140" HEIGHT="46">
+          <String ID="s_e23_beruf" CONTENT="Näherin." HPOS="569" VPOS="1323" WIDTH="140" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_24" TAGREFS="ORT_h_f778b6a933 CERTAINTY_HOUSE_LEVEL" HPOS="242" VPOS="1358" WIDTH="490" HEIGHT="51">
+        <TextLine ID="e24_ort" HPOS="242" VPOS="1358" WIDTH="1" HEIGHT="49">
+          <String ID="s_e24_ort" CONTENT="Stadt Detmold" HPOS="242" VPOS="1358" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e24_strasse" HPOS="242" VPOS="1358" WIDTH="1" HEIGHT="49">
+          <String ID="s_e24_strasse" CONTENT="Schülerstraße" HPOS="242" VPOS="1358" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e24_hausnr" HPOS="242" VPOS="1358" WIDTH="1" HEIGHT="49">
+          <String ID="s_e24_hausnr" CONTENT="35" HPOS="242" VPOS="1358" WIDTH="1" HEIGHT="49" WC="0.85" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e24_eigentuemer" HPOS="242" VPOS="1358" WIDTH="1" HEIGHT="49">
+          <String ID="s_e24_eigentuemer" CONTENT="Rudolf Bögeholz, Meinberg" HPOS="242" VPOS="1358" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e24_nachname" HPOS="242" VPOS="1358" WIDTH="134" HEIGHT="48">
+          <String ID="s_e24_nachname" CONTENT="Kemper" HPOS="242" VPOS="1358" WIDTH="134" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e24_vorname" HPOS="390" VPOS="1360" WIDTH="126" HEIGHT="46">
+          <String ID="s_e24_vorname" CONTENT="Simon" HPOS="390" VPOS="1360" WIDTH="126" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e24_beruf" HPOS="527" VPOS="1360" WIDTH="205" HEIGHT="49">
+          <String ID="s_e24_beruf" CONTENT="Steindrucker." HPOS="527" VPOS="1360" WIDTH="205" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_25" TAGREFS="ORT_h_f778b6a933 CERTAINTY_HOUSE_LEVEL" HPOS="239" VPOS="1395" WIDTH="597" HEIGHT="51">
+        <TextLine ID="e25_ort" HPOS="239" VPOS="1395" WIDTH="1" HEIGHT="51">
+          <String ID="s_e25_ort" CONTENT="Stadt Detmold" HPOS="239" VPOS="1395" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e25_strasse" HPOS="239" VPOS="1395" WIDTH="1" HEIGHT="51">
+          <String ID="s_e25_strasse" CONTENT="Schülerstraße" HPOS="239" VPOS="1395" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e25_hausnr" HPOS="239" VPOS="1395" WIDTH="1" HEIGHT="51">
+          <String ID="s_e25_hausnr" CONTENT="35" HPOS="239" VPOS="1395" WIDTH="1" HEIGHT="51" WC="0.50" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e25_eigentuemer" HPOS="239" VPOS="1395" WIDTH="1" HEIGHT="51">
+          <String ID="s_e25_eigentuemer" CONTENT="Rudolf Bögeholz, Meinberg" HPOS="239" VPOS="1395" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e25_nachname" HPOS="239" VPOS="1395" WIDTH="123" HEIGHT="50">
+          <String ID="s_e25_nachname" CONTENT="Lacour" HPOS="239" VPOS="1395" WIDTH="123" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e25_vorname" HPOS="379" VPOS="1395" WIDTH="162" HEIGHT="51">
+          <String ID="s_e25_vorname" CONTENT="Hermann" HPOS="379" VPOS="1395" WIDTH="162" HEIGHT="51" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e25_beruf" HPOS="554" VPOS="1396" WIDTH="282" HEIGHT="49">
+          <String ID="s_e25_beruf" CONTENT="Konsumberwalter." HPOS="554" VPOS="1396" WIDTH="282" HEIGHT="49" WC="0.80" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_26" TAGREFS="ORT_h_f778b6a933 CERTAINTY_HOUSE_LEVEL" HPOS="242" VPOS="1431" WIDTH="481" HEIGHT="54">
+        <TextLine ID="e26_ort" HPOS="242" VPOS="1431" WIDTH="1" HEIGHT="54">
+          <String ID="s_e26_ort" CONTENT="Stadt Detmold" HPOS="242" VPOS="1431" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e26_strasse" HPOS="242" VPOS="1431" WIDTH="1" HEIGHT="54">
+          <String ID="s_e26_strasse" CONTENT="Schülerstraße" HPOS="242" VPOS="1431" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e26_hausnr" HPOS="242" VPOS="1431" WIDTH="1" HEIGHT="54">
+          <String ID="s_e26_hausnr" CONTENT="35" HPOS="242" VPOS="1431" WIDTH="1" HEIGHT="54" WC="0.85" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e26_eigentuemer" HPOS="242" VPOS="1431" WIDTH="1" HEIGHT="54">
+          <String ID="s_e26_eigentuemer" CONTENT="Rudolf Bögeholz, Meinberg" HPOS="242" VPOS="1431" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e26_nachname" HPOS="242" VPOS="1434" WIDTH="198" HEIGHT="46">
+          <String ID="s_e26_nachname" CONTENT="Lunzenauer" HPOS="242" VPOS="1434" WIDTH="198" HEIGHT="46" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e26_vorname" HPOS="455" VPOS="1431" WIDTH="95" HEIGHT="50">
+          <String ID="s_e26_vorname" CONTENT="Felix" HPOS="455" VPOS="1431" WIDTH="95" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e26_beruf" HPOS="565" VPOS="1431" WIDTH="158" HEIGHT="54">
+          <String ID="s_e26_beruf" CONTENT="Lithograph" HPOS="565" VPOS="1431" WIDTH="158" HEIGHT="54" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_27" TAGREFS="ORT_h_f778b6a933 CERTAINTY_HOUSE_LEVEL" HPOS="237" VPOS="1468" WIDTH="474" HEIGHT="47">
+        <TextLine ID="e27_ort" HPOS="237" VPOS="1468" WIDTH="1" HEIGHT="47">
+          <String ID="s_e27_ort" CONTENT="Stadt Detmold" HPOS="237" VPOS="1468" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e27_strasse" HPOS="237" VPOS="1468" WIDTH="1" HEIGHT="47">
+          <String ID="s_e27_strasse" CONTENT="Schülerstraße" HPOS="237" VPOS="1468" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e27_hausnr" HPOS="237" VPOS="1468" WIDTH="1" HEIGHT="47">
+          <String ID="s_e27_hausnr" CONTENT="35" HPOS="237" VPOS="1468" WIDTH="1" HEIGHT="47" WC="0.85" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e27_eigentuemer" HPOS="237" VPOS="1468" WIDTH="1" HEIGHT="47">
+          <String ID="s_e27_eigentuemer" CONTENT="Rudolf Bögeholz, Meinberg" HPOS="237" VPOS="1468" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e27_nachname" HPOS="237" VPOS="1468" WIDTH="233" HEIGHT="47">
+          <String ID="s_e27_nachname" CONTENT="Konsumverein" HPOS="237" VPOS="1468" WIDTH="233" HEIGHT="47" WC="0.90" TAGREFS="SP_firma"/>
+        </TextLine>
+        <TextLine ID="e27_vorname" HPOS="482" VPOS="1468" WIDTH="229" HEIGHT="45">
+          <String ID="s_e27_vorname" CONTENT="e. G. m. b. H." HPOS="482" VPOS="1468" WIDTH="229" HEIGHT="45" WC="0.90" TAGREFS="SP_vorname"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_28" TAGREFS="ORT_s_9efe46e5e0 CERTAINTY_STREET_LEVEL" HPOS="188" VPOS="1498" WIDTH="664" HEIGHT="61">
+        <TextLine ID="e28_ort" HPOS="188" VPOS="1498" WIDTH="1" HEIGHT="55">
+          <String ID="s_e28_ort" CONTENT="Stadt Detmold" HPOS="188" VPOS="1498" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e28_strasse" HPOS="188" VPOS="1498" WIDTH="1" HEIGHT="55">
+          <String ID="s_e28_strasse" CONTENT="Schülerstraße" HPOS="188" VPOS="1498" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e28_hausnr" HPOS="188" VPOS="1498" WIDTH="23" HEIGHT="46">
+          <String ID="s_e28_hausnr" CONTENT="87" HPOS="188" VPOS="1498" WIDTH="23" HEIGHT="46" WC="0.50" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e28_nachname" HPOS="240" VPOS="1502" WIDTH="196" HEIGHT="47">
+          <String ID="s_e28_nachname" CONTENT="Hausmann" HPOS="240" VPOS="1502" WIDTH="196" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e28_vorname" HPOS="449" VPOS="1502" WIDTH="153" HEIGHT="51">
+          <String ID="s_e28_vorname" CONTENT="Heinrich" HPOS="449" VPOS="1502" WIDTH="153" HEIGHT="51" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e28_beruf" HPOS="617" VPOS="1504" WIDTH="235" HEIGHT="55">
+          <String ID="s_e28_beruf" CONTENT="Tischlermeister." HPOS="617" VPOS="1504" WIDTH="235" HEIGHT="55" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_29" TAGREFS="ORT_s_9efe46e5e0 CERTAINTY_STREET_LEVEL" HPOS="241" VPOS="1543" WIDTH="497" HEIGHT="43">
+        <TextLine ID="e29_ort" HPOS="241" VPOS="1543" WIDTH="1" HEIGHT="39">
+          <String ID="s_e29_ort" CONTENT="Stadt Detmold" HPOS="241" VPOS="1543" WIDTH="1" HEIGHT="39" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e29_strasse" HPOS="241" VPOS="1543" WIDTH="1" HEIGHT="39">
+          <String ID="s_e29_strasse" CONTENT="Schülerstraße" HPOS="241" VPOS="1543" WIDTH="1" HEIGHT="39" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e29_hausnr" HPOS="241" VPOS="1543" WIDTH="1" HEIGHT="39">
+          <String ID="s_e29_hausnr" CONTENT="87" HPOS="241" VPOS="1543" WIDTH="1" HEIGHT="39" WC="0.50" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e29_nachname" HPOS="241" VPOS="1543" WIDTH="166" HEIGHT="39">
+          <String ID="s_e29_nachname" CONTENT="Düstersiek" HPOS="241" VPOS="1543" WIDTH="166" HEIGHT="39" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e29_vorname" HPOS="421" VPOS="1545" WIDTH="134" HEIGHT="38">
+          <String ID="s_e29_vorname" CONTENT="Leonore" HPOS="421" VPOS="1545" WIDTH="134" HEIGHT="38" WC="0.90" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e29_beruf" HPOS="568" VPOS="1548" WIDTH="170" HEIGHT="38">
+          <String ID="s_e29_beruf" CONTENT="Rentnerin." HPOS="568" VPOS="1548" WIDTH="170" HEIGHT="38" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_30" TAGREFS="ORT_s_9efe46e5e0 CERTAINTY_STREET_LEVEL" HPOS="240" VPOS="1575" WIDTH="572" HEIGHT="58">
+        <TextLine ID="e30_ort" HPOS="240" VPOS="1575" WIDTH="1" HEIGHT="56">
+          <String ID="s_e30_ort" CONTENT="Stadt Detmold" HPOS="240" VPOS="1575" WIDTH="1" HEIGHT="56" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e30_strasse" HPOS="240" VPOS="1575" WIDTH="1" HEIGHT="56">
+          <String ID="s_e30_strasse" CONTENT="Schülerstraße" HPOS="240" VPOS="1575" WIDTH="1" HEIGHT="56" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e30_hausnr" HPOS="240" VPOS="1575" WIDTH="1" HEIGHT="56">
+          <String ID="s_e30_hausnr" CONTENT="87" HPOS="240" VPOS="1575" WIDTH="1" HEIGHT="56" WC="0.50" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e30_nachname" HPOS="240" VPOS="1575" WIDTH="174" HEIGHT="56">
+          <String ID="s_e30_nachname" CONTENT="Düstersiek" HPOS="240" VPOS="1575" WIDTH="174" HEIGHT="56" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e30_vorname" HPOS="429" VPOS="1576" WIDTH="200" HEIGHT="56">
+          <String ID="s_e30_vorname" CONTENT="Wilhelmine" HPOS="429" VPOS="1576" WIDTH="200" HEIGHT="56" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e30_beruf" HPOS="643" VPOS="1579" WIDTH="169" HEIGHT="54">
+          <String ID="s_e30_beruf" CONTENT="Rentnerin." HPOS="643" VPOS="1579" WIDTH="169" HEIGHT="54" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_31" HPOS="378" VPOS="1655" WIDTH="1" HEIGHT="62">
+        <TextLine ID="e31_ort" HPOS="378" VPOS="1655" WIDTH="1" HEIGHT="62">
+          <String ID="s_e31_ort" CONTENT="Stadt Detmold" HPOS="378" VPOS="1655" WIDTH="1" HEIGHT="62" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_32" HPOS="203" VPOS="1744" WIDTH="574" HEIGHT="65">
+        <TextLine ID="e32_ort" HPOS="203" VPOS="1744" WIDTH="1" HEIGHT="60">
+          <String ID="s_e32_ort" CONTENT="Stadt Detmold" HPOS="203" VPOS="1744" WIDTH="1" HEIGHT="60" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e32_strasse" HPOS="203" VPOS="1744" WIDTH="1" HEIGHT="60">
+          <String ID="s_e32_strasse" CONTENT="Sophienstraße" HPOS="203" VPOS="1744" WIDTH="1" HEIGHT="60" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e32_bauerschaft" HPOS="203" VPOS="1744" WIDTH="1" HEIGHT="60">
+          <String ID="s_e32_bauerschaft" CONTENT="Quartier D" HPOS="203" VPOS="1744" WIDTH="1" HEIGHT="60" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e32_hausnr" HPOS="203" VPOS="1744" WIDTH="1" HEIGHT="52">
+          <String ID="s_e32_hausnr" CONTENT="8" HPOS="203" VPOS="1744" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e32_nachname" HPOS="238" VPOS="1744" WIDTH="118" HEIGHT="58">
+          <String ID="s_e32_nachname" CONTENT="Humke" HPOS="238" VPOS="1744" WIDTH="118" HEIGHT="58" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e32_vorname" HPOS="370" VPOS="1748" WIDTH="84" HEIGHT="57">
+          <String ID="s_e32_vorname" CONTENT="Fritz" HPOS="370" VPOS="1748" WIDTH="84" HEIGHT="57" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e32_beruf" HPOS="468" VPOS="1749" WIDTH="309" HEIGHT="60">
+          <String ID="s_e32_beruf" CONTENT="Postschaffner a. D." HPOS="468" VPOS="1749" WIDTH="309" HEIGHT="60" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_33" HPOS="236" VPOS="1792" WIDTH="392" HEIGHT="49">
+        <TextLine ID="e33_ort" HPOS="236" VPOS="1792" WIDTH="1" HEIGHT="49">
+          <String ID="s_e33_ort" CONTENT="Stadt Detmold" HPOS="236" VPOS="1792" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e33_strasse" HPOS="236" VPOS="1792" WIDTH="1" HEIGHT="49">
+          <String ID="s_e33_strasse" CONTENT="Sophienstraße" HPOS="236" VPOS="1792" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e33_bauerschaft" HPOS="236" VPOS="1792" WIDTH="1" HEIGHT="49">
+          <String ID="s_e33_bauerschaft" CONTENT="Quartier D" HPOS="236" VPOS="1792" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e33_hausnr" HPOS="236" VPOS="1792" WIDTH="1" HEIGHT="49">
+          <String ID="s_e33_hausnr" CONTENT="8" HPOS="236" VPOS="1792" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e33_nachname" HPOS="236" VPOS="1792" WIDTH="166" HEIGHT="49">
+          <String ID="s_e33_nachname" CONTENT="Büngener" HPOS="236" VPOS="1792" WIDTH="166" HEIGHT="49" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e33_vorname" HPOS="416" VPOS="1795" WIDTH="82" HEIGHT="44">
+          <String ID="s_e33_vorname" CONTENT="Fritz" HPOS="416" VPOS="1795" WIDTH="82" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e33_beruf" HPOS="512" VPOS="1796" WIDTH="116" HEIGHT="41">
+          <String ID="s_e33_beruf" CONTENT="Arbeiter" HPOS="512" VPOS="1796" WIDTH="116" HEIGHT="41" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_34" HPOS="238" VPOS="1824" WIDTH="505" HEIGHT="54">
+        <TextLine ID="e34_ort" HPOS="238" VPOS="1824" WIDTH="1" HEIGHT="48">
+          <String ID="s_e34_ort" CONTENT="Stadt Detmold" HPOS="238" VPOS="1824" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e34_strasse" HPOS="238" VPOS="1824" WIDTH="1" HEIGHT="48">
+          <String ID="s_e34_strasse" CONTENT="Sophienstraße" HPOS="238" VPOS="1824" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e34_bauerschaft" HPOS="238" VPOS="1824" WIDTH="1" HEIGHT="48">
+          <String ID="s_e34_bauerschaft" CONTENT="Quartier D" HPOS="238" VPOS="1824" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e34_hausnr" HPOS="238" VPOS="1824" WIDTH="1" HEIGHT="48">
+          <String ID="s_e34_hausnr" CONTENT="8" HPOS="238" VPOS="1824" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e34_nachname" HPOS="238" VPOS="1824" WIDTH="175" HEIGHT="48">
+          <String ID="s_e34_nachname" CONTENT="Möllmann" HPOS="238" VPOS="1824" WIDTH="175" HEIGHT="48" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e34_vorname" HPOS="427" VPOS="1828" WIDTH="122" HEIGHT="47">
+          <String ID="s_e34_vorname" CONTENT="Gustav" HPOS="427" VPOS="1828" WIDTH="122" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e34_beruf" HPOS="562" VPOS="1832" WIDTH="181" HEIGHT="46">
+          <String ID="s_e34_beruf" CONTENT="Kaufmann." HPOS="562" VPOS="1832" WIDTH="181" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_35" HPOS="184" VPOS="1860" WIDTH="576" HEIGHT="60">
+        <TextLine ID="e35_ort" HPOS="184" VPOS="1860" WIDTH="1" HEIGHT="55">
+          <String ID="s_e35_ort" CONTENT="Stadt Detmold" HPOS="184" VPOS="1860" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e35_strasse" HPOS="184" VPOS="1860" WIDTH="1" HEIGHT="55">
+          <String ID="s_e35_strasse" CONTENT="Sophienstraße" HPOS="184" VPOS="1860" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e35_bauerschaft" HPOS="184" VPOS="1860" WIDTH="1" HEIGHT="55">
+          <String ID="s_e35_bauerschaft" CONTENT="Quartier D" HPOS="184" VPOS="1860" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e35_hausnr" HPOS="184" VPOS="1860" WIDTH="19" HEIGHT="46">
+          <String ID="s_e35_hausnr" CONTENT="10" HPOS="184" VPOS="1860" WIDTH="19" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e35_nachname" HPOS="237" VPOS="1865" WIDTH="196" HEIGHT="50">
+          <String ID="s_e35_nachname" CONTENT="Kampmeier" HPOS="237" VPOS="1865" WIDTH="196" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e35_vorname" HPOS="448" VPOS="1863" WIDTH="126" HEIGHT="53">
+          <String ID="s_e35_vorname" CONTENT="Minna" HPOS="448" VPOS="1863" WIDTH="126" HEIGHT="53" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e35_beruf" HPOS="585" VPOS="1865" WIDTH="175" HEIGHT="55">
+          <String ID="s_e35_beruf" CONTENT="Privatiere." HPOS="585" VPOS="1865" WIDTH="175" HEIGHT="55" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_36" HPOS="232" VPOS="1906" WIDTH="483" HEIGHT="45">
+        <TextLine ID="e36_ort" HPOS="232" VPOS="1906" WIDTH="1" HEIGHT="45">
+          <String ID="s_e36_ort" CONTENT="Stadt Detmold" HPOS="232" VPOS="1906" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e36_strasse" HPOS="232" VPOS="1906" WIDTH="1" HEIGHT="45">
+          <String ID="s_e36_strasse" CONTENT="Sophienstraße" HPOS="232" VPOS="1906" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e36_bauerschaft" HPOS="232" VPOS="1906" WIDTH="1" HEIGHT="45">
+          <String ID="s_e36_bauerschaft" CONTENT="Quartier D" HPOS="232" VPOS="1906" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e36_hausnr" HPOS="232" VPOS="1906" WIDTH="1" HEIGHT="45">
+          <String ID="s_e36_hausnr" CONTENT="10" HPOS="232" VPOS="1906" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e36_nachname" HPOS="232" VPOS="1906" WIDTH="194" HEIGHT="45">
+          <String ID="s_e36_nachname" CONTENT="Kampmeier" HPOS="232" VPOS="1906" WIDTH="194" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e36_vorname" HPOS="437" VPOS="1908" WIDTH="88" HEIGHT="42">
+          <String ID="s_e36_vorname" CONTENT="Karl" HPOS="437" VPOS="1908" WIDTH="88" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e36_beruf" HPOS="537" VPOS="1909" WIDTH="178" HEIGHT="39">
+          <String ID="s_e36_beruf" CONTENT="Malermstr." HPOS="537" VPOS="1909" WIDTH="178" HEIGHT="39" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_37" HPOS="235" VPOS="1937" WIDTH="540" HEIGHT="48">
+        <TextLine ID="e37_ort" HPOS="235" VPOS="1937" WIDTH="1" HEIGHT="45">
+          <String ID="s_e37_ort" CONTENT="Stadt Detmold" HPOS="235" VPOS="1937" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e37_strasse" HPOS="235" VPOS="1937" WIDTH="1" HEIGHT="45">
+          <String ID="s_e37_strasse" CONTENT="Sophienstraße" HPOS="235" VPOS="1937" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e37_bauerschaft" HPOS="235" VPOS="1937" WIDTH="1" HEIGHT="45">
+          <String ID="s_e37_bauerschaft" CONTENT="Quartier D" HPOS="235" VPOS="1937" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e37_hausnr" HPOS="235" VPOS="1937" WIDTH="1" HEIGHT="45">
+          <String ID="s_e37_hausnr" CONTENT="10" HPOS="235" VPOS="1937" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e37_nachname" HPOS="235" VPOS="1937" WIDTH="146" HEIGHT="44">
+          <String ID="s_e37_nachname" CONTENT="Kersting" HPOS="235" VPOS="1937" WIDTH="146" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e37_vorname" HPOS="397" VPOS="1938" WIDTH="167" HEIGHT="45">
+          <String ID="s_e37_vorname" CONTENT="Hermann" HPOS="397" VPOS="1938" WIDTH="167" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e37_beruf" HPOS="576" VPOS="1940" WIDTH="199" HEIGHT="45">
+          <String ID="s_e37_beruf" CONTENT="Holzhändler." HPOS="576" VPOS="1940" WIDTH="199" HEIGHT="45" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_38" HPOS="233" VPOS="1973" WIDTH="518" HEIGHT="56">
+        <TextLine ID="e38_ort" HPOS="233" VPOS="1973" WIDTH="1" HEIGHT="49">
+          <String ID="s_e38_ort" CONTENT="Stadt Detmold" HPOS="233" VPOS="1973" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e38_strasse" HPOS="233" VPOS="1973" WIDTH="1" HEIGHT="49">
+          <String ID="s_e38_strasse" CONTENT="Sophienstraße" HPOS="233" VPOS="1973" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e38_bauerschaft" HPOS="233" VPOS="1973" WIDTH="1" HEIGHT="49">
+          <String ID="s_e38_bauerschaft" CONTENT="Quartier D" HPOS="233" VPOS="1973" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e38_hausnr" HPOS="233" VPOS="1973" WIDTH="1" HEIGHT="49">
+          <String ID="s_e38_hausnr" CONTENT="10" HPOS="233" VPOS="1973" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e38_nachname" HPOS="233" VPOS="1973" WIDTH="148" HEIGHT="49">
+          <String ID="s_e38_nachname" CONTENT="Kersting" HPOS="233" VPOS="1973" WIDTH="148" HEIGHT="49" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e38_vorname" HPOS="395" VPOS="1978" WIDTH="166" HEIGHT="44">
+          <String ID="s_e38_vorname" CONTENT="Hermann" HPOS="395" VPOS="1978" WIDTH="166" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e38_beruf" HPOS="577" VPOS="1982" WIDTH="174" HEIGHT="47">
+          <String ID="s_e38_beruf" CONTENT="Kaufmann." HPOS="577" VPOS="1982" WIDTH="174" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_39" HPOS="233" VPOS="2012" WIDTH="486" HEIGHT="48">
+        <TextLine ID="e39_ort" HPOS="233" VPOS="2012" WIDTH="1" HEIGHT="45">
+          <String ID="s_e39_ort" CONTENT="Stadt Detmold" HPOS="233" VPOS="2012" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e39_strasse" HPOS="233" VPOS="2012" WIDTH="1" HEIGHT="45">
+          <String ID="s_e39_strasse" CONTENT="Sophienstraße" HPOS="233" VPOS="2012" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e39_bauerschaft" HPOS="233" VPOS="2012" WIDTH="1" HEIGHT="45">
+          <String ID="s_e39_bauerschaft" CONTENT="Quartier D" HPOS="233" VPOS="2012" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e39_hausnr" HPOS="233" VPOS="2012" WIDTH="1" HEIGHT="45">
+          <String ID="s_e39_hausnr" CONTENT="10" HPOS="233" VPOS="2012" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e39_nachname" HPOS="233" VPOS="2012" WIDTH="126" HEIGHT="45">
+          <String ID="s_e39_nachname" CONTENT="Körber" HPOS="233" VPOS="2012" WIDTH="126" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e39_vorname" HPOS="372" VPOS="2015" WIDTH="114" HEIGHT="45">
+          <String ID="s_e39_vorname" CONTENT="Georg" HPOS="372" VPOS="2015" WIDTH="114" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e39_beruf" HPOS="501" VPOS="2016" WIDTH="218" HEIGHT="42">
+          <String ID="s_e39_beruf" CONTENT="Bäckermeister." HPOS="501" VPOS="2016" WIDTH="218" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_40" HPOS="186" VPOS="2040" WIDTH="531" HEIGHT="59">
+        <TextLine ID="e40_ort" HPOS="186" VPOS="2040" WIDTH="1" HEIGHT="51">
+          <String ID="s_e40_ort" CONTENT="Stadt Detmold" HPOS="186" VPOS="2040" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e40_strasse" HPOS="186" VPOS="2040" WIDTH="1" HEIGHT="51">
+          <String ID="s_e40_strasse" CONTENT="Sophienstraße" HPOS="186" VPOS="2040" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e40_bauerschaft" HPOS="186" VPOS="2040" WIDTH="1" HEIGHT="51">
+          <String ID="s_e40_bauerschaft" CONTENT="Quartier D" HPOS="186" VPOS="2040" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e40_hausnr" HPOS="186" VPOS="2040" WIDTH="19" HEIGHT="47">
+          <String ID="s_e40_hausnr" CONTENT="11" HPOS="186" VPOS="2040" WIDTH="19" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e40_nachname" HPOS="236" VPOS="2045" WIDTH="199" HEIGHT="50">
+          <String ID="s_e40_nachname" CONTENT="Langenberg" HPOS="236" VPOS="2045" WIDTH="199" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e40_vorname" HPOS="448" VPOS="2048" WIDTH="134" HEIGHT="51">
+          <String ID="s_e40_vorname" CONTENT="Ludwig" HPOS="448" VPOS="2048" WIDTH="134" HEIGHT="51" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e40_beruf" HPOS="595" VPOS="2050" WIDTH="122" HEIGHT="48">
+          <String ID="s_e40_beruf" CONTENT="Förster." HPOS="595" VPOS="2050" WIDTH="122" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_41" HPOS="233" VPOS="2084" WIDTH="616" HEIGHT="52">
+        <TextLine ID="e41_ort" HPOS="233" VPOS="2084" WIDTH="1" HEIGHT="52">
+          <String ID="s_e41_ort" CONTENT="Stadt Detmold" HPOS="233" VPOS="2084" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e41_strasse" HPOS="233" VPOS="2084" WIDTH="1" HEIGHT="52">
+          <String ID="s_e41_strasse" CONTENT="Sophienstraße" HPOS="233" VPOS="2084" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e41_bauerschaft" HPOS="233" VPOS="2084" WIDTH="1" HEIGHT="52">
+          <String ID="s_e41_bauerschaft" CONTENT="Quartier D" HPOS="233" VPOS="2084" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e41_hausnr" HPOS="233" VPOS="2084" WIDTH="1" HEIGHT="52">
+          <String ID="s_e41_hausnr" CONTENT="11" HPOS="233" VPOS="2084" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e41_nachname" HPOS="233" VPOS="2084" WIDTH="202" HEIGHT="50">
+          <String ID="s_e41_nachname" CONTENT="Langenberg" HPOS="233" VPOS="2084" WIDTH="202" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e41_vorname" HPOS="449" VPOS="2084" WIDTH="130" HEIGHT="52">
+          <String ID="s_e41_vorname" CONTENT="Ludwig" HPOS="449" VPOS="2084" WIDTH="130" HEIGHT="52" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e41_beruf" HPOS="593" VPOS="2085" WIDTH="256" HEIGHT="49">
+          <String ID="s_e41_beruf" CONTENT="Forstregistrator." HPOS="593" VPOS="2085" WIDTH="256" HEIGHT="49" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_42" HPOS="182" VPOS="2116" WIDTH="703" HEIGHT="97">
+        <TextLine ID="e42_ort" HPOS="182" VPOS="2116" WIDTH="1" HEIGHT="56">
+          <String ID="s_e42_ort" CONTENT="Stadt Detmold" HPOS="182" VPOS="2116" WIDTH="1" HEIGHT="56" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e42_strasse" HPOS="182" VPOS="2116" WIDTH="1" HEIGHT="56">
+          <String ID="s_e42_strasse" CONTENT="Sophienstraße" HPOS="182" VPOS="2116" WIDTH="1" HEIGHT="56" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e42_bauerschaft" HPOS="182" VPOS="2116" WIDTH="1" HEIGHT="56">
+          <String ID="s_e42_bauerschaft" CONTENT="Quartier D" HPOS="182" VPOS="2116" WIDTH="1" HEIGHT="56" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e42_hausnr" HPOS="182" VPOS="2116" WIDTH="14" HEIGHT="46">
+          <String ID="s_e42_hausnr" CONTENT="12" HPOS="182" VPOS="2116" WIDTH="14" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e42_nachname" HPOS="230" VPOS="2120" WIDTH="177" HEIGHT="45">
+          <String ID="s_e42_nachname" CONTENT="Witthauer" HPOS="230" VPOS="2120" WIDTH="177" HEIGHT="45" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e42_vorname" HPOS="420" VPOS="2119" WIDTH="122" HEIGHT="46">
+          <String ID="s_e42_vorname" CONTENT="Gustav" HPOS="420" VPOS="2119" WIDTH="122" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e42_beruf" HPOS="554" VPOS="2121" WIDTH="331" HEIGHT="48">
+          <String ID="s_e42_beruf" CONTENT="Kaufmann u. Wirth." HPOS="554" VPOS="2121" WIDTH="331" HEIGHT="48" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e42_zusatz" HPOS="232" VPOS="2157" WIDTH="585" HEIGHT="56">
+          <String ID="s_e42_zusatz" CONTENT="v. d. Brelie, Georg, Gütererpedient." HPOS="232" VPOS="2157" WIDTH="585" HEIGHT="56" WC="0.72" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_43" HPOS="230" VPOS="2192" WIDTH="415" HEIGHT="52">
+        <TextLine ID="e43_ort" HPOS="230" VPOS="2192" WIDTH="1" HEIGHT="52">
+          <String ID="s_e43_ort" CONTENT="Stadt Detmold" HPOS="230" VPOS="2192" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e43_strasse" HPOS="230" VPOS="2192" WIDTH="1" HEIGHT="52">
+          <String ID="s_e43_strasse" CONTENT="Sophienstraße" HPOS="230" VPOS="2192" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e43_bauerschaft" HPOS="230" VPOS="2192" WIDTH="1" HEIGHT="52">
+          <String ID="s_e43_bauerschaft" CONTENT="Quartier D" HPOS="230" VPOS="2192" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e43_hausnr" HPOS="230" VPOS="2192" WIDTH="1" HEIGHT="52">
+          <String ID="s_e43_hausnr" CONTENT="12" HPOS="230" VPOS="2192" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e43_nachname" HPOS="230" VPOS="2192" WIDTH="157" HEIGHT="52">
+          <String ID="s_e43_nachname" CONTENT="Schiffner" HPOS="230" VPOS="2192" WIDTH="157" HEIGHT="52" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e43_vorname" HPOS="397" VPOS="2196" WIDTH="150" HEIGHT="47">
+          <String ID="s_e43_vorname" CONTENT="Karoline" HPOS="397" VPOS="2196" WIDTH="150" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e43_beruf" HPOS="561" VPOS="2200" WIDTH="84" HEIGHT="40">
+          <String ID="s_e43_beruf" CONTENT="Wwe." HPOS="561" VPOS="2200" WIDTH="84" HEIGHT="40" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_44" HPOS="181" VPOS="2226" WIDTH="539" HEIGHT="56">
+        <TextLine ID="e44_ort" HPOS="181" VPOS="2226" WIDTH="1" HEIGHT="54">
+          <String ID="s_e44_ort" CONTENT="Stadt Detmold" HPOS="181" VPOS="2226" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e44_strasse" HPOS="181" VPOS="2226" WIDTH="1" HEIGHT="54">
+          <String ID="s_e44_strasse" CONTENT="Sophienstraße" HPOS="181" VPOS="2226" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e44_bauerschaft" HPOS="181" VPOS="2226" WIDTH="1" HEIGHT="54">
+          <String ID="s_e44_bauerschaft" CONTENT="Quartier D" HPOS="181" VPOS="2226" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e44_hausnr" HPOS="181" VPOS="2226" WIDTH="15" HEIGHT="44">
+          <String ID="s_e44_hausnr" CONTENT="13" HPOS="181" VPOS="2226" WIDTH="15" HEIGHT="44" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e44_nachname" HPOS="229" VPOS="2226" WIDTH="198" HEIGHT="54">
+          <String ID="s_e44_nachname" CONTENT="Niggemann" HPOS="229" VPOS="2226" WIDTH="198" HEIGHT="54" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e44_vorname" HPOS="441" VPOS="2230" WIDTH="126" HEIGHT="49">
+          <String ID="s_e44_vorname" CONTENT="Simon" HPOS="441" VPOS="2230" WIDTH="126" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e44_beruf" HPOS="580" VPOS="2230" WIDTH="140" HEIGHT="52">
+          <String ID="s_e44_beruf" CONTENT="Rentner." HPOS="580" VPOS="2230" WIDTH="140" HEIGHT="52" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_45" HPOS="177" VPOS="2295" WIDTH="560" HEIGHT="64">
+        <TextLine ID="e45_ort" HPOS="177" VPOS="2295" WIDTH="1" HEIGHT="58">
+          <String ID="s_e45_ort" CONTENT="Stadt Detmold" HPOS="177" VPOS="2295" WIDTH="1" HEIGHT="58" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e45_strasse" HPOS="177" VPOS="2295" WIDTH="1" HEIGHT="58">
+          <String ID="s_e45_strasse" CONTENT="Sophienstraße" HPOS="177" VPOS="2295" WIDTH="1" HEIGHT="58" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e45_bauerschaft" HPOS="177" VPOS="2295" WIDTH="1" HEIGHT="58">
+          <String ID="s_e45_bauerschaft" CONTENT="Quartier D" HPOS="177" VPOS="2295" WIDTH="1" HEIGHT="58" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e45_hausnr" HPOS="177" VPOS="2295" WIDTH="24" HEIGHT="46">
+          <String ID="s_e45_hausnr" CONTENT="21" HPOS="177" VPOS="2295" WIDTH="24" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e45_nachname" HPOS="229" VPOS="2296" WIDTH="85" HEIGHT="58">
+          <String ID="s_e45_nachname" CONTENT="Korf" HPOS="229" VPOS="2296" WIDTH="85" HEIGHT="58" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e45_vorname" HPOS="329" VPOS="2297" WIDTH="151" HEIGHT="58">
+          <String ID="s_e45_vorname" CONTENT="Wilhelm" HPOS="329" VPOS="2297" WIDTH="151" HEIGHT="58" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e45_beruf" HPOS="495" VPOS="2301" WIDTH="242" HEIGHT="58">
+          <String ID="s_e45_beruf" CONTENT="Zimmermeister." HPOS="495" VPOS="2301" WIDTH="242" HEIGHT="58" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_46" HPOS="230" VPOS="2336" WIDTH="403" HEIGHT="49">
+        <TextLine ID="e46_ort" HPOS="230" VPOS="2336" WIDTH="1" HEIGHT="46">
+          <String ID="s_e46_ort" CONTENT="Stadt Detmold" HPOS="230" VPOS="2336" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e46_strasse" HPOS="230" VPOS="2336" WIDTH="1" HEIGHT="46">
+          <String ID="s_e46_strasse" CONTENT="Sophienstraße" HPOS="230" VPOS="2336" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e46_bauerschaft" HPOS="230" VPOS="2336" WIDTH="1" HEIGHT="46">
+          <String ID="s_e46_bauerschaft" CONTENT="Quartier D" HPOS="230" VPOS="2336" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e46_hausnr" HPOS="230" VPOS="2336" WIDTH="1" HEIGHT="46">
+          <String ID="s_e46_hausnr" CONTENT="21" HPOS="230" VPOS="2336" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e46_nachname" HPOS="230" VPOS="2336" WIDTH="141" HEIGHT="46">
+          <String ID="s_e46_nachname" CONTENT="Wieneke" HPOS="230" VPOS="2336" WIDTH="141" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e46_vorname" HPOS="383" VPOS="2341" WIDTH="150" HEIGHT="43">
+          <String ID="s_e46_vorname" CONTENT="Johanne" HPOS="383" VPOS="2341" WIDTH="150" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e46_beruf" HPOS="548" VPOS="2347" WIDTH="85" HEIGHT="38">
+          <String ID="s_e46_beruf" CONTENT="Wwe." HPOS="548" VPOS="2347" WIDTH="85" HEIGHT="38" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_47" HPOS="176" VPOS="2368" WIDTH="521" HEIGHT="55">
+        <TextLine ID="e47_ort" HPOS="176" VPOS="2368" WIDTH="1" HEIGHT="47">
+          <String ID="s_e47_ort" CONTENT="Stadt Detmold" HPOS="176" VPOS="2368" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e47_strasse" HPOS="176" VPOS="2368" WIDTH="1" HEIGHT="47">
+          <String ID="s_e47_strasse" CONTENT="Sophienstraße" HPOS="176" VPOS="2368" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e47_bauerschaft" HPOS="176" VPOS="2368" WIDTH="1" HEIGHT="47">
+          <String ID="s_e47_bauerschaft" CONTENT="Quartier D" HPOS="176" VPOS="2368" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e47_hausnr" HPOS="176" VPOS="2368" WIDTH="19" HEIGHT="47">
+          <String ID="s_e47_hausnr" CONTENT="22" HPOS="176" VPOS="2368" WIDTH="19" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e47_nachname" HPOS="228" VPOS="2370" WIDTH="122" HEIGHT="47">
+          <String ID="s_e47_nachname" CONTENT="Klinge" HPOS="228" VPOS="2370" WIDTH="122" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e47_vorname" HPOS="362" VPOS="2375" WIDTH="144" HEIGHT="45">
+          <String ID="s_e47_vorname" CONTENT="Heinrich" HPOS="362" VPOS="2375" WIDTH="144" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e47_beruf" HPOS="519" VPOS="2377" WIDTH="178" HEIGHT="46">
+          <String ID="s_e47_beruf" CONTENT="Bierfahrer." HPOS="519" VPOS="2377" WIDTH="178" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_48" HPOS="227" VPOS="2409" WIDTH="421" HEIGHT="51">
+        <TextLine ID="e48_ort" HPOS="227" VPOS="2409" WIDTH="1" HEIGHT="46">
+          <String ID="s_e48_ort" CONTENT="Stadt Detmold" HPOS="227" VPOS="2409" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e48_strasse" HPOS="227" VPOS="2409" WIDTH="1" HEIGHT="46">
+          <String ID="s_e48_strasse" CONTENT="Sophienstraße" HPOS="227" VPOS="2409" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e48_bauerschaft" HPOS="227" VPOS="2409" WIDTH="1" HEIGHT="46">
+          <String ID="s_e48_bauerschaft" CONTENT="Quartier D" HPOS="227" VPOS="2409" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e48_hausnr" HPOS="227" VPOS="2409" WIDTH="1" HEIGHT="46">
+          <String ID="s_e48_hausnr" CONTENT="22" HPOS="227" VPOS="2409" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e48_nachname" HPOS="227" VPOS="2409" WIDTH="121" HEIGHT="46">
+          <String ID="s_e48_nachname" CONTENT="Klinge" HPOS="227" VPOS="2409" WIDTH="121" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e48_vorname" HPOS="361" VPOS="2412" WIDTH="140" HEIGHT="46">
+          <String ID="s_e48_vorname" CONTENT="Heinrich" HPOS="361" VPOS="2412" WIDTH="140" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e48_beruf" HPOS="513" VPOS="2416" WIDTH="135" HEIGHT="44">
+          <String ID="s_e48_beruf" CONTENT="Maurer." HPOS="513" VPOS="2416" WIDTH="135" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_49" HPOS="177" VPOS="2443" WIDTH="701" HEIGHT="59">
+        <TextLine ID="e49_ort" HPOS="177" VPOS="2443" WIDTH="1" HEIGHT="54">
+          <String ID="s_e49_ort" CONTENT="Stadt Detmold" HPOS="177" VPOS="2443" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e49_strasse" HPOS="177" VPOS="2443" WIDTH="1" HEIGHT="54">
+          <String ID="s_e49_strasse" CONTENT="Sophienstraße" HPOS="177" VPOS="2443" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e49_bauerschaft" HPOS="177" VPOS="2443" WIDTH="1" HEIGHT="54">
+          <String ID="s_e49_bauerschaft" CONTENT="Quartier D" HPOS="177" VPOS="2443" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e49_hausnr" HPOS="177" VPOS="2443" WIDTH="19" HEIGHT="44">
+          <String ID="s_e49_hausnr" CONTENT="26" HPOS="177" VPOS="2443" WIDTH="19" HEIGHT="44" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e49_nachname" HPOS="228" VPOS="2443" WIDTH="189" HEIGHT="52">
+          <String ID="s_e49_nachname" CONTENT="Oesterhaus" HPOS="228" VPOS="2443" WIDTH="189" HEIGHT="52" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e49_vorname" HPOS="434" VPOS="2447" WIDTH="150" HEIGHT="52">
+          <String ID="s_e49_vorname" CONTENT="Wilhelm" HPOS="434" VPOS="2447" WIDTH="150" HEIGHT="52" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e49_beruf" HPOS="598" VPOS="2448" WIDTH="280" HEIGHT="54">
+          <String ID="s_e49_beruf" CONTENT="Gymn.-E.-Lehrer." HPOS="598" VPOS="2448" WIDTH="280" HEIGHT="54" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_50" HPOS="175" VPOS="2471" WIDTH="688" HEIGHT="63">
+        <TextLine ID="e50_ort" HPOS="175" VPOS="2471" WIDTH="1" HEIGHT="49">
+          <String ID="s_e50_ort" CONTENT="Stadt Detmold" HPOS="175" VPOS="2471" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e50_strasse" HPOS="175" VPOS="2471" WIDTH="1" HEIGHT="49">
+          <String ID="s_e50_strasse" CONTENT="Sophienstraße" HPOS="175" VPOS="2471" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e50_bauerschaft" HPOS="175" VPOS="2471" WIDTH="1" HEIGHT="49">
+          <String ID="s_e50_bauerschaft" CONTENT="Quartier D" HPOS="175" VPOS="2471" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e50_hausnr" HPOS="175" VPOS="2471" WIDTH="22" HEIGHT="49">
+          <String ID="s_e50_hausnr" CONTENT="28" HPOS="175" VPOS="2471" WIDTH="22" HEIGHT="49" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e50_nachname" HPOS="227" VPOS="2488" WIDTH="110" HEIGHT="40">
+          <String ID="s_e50_nachname" CONTENT="Meyer" HPOS="227" VPOS="2488" WIDTH="110" HEIGHT="40" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e50_vorname" HPOS="348" VPOS="2488" WIDTH="83" HEIGHT="42">
+          <String ID="s_e50_vorname" CONTENT="Karl" HPOS="348" VPOS="2488" WIDTH="83" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e50_beruf" HPOS="442" VPOS="2488" WIDTH="421" HEIGHT="46">
+          <String ID="s_e50_beruf" CONTENT="Pastor am Diakonissenhaus" HPOS="442" VPOS="2488" WIDTH="421" HEIGHT="46" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_51" HPOS="222" VPOS="2556" WIDTH="655" HEIGHT="57">
+        <TextLine ID="e51_ort" HPOS="222" VPOS="2556" WIDTH="1" HEIGHT="54">
+          <String ID="s_e51_ort" CONTENT="Stadt Detmold" HPOS="222" VPOS="2556" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e51_strasse" HPOS="222" VPOS="2556" WIDTH="1" HEIGHT="54">
+          <String ID="s_e51_strasse" CONTENT="Sophienstraße" HPOS="222" VPOS="2556" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e51_bauerschaft" HPOS="222" VPOS="2556" WIDTH="1" HEIGHT="54">
+          <String ID="s_e51_bauerschaft" CONTENT="Quartier D" HPOS="222" VPOS="2556" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e51_hausnr" HPOS="222" VPOS="2556" WIDTH="1" HEIGHT="54">
+          <String ID="s_e51_hausnr" CONTENT="35" HPOS="222" VPOS="2556" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e51_eigentuemer" HPOS="222" VPOS="2556" WIDTH="1" HEIGHT="54">
+          <String ID="s_e51_eigentuemer" CONTENT="Beims, H., Stationsvorst., Salzuflen" HPOS="222" VPOS="2556" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e51_nachname" HPOS="222" VPOS="2556" WIDTH="147" HEIGHT="48">
+          <String ID="s_e51_nachname" CONTENT="Bernard" HPOS="222" VPOS="2556" WIDTH="147" HEIGHT="48" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e51_vorname" HPOS="384" VPOS="2559" WIDTH="122" HEIGHT="50">
+          <String ID="s_e51_vorname" CONTENT="August" HPOS="384" VPOS="2559" WIDTH="122" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e51_beruf" HPOS="520" VPOS="2559" WIDTH="357" HEIGHT="54">
+          <String ID="s_e51_beruf" CONTENT="Lokomotivführer a. D." HPOS="520" VPOS="2559" WIDTH="357" HEIGHT="54" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_52" HPOS="225" VPOS="2592" WIDTH="503" HEIGHT="56">
+        <TextLine ID="e52_ort" HPOS="225" VPOS="2592" WIDTH="1" HEIGHT="52">
+          <String ID="s_e52_ort" CONTENT="Stadt Detmold" HPOS="225" VPOS="2592" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e52_strasse" HPOS="225" VPOS="2592" WIDTH="1" HEIGHT="52">
+          <String ID="s_e52_strasse" CONTENT="Sophienstraße" HPOS="225" VPOS="2592" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e52_bauerschaft" HPOS="225" VPOS="2592" WIDTH="1" HEIGHT="52">
+          <String ID="s_e52_bauerschaft" CONTENT="Quartier D" HPOS="225" VPOS="2592" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e52_hausnr" HPOS="225" VPOS="2592" WIDTH="1" HEIGHT="52">
+          <String ID="s_e52_hausnr" CONTENT="35" HPOS="225" VPOS="2592" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e52_eigentuemer" HPOS="225" VPOS="2592" WIDTH="1" HEIGHT="52">
+          <String ID="s_e52_eigentuemer" CONTENT="Beims, H., Stationsvorst., Salzuflen" HPOS="225" VPOS="2592" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e52_nachname" HPOS="225" VPOS="2592" WIDTH="117" HEIGHT="45">
+          <String ID="s_e52_nachname" CONTENT="Bröker" HPOS="225" VPOS="2592" WIDTH="117" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e52_vorname" HPOS="354" VPOS="2595" WIDTH="123" HEIGHT="46">
+          <String ID="s_e52_vorname" CONTENT="Gustav" HPOS="354" VPOS="2595" WIDTH="123" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e52_beruf" HPOS="490" VPOS="2596" WIDTH="238" HEIGHT="52">
+          <String ID="s_e52_beruf" CONTENT="General-Agent." HPOS="490" VPOS="2596" WIDTH="238" HEIGHT="52" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_53" HPOS="172" VPOS="2625" WIDTH="468" HEIGHT="54">
+        <TextLine ID="e53_ort" HPOS="172" VPOS="2625" WIDTH="1" HEIGHT="54">
+          <String ID="s_e53_ort" CONTENT="Stadt Detmold" HPOS="172" VPOS="2625" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e53_strasse" HPOS="172" VPOS="2625" WIDTH="1" HEIGHT="54">
+          <String ID="s_e53_strasse" CONTENT="Sophienstraße" HPOS="172" VPOS="2625" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e53_bauerschaft" HPOS="172" VPOS="2625" WIDTH="1" HEIGHT="54">
+          <String ID="s_e53_bauerschaft" CONTENT="Quartier D" HPOS="172" VPOS="2625" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e53_hausnr" HPOS="172" VPOS="2628" WIDTH="25" HEIGHT="42">
+          <String ID="s_e53_hausnr" CONTENT="41" HPOS="172" VPOS="2628" WIDTH="25" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e53_nachname" HPOS="223" VPOS="2625" WIDTH="108" HEIGHT="54">
+          <String ID="s_e53_nachname" CONTENT="Beins" HPOS="223" VPOS="2625" WIDTH="108" HEIGHT="54" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e53_vorname" HPOS="341" VPOS="2630" WIDTH="141" HEIGHT="49">
+          <String ID="s_e53_vorname" CONTENT="Heinrich" HPOS="341" VPOS="2630" WIDTH="141" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e53_beruf" HPOS="498" VPOS="2631" WIDTH="142" HEIGHT="46">
+          <String ID="s_e53_beruf" CONTENT="Aufseher." HPOS="498" VPOS="2631" WIDTH="142" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_54" HPOS="225" VPOS="2663" WIDTH="502" HEIGHT="54">
+        <TextLine ID="e54_ort" HPOS="225" VPOS="2663" WIDTH="1" HEIGHT="49">
+          <String ID="s_e54_ort" CONTENT="Stadt Detmold" HPOS="225" VPOS="2663" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e54_strasse" HPOS="225" VPOS="2663" WIDTH="1" HEIGHT="49">
+          <String ID="s_e54_strasse" CONTENT="Sophienstraße" HPOS="225" VPOS="2663" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e54_bauerschaft" HPOS="225" VPOS="2663" WIDTH="1" HEIGHT="49">
+          <String ID="s_e54_bauerschaft" CONTENT="Quartier D" HPOS="225" VPOS="2663" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e54_hausnr" HPOS="225" VPOS="2663" WIDTH="1" HEIGHT="49">
+          <String ID="s_e54_hausnr" CONTENT="41" HPOS="225" VPOS="2663" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e54_nachname" HPOS="225" VPOS="2663" WIDTH="154" HEIGHT="47">
+          <String ID="s_e54_nachname" CONTENT="Ostmann" HPOS="225" VPOS="2663" WIDTH="154" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e54_vorname" HPOS="392" VPOS="2666" WIDTH="142" HEIGHT="46">
+          <String ID="s_e54_vorname" CONTENT="Gottlieb" HPOS="392" VPOS="2666" WIDTH="142" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e54_beruf" HPOS="549" VPOS="2668" WIDTH="178" HEIGHT="49">
+          <String ID="s_e54_beruf" CONTENT="Bautischler." HPOS="549" VPOS="2668" WIDTH="178" HEIGHT="49" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_55" HPOS="223" VPOS="2704" WIDTH="492" HEIGHT="48">
+        <TextLine ID="e55_ort" HPOS="223" VPOS="2704" WIDTH="1" HEIGHT="42">
+          <String ID="s_e55_ort" CONTENT="Stadt Detmold" HPOS="223" VPOS="2704" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e55_strasse" HPOS="223" VPOS="2704" WIDTH="1" HEIGHT="42">
+          <String ID="s_e55_strasse" CONTENT="Sophienstraße" HPOS="223" VPOS="2704" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e55_bauerschaft" HPOS="223" VPOS="2704" WIDTH="1" HEIGHT="42">
+          <String ID="s_e55_bauerschaft" CONTENT="Quartier D" HPOS="223" VPOS="2704" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e55_hausnr" HPOS="223" VPOS="2704" WIDTH="1" HEIGHT="42">
+          <String ID="s_e55_hausnr" CONTENT="41" HPOS="223" VPOS="2704" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e55_nachname" HPOS="223" VPOS="2704" WIDTH="101" HEIGHT="41">
+          <String ID="s_e55_nachname" CONTENT="Röhr" HPOS="223" VPOS="2704" WIDTH="101" HEIGHT="41" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e55_vorname" HPOS="335" VPOS="2706" WIDTH="155" HEIGHT="42">
+          <String ID="s_e55_vorname" CONTENT="Wilhelm" HPOS="335" VPOS="2706" WIDTH="155" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e55_beruf" HPOS="504" VPOS="2710" WIDTH="211" HEIGHT="42">
+          <String ID="s_e55_beruf" CONTENT="Ziegelmeister." HPOS="504" VPOS="2710" WIDTH="211" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_56" HPOS="175" VPOS="2728" WIDTH="439" HEIGHT="59">
+        <TextLine ID="e56_ort" HPOS="175" VPOS="2728" WIDTH="1" HEIGHT="54">
+          <String ID="s_e56_ort" CONTENT="Stadt Detmold" HPOS="175" VPOS="2728" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e56_strasse" HPOS="175" VPOS="2728" WIDTH="1" HEIGHT="54">
+          <String ID="s_e56_strasse" CONTENT="Sophienstraße" HPOS="175" VPOS="2728" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e56_bauerschaft" HPOS="175" VPOS="2728" WIDTH="1" HEIGHT="54">
+          <String ID="s_e56_bauerschaft" CONTENT="Quartier D" HPOS="175" VPOS="2728" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e56_hausnr" HPOS="175" VPOS="2728" WIDTH="26" HEIGHT="54">
+          <String ID="s_e56_hausnr" CONTENT="47" HPOS="175" VPOS="2728" WIDTH="26" HEIGHT="54" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e56_nachname" HPOS="223" VPOS="2739" WIDTH="190" HEIGHT="44">
+          <String ID="s_e56_nachname" CONTENT="Brockmeier" HPOS="223" VPOS="2739" WIDTH="190" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e56_vorname" HPOS="423" VPOS="2744" WIDTH="97" HEIGHT="41">
+          <String ID="s_e56_vorname" CONTENT="Elise" HPOS="423" VPOS="2744" WIDTH="97" HEIGHT="41" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e56_beruf" HPOS="532" VPOS="2748" WIDTH="82" HEIGHT="39">
+          <String ID="s_e56_beruf" CONTENT="Wwe." HPOS="532" VPOS="2748" WIDTH="82" HEIGHT="39" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_57" HPOS="223" VPOS="2772" WIDTH="462" HEIGHT="53">
+        <TextLine ID="e57_ort" HPOS="223" VPOS="2772" WIDTH="1" HEIGHT="53">
+          <String ID="s_e57_ort" CONTENT="Stadt Detmold" HPOS="223" VPOS="2772" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e57_strasse" HPOS="223" VPOS="2772" WIDTH="1" HEIGHT="53">
+          <String ID="s_e57_strasse" CONTENT="Sophienstraße" HPOS="223" VPOS="2772" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e57_bauerschaft" HPOS="223" VPOS="2772" WIDTH="1" HEIGHT="53">
+          <String ID="s_e57_bauerschaft" CONTENT="Quartier D" HPOS="223" VPOS="2772" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e57_hausnr" HPOS="223" VPOS="2772" WIDTH="1" HEIGHT="53">
+          <String ID="s_e57_hausnr" CONTENT="47" HPOS="223" VPOS="2772" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e57_nachname" HPOS="223" VPOS="2772" WIDTH="190" HEIGHT="53">
+          <String ID="s_e57_nachname" CONTENT="Brockmeier" HPOS="223" VPOS="2772" WIDTH="190" HEIGHT="53" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e57_vorname" HPOS="428" VPOS="2776" WIDTH="159" HEIGHT="47">
+          <String ID="s_e57_vorname" CONTENT="Karoline" HPOS="428" VPOS="2776" WIDTH="159" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e57_beruf" HPOS="601" VPOS="2778" WIDTH="84" HEIGHT="44">
+          <String ID="s_e57_beruf" CONTENT="Wwe." HPOS="601" VPOS="2778" WIDTH="84" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_58" HPOS="225" VPOS="2808" WIDTH="489" HEIGHT="60">
+        <TextLine ID="e58_ort" HPOS="225" VPOS="2808" WIDTH="1" HEIGHT="56">
+          <String ID="s_e58_ort" CONTENT="Stadt Detmold" HPOS="225" VPOS="2808" WIDTH="1" HEIGHT="56" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e58_strasse" HPOS="225" VPOS="2808" WIDTH="1" HEIGHT="56">
+          <String ID="s_e58_strasse" CONTENT="Sophienstraße" HPOS="225" VPOS="2808" WIDTH="1" HEIGHT="56" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e58_bauerschaft" HPOS="225" VPOS="2808" WIDTH="1" HEIGHT="56">
+          <String ID="s_e58_bauerschaft" CONTENT="Quartier D" HPOS="225" VPOS="2808" WIDTH="1" HEIGHT="56" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e58_hausnr" HPOS="225" VPOS="2808" WIDTH="1" HEIGHT="56">
+          <String ID="s_e58_hausnr" CONTENT="47" HPOS="225" VPOS="2808" WIDTH="1" HEIGHT="56" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e58_nachname" HPOS="225" VPOS="2808" WIDTH="186" HEIGHT="56">
+          <String ID="s_e58_nachname" CONTENT="Brockmeier" HPOS="225" VPOS="2808" WIDTH="186" HEIGHT="56" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e58_vorname" HPOS="425" VPOS="2813" WIDTH="84" HEIGHT="53">
+          <String ID="s_e58_vorname" CONTENT="Lilli" HPOS="425" VPOS="2813" WIDTH="84" HEIGHT="53" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e58_beruf" HPOS="523" VPOS="2814" WIDTH="191" HEIGHT="54">
+          <String ID="s_e58_beruf" CONTENT="Schneiderin." HPOS="523" VPOS="2814" WIDTH="191" HEIGHT="54" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_59" HPOS="1151" VPOS="394" WIDTH="1" HEIGHT="56">
+        <TextLine ID="e59_ort" HPOS="1151" VPOS="394" WIDTH="1" HEIGHT="56">
+          <String ID="s_e59_ort" CONTENT="Stadt Detmold" HPOS="1151" VPOS="394" WIDTH="1" HEIGHT="56" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_60" TAGREFS="ORT_h_e59d475bee CERTAINTY_HOUSE_LEVEL" HPOS="960" VPOS="481" WIDTH="453" HEIGHT="53">
+        <TextLine ID="e60_ort" HPOS="960" VPOS="481" WIDTH="1" HEIGHT="50">
+          <String ID="s_e60_ort" CONTENT="Stadt Detmold" HPOS="960" VPOS="481" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e60_strasse" HPOS="960" VPOS="481" WIDTH="1" HEIGHT="50">
+          <String ID="s_e60_strasse" CONTENT="Sylbeckestraße" HPOS="960" VPOS="481" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e60_bauerschaft" HPOS="960" VPOS="481" WIDTH="1" HEIGHT="50">
+          <String ID="s_e60_bauerschaft" CONTENT="Quartier D" HPOS="960" VPOS="481" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e60_hausnr" HPOS="960" VPOS="489" WIDTH="12" HEIGHT="36">
+          <String ID="s_e60_hausnr" CONTENT="13" HPOS="960" VPOS="489" WIDTH="12" HEIGHT="36" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e60_nachname" HPOS="1007" VPOS="481" WIDTH="149" HEIGHT="47">
+          <String ID="s_e60_nachname" CONTENT="Meinert" HPOS="1007" VPOS="481" WIDTH="149" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e60_vorname" HPOS="1168" VPOS="485" WIDTH="92" HEIGHT="46">
+          <String ID="s_e60_vorname" CONTENT="Fritz" HPOS="1168" VPOS="485" WIDTH="92" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e60_beruf" HPOS="1275" VPOS="484" WIDTH="138" HEIGHT="50">
+          <String ID="s_e60_beruf" CONTENT="Arbeiter." HPOS="1275" VPOS="484" WIDTH="138" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_61" TAGREFS="ORT_h_e59d475bee CERTAINTY_HOUSE_LEVEL" HPOS="1010" VPOS="521" WIDTH="491" HEIGHT="49">
+        <TextLine ID="e61_ort" HPOS="1010" VPOS="521" WIDTH="1" HEIGHT="46">
+          <String ID="s_e61_ort" CONTENT="Stadt Detmold" HPOS="1010" VPOS="521" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e61_strasse" HPOS="1010" VPOS="521" WIDTH="1" HEIGHT="46">
+          <String ID="s_e61_strasse" CONTENT="Sylbeckestraße" HPOS="1010" VPOS="521" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e61_bauerschaft" HPOS="1010" VPOS="521" WIDTH="1" HEIGHT="46">
+          <String ID="s_e61_bauerschaft" CONTENT="Quartier D" HPOS="1010" VPOS="521" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e61_hausnr" HPOS="1010" VPOS="521" WIDTH="1" HEIGHT="46">
+          <String ID="s_e61_hausnr" CONTENT="13" HPOS="1010" VPOS="521" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e61_nachname" HPOS="1010" VPOS="521" WIDTH="243" HEIGHT="46">
+          <String ID="s_e61_nachname" CONTENT="Meinert Karl" HPOS="1010" VPOS="521" WIDTH="243" HEIGHT="46" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e61_vorname" HPOS="1265" VPOS="524" WIDTH="236" HEIGHT="46">
+          <String ID="s_e61_vorname" CONTENT="Bahn-Arbeiter." HPOS="1265" VPOS="524" WIDTH="236" HEIGHT="46" WC="0.90" TAGREFS="SP_vorname"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_62" TAGREFS="ORT_h_e59d475bee CERTAINTY_HOUSE_LEVEL" HPOS="1009" VPOS="557" WIDTH="534" HEIGHT="55">
+        <TextLine ID="e62_ort" HPOS="1009" VPOS="557" WIDTH="1" HEIGHT="50">
+          <String ID="s_e62_ort" CONTENT="Stadt Detmold" HPOS="1009" VPOS="557" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e62_strasse" HPOS="1009" VPOS="557" WIDTH="1" HEIGHT="50">
+          <String ID="s_e62_strasse" CONTENT="Sylbeckestraße" HPOS="1009" VPOS="557" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e62_bauerschaft" HPOS="1009" VPOS="557" WIDTH="1" HEIGHT="50">
+          <String ID="s_e62_bauerschaft" CONTENT="Quartier D" HPOS="1009" VPOS="557" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e62_hausnr" HPOS="1009" VPOS="557" WIDTH="1" HEIGHT="50">
+          <String ID="s_e62_hausnr" CONTENT="13" HPOS="1009" VPOS="557" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e62_nachname" HPOS="1009" VPOS="557" WIDTH="142" HEIGHT="48">
+          <String ID="s_e62_nachname" CONTENT="Meinert" HPOS="1009" VPOS="557" WIDTH="142" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e62_vorname" HPOS="1167" VPOS="560" WIDTH="145" HEIGHT="48">
+          <String ID="s_e62_vorname" CONTENT="Theodor" HPOS="1167" VPOS="560" WIDTH="145" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e62_beruf" HPOS="1324" VPOS="562" WIDTH="219" HEIGHT="50">
+          <String ID="s_e62_beruf" CONTENT="Zimmermann." HPOS="1324" VPOS="562" WIDTH="219" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_63" TAGREFS="ORT_s_bf8196f8df CERTAINTY_STREET_LEVEL" HPOS="953" VPOS="592" WIDTH="509" HEIGHT="55">
+        <TextLine ID="e63_ort" HPOS="953" VPOS="592" WIDTH="1" HEIGHT="50">
+          <String ID="s_e63_ort" CONTENT="Stadt Detmold" HPOS="953" VPOS="592" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e63_strasse" HPOS="953" VPOS="592" WIDTH="1" HEIGHT="50">
+          <String ID="s_e63_strasse" CONTENT="Sylbeckestraße" HPOS="953" VPOS="592" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e63_bauerschaft" HPOS="953" VPOS="592" WIDTH="1" HEIGHT="50">
+          <String ID="s_e63_bauerschaft" CONTENT="Quartier D" HPOS="953" VPOS="592" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e63_hausnr" HPOS="953" VPOS="592" WIDTH="21" HEIGHT="48">
+          <String ID="s_e63_hausnr" CONTENT="22" HPOS="953" VPOS="592" WIDTH="21" HEIGHT="48" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e63_nachname" HPOS="1009" VPOS="592" WIDTH="356" HEIGHT="50">
+          <String ID="s_e63_nachname" CONTENT="Hölscher Wilhelmine" HPOS="1009" VPOS="592" WIDTH="356" HEIGHT="50" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e63_beruf" HPOS="1379" VPOS="600" WIDTH="83" HEIGHT="47">
+          <String ID="s_e63_beruf" CONTENT="Wwe." HPOS="1379" VPOS="600" WIDTH="83" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_64" TAGREFS="ORT_s_bf8196f8df CERTAINTY_STREET_LEVEL" HPOS="1007" VPOS="629" WIDTH="412" HEIGHT="52">
+        <TextLine ID="e64_ort" HPOS="1007" VPOS="629" WIDTH="1" HEIGHT="49">
+          <String ID="s_e64_ort" CONTENT="Stadt Detmold" HPOS="1007" VPOS="629" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e64_strasse" HPOS="1007" VPOS="629" WIDTH="1" HEIGHT="49">
+          <String ID="s_e64_strasse" CONTENT="Sylbeckestraße" HPOS="1007" VPOS="629" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e64_bauerschaft" HPOS="1007" VPOS="629" WIDTH="1" HEIGHT="49">
+          <String ID="s_e64_bauerschaft" CONTENT="Quartier D" HPOS="1007" VPOS="629" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e64_hausnr" HPOS="1007" VPOS="629" WIDTH="1" HEIGHT="49">
+          <String ID="s_e64_hausnr" CONTENT="22" HPOS="1007" VPOS="629" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e64_nachname" HPOS="1007" VPOS="629" WIDTH="149" HEIGHT="48">
+          <String ID="s_e64_nachname" CONTENT="Hölscher" HPOS="1007" VPOS="629" WIDTH="149" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e64_vorname" HPOS="1169" VPOS="631" WIDTH="108" HEIGHT="48">
+          <String ID="s_e64_vorname" CONTENT="Wilh." HPOS="1169" VPOS="631" WIDTH="108" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e64_beruf" HPOS="1293" VPOS="632" WIDTH="126" HEIGHT="49">
+          <String ID="s_e64_beruf" CONTENT="Tischler." HPOS="1293" VPOS="632" WIDTH="126" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_65" TAGREFS="ORT_s_bf8196f8df CERTAINTY_STREET_LEVEL" HPOS="1006" VPOS="667" WIDTH="555" HEIGHT="49">
+        <TextLine ID="e65_ort" HPOS="1006" VPOS="667" WIDTH="1" HEIGHT="45">
+          <String ID="s_e65_ort" CONTENT="Stadt Detmold" HPOS="1006" VPOS="667" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e65_strasse" HPOS="1006" VPOS="667" WIDTH="1" HEIGHT="45">
+          <String ID="s_e65_strasse" CONTENT="Sylbeckestraße" HPOS="1006" VPOS="667" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e65_bauerschaft" HPOS="1006" VPOS="667" WIDTH="1" HEIGHT="45">
+          <String ID="s_e65_bauerschaft" CONTENT="Quartier D" HPOS="1006" VPOS="667" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e65_hausnr" HPOS="1006" VPOS="667" WIDTH="1" HEIGHT="45">
+          <String ID="s_e65_hausnr" CONTENT="22" HPOS="1006" VPOS="667" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e65_nachname" HPOS="1006" VPOS="667" WIDTH="142" HEIGHT="42">
+          <String ID="s_e65_nachname" CONTENT="Schröer" HPOS="1006" VPOS="667" WIDTH="142" HEIGHT="42" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e65_vorname" HPOS="1159" VPOS="672" WIDTH="169" HEIGHT="40">
+          <String ID="s_e65_vorname" CONTENT="Hermann" HPOS="1159" VPOS="672" WIDTH="169" HEIGHT="40" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e65_beruf" HPOS="1339" VPOS="671" WIDTH="222" HEIGHT="45">
+          <String ID="s_e65_beruf" CONTENT="Zimmermann." HPOS="1339" VPOS="671" WIDTH="222" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_66" TAGREFS="ORT_s_0b398cf627 CERTAINTY_STREET_LEVEL" HPOS="955" VPOS="736" WIDTH="546" HEIGHT="62">
+        <TextLine ID="e66_ort" HPOS="955" VPOS="736" WIDTH="1" HEIGHT="60">
+          <String ID="s_e66_ort" CONTENT="Stadt Detmold" HPOS="955" VPOS="736" WIDTH="1" HEIGHT="60" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e66_strasse" HPOS="955" VPOS="736" WIDTH="1" HEIGHT="60">
+          <String ID="s_e66_strasse" CONTENT="Sylbeckestraße" HPOS="955" VPOS="736" WIDTH="1" HEIGHT="60" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e66_bauerschaft" HPOS="955" VPOS="736" WIDTH="1" HEIGHT="60">
+          <String ID="s_e66_bauerschaft" CONTENT="Quartier D" HPOS="955" VPOS="736" WIDTH="1" HEIGHT="60" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e66_hausnr" HPOS="955" VPOS="741" WIDTH="16" HEIGHT="46">
+          <String ID="s_e66_hausnr" CONTENT="88" HPOS="955" VPOS="741" WIDTH="16" HEIGHT="46" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e66_nachname" HPOS="1008" VPOS="736" WIDTH="186" HEIGHT="60">
+          <String ID="s_e66_nachname" CONTENT="Steinkamp" HPOS="1008" VPOS="736" WIDTH="186" HEIGHT="60" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e66_vorname" HPOS="1209" VPOS="741" WIDTH="146" HEIGHT="57">
+          <String ID="s_e66_vorname" CONTENT="Heinrich" HPOS="1209" VPOS="741" WIDTH="146" HEIGHT="57" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e66_beruf" HPOS="1369" VPOS="744" WIDTH="132" HEIGHT="53">
+          <String ID="s_e66_beruf" CONTENT="Arbeiter." HPOS="1369" VPOS="744" WIDTH="132" HEIGHT="53" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_67" HPOS="1180" VPOS="847" WIDTH="1" HEIGHT="58">
+        <TextLine ID="e67_ort" HPOS="1180" VPOS="847" WIDTH="1" HEIGHT="58">
+          <String ID="s_e67_ort" CONTENT="Stadt Detmold" HPOS="1180" VPOS="847" WIDTH="1" HEIGHT="58" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_68" HPOS="1212" VPOS="933" WIDTH="1" HEIGHT="58">
+        <TextLine ID="e68_ort" HPOS="1212" VPOS="933" WIDTH="1" HEIGHT="58">
+          <String ID="s_e68_ort" CONTENT="Stadt Detmold" HPOS="1212" VPOS="933" WIDTH="1" HEIGHT="58" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_69" HPOS="1167" VPOS="1050" WIDTH="1" HEIGHT="62">
+        <TextLine ID="e69_ort" HPOS="1167" VPOS="1050" WIDTH="1" HEIGHT="62">
+          <String ID="s_e69_ort" CONTENT="Stadt Detmold" HPOS="1167" VPOS="1050" WIDTH="1" HEIGHT="62" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_70" TAGREFS="ORT_h_b9e2c55705 CERTAINTY_HOUSE_LEVEL" HPOS="970" VPOS="1139" WIDTH="680" HEIGHT="63">
+        <TextLine ID="e70_ort" HPOS="970" VPOS="1139" WIDTH="1" HEIGHT="59">
+          <String ID="s_e70_ort" CONTENT="Stadt Detmold" HPOS="970" VPOS="1139" WIDTH="1" HEIGHT="59" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e70_strasse" HPOS="970" VPOS="1139" WIDTH="1" HEIGHT="59">
+          <String ID="s_e70_strasse" CONTENT="Theaterplatz" HPOS="970" VPOS="1139" WIDTH="1" HEIGHT="59" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e70_bauerschaft" HPOS="970" VPOS="1139" WIDTH="1" HEIGHT="59">
+          <String ID="s_e70_bauerschaft" CONTENT="Quartier D" HPOS="970" VPOS="1139" WIDTH="1" HEIGHT="59" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e70_hausnr" HPOS="970" VPOS="1146" WIDTH="0" HEIGHT="46">
+          <String ID="s_e70_hausnr" CONTENT="1" HPOS="970" VPOS="1146" WIDTH="0" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e70_eigentuemer" HPOS="1009" VPOS="1139" WIDTH="345" HEIGHT="59">
+          <String ID="s_e70_eigentuemer" CONTENT="Fürstl. Rentkammer" HPOS="1009" VPOS="1139" WIDTH="345" HEIGHT="59" WC="0.80" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e70_nachname" HPOS="1394" VPOS="1143" WIDTH="116" HEIGHT="58">
+          <String ID="s_e70_nachname" CONTENT="Fürstl" HPOS="1394" VPOS="1143" WIDTH="116" HEIGHT="58" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e70_vorname" HPOS="1524" VPOS="1146" WIDTH="126" HEIGHT="56">
+          <String ID="s_e70_vorname" CONTENT="Theater." HPOS="1524" VPOS="1146" WIDTH="126" HEIGHT="56" WC="0.90" TAGREFS="SP_vorname"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_71" TAGREFS="ORT_s_6d06913003 CERTAINTY_STREET_LEVEL" HPOS="1002" VPOS="1219" WIDTH="404" HEIGHT="46">
+        <TextLine ID="e71_ort" HPOS="1002" VPOS="1219" WIDTH="1" HEIGHT="46">
+          <String ID="s_e71_ort" CONTENT="Stadt Detmold" HPOS="1002" VPOS="1219" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e71_strasse" HPOS="1002" VPOS="1219" WIDTH="1" HEIGHT="46">
+          <String ID="s_e71_strasse" CONTENT="Theaterplatz" HPOS="1002" VPOS="1219" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e71_bauerschaft" HPOS="1002" VPOS="1219" WIDTH="1" HEIGHT="46">
+          <String ID="s_e71_bauerschaft" CONTENT="Quartier D" HPOS="1002" VPOS="1219" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e71_hausnr" HPOS="1002" VPOS="1219" WIDTH="1" HEIGHT="46">
+          <String ID="s_e71_hausnr" CONTENT="2" HPOS="1002" VPOS="1219" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e71_eigentuemer" HPOS="1002" VPOS="1219" WIDTH="1" HEIGHT="46">
+          <String ID="s_e71_eigentuemer" CONTENT="Fürstliche Rentkammer" HPOS="1002" VPOS="1219" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e71_nachname" HPOS="1002" VPOS="1219" WIDTH="101" HEIGHT="46">
+          <String ID="s_e71_nachname" CONTENT="Flege" HPOS="1002" VPOS="1219" WIDTH="101" HEIGHT="46" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e71_vorname" HPOS="1115" VPOS="1219" WIDTH="101" HEIGHT="45">
+          <String ID="s_e71_vorname" CONTENT="Adolf" HPOS="1115" VPOS="1219" WIDTH="101" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e71_beruf" HPOS="1228" VPOS="1227" WIDTH="178" HEIGHT="36">
+          <String ID="s_e71_beruf" CONTENT="Hoffourier." HPOS="1228" VPOS="1227" WIDTH="178" HEIGHT="36" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_72" TAGREFS="ORT_s_2ff1563e9a CERTAINTY_STREET_LEVEL" HPOS="1002" VPOS="1292" WIDTH="459" HEIGHT="49">
+        <TextLine ID="e72_ort" HPOS="1002" VPOS="1292" WIDTH="1" HEIGHT="49">
+          <String ID="s_e72_ort" CONTENT="Stadt Detmold" HPOS="1002" VPOS="1292" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e72_strasse" HPOS="1002" VPOS="1292" WIDTH="1" HEIGHT="49">
+          <String ID="s_e72_strasse" CONTENT="Theaterplatz" HPOS="1002" VPOS="1292" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e72_bauerschaft" HPOS="1002" VPOS="1292" WIDTH="1" HEIGHT="49">
+          <String ID="s_e72_bauerschaft" CONTENT="Quartier D" HPOS="1002" VPOS="1292" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e72_hausnr" HPOS="1002" VPOS="1292" WIDTH="1" HEIGHT="49">
+          <String ID="s_e72_hausnr" CONTENT="3" HPOS="1002" VPOS="1292" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e72_eigentuemer" HPOS="1002" VPOS="1292" WIDTH="1" HEIGHT="49">
+          <String ID="s_e72_eigentuemer" CONTENT="Fürstliche Rentkammer" HPOS="1002" VPOS="1292" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e72_nachname" HPOS="1002" VPOS="1294" WIDTH="95" HEIGHT="44">
+          <String ID="s_e72_nachname" CONTENT="Kreie" HPOS="1002" VPOS="1294" WIDTH="95" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e72_vorname" HPOS="1113" VPOS="1292" WIDTH="118" HEIGHT="49">
+          <String ID="s_e72_vorname" CONTENT="August" HPOS="1113" VPOS="1292" WIDTH="118" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e72_beruf" HPOS="1243" VPOS="1292" WIDTH="218" HEIGHT="48">
+          <String ID="s_e72_beruf" CONTENT="Malermeister." HPOS="1243" VPOS="1292" WIDTH="218" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_73" TAGREFS="ORT_s_2ff1563e9a CERTAINTY_STREET_LEVEL" HPOS="998" VPOS="1332" WIDTH="499" HEIGHT="46">
+        <TextLine ID="e73_ort" HPOS="998" VPOS="1332" WIDTH="1" HEIGHT="46">
+          <String ID="s_e73_ort" CONTENT="Stadt Detmold" HPOS="998" VPOS="1332" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e73_strasse" HPOS="998" VPOS="1332" WIDTH="1" HEIGHT="46">
+          <String ID="s_e73_strasse" CONTENT="Theaterplatz" HPOS="998" VPOS="1332" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e73_bauerschaft" HPOS="998" VPOS="1332" WIDTH="1" HEIGHT="46">
+          <String ID="s_e73_bauerschaft" CONTENT="Quartier D" HPOS="998" VPOS="1332" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e73_hausnr" HPOS="998" VPOS="1332" WIDTH="1" HEIGHT="46">
+          <String ID="s_e73_hausnr" CONTENT="3" HPOS="998" VPOS="1332" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e73_eigentuemer" HPOS="998" VPOS="1332" WIDTH="1" HEIGHT="46">
+          <String ID="s_e73_eigentuemer" CONTENT="Fürstliche Rentkammer" HPOS="998" VPOS="1332" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e73_nachname" HPOS="998" VPOS="1332" WIDTH="101" HEIGHT="45">
+          <String ID="s_e73_nachname" CONTENT="Kreie" HPOS="998" VPOS="1332" WIDTH="101" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e73_vorname" HPOS="1108" VPOS="1332" WIDTH="125" HEIGHT="46">
+          <String ID="s_e73_vorname" CONTENT="Simon" HPOS="1108" VPOS="1332" WIDTH="125" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e73_beruf" HPOS="1245" VPOS="1332" WIDTH="252" HEIGHT="46">
+          <String ID="s_e73_beruf" CONTENT="Haushofmeister." HPOS="1245" VPOS="1332" WIDTH="252" HEIGHT="46" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_74" TAGREFS="ORT_s_d16f687d2f CERTAINTY_STREET_LEVEL" HPOS="999" VPOS="1403" WIDTH="413" HEIGHT="42">
+        <TextLine ID="e74_ort" HPOS="999" VPOS="1403" WIDTH="1" HEIGHT="40">
+          <String ID="s_e74_ort" CONTENT="Stadt Detmold" HPOS="999" VPOS="1403" WIDTH="1" HEIGHT="40" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e74_strasse" HPOS="999" VPOS="1403" WIDTH="1" HEIGHT="40">
+          <String ID="s_e74_strasse" CONTENT="Theaterplatz" HPOS="999" VPOS="1403" WIDTH="1" HEIGHT="40" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e74_bauerschaft" HPOS="999" VPOS="1403" WIDTH="1" HEIGHT="40">
+          <String ID="s_e74_bauerschaft" CONTENT="Quartier D" HPOS="999" VPOS="1403" WIDTH="1" HEIGHT="40" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e74_hausnr" HPOS="999" VPOS="1403" WIDTH="1" HEIGHT="40">
+          <String ID="s_e74_hausnr" CONTENT="4" HPOS="999" VPOS="1403" WIDTH="1" HEIGHT="40" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e74_eigentuemer" HPOS="999" VPOS="1403" WIDTH="1" HEIGHT="40">
+          <String ID="s_e74_eigentuemer" CONTENT="Fürstliche Rentkammer" HPOS="999" VPOS="1403" WIDTH="1" HEIGHT="40" WC="0.80" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e74_nachname" HPOS="999" VPOS="1403" WIDTH="123" HEIGHT="40">
+          <String ID="s_e74_nachname" CONTENT="Fischer" HPOS="999" VPOS="1403" WIDTH="123" HEIGHT="40" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e74_vorname" HPOS="1133" VPOS="1404" WIDTH="144" HEIGHT="40">
+          <String ID="s_e74_vorname" CONTENT="Heinrich" HPOS="1133" VPOS="1404" WIDTH="144" HEIGHT="40" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e74_beruf" HPOS="1287" VPOS="1406" WIDTH="125" HEIGHT="39">
+          <String ID="s_e74_beruf" CONTENT="Hoboist." HPOS="1287" VPOS="1406" WIDTH="125" HEIGHT="39" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_75" TAGREFS="ORT_s_d16f687d2f CERTAINTY_STREET_LEVEL" HPOS="964" VPOS="1440" WIDTH="613" HEIGHT="83">
+        <TextLine ID="e75_ort" HPOS="964" VPOS="1440" WIDTH="1" HEIGHT="51">
+          <String ID="s_e75_ort" CONTENT="Stadt Detmold" HPOS="964" VPOS="1440" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e75_strasse" HPOS="964" VPOS="1440" WIDTH="1" HEIGHT="51">
+          <String ID="s_e75_strasse" CONTENT="Theaterplatz" HPOS="964" VPOS="1440" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e75_bauerschaft" HPOS="964" VPOS="1440" WIDTH="1" HEIGHT="51">
+          <String ID="s_e75_bauerschaft" CONTENT="Quartier D" HPOS="964" VPOS="1440" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e75_hausnr" HPOS="964" VPOS="1440" WIDTH="1" HEIGHT="51">
+          <String ID="s_e75_hausnr" CONTENT="4" HPOS="964" VPOS="1440" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e75_eigentuemer" HPOS="964" VPOS="1440" WIDTH="1" HEIGHT="51">
+          <String ID="s_e75_eigentuemer" CONTENT="Fürstliche Rentkammer" HPOS="964" VPOS="1440" WIDTH="1" HEIGHT="51" WC="0.80" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e75_nachname" HPOS="1001" VPOS="1440" WIDTH="174" HEIGHT="46">
+          <String ID="s_e75_nachname" CONTENT="Voltmann" HPOS="1001" VPOS="1440" WIDTH="174" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e75_vorname" HPOS="1187" VPOS="1441" WIDTH="152" HEIGHT="49">
+          <String ID="s_e75_vorname" CONTENT="Wilhelm" HPOS="1187" VPOS="1441" WIDTH="152" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e75_beruf" HPOS="1349" VPOS="1443" WIDTH="228" HEIGHT="48">
+          <String ID="s_e75_beruf" CONTENT="Hoflakai a. D." HPOS="1349" VPOS="1443" WIDTH="228" HEIGHT="48" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e75_zusatz" HPOS="964" VPOS="1472" WIDTH="445" HEIGHT="51">
+          <String ID="s_e75_zusatz" CONTENT="k (Fürstliche Rentkammer.)" HPOS="964" VPOS="1472" WIDTH="445" HEIGHT="51" WC="1.00" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_76" TAGREFS="ORT_s_d16f687d2f CERTAINTY_STREET_LEVEL" HPOS="999" VPOS="1513" WIDTH="378" HEIGHT="41">
+        <TextLine ID="e76_ort" HPOS="999" VPOS="1513" WIDTH="1" HEIGHT="38">
+          <String ID="s_e76_ort" CONTENT="Stadt Detmold" HPOS="999" VPOS="1513" WIDTH="1" HEIGHT="38" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e76_strasse" HPOS="999" VPOS="1513" WIDTH="1" HEIGHT="38">
+          <String ID="s_e76_strasse" CONTENT="Theaterplatz" HPOS="999" VPOS="1513" WIDTH="1" HEIGHT="38" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e76_bauerschaft" HPOS="999" VPOS="1513" WIDTH="1" HEIGHT="38">
+          <String ID="s_e76_bauerschaft" CONTENT="Quartier D" HPOS="999" VPOS="1513" WIDTH="1" HEIGHT="38" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e76_hausnr" HPOS="999" VPOS="1513" WIDTH="1" HEIGHT="38">
+          <String ID="s_e76_hausnr" CONTENT="4" HPOS="999" VPOS="1513" WIDTH="1" HEIGHT="38" WC="0.50" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e76_eigentuemer" HPOS="999" VPOS="1513" WIDTH="1" HEIGHT="38">
+          <String ID="s_e76_eigentuemer" CONTENT="Fürstliche Rentkammer" HPOS="999" VPOS="1513" WIDTH="1" HEIGHT="38" WC="0.80" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e76_nachname" HPOS="999" VPOS="1513" WIDTH="113" HEIGHT="38">
+          <String ID="s_e76_nachname" CONTENT="Bäcker" HPOS="999" VPOS="1513" WIDTH="113" HEIGHT="38" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e76_vorname" HPOS="1122" VPOS="1515" WIDTH="158" HEIGHT="38">
+          <String ID="s_e76_vorname" CONTENT="Henriette" HPOS="1122" VPOS="1515" WIDTH="158" HEIGHT="38" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e76_beruf" HPOS="1292" VPOS="1516" WIDTH="85" HEIGHT="38">
+          <String ID="s_e76_beruf" CONTENT="Wwe." HPOS="1292" VPOS="1516" WIDTH="85" HEIGHT="38" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_77" TAGREFS="ORT_s_d16f687d2f CERTAINTY_STREET_LEVEL" HPOS="995" VPOS="1547" WIDTH="541" HEIGHT="45">
+        <TextLine ID="e77_ort" HPOS="995" VPOS="1547" WIDTH="1" HEIGHT="45">
+          <String ID="s_e77_ort" CONTENT="Stadt Detmold" HPOS="995" VPOS="1547" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e77_strasse" HPOS="995" VPOS="1547" WIDTH="1" HEIGHT="45">
+          <String ID="s_e77_strasse" CONTENT="Theaterplatz" HPOS="995" VPOS="1547" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e77_bauerschaft" HPOS="995" VPOS="1547" WIDTH="1" HEIGHT="45">
+          <String ID="s_e77_bauerschaft" CONTENT="Quartier D" HPOS="995" VPOS="1547" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e77_hausnr" HPOS="995" VPOS="1547" WIDTH="1" HEIGHT="45">
+          <String ID="s_e77_hausnr" CONTENT="4" HPOS="995" VPOS="1547" WIDTH="1" HEIGHT="45" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e77_eigentuemer" HPOS="995" VPOS="1547" WIDTH="1" HEIGHT="45">
+          <String ID="s_e77_eigentuemer" CONTENT="Fürstliche Rentkammer" HPOS="995" VPOS="1547" WIDTH="1" HEIGHT="45" WC="0.80" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e77_nachname" HPOS="995" VPOS="1547" WIDTH="167" HEIGHT="45">
+          <String ID="s_e77_nachname" CONTENT="Krusekopf" HPOS="995" VPOS="1547" WIDTH="167" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e77_vorname" HPOS="1178" VPOS="1547" WIDTH="125" HEIGHT="44">
+          <String ID="s_e77_vorname" CONTENT="August" HPOS="1178" VPOS="1547" WIDTH="125" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e77_beruf" HPOS="1315" VPOS="1547" WIDTH="221" HEIGHT="43">
+          <String ID="s_e77_beruf" CONTENT="Kassengehülfe." HPOS="1315" VPOS="1547" WIDTH="221" HEIGHT="43" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_78" TAGREFS="ORT_s_d16f687d2f CERTAINTY_STREET_LEVEL" HPOS="997" VPOS="1582" WIDTH="552" HEIGHT="52">
+        <TextLine ID="e78_ort" HPOS="997" VPOS="1582" WIDTH="1" HEIGHT="50">
+          <String ID="s_e78_ort" CONTENT="Stadt Detmold" HPOS="997" VPOS="1582" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e78_strasse" HPOS="997" VPOS="1582" WIDTH="1" HEIGHT="50">
+          <String ID="s_e78_strasse" CONTENT="Theaterplatz" HPOS="997" VPOS="1582" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e78_bauerschaft" HPOS="997" VPOS="1582" WIDTH="1" HEIGHT="50">
+          <String ID="s_e78_bauerschaft" CONTENT="Quartier D" HPOS="997" VPOS="1582" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e78_hausnr" HPOS="997" VPOS="1582" WIDTH="1" HEIGHT="50">
+          <String ID="s_e78_hausnr" CONTENT="4" HPOS="997" VPOS="1582" WIDTH="1" HEIGHT="50" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e78_eigentuemer" HPOS="997" VPOS="1582" WIDTH="1" HEIGHT="50">
+          <String ID="s_e78_eigentuemer" CONTENT="Fürstliche Rentkammer" HPOS="997" VPOS="1582" WIDTH="1" HEIGHT="50" WC="0.80" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e78_nachname" HPOS="997" VPOS="1583" WIDTH="138" HEIGHT="50">
+          <String ID="s_e78_nachname" CONTENT="Lindau" HPOS="997" VPOS="1583" WIDTH="138" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e78_vorname" HPOS="1149" VPOS="1582" WIDTH="148" HEIGHT="50">
+          <String ID="s_e78_vorname" CONTENT="Heinrich" HPOS="1149" VPOS="1582" WIDTH="148" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e78_beruf" HPOS="1315" VPOS="1584" WIDTH="234" HEIGHT="50">
+          <String ID="s_e78_beruf" CONTENT="Kohlenhändler." HPOS="1315" VPOS="1584" WIDTH="234" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_79" TAGREFS="ORT_s_d16f687d2f CERTAINTY_STREET_LEVEL" HPOS="997" VPOS="1617" WIDTH="594" HEIGHT="81">
+        <TextLine ID="e79_ort" HPOS="997" VPOS="1617" WIDTH="1" HEIGHT="49">
+          <String ID="s_e79_ort" CONTENT="Stadt Detmold" HPOS="997" VPOS="1617" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e79_strasse" HPOS="997" VPOS="1617" WIDTH="1" HEIGHT="49">
+          <String ID="s_e79_strasse" CONTENT="Theaterplatz" HPOS="997" VPOS="1617" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e79_bauerschaft" HPOS="997" VPOS="1617" WIDTH="1" HEIGHT="49">
+          <String ID="s_e79_bauerschaft" CONTENT="Quartier D" HPOS="997" VPOS="1617" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e79_hausnr" HPOS="997" VPOS="1617" WIDTH="1" HEIGHT="49">
+          <String ID="s_e79_hausnr" CONTENT="4" HPOS="997" VPOS="1617" WIDTH="1" HEIGHT="49" WC="0.50" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e79_eigentuemer" HPOS="997" VPOS="1617" WIDTH="1" HEIGHT="49">
+          <String ID="s_e79_eigentuemer" CONTENT="Fürstliche Rentkammer" HPOS="997" VPOS="1617" WIDTH="1" HEIGHT="49" WC="0.80" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e79_nachname" HPOS="997" VPOS="1617" WIDTH="136" HEIGHT="49">
+          <String ID="s_e79_nachname" CONTENT="Preyer" HPOS="997" VPOS="1617" WIDTH="136" HEIGHT="49" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e79_vorname" HPOS="1150" VPOS="1619" WIDTH="113" HEIGHT="46">
+          <String ID="s_e79_vorname" CONTENT="Hugo" HPOS="1150" VPOS="1619" WIDTH="113" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e79_beruf" HPOS="1276" VPOS="1619" WIDTH="315" HEIGHT="46">
+          <String ID="s_e79_beruf" CONTENT="Hofschmiedemeister." HPOS="1276" VPOS="1619" WIDTH="315" HEIGHT="46" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e79_zusatz" HPOS="1034" VPOS="1655" WIDTH="292" HEIGHT="43">
+          <String ID="s_e79_zusatz" CONTENT="Siehe Inserat." HPOS="1034" VPOS="1655" WIDTH="292" HEIGHT="43" WC="0.68" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_80" TAGREFS="ORT_s_d16f687d2f CERTAINTY_STREET_LEVEL" HPOS="995" VPOS="1692" WIDTH="399" HEIGHT="40">
+        <TextLine ID="e80_ort" HPOS="995" VPOS="1692" WIDTH="1" HEIGHT="40">
+          <String ID="s_e80_ort" CONTENT="Stadt Detmold" HPOS="995" VPOS="1692" WIDTH="1" HEIGHT="40" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e80_strasse" HPOS="995" VPOS="1692" WIDTH="1" HEIGHT="40">
+          <String ID="s_e80_strasse" CONTENT="Theaterplatz" HPOS="995" VPOS="1692" WIDTH="1" HEIGHT="40" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e80_bauerschaft" HPOS="995" VPOS="1692" WIDTH="1" HEIGHT="40">
+          <String ID="s_e80_bauerschaft" CONTENT="Quartier D" HPOS="995" VPOS="1692" WIDTH="1" HEIGHT="40" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e80_hausnr" HPOS="995" VPOS="1692" WIDTH="1" HEIGHT="40">
+          <String ID="s_e80_hausnr" CONTENT="4" HPOS="995" VPOS="1692" WIDTH="1" HEIGHT="40" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e80_eigentuemer" HPOS="995" VPOS="1692" WIDTH="1" HEIGHT="40">
+          <String ID="s_e80_eigentuemer" CONTENT="Fürstliche Rentkammer" HPOS="995" VPOS="1692" WIDTH="1" HEIGHT="40" WC="0.80" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e80_nachname" HPOS="995" VPOS="1692" WIDTH="154" HEIGHT="40">
+          <String ID="s_e80_nachname" CONTENT="Schöling" HPOS="995" VPOS="1692" WIDTH="154" HEIGHT="40" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e80_vorname" HPOS="1159" VPOS="1692" WIDTH="102" HEIGHT="40">
+          <String ID="s_e80_vorname" CONTENT="Adolf" HPOS="1159" VPOS="1692" WIDTH="102" HEIGHT="40" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e80_beruf" HPOS="1272" VPOS="1692" WIDTH="122" HEIGHT="40">
+          <String ID="s_e80_beruf" CONTENT="Hoboist." HPOS="1272" VPOS="1692" WIDTH="122" HEIGHT="40" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_81" TAGREFS="ORT_s_d16f687d2f CERTAINTY_STREET_LEVEL" HPOS="995" VPOS="1724" WIDTH="481" HEIGHT="52">
+        <TextLine ID="e81_ort" HPOS="995" VPOS="1724" WIDTH="1" HEIGHT="46">
+          <String ID="s_e81_ort" CONTENT="Stadt Detmold" HPOS="995" VPOS="1724" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e81_strasse" HPOS="995" VPOS="1724" WIDTH="1" HEIGHT="46">
+          <String ID="s_e81_strasse" CONTENT="Theaterplatz" HPOS="995" VPOS="1724" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e81_bauerschaft" HPOS="995" VPOS="1724" WIDTH="1" HEIGHT="46">
+          <String ID="s_e81_bauerschaft" CONTENT="Quartier D" HPOS="995" VPOS="1724" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e81_hausnr" HPOS="995" VPOS="1724" WIDTH="1" HEIGHT="46">
+          <String ID="s_e81_hausnr" CONTENT="4" HPOS="995" VPOS="1724" WIDTH="1" HEIGHT="46" WC="0.50" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e81_eigentuemer" HPOS="995" VPOS="1724" WIDTH="1" HEIGHT="46">
+          <String ID="s_e81_eigentuemer" CONTENT="Fürstliche Rentkammer" HPOS="995" VPOS="1724" WIDTH="1" HEIGHT="46" WC="0.80" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e81_nachname" HPOS="995" VPOS="1724" WIDTH="111" HEIGHT="44">
+          <String ID="s_e81_nachname" CONTENT="Stucke" HPOS="995" VPOS="1724" WIDTH="111" HEIGHT="44" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e81_vorname" HPOS="1119" VPOS="1727" WIDTH="154" HEIGHT="46">
+          <String ID="s_e81_vorname" CONTENT="Wilhelm" HPOS="1119" VPOS="1727" WIDTH="154" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e81_beruf" HPOS="1282" VPOS="1730" WIDTH="194" HEIGHT="46">
+          <String ID="s_e81_beruf" CONTENT="Schutzmann." HPOS="1282" VPOS="1730" WIDTH="194" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_82" TAGREFS="ORT_s_9ed1587bdd CERTAINTY_STREET_LEVEL" HPOS="999" VPOS="1803" WIDTH="647" HEIGHT="46">
+        <TextLine ID="e82_ort" HPOS="999" VPOS="1803" WIDTH="1" HEIGHT="46">
+          <String ID="s_e82_ort" CONTENT="Stadt Detmold" HPOS="999" VPOS="1803" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e82_strasse" HPOS="999" VPOS="1803" WIDTH="1" HEIGHT="46">
+          <String ID="s_e82_strasse" CONTENT="Theaterplatz" HPOS="999" VPOS="1803" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e82_bauerschaft" HPOS="999" VPOS="1803" WIDTH="1" HEIGHT="46">
+          <String ID="s_e82_bauerschaft" CONTENT="Quartier D" HPOS="999" VPOS="1803" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e82_hausnr" HPOS="999" VPOS="1803" WIDTH="1" HEIGHT="46">
+          <String ID="s_e82_hausnr" CONTENT="6" HPOS="999" VPOS="1803" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e82_eigentuemer" HPOS="999" VPOS="1803" WIDTH="1" HEIGHT="46">
+          <String ID="s_e82_eigentuemer" CONTENT="Fürstliche Rentkammer" HPOS="999" VPOS="1803" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e82_nachname" HPOS="999" VPOS="1803" WIDTH="94" HEIGHT="46">
+          <String ID="s_e82_nachname" CONTENT="Disse" HPOS="999" VPOS="1803" WIDTH="94" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e82_vorname" HPOS="1105" VPOS="1803" WIDTH="153" HEIGHT="46">
+          <String ID="s_e82_vorname" CONTENT="Wilhelm" HPOS="1105" VPOS="1803" WIDTH="153" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e82_beruf" HPOS="1270" VPOS="1803" WIDTH="376" HEIGHT="45">
+          <String ID="s_e82_beruf" CONTENT="Fürstl. Büchsenspanner." HPOS="1270" VPOS="1803" WIDTH="376" HEIGHT="45" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_83" TAGREFS="ORT_s_9ed1587bdd CERTAINTY_STREET_LEVEL" HPOS="995" VPOS="1836" WIDTH="614" HEIGHT="47">
+        <TextLine ID="e83_ort" HPOS="995" VPOS="1836" WIDTH="1" HEIGHT="46">
+          <String ID="s_e83_ort" CONTENT="Stadt Detmold" HPOS="995" VPOS="1836" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e83_strasse" HPOS="995" VPOS="1836" WIDTH="1" HEIGHT="46">
+          <String ID="s_e83_strasse" CONTENT="Theaterplatz" HPOS="995" VPOS="1836" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e83_bauerschaft" HPOS="995" VPOS="1836" WIDTH="1" HEIGHT="46">
+          <String ID="s_e83_bauerschaft" CONTENT="Quartier D" HPOS="995" VPOS="1836" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e83_hausnr" HPOS="995" VPOS="1836" WIDTH="1" HEIGHT="46">
+          <String ID="s_e83_hausnr" CONTENT="6" HPOS="995" VPOS="1836" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e83_eigentuemer" HPOS="995" VPOS="1836" WIDTH="1" HEIGHT="46">
+          <String ID="s_e83_eigentuemer" CONTENT="Fürstliche Rentkammer" HPOS="995" VPOS="1836" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e83_nachname" HPOS="995" VPOS="1840" WIDTH="216" HEIGHT="40">
+          <String ID="s_e83_nachname" CONTENT="Holzkaemper" HPOS="995" VPOS="1840" WIDTH="216" HEIGHT="40" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e83_vorname" HPOS="1223" VPOS="1836" WIDTH="129" HEIGHT="45">
+          <String ID="s_e83_vorname" CONTENT="Friedr." HPOS="1223" VPOS="1836" WIDTH="129" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e83_beruf" HPOS="1364" VPOS="1837" WIDTH="245" HEIGHT="46">
+          <String ID="s_e83_beruf" CONTENT="Hofst.-Sekretär." HPOS="1364" VPOS="1837" WIDTH="245" HEIGHT="46" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_84" TAGREFS="ORT_s_9ed1587bdd CERTAINTY_STREET_LEVEL" HPOS="996" VPOS="1876" WIDTH="567" HEIGHT="40">
+        <TextLine ID="e84_ort" HPOS="996" VPOS="1876" WIDTH="1" HEIGHT="38">
+          <String ID="s_e84_ort" CONTENT="Stadt Detmold" HPOS="996" VPOS="1876" WIDTH="1" HEIGHT="38" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e84_strasse" HPOS="996" VPOS="1876" WIDTH="1" HEIGHT="38">
+          <String ID="s_e84_strasse" CONTENT="Theaterplatz" HPOS="996" VPOS="1876" WIDTH="1" HEIGHT="38" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e84_bauerschaft" HPOS="996" VPOS="1876" WIDTH="1" HEIGHT="38">
+          <String ID="s_e84_bauerschaft" CONTENT="Quartier D" HPOS="996" VPOS="1876" WIDTH="1" HEIGHT="38" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e84_hausnr" HPOS="996" VPOS="1876" WIDTH="1" HEIGHT="38">
+          <String ID="s_e84_hausnr" CONTENT="6" HPOS="996" VPOS="1876" WIDTH="1" HEIGHT="38" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e84_eigentuemer" HPOS="996" VPOS="1876" WIDTH="1" HEIGHT="38">
+          <String ID="s_e84_eigentuemer" CONTENT="Fürstliche Rentkammer" HPOS="996" VPOS="1876" WIDTH="1" HEIGHT="38" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e84_nachname" HPOS="996" VPOS="1876" WIDTH="213" HEIGHT="38">
+          <String ID="s_e84_nachname" CONTENT="Holzkaemper" HPOS="996" VPOS="1876" WIDTH="213" HEIGHT="38" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e84_vorname" HPOS="1222" VPOS="1878" WIDTH="154" HEIGHT="37">
+          <String ID="s_e84_vorname" CONTENT="Wilhelm" HPOS="1222" VPOS="1878" WIDTH="154" HEIGHT="37" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e84_beruf" HPOS="1385" VPOS="1879" WIDTH="178" HEIGHT="37">
+          <String ID="s_e84_beruf" CONTENT="Buchhalter." HPOS="1385" VPOS="1879" WIDTH="178" HEIGHT="37" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_85" TAGREFS="ORT_s_9ed1587bdd CERTAINTY_STREET_LEVEL" HPOS="992" VPOS="1908" WIDTH="584" HEIGHT="47">
+        <TextLine ID="e85_ort" HPOS="992" VPOS="1908" WIDTH="1" HEIGHT="47">
+          <String ID="s_e85_ort" CONTENT="Stadt Detmold" HPOS="992" VPOS="1908" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e85_strasse" HPOS="992" VPOS="1908" WIDTH="1" HEIGHT="47">
+          <String ID="s_e85_strasse" CONTENT="Theaterplatz" HPOS="992" VPOS="1908" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e85_bauerschaft" HPOS="992" VPOS="1908" WIDTH="1" HEIGHT="47">
+          <String ID="s_e85_bauerschaft" CONTENT="Quartier D" HPOS="992" VPOS="1908" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e85_hausnr" HPOS="992" VPOS="1908" WIDTH="1" HEIGHT="47">
+          <String ID="s_e85_hausnr" CONTENT="6" HPOS="992" VPOS="1908" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e85_eigentuemer" HPOS="992" VPOS="1908" WIDTH="1" HEIGHT="47">
+          <String ID="s_e85_eigentuemer" CONTENT="Fürstliche Rentkammer" HPOS="992" VPOS="1908" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e85_nachname" HPOS="992" VPOS="1908" WIDTH="177" HEIGHT="47">
+          <String ID="s_e85_nachname" CONTENT="Multhaup" HPOS="992" VPOS="1908" WIDTH="177" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e85_vorname" HPOS="1185" VPOS="1912" WIDTH="157" HEIGHT="42">
+          <String ID="s_e85_vorname" CONTENT="Friedrich" HPOS="1185" VPOS="1912" WIDTH="157" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e85_beruf" HPOS="1355" VPOS="1912" WIDTH="221" HEIGHT="42">
+          <String ID="s_e85_beruf" CONTENT="Bauverwalter." HPOS="1355" VPOS="1912" WIDTH="221" HEIGHT="42" WC="0.50" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_86" TAGREFS="ORT_s_9ed1587bdd CERTAINTY_STREET_LEVEL" HPOS="993" VPOS="1949" WIDTH="452" HEIGHT="40">
+        <TextLine ID="e86_ort" HPOS="993" VPOS="1949" WIDTH="1" HEIGHT="38">
+          <String ID="s_e86_ort" CONTENT="Stadt Detmold" HPOS="993" VPOS="1949" WIDTH="1" HEIGHT="38" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e86_strasse" HPOS="993" VPOS="1949" WIDTH="1" HEIGHT="38">
+          <String ID="s_e86_strasse" CONTENT="Theaterplatz" HPOS="993" VPOS="1949" WIDTH="1" HEIGHT="38" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e86_bauerschaft" HPOS="993" VPOS="1949" WIDTH="1" HEIGHT="38">
+          <String ID="s_e86_bauerschaft" CONTENT="Quartier D" HPOS="993" VPOS="1949" WIDTH="1" HEIGHT="38" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e86_hausnr" HPOS="993" VPOS="1949" WIDTH="1" HEIGHT="38">
+          <String ID="s_e86_hausnr" CONTENT="6" HPOS="993" VPOS="1949" WIDTH="1" HEIGHT="38" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e86_eigentuemer" HPOS="993" VPOS="1949" WIDTH="1" HEIGHT="38">
+          <String ID="s_e86_eigentuemer" CONTENT="Fürstliche Rentkammer" HPOS="993" VPOS="1949" WIDTH="1" HEIGHT="38" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e86_nachname" HPOS="993" VPOS="1949" WIDTH="171" HEIGHT="38">
+          <String ID="s_e86_nachname" CONTENT="Multhaup" HPOS="993" VPOS="1949" WIDTH="171" HEIGHT="38" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e86_vorname" HPOS="1179" VPOS="1951" WIDTH="111" HEIGHT="37">
+          <String ID="s_e86_vorname" CONTENT="Louise" HPOS="1179" VPOS="1951" WIDTH="111" HEIGHT="37" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e86_beruf" HPOS="1303" VPOS="1952" WIDTH="142" HEIGHT="37">
+          <String ID="s_e86_beruf" CONTENT="Modistin." HPOS="1303" VPOS="1952" WIDTH="142" HEIGHT="37" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_87" TAGREFS="ORT_s_9ed1587bdd CERTAINTY_STREET_LEVEL" HPOS="993" VPOS="1986" WIDTH="451" HEIGHT="38">
+        <TextLine ID="e87_ort" HPOS="993" VPOS="1986" WIDTH="1" HEIGHT="38">
+          <String ID="s_e87_ort" CONTENT="Stadt Detmold" HPOS="993" VPOS="1986" WIDTH="1" HEIGHT="38" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e87_strasse" HPOS="993" VPOS="1986" WIDTH="1" HEIGHT="38">
+          <String ID="s_e87_strasse" CONTENT="Theaterplatz" HPOS="993" VPOS="1986" WIDTH="1" HEIGHT="38" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e87_bauerschaft" HPOS="993" VPOS="1986" WIDTH="1" HEIGHT="38">
+          <String ID="s_e87_bauerschaft" CONTENT="Quartier D" HPOS="993" VPOS="1986" WIDTH="1" HEIGHT="38" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e87_hausnr" HPOS="993" VPOS="1986" WIDTH="1" HEIGHT="38">
+          <String ID="s_e87_hausnr" CONTENT="6" HPOS="993" VPOS="1986" WIDTH="1" HEIGHT="38" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e87_eigentuemer" HPOS="993" VPOS="1986" WIDTH="1" HEIGHT="38">
+          <String ID="s_e87_eigentuemer" CONTENT="Fürstliche Rentkammer" HPOS="993" VPOS="1986" WIDTH="1" HEIGHT="38" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e87_nachname" HPOS="993" VPOS="1986" WIDTH="171" HEIGHT="38">
+          <String ID="s_e87_nachname" CONTENT="Multhaup" HPOS="993" VPOS="1986" WIDTH="171" HEIGHT="38" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e87_vorname" HPOS="1171" VPOS="1986" WIDTH="121" HEIGHT="38">
+          <String ID="s_e87_vorname" CONTENT="Simon" HPOS="1171" VPOS="1986" WIDTH="121" HEIGHT="38" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e87_beruf" HPOS="1305" VPOS="1987" WIDTH="139" HEIGHT="37">
+          <String ID="s_e87_beruf" CONTENT="Rendant." HPOS="1305" VPOS="1987" WIDTH="139" HEIGHT="37" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_88" TAGREFS="ORT_s_9ed1587bdd CERTAINTY_STREET_LEVEL" HPOS="990" VPOS="2015" WIDTH="605" HEIGHT="88">
+        <TextLine ID="e88_ort" HPOS="990" VPOS="2015" WIDTH="1" HEIGHT="51">
+          <String ID="s_e88_ort" CONTENT="Stadt Detmold" HPOS="990" VPOS="2015" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e88_strasse" HPOS="990" VPOS="2015" WIDTH="1" HEIGHT="51">
+          <String ID="s_e88_strasse" CONTENT="Theaterplatz" HPOS="990" VPOS="2015" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e88_bauerschaft" HPOS="990" VPOS="2015" WIDTH="1" HEIGHT="51">
+          <String ID="s_e88_bauerschaft" CONTENT="Quartier D" HPOS="990" VPOS="2015" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e88_hausnr" HPOS="990" VPOS="2015" WIDTH="1" HEIGHT="51">
+          <String ID="s_e88_hausnr" CONTENT="6" HPOS="990" VPOS="2015" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e88_eigentuemer" HPOS="990" VPOS="2015" WIDTH="1" HEIGHT="51">
+          <String ID="s_e88_eigentuemer" CONTENT="Fürstliche Rentkammer" HPOS="990" VPOS="2015" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e88_nachname" HPOS="991" VPOS="2016" WIDTH="126" HEIGHT="43">
+          <String ID="s_e88_nachname" CONTENT="Piderit" HPOS="991" VPOS="2016" WIDTH="126" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e88_vorname" HPOS="1129" VPOS="2020" WIDTH="85" HEIGHT="42">
+          <String ID="s_e88_vorname" CONTENT="Karl" HPOS="1129" VPOS="2020" WIDTH="85" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e88_beruf" HPOS="1230" VPOS="2015" WIDTH="153" HEIGHT="49">
+          <String ID="s_e88_beruf" CONTENT="Landrath." HPOS="1230" VPOS="2015" WIDTH="153" HEIGHT="49" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e88_zusatz" HPOS="990" VPOS="2052" WIDTH="605" HEIGHT="51">
+          <String ID="s_e88_zusatz" CONTENT="Fürstliches Verwaltungsamt Detmold." HPOS="990" VPOS="2052" WIDTH="605" HEIGHT="51" WC="1.00" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_89" HPOS="1110" VPOS="2146" WIDTH="1" HEIGHT="61">
+        <TextLine ID="e89_ort" HPOS="1110" VPOS="2146" WIDTH="1" HEIGHT="61">
+          <String ID="s_e89_ort" CONTENT="Stadt Detmold" HPOS="1110" VPOS="2146" WIDTH="1" HEIGHT="61" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_90" TAGREFS="ORT_s_aabd8896c6 CERTAINTY_STREET_LEVEL" HPOS="955" VPOS="2229" WIDTH="574" HEIGHT="93">
+        <TextLine ID="e90_ort" HPOS="955" VPOS="2229" WIDTH="1" HEIGHT="51">
+          <String ID="s_e90_ort" CONTENT="Stadt Detmold" HPOS="955" VPOS="2229" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e90_strasse" HPOS="955" VPOS="2229" WIDTH="1" HEIGHT="51">
+          <String ID="s_e90_strasse" CONTENT="Thusneldastraße" HPOS="955" VPOS="2229" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e90_bauerschaft" HPOS="955" VPOS="2229" WIDTH="1" HEIGHT="51">
+          <String ID="s_e90_bauerschaft" CONTENT="Quartier D" HPOS="955" VPOS="2229" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e90_nachname" HPOS="955" VPOS="2229" WIDTH="395" HEIGHT="51">
+          <String ID="s_e90_nachname" CONTENT="u (Knollmann&#x27;s Erben)." HPOS="955" VPOS="2229" WIDTH="395" HEIGHT="51" WC="0.40" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e90_zusatz" HPOS="988" VPOS="2271" WIDTH="541" HEIGHT="51">
+          <String ID="s_e90_zusatz" CONTENT="Königliche Garnison-Verwaltung." HPOS="988" VPOS="2271" WIDTH="541" HEIGHT="51" WC="0.24" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_91" TAGREFS="ORT_h_e54779686d CERTAINTY_HOUSE_LEVEL" HPOS="990" VPOS="2308" WIDTH="649" HEIGHT="53">
+        <TextLine ID="e91_ort" HPOS="990" VPOS="2308" WIDTH="1" HEIGHT="53">
+          <String ID="s_e91_ort" CONTENT="Stadt Detmold" HPOS="990" VPOS="2308" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e91_strasse" HPOS="990" VPOS="2308" WIDTH="1" HEIGHT="53">
+          <String ID="s_e91_strasse" CONTENT="Thusneldastraße" HPOS="990" VPOS="2308" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e91_bauerschaft" HPOS="990" VPOS="2308" WIDTH="1" HEIGHT="53">
+          <String ID="s_e91_bauerschaft" CONTENT="Quartier D" HPOS="990" VPOS="2308" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e91_hausnr" HPOS="990" VPOS="2308" WIDTH="1" HEIGHT="53">
+          <String ID="s_e91_hausnr" CONTENT="9" HPOS="990" VPOS="2308" WIDTH="1" HEIGHT="53" WC="0.55" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e91_eigentuemer" HPOS="990" VPOS="2308" WIDTH="1" HEIGHT="53">
+          <String ID="s_e91_eigentuemer" CONTENT="Knollmann&#x27;s Erben" HPOS="990" VPOS="2308" WIDTH="1" HEIGHT="53" WC="0.60" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e91_nachname" HPOS="990" VPOS="2308" WIDTH="130" HEIGHT="46">
+          <String ID="s_e91_nachname" CONTENT="Hankel" HPOS="990" VPOS="2308" WIDTH="130" HEIGHT="46" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e91_vorname" HPOS="1134" VPOS="2310" WIDTH="118" HEIGHT="51">
+          <String ID="s_e91_vorname" CONTENT="Heinr." HPOS="1134" VPOS="2310" WIDTH="118" HEIGHT="51" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e91_beruf" HPOS="1267" VPOS="2308" WIDTH="372" HEIGHT="53">
+          <String ID="s_e91_beruf" CONTENT="Garn.-Verw.-Inspektor." HPOS="1267" VPOS="2308" WIDTH="372" HEIGHT="53" WC="0.80" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_92" TAGREFS="ORT_h_e54779686d CERTAINTY_HOUSE_LEVEL" HPOS="987" VPOS="2348" WIDTH="343" HEIGHT="46">
+        <TextLine ID="e92_ort" HPOS="987" VPOS="2348" WIDTH="1" HEIGHT="46">
+          <String ID="s_e92_ort" CONTENT="Stadt Detmold" HPOS="987" VPOS="2348" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e92_strasse" HPOS="987" VPOS="2348" WIDTH="1" HEIGHT="46">
+          <String ID="s_e92_strasse" CONTENT="Thusneldastraße" HPOS="987" VPOS="2348" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e92_bauerschaft" HPOS="987" VPOS="2348" WIDTH="1" HEIGHT="46">
+          <String ID="s_e92_bauerschaft" CONTENT="Quartier D" HPOS="987" VPOS="2348" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e92_hausnr" HPOS="987" VPOS="2348" WIDTH="1" HEIGHT="46">
+          <String ID="s_e92_hausnr" CONTENT="9" HPOS="987" VPOS="2348" WIDTH="1" HEIGHT="46" WC="0.55" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e92_eigentuemer" HPOS="987" VPOS="2348" WIDTH="1" HEIGHT="46">
+          <String ID="s_e92_eigentuemer" CONTENT="Knollmann&#x27;s Erben" HPOS="987" VPOS="2348" WIDTH="1" HEIGHT="46" WC="0.60" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e92_nachname" HPOS="987" VPOS="2348" WIDTH="95" HEIGHT="46">
+          <String ID="s_e92_nachname" CONTENT="Bahr" HPOS="987" VPOS="2348" WIDTH="95" HEIGHT="46" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e92_vorname" HPOS="1095" VPOS="2348" WIDTH="102" HEIGHT="46">
+          <String ID="s_e92_vorname" CONTENT="Adolf" HPOS="1095" VPOS="2348" WIDTH="102" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e92_beruf" HPOS="1208" VPOS="2349" WIDTH="122" HEIGHT="44">
+          <String ID="s_e92_beruf" CONTENT="Hoboist." HPOS="1208" VPOS="2349" WIDTH="122" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_93" TAGREFS="ORT_h_e54779686d CERTAINTY_HOUSE_LEVEL" HPOS="987" VPOS="2383" WIDTH="387" HEIGHT="43">
+        <TextLine ID="e93_ort" HPOS="987" VPOS="2383" WIDTH="1" HEIGHT="41">
+          <String ID="s_e93_ort" CONTENT="Stadt Detmold" HPOS="987" VPOS="2383" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e93_strasse" HPOS="987" VPOS="2383" WIDTH="1" HEIGHT="41">
+          <String ID="s_e93_strasse" CONTENT="Thusneldastraße" HPOS="987" VPOS="2383" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e93_bauerschaft" HPOS="987" VPOS="2383" WIDTH="1" HEIGHT="41">
+          <String ID="s_e93_bauerschaft" CONTENT="Quartier D" HPOS="987" VPOS="2383" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e93_hausnr" HPOS="987" VPOS="2383" WIDTH="1" HEIGHT="41">
+          <String ID="s_e93_hausnr" CONTENT="9" HPOS="987" VPOS="2383" WIDTH="1" HEIGHT="41" WC="0.55" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e93_eigentuemer" HPOS="987" VPOS="2383" WIDTH="1" HEIGHT="41">
+          <String ID="s_e93_eigentuemer" CONTENT="Knollmann&#x27;s Erben" HPOS="987" VPOS="2383" WIDTH="1" HEIGHT="41" WC="0.60" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e93_nachname" HPOS="987" VPOS="2383" WIDTH="145" HEIGHT="41">
+          <String ID="s_e93_nachname" CONTENT="Wörmer" HPOS="987" VPOS="2383" WIDTH="145" HEIGHT="41" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e93_vorname" HPOS="1143" VPOS="2385" WIDTH="99" HEIGHT="39">
+          <String ID="s_e93_vorname" CONTENT="Hans" HPOS="1143" VPOS="2385" WIDTH="99" HEIGHT="39" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e93_beruf" HPOS="1252" VPOS="2388" WIDTH="122" HEIGHT="38">
+          <String ID="s_e93_beruf" CONTENT="Hoboist." HPOS="1252" VPOS="2388" WIDTH="122" HEIGHT="38" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_94" TAGREFS="ORT_h_a35c9711d2 CERTAINTY_HOUSE_LEVEL" HPOS="936" VPOS="2416" WIDTH="497" HEIGHT="48">
+        <TextLine ID="e94_ort" HPOS="936" VPOS="2416" WIDTH="1" HEIGHT="47">
+          <String ID="s_e94_ort" CONTENT="Stadt Detmold" HPOS="936" VPOS="2416" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e94_strasse" HPOS="936" VPOS="2416" WIDTH="1" HEIGHT="47">
+          <String ID="s_e94_strasse" CONTENT="Thusneldastraße" HPOS="936" VPOS="2416" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e94_bauerschaft" HPOS="936" VPOS="2416" WIDTH="1" HEIGHT="47">
+          <String ID="s_e94_bauerschaft" CONTENT="Quartier D" HPOS="936" VPOS="2416" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e94_hausnr" HPOS="936" VPOS="2420" WIDTH="25" HEIGHT="44">
+          <String ID="s_e94_hausnr" CONTENT="11" HPOS="936" VPOS="2420" WIDTH="25" HEIGHT="44" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e94_nachname" HPOS="993" VPOS="2416" WIDTH="161" HEIGHT="47">
+          <String ID="s_e94_nachname" CONTENT="Eickmeier" HPOS="993" VPOS="2416" WIDTH="161" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e94_vorname" HPOS="1167" VPOS="2417" WIDTH="120" HEIGHT="46">
+          <String ID="s_e94_vorname" CONTENT="August" HPOS="1167" VPOS="2417" WIDTH="120" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e94_beruf" HPOS="1299" VPOS="2419" WIDTH="134" HEIGHT="44">
+          <String ID="s_e94_beruf" CONTENT="Rentner." HPOS="1299" VPOS="2419" WIDTH="134" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_95" TAGREFS="ORT_h_5426289b79 CERTAINTY_HOUSE_LEVEL" HPOS="941" VPOS="2460" WIDTH="640" HEIGHT="40">
+        <TextLine ID="e95_ort" HPOS="941" VPOS="2460" WIDTH="1" HEIGHT="39">
+          <String ID="s_e95_ort" CONTENT="Stadt Detmold" HPOS="941" VPOS="2460" WIDTH="1" HEIGHT="39" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e95_strasse" HPOS="941" VPOS="2460" WIDTH="1" HEIGHT="39">
+          <String ID="s_e95_strasse" CONTENT="Thusneldastraße" HPOS="941" VPOS="2460" WIDTH="1" HEIGHT="39" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e95_bauerschaft" HPOS="941" VPOS="2460" WIDTH="1" HEIGHT="39">
+          <String ID="s_e95_bauerschaft" CONTENT="Quartier D" HPOS="941" VPOS="2460" WIDTH="1" HEIGHT="39" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e95_hausnr" HPOS="941" VPOS="2460" WIDTH="14" HEIGHT="34">
+          <String ID="s_e95_hausnr" CONTENT="13" HPOS="941" VPOS="2460" WIDTH="14" HEIGHT="34" WC="0.85" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e95_nachname" HPOS="991" VPOS="2460" WIDTH="132" HEIGHT="36">
+          <String ID="s_e95_nachname" CONTENT="Werner" HPOS="991" VPOS="2460" WIDTH="132" HEIGHT="36" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e95_vorname" HPOS="1135" VPOS="2461" WIDTH="103" HEIGHT="35">
+          <String ID="s_e95_vorname" CONTENT="Anna" HPOS="1135" VPOS="2461" WIDTH="103" HEIGHT="35" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e95_beruf" HPOS="1251" VPOS="2461" WIDTH="330" HEIGHT="39">
+          <String ID="s_e95_beruf" CONTENT="Wwe. (Postsekretär)." HPOS="1251" VPOS="2461" WIDTH="330" HEIGHT="39" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_96" TAGREFS="ORT_h_5426289b79 CERTAINTY_HOUSE_LEVEL" HPOS="987" VPOS="2488" WIDTH="651" HEIGHT="58">
+        <TextLine ID="e96_ort" HPOS="987" VPOS="2488" WIDTH="1" HEIGHT="55">
+          <String ID="s_e96_ort" CONTENT="Stadt Detmold" HPOS="987" VPOS="2488" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e96_strasse" HPOS="987" VPOS="2488" WIDTH="1" HEIGHT="55">
+          <String ID="s_e96_strasse" CONTENT="Thusneldastraße" HPOS="987" VPOS="2488" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e96_bauerschaft" HPOS="987" VPOS="2488" WIDTH="1" HEIGHT="55">
+          <String ID="s_e96_bauerschaft" CONTENT="Quartier D" HPOS="987" VPOS="2488" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e96_hausnr" HPOS="987" VPOS="2488" WIDTH="1" HEIGHT="55">
+          <String ID="s_e96_hausnr" CONTENT="13" HPOS="987" VPOS="2488" WIDTH="1" HEIGHT="55" WC="0.85" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e96_nachname" HPOS="987" VPOS="2488" WIDTH="119" HEIGHT="53">
+          <String ID="s_e96_nachname" CONTENT="Becker" HPOS="987" VPOS="2488" WIDTH="119" HEIGHT="53" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e96_vorname" HPOS="1121" VPOS="2488" WIDTH="164" HEIGHT="55">
+          <String ID="s_e96_vorname" CONTENT="Wilhelm" HPOS="1121" VPOS="2488" WIDTH="164" HEIGHT="55" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e96_beruf" HPOS="1300" VPOS="2491" WIDTH="338" HEIGHT="55">
+          <String ID="s_e96_beruf" CONTENT="Zahlmeister-Aspirant." HPOS="1300" VPOS="2491" WIDTH="338" HEIGHT="55" WC="0.80" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_97" TAGREFS="ORT_h_1bcbead748 CERTAINTY_HOUSE_LEVEL" HPOS="935" VPOS="2527" WIDTH="586" HEIGHT="55">
+        <TextLine ID="e97_ort" HPOS="935" VPOS="2527" WIDTH="1" HEIGHT="54">
+          <String ID="s_e97_ort" CONTENT="Stadt Detmold" HPOS="935" VPOS="2527" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e97_strasse" HPOS="935" VPOS="2527" WIDTH="1" HEIGHT="54">
+          <String ID="s_e97_strasse" CONTENT="Thusneldastraße" HPOS="935" VPOS="2527" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e97_bauerschaft" HPOS="935" VPOS="2527" WIDTH="1" HEIGHT="54">
+          <String ID="s_e97_bauerschaft" CONTENT="Quartier D" HPOS="935" VPOS="2527" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e97_hausnr" HPOS="935" VPOS="2532" WIDTH="18" HEIGHT="42">
+          <String ID="s_e97_hausnr" CONTENT="15" HPOS="935" VPOS="2532" WIDTH="18" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e97_nachname" HPOS="989" VPOS="2527" WIDTH="219" HEIGHT="51">
+          <String ID="s_e97_nachname" CONTENT="Grüttemeyer" HPOS="989" VPOS="2527" WIDTH="219" HEIGHT="51" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e97_vorname" HPOS="1226" VPOS="2528" WIDTH="113" HEIGHT="52">
+          <String ID="s_e97_vorname" CONTENT="Franz" HPOS="1226" VPOS="2528" WIDTH="113" HEIGHT="52" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e97_beruf" HPOS="1353" VPOS="2528" WIDTH="168" HEIGHT="54">
+          <String ID="s_e97_beruf" CONTENT="Buchhalter." HPOS="1353" VPOS="2528" WIDTH="168" HEIGHT="54" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_98" TAGREFS="ORT_h_1bcbead748 CERTAINTY_HOUSE_LEVEL" HPOS="990" VPOS="2563" WIDTH="361" HEIGHT="47">
+        <TextLine ID="e98_ort" HPOS="990" VPOS="2563" WIDTH="1" HEIGHT="46">
+          <String ID="s_e98_ort" CONTENT="Stadt Detmold" HPOS="990" VPOS="2563" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e98_strasse" HPOS="990" VPOS="2563" WIDTH="1" HEIGHT="46">
+          <String ID="s_e98_strasse" CONTENT="Thusneldastraße" HPOS="990" VPOS="2563" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e98_bauerschaft" HPOS="990" VPOS="2563" WIDTH="1" HEIGHT="46">
+          <String ID="s_e98_bauerschaft" CONTENT="Quartier D" HPOS="990" VPOS="2563" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e98_hausnr" HPOS="990" VPOS="2563" WIDTH="1" HEIGHT="46">
+          <String ID="s_e98_hausnr" CONTENT="15" HPOS="990" VPOS="2563" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e98_nachname" HPOS="990" VPOS="2564" WIDTH="90" HEIGHT="42">
+          <String ID="s_e98_nachname" CONTENT="Kroll" HPOS="990" VPOS="2564" WIDTH="90" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e98_vorname" HPOS="1091" VPOS="2563" WIDTH="106" HEIGHT="45">
+          <String ID="s_e98_vorname" CONTENT="Adam" HPOS="1091" VPOS="2563" WIDTH="106" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e98_beruf" HPOS="1210" VPOS="2564" WIDTH="141" HEIGHT="46">
+          <String ID="s_e98_beruf" CONTENT="Arbeiter." HPOS="1210" VPOS="2564" WIDTH="141" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_99" TAGREFS="ORT_h_1bcbead748 CERTAINTY_HOUSE_LEVEL" HPOS="991" VPOS="2599" WIDTH="394" HEIGHT="50">
+        <TextLine ID="e99_ort" HPOS="991" VPOS="2599" WIDTH="1" HEIGHT="50">
+          <String ID="s_e99_ort" CONTENT="Stadt Detmold" HPOS="991" VPOS="2599" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e99_strasse" HPOS="991" VPOS="2599" WIDTH="1" HEIGHT="50">
+          <String ID="s_e99_strasse" CONTENT="Thusneldastraße" HPOS="991" VPOS="2599" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e99_bauerschaft" HPOS="991" VPOS="2599" WIDTH="1" HEIGHT="50">
+          <String ID="s_e99_bauerschaft" CONTENT="Quartier D" HPOS="991" VPOS="2599" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e99_hausnr" HPOS="991" VPOS="2599" WIDTH="1" HEIGHT="50">
+          <String ID="s_e99_hausnr" CONTENT="15" HPOS="991" VPOS="2599" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e99_nachname" HPOS="991" VPOS="2599" WIDTH="138" HEIGHT="50">
+          <String ID="s_e99_nachname" CONTENT="Laubert" HPOS="991" VPOS="2599" WIDTH="138" HEIGHT="50" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e99_vorname" HPOS="1143" VPOS="2600" WIDTH="88" HEIGHT="47">
+          <String ID="s_e99_vorname" CONTENT="Carl" HPOS="1143" VPOS="2600" WIDTH="88" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e99_beruf" HPOS="1247" VPOS="2599" WIDTH="138" HEIGHT="46">
+          <String ID="s_e99_beruf" CONTENT="Arbeiter." HPOS="1247" VPOS="2599" WIDTH="138" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_100" TAGREFS="ORT_h_1bcbead748 CERTAINTY_HOUSE_LEVEL" HPOS="984" VPOS="2638" WIDTH="445" HEIGHT="45">
+        <TextLine ID="e100_ort" HPOS="984" VPOS="2638" WIDTH="1" HEIGHT="45">
+          <String ID="s_e100_ort" CONTENT="Stadt Detmold" HPOS="984" VPOS="2638" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e100_strasse" HPOS="984" VPOS="2638" WIDTH="1" HEIGHT="45">
+          <String ID="s_e100_strasse" CONTENT="Thusneldastraße" HPOS="984" VPOS="2638" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e100_bauerschaft" HPOS="984" VPOS="2638" WIDTH="1" HEIGHT="45">
+          <String ID="s_e100_bauerschaft" CONTENT="Quartier D" HPOS="984" VPOS="2638" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e100_hausnr" HPOS="984" VPOS="2638" WIDTH="1" HEIGHT="45">
+          <String ID="s_e100_hausnr" CONTENT="15" HPOS="984" VPOS="2638" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e100_nachname" HPOS="984" VPOS="2638" WIDTH="105" HEIGHT="45">
+          <String ID="s_e100_nachname" CONTENT="Noske" HPOS="984" VPOS="2638" WIDTH="105" HEIGHT="45" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e100_vorname" HPOS="1104" VPOS="2639" WIDTH="131" HEIGHT="44">
+          <String ID="s_e100_vorname" CONTENT="Ludwig" HPOS="1104" VPOS="2639" WIDTH="131" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e100_beruf" HPOS="1251" VPOS="2639" WIDTH="178" HEIGHT="44">
+          <String ID="s_e100_beruf" CONTENT="Werkführer." HPOS="1251" VPOS="2639" WIDTH="178" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_101" TAGREFS="ORT_h_1bcbead748 CERTAINTY_HOUSE_LEVEL" HPOS="985" VPOS="2670" WIDTH="405" HEIGHT="47">
+        <TextLine ID="e101_ort" HPOS="985" VPOS="2670" WIDTH="1" HEIGHT="47">
+          <String ID="s_e101_ort" CONTENT="Stadt Detmold" HPOS="985" VPOS="2670" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e101_strasse" HPOS="985" VPOS="2670" WIDTH="1" HEIGHT="47">
+          <String ID="s_e101_strasse" CONTENT="Thusneldastraße" HPOS="985" VPOS="2670" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e101_bauerschaft" HPOS="985" VPOS="2670" WIDTH="1" HEIGHT="47">
+          <String ID="s_e101_bauerschaft" CONTENT="Quartier D" HPOS="985" VPOS="2670" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e101_hausnr" HPOS="985" VPOS="2670" WIDTH="1" HEIGHT="47">
+          <String ID="s_e101_hausnr" CONTENT="15" HPOS="985" VPOS="2670" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e101_nachname" HPOS="985" VPOS="2670" WIDTH="102" HEIGHT="46">
+          <String ID="s_e101_nachname" CONTENT="Noske" HPOS="985" VPOS="2670" WIDTH="102" HEIGHT="46" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e101_vorname" HPOS="1100" VPOS="2670" WIDTH="290" HEIGHT="47">
+          <String ID="s_e101_vorname" CONTENT="Willy" HPOS="1100" VPOS="2670" WIDTH="290" HEIGHT="47" WC="0.90" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e101_beruf" HPOS="985" VPOS="2670" WIDTH="1" HEIGHT="47">
+          <String ID="s_e101_beruf" CONTENT=". Buchbinder." HPOS="985" VPOS="2670" WIDTH="1" HEIGHT="47" WC="0.55" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_102" TAGREFS="ORT_h_1bcbead748 CERTAINTY_HOUSE_LEVEL" HPOS="982" VPOS="2709" WIDTH="381" HEIGHT="46">
+        <TextLine ID="e102_ort" HPOS="982" VPOS="2709" WIDTH="1" HEIGHT="46">
+          <String ID="s_e102_ort" CONTENT="Stadt Detmold" HPOS="982" VPOS="2709" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e102_strasse" HPOS="982" VPOS="2709" WIDTH="1" HEIGHT="46">
+          <String ID="s_e102_strasse" CONTENT="Thusneldastraße" HPOS="982" VPOS="2709" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e102_bauerschaft" HPOS="982" VPOS="2709" WIDTH="1" HEIGHT="46">
+          <String ID="s_e102_bauerschaft" CONTENT="Quartier D" HPOS="982" VPOS="2709" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e102_hausnr" HPOS="982" VPOS="2709" WIDTH="1" HEIGHT="46">
+          <String ID="s_e102_hausnr" CONTENT="15" HPOS="982" VPOS="2709" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e102_nachname" HPOS="982" VPOS="2711" WIDTH="133" HEIGHT="42">
+          <String ID="s_e102_nachname" CONTENT="Sander" HPOS="982" VPOS="2711" WIDTH="133" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e102_vorname" HPOS="1127" VPOS="2709" WIDTH="86" HEIGHT="45">
+          <String ID="s_e102_vorname" CONTENT="Fritz" HPOS="1127" VPOS="2709" WIDTH="86" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e102_beruf" HPOS="1222" VPOS="2709" WIDTH="141" HEIGHT="46">
+          <String ID="s_e102_beruf" CONTENT="Arbeiter." HPOS="1222" VPOS="2709" WIDTH="141" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_103" TAGREFS="ORT_h_1bcbead748 CERTAINTY_HOUSE_LEVEL" HPOS="985" VPOS="2743" WIDTH="380" HEIGHT="48">
+        <TextLine ID="e103_ort" HPOS="985" VPOS="2743" WIDTH="1" HEIGHT="48">
+          <String ID="s_e103_ort" CONTENT="Stadt Detmold" HPOS="985" VPOS="2743" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e103_strasse" HPOS="985" VPOS="2743" WIDTH="1" HEIGHT="48">
+          <String ID="s_e103_strasse" CONTENT="Thusneldastraße" HPOS="985" VPOS="2743" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e103_bauerschaft" HPOS="985" VPOS="2743" WIDTH="1" HEIGHT="48">
+          <String ID="s_e103_bauerschaft" CONTENT="Quartier D" HPOS="985" VPOS="2743" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e103_hausnr" HPOS="985" VPOS="2743" WIDTH="1" HEIGHT="48">
+          <String ID="s_e103_hausnr" CONTENT="15" HPOS="985" VPOS="2743" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e103_nachname" HPOS="985" VPOS="2748" WIDTH="106" HEIGHT="43">
+          <String ID="s_e103_nachname" CONTENT="Wolff" HPOS="985" VPOS="2748" WIDTH="106" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e103_vorname" HPOS="1100" VPOS="2743" WIDTH="106" HEIGHT="48">
+          <String ID="s_e103_vorname" CONTENT="Jakob" HPOS="1100" VPOS="2743" WIDTH="106" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e103_beruf" HPOS="1219" VPOS="2744" WIDTH="146" HEIGHT="46">
+          <String ID="s_e103_beruf" CONTENT="Schlosser." HPOS="1219" VPOS="2744" WIDTH="146" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_104" TAGREFS="ORT_h_1bcbead748 CERTAINTY_HOUSE_LEVEL" HPOS="985" VPOS="2782" WIDTH="469" HEIGHT="45">
+        <TextLine ID="e104_ort" HPOS="985" VPOS="2782" WIDTH="1" HEIGHT="45">
+          <String ID="s_e104_ort" CONTENT="Stadt Detmold" HPOS="985" VPOS="2782" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e104_strasse" HPOS="985" VPOS="2782" WIDTH="1" HEIGHT="45">
+          <String ID="s_e104_strasse" CONTENT="Thusneldastraße" HPOS="985" VPOS="2782" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e104_bauerschaft" HPOS="985" VPOS="2782" WIDTH="1" HEIGHT="45">
+          <String ID="s_e104_bauerschaft" CONTENT="Quartier D" HPOS="985" VPOS="2782" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e104_hausnr" HPOS="985" VPOS="2782" WIDTH="1" HEIGHT="45">
+          <String ID="s_e104_hausnr" CONTENT="15" HPOS="985" VPOS="2782" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e104_nachname" HPOS="985" VPOS="2782" WIDTH="189" HEIGHT="45">
+          <String ID="s_e104_nachname" CONTENT="Wortmann" HPOS="985" VPOS="2782" WIDTH="189" HEIGHT="45" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e104_vorname" HPOS="1183" VPOS="2782" WIDTH="142" HEIGHT="45">
+          <String ID="s_e104_vorname" CONTENT="Heinrich" HPOS="1183" VPOS="2782" WIDTH="142" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e104_beruf" HPOS="1341" VPOS="2784" WIDTH="113" HEIGHT="43">
+          <String ID="s_e104_beruf" CONTENT="Ziegler." HPOS="1341" VPOS="2784" WIDTH="113" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_105" TAGREFS="ORT_h_1bcbead748 CERTAINTY_HOUSE_LEVEL" HPOS="984" VPOS="2816" WIDTH="412" HEIGHT="52">
+        <TextLine ID="e105_ort" HPOS="984" VPOS="2816" WIDTH="1" HEIGHT="51">
+          <String ID="s_e105_ort" CONTENT="Stadt Detmold" HPOS="984" VPOS="2816" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e105_strasse" HPOS="984" VPOS="2816" WIDTH="1" HEIGHT="51">
+          <String ID="s_e105_strasse" CONTENT="Thusneldastraße" HPOS="984" VPOS="2816" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e105_bauerschaft" HPOS="984" VPOS="2816" WIDTH="1" HEIGHT="51">
+          <String ID="s_e105_bauerschaft" CONTENT="Quartier D" HPOS="984" VPOS="2816" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_bauerschaft" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e105_hausnr" HPOS="984" VPOS="2816" WIDTH="1" HEIGHT="51">
+          <String ID="s_e105_hausnr" CONTENT="15" HPOS="984" VPOS="2816" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e105_nachname" HPOS="984" VPOS="2816" WIDTH="187" HEIGHT="51">
+          <String ID="s_e105_nachname" CONTENT="Wortmann" HPOS="984" VPOS="2816" WIDTH="187" HEIGHT="51" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e105_vorname" HPOS="1189" VPOS="2819" WIDTH="111" HEIGHT="49">
+          <String ID="s_e105_vorname" CONTENT="Louise" HPOS="1189" VPOS="2819" WIDTH="111" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e105_beruf" HPOS="1314" VPOS="2827" WIDTH="82" HEIGHT="41">
+          <String ID="s_e105_beruf" CONTENT="Wwe." HPOS="1314" VPOS="2827" WIDTH="82" HEIGHT="41" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      </PrintSpace>
+    </Page>
+  </Layout>
+</alto>

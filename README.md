@@ -1,8 +1,8 @@
 # Ahnenforschung OWL – Daten
 
-In diesem Repository stelle ich Transkriptionen zu den digitalen Beständen des Landesarchiv NRW bereit. Damit ist es möglich, die bisher nur als Scan vorliegenden Datenbestände im Volltext zu durchsuchen.
+In diesem Repository stelle ich Transkriptionen zu den digitalen Beständen diverser Archive aus NRW bereit. Damit ist es möglich, die bisher nur als Scan vorliegenden Datenbestände im Volltext zu durchsuchen.
 
-Dieses Projekt ist nur aufgrund der digitalisierten Bestände des Landesarchiv NRW möglich, welches diese unter einer freien Creative-Commons Lizenz zur Verfügung stellt und damit solche Projekte ermöglicht.
+Dieses Projekt ist u.a. aufgrund der digitalisierten Bestände des Landesarchiv NRW und der LLB Detmold möglich, welche die Inhalte zur freien Nutzung veröffentlichen (mehr dazu unter den Quellen).
 
 Die Digitalisate wurden mithilfe künstlicher Intelligenz transkribiert. Entsprechend kann es bei der Erkennung von Texten zu Fehlern kommen.
 
@@ -27,6 +27,7 @@ Derzeit sind folgende Bestände verfügbar:
 | `Landesarchiv_NRW/Abteilung_OWL/Kirchenbuchkartei_Lemgo_St_Johann` | KB-Kartei Lemgo St. Johann | Kirchenbuch-Kartei Lemgo St. Johann | 1670–1966 | 13.141 | [Landesarchiv NRW](https://www.landesarchiv-nrw.de/digitalisate/Abt_Ostwestfalen-Lippe/Findmittel/Kirchenbuch-Kartei/Lemgo_St_Johann.html) |
 | `Landesarchiv_NRW/Abteilung_OWL/Kirchenbuchkartei_Lemgo_St_Marien` | KB-Kartei Lemgo St. Marien | Kirchenbuch-Kartei Lemgo St. Marien | 1769–1780 | 736 | [Landesarchiv NRW](https://www.landesarchiv-nrw.de/digitalisate/Abt_Ostwestfalen-Lippe/Findmittel/Kirchenbuch-Kartei/Lemgo_St_Marien.html) |
 | `Landesarchiv_NRW/Abteilung_OWL/Kirchenbuchkartei_Lemgo_St_Nicolai` | KB-Kartei Lemgo St. Nicolai | Kirchenbuch-Kartei Lemgo St. Nicolai | 1720–1879 | 5.762 | [Landesarchiv NRW](https://www.landesarchiv-nrw.de/digitalisate/Abt_Ostwestfalen-Lippe/Findmittel/Kirchenbuch-Kartei/Lemgo_St_Nicola.html) |
+| `Lippische_Landesbibliothek_Detmold/LH_107_1901` | LH 107 | Adreßbuch für das Fürstenthum Lippe | 1901 | 500 | [LLB Detmold](https://nbn-resolving.org/urn:nbn:de:hbz:51:1-4371) |
 
 
 ## Lizenz
@@ -38,3 +39,7 @@ Derzeit sind folgende Bestände verfügbar:
 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de), siehe die Nutzungsbedingungen des Landesarchivs
 [Download und Weitergabe von Digitalisaten](https://www.archive.nrw.de/sites/default/files/media/files/Download_und_Weitergabe_von_Digitalisaten_finalALB_2020_05_11.pdf). Bei Verwendung bitte Archiv und Signatur
 angeben, z. B. „Landesarchiv NRW Abteilung Ostwestfalen-Lippe, L 92 Z Nr. 1447“.
+
+**Adreßbuch 1901** (nicht enthalten): Lippische Landesbibliothek Detmold, LH 107. Die Bibliothek stellt das Digitalisat frei zugänglich bereit („free access“).
+
+**Koordinaten** (im Adreßbuch 1901 zu den Anschriften hinterlegt, als `NamedEntityTag` je Anschrift): Geodaten © [OpenStreetMap-Mitwirkende](https://www.openstreetmap.org/copyright), Lizenz ODbL.

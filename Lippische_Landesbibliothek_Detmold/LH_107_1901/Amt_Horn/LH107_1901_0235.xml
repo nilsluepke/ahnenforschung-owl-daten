@@ -1,0 +1,1946 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alto xmlns="http://www.loc.gov/standards/alto/ns-v4#"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v4# http://www.loc.gov/standards/alto/v4/alto-4-2.xsd">
+  <Description>
+    <MeasurementUnit>pixel</MeasurementUnit>
+    <sourceImageInformation>
+      <fileName>https://s2w.hbz-nrw.de/download/webcache/0/985155</fileName>
+    </sourceImageInformation>
+    <Processing ID="P1">
+      <processingCategory>contentGeneration</processingCategory>
+      <processingAgency>Nils Lüpke</processingAgency>
+      <processingStepDescription>Satzspiegel automatisch erkannt, Fraktur durch Kraken gelesen (hausliste), Korrektur gegen den Band</processingStepDescription>
+      <processingStepSettings>Engine: Kraken (austriannewspapers)</processingStepSettings>
+      <processingSoftware>
+        <softwareCreator>Nils Lüpke</softwareCreator>
+        <softwareName>ahnenforschung-owl.nilsluepke.de</softwareName>
+        <softwareVersion>Kraken</softwareVersion>
+        <applicationDescription>ahnenforschung-owl.nilsluepke.de</applicationDescription>
+      </processingSoftware>
+    </Processing>
+  </Description>
+  <Tags>
+    <OtherTag ID="SP_ort" TYPE="column" LABEL="Ort"/>
+    <OtherTag ID="SP_gemeinde" TYPE="column" LABEL="Gemeinde"/>
+    <OtherTag ID="SP_hausnr" TYPE="column" LABEL="Haus-Nr."/>
+    <OtherTag ID="SP_ortsteil" TYPE="column" LABEL="Ortsteil"/>
+    <OtherTag ID="SP_eigentuemer" TYPE="column" LABEL="Eigentümer"/>
+    <OtherTag ID="SP_nachname" TYPE="column" LABEL="Name"/>
+    <OtherTag ID="SP_vorname" TYPE="column" LABEL="Vorname"/>
+    <OtherTag ID="SP_beruf" TYPE="column" LABEL="Stand oder Gewerbe"/>
+    <OtherTag ID="SP_zusatz" TYPE="column" LABEL="Zusatz"/>
+    <OtherTag ID="SP_text" TYPE="column" LABEL="Text"/>
+  </Tags>
+  <Layout>
+    <Page ID="seite_235" PRINTED_IMG_NR="225" PHYSICAL_IMG_NR="235" WIDTH="2315" HEIGHT="3060"
+          ACCURACY="99.3">
+      <PrintSpace HPOS="0" VPOS="0" WIDTH="2315" HEIGHT="3060">
+      <TextBlock ID="eintrag_0" HPOS="199" VPOS="327" WIDTH="706" HEIGHT="175">
+        <TextLine ID="e0_ort" HPOS="199" VPOS="327" WIDTH="1" HEIGHT="66">
+          <String ID="s_e0_ort" CONTENT="Amt Horn" HPOS="199" VPOS="327" WIDTH="1" HEIGHT="66" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e0_gemeinde" HPOS="199" VPOS="327" WIDTH="1" HEIGHT="66">
+          <String ID="s_e0_gemeinde" CONTENT="tiei" HPOS="199" VPOS="327" WIDTH="1" HEIGHT="66" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e0_hausnr" HPOS="199" VPOS="327" WIDTH="1" HEIGHT="66">
+          <String ID="s_e0_hausnr" CONTENT="57" HPOS="199" VPOS="327" WIDTH="1" HEIGHT="66" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e0_nachname" HPOS="200" VPOS="327" WIDTH="142" HEIGHT="46">
+          <String ID="s_e0_nachname" CONTENT="Detmold" HPOS="200" VPOS="327" WIDTH="142" HEIGHT="46" WC="0.80" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e0_vorname" HPOS="385" VPOS="333" WIDTH="518" HEIGHT="53">
+          <String ID="s_e0_vorname" CONTENT="Amteger. Detmoldl.Schiedsm:" HPOS="385" VPOS="333" WIDTH="518" HEIGHT="53" WC="0.40" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e0_zusatz" HPOS="199" VPOS="436" WIDTH="706" HEIGHT="66">
+          <String ID="s_e0_zusatz" CONTENT="Mosebeck. - Pfarrbez.: Detmold-Land. Schulbez.: Vahlhausen, Lehrer Deppe. KriegerbereinVahlhausen-Hohenwart. Vors.:" HPOS="199" VPOS="436" WIDTH="706" HEIGHT="66" WC="0.99" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_1" HPOS="225" VPOS="477" WIDTH="585" HEIGHT="56">
+        <TextLine ID="e1_ort" HPOS="225" VPOS="477" WIDTH="1" HEIGHT="52">
+          <String ID="s_e1_ort" CONTENT="Amt Horn" HPOS="225" VPOS="477" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e1_gemeinde" HPOS="225" VPOS="477" WIDTH="1" HEIGHT="52">
+          <String ID="s_e1_gemeinde" CONTENT="tiei" HPOS="225" VPOS="477" WIDTH="1" HEIGHT="52" WC="0.60" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e1_hausnr" HPOS="225" VPOS="477" WIDTH="1" HEIGHT="41">
+          <String ID="s_e1_hausnr" CONTENT="1" HPOS="225" VPOS="477" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e1_nachname" HPOS="257" VPOS="478" WIDTH="205" HEIGHT="50">
+          <String ID="s_e1_nachname" CONTENT="Austermann" HPOS="257" VPOS="478" WIDTH="205" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e1_vorname" HPOS="476" VPOS="481" WIDTH="334" HEIGHT="52">
+          <String ID="s_e1_vorname" CONTENT="Wilhelm. Landwirth." HPOS="476" VPOS="481" WIDTH="334" HEIGHT="52" WC="0.90" TAGREFS="SP_vorname"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_2" HPOS="221" VPOS="515" WIDTH="623" HEIGHT="58">
+        <TextLine ID="e2_ort" HPOS="221" VPOS="515" WIDTH="1" HEIGHT="53">
+          <String ID="s_e2_ort" CONTENT="Amt Horn" HPOS="221" VPOS="515" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e2_hausnr" HPOS="221" VPOS="518" WIDTH="0" HEIGHT="30">
+          <String ID="s_e2_hausnr" CONTENT="1" HPOS="221" VPOS="518" WIDTH="0" HEIGHT="30" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e2_nachname" HPOS="256" VPOS="515" WIDTH="203" HEIGHT="53">
+          <String ID="s_e2_nachname" CONTENT="Austermann" HPOS="256" VPOS="515" WIDTH="203" HEIGHT="53" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e2_vorname" HPOS="472" VPOS="518" WIDTH="197" HEIGHT="52">
+          <String ID="s_e2_vorname" CONTENT="Wilhelmine" HPOS="472" VPOS="518" WIDTH="197" HEIGHT="52" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e2_beruf" HPOS="680" VPOS="523" WIDTH="164" HEIGHT="50">
+          <String ID="s_e2_beruf" CONTENT="Rentnerin." HPOS="680" VPOS="523" WIDTH="164" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_3" HPOS="254" VPOS="551" WIDTH="434" HEIGHT="50">
+        <TextLine ID="e3_ort" HPOS="254" VPOS="551" WIDTH="1" HEIGHT="46">
+          <String ID="s_e3_ort" CONTENT="Amt Horn" HPOS="254" VPOS="551" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e3_hausnr" HPOS="254" VPOS="551" WIDTH="1" HEIGHT="46">
+          <String ID="s_e3_hausnr" CONTENT="1" HPOS="254" VPOS="551" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e3_nachname" HPOS="254" VPOS="551" WIDTH="159" HEIGHT="46">
+          <String ID="s_e3_nachname" CONTENT="Ostmann" HPOS="254" VPOS="551" WIDTH="159" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e3_vorname" HPOS="426" VPOS="557" WIDTH="131" HEIGHT="42">
+          <String ID="s_e3_vorname" CONTENT="Ludwig" HPOS="426" VPOS="557" WIDTH="131" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e3_beruf" HPOS="571" VPOS="563" WIDTH="117" HEIGHT="38">
+          <String ID="s_e3_beruf" CONTENT="Ziegler." HPOS="571" VPOS="563" WIDTH="117" HEIGHT="38" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_4" HPOS="221" VPOS="585" WIDTH="491" HEIGHT="53">
+        <TextLine ID="e4_ort" HPOS="221" VPOS="585" WIDTH="1" HEIGHT="46">
+          <String ID="s_e4_ort" CONTENT="Amt Horn" HPOS="221" VPOS="585" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e4_hausnr" HPOS="221" VPOS="585" WIDTH="1" HEIGHT="41">
+          <String ID="s_e4_hausnr" CONTENT="2" HPOS="221" VPOS="585" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e4_nachname" HPOS="257" VPOS="586" WIDTH="138" HEIGHT="45">
+          <String ID="s_e4_nachname" CONTENT="Middeke" HPOS="257" VPOS="586" WIDTH="138" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e4_vorname" HPOS="409" VPOS="590" WIDTH="162" HEIGHT="46">
+          <String ID="s_e4_vorname" CONTENT="Hermann" HPOS="409" VPOS="590" WIDTH="162" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e4_beruf" HPOS="582" VPOS="595" WIDTH="130" HEIGHT="43">
+          <String ID="s_e4_beruf" CONTENT="Maurer." HPOS="582" VPOS="595" WIDTH="130" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_5" HPOS="256" VPOS="621" WIDTH="426" HEIGHT="60">
+        <TextLine ID="e5_ort" HPOS="256" VPOS="621" WIDTH="1" HEIGHT="52">
+          <String ID="s_e5_ort" CONTENT="Amt Horn" HPOS="256" VPOS="621" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e5_hausnr" HPOS="256" VPOS="621" WIDTH="1" HEIGHT="52">
+          <String ID="s_e5_hausnr" CONTENT="2" HPOS="256" VPOS="621" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e5_nachname" HPOS="256" VPOS="621" WIDTH="131" HEIGHT="51">
+          <String ID="s_e5_nachname" CONTENT="Müther" HPOS="256" VPOS="621" WIDTH="131" HEIGHT="51" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e5_vorname" HPOS="399" VPOS="626" WIDTH="152" HEIGHT="52">
+          <String ID="s_e5_vorname" CONTENT="Friedrich" HPOS="399" VPOS="626" WIDTH="152" HEIGHT="52" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e5_beruf" HPOS="566" VPOS="630" WIDTH="116" HEIGHT="51">
+          <String ID="s_e5_beruf" CONTENT="Ziegler." HPOS="566" VPOS="630" WIDTH="116" HEIGHT="51" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_6" HPOS="256" VPOS="663" WIDTH="383" HEIGHT="50">
+        <TextLine ID="e6_ort" HPOS="256" VPOS="663" WIDTH="1" HEIGHT="50">
+          <String ID="s_e6_ort" CONTENT="Amt Horn" HPOS="256" VPOS="663" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e6_hausnr" HPOS="256" VPOS="663" WIDTH="1" HEIGHT="50">
+          <String ID="s_e6_hausnr" CONTENT="2" HPOS="256" VPOS="663" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e6_nachname" HPOS="256" VPOS="663" WIDTH="94" HEIGHT="50">
+          <String ID="s_e6_nachname" CONTENT="Vogt" HPOS="256" VPOS="663" WIDTH="94" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e6_vorname" HPOS="361" VPOS="665" WIDTH="145" HEIGHT="48">
+          <String ID="s_e6_vorname" CONTENT="Heinrich" HPOS="361" VPOS="665" WIDTH="145" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e6_beruf" HPOS="521" VPOS="669" WIDTH="118" HEIGHT="44">
+          <String ID="s_e6_beruf" CONTENT="Ziegler." HPOS="521" VPOS="669" WIDTH="118" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_7" HPOS="257" VPOS="697" WIDTH="451" HEIGHT="56">
+        <TextLine ID="e7_ort" HPOS="257" VPOS="697" WIDTH="1" HEIGHT="50">
+          <String ID="s_e7_ort" CONTENT="Amt Horn" HPOS="257" VPOS="697" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e7_hausnr" HPOS="257" VPOS="697" WIDTH="1" HEIGHT="50">
+          <String ID="s_e7_hausnr" CONTENT="2" HPOS="257" VPOS="697" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e7_nachname" HPOS="257" VPOS="697" WIDTH="196" HEIGHT="49">
+          <String ID="s_e7_nachname" CONTENT="Bornemeier" HPOS="257" VPOS="697" WIDTH="196" HEIGHT="49" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e7_vorname" HPOS="466" VPOS="701" WIDTH="120" HEIGHT="49">
+          <String ID="s_e7_vorname" CONTENT="Simon" HPOS="466" VPOS="701" WIDTH="120" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e7_beruf" HPOS="598" VPOS="703" WIDTH="110" HEIGHT="50">
+          <String ID="s_e7_beruf" CONTENT="Knecht." HPOS="598" VPOS="703" WIDTH="110" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_8" HPOS="253" VPOS="733" WIDTH="463" HEIGHT="57">
+        <TextLine ID="e8_ort" HPOS="253" VPOS="733" WIDTH="1" HEIGHT="53">
+          <String ID="s_e8_ort" CONTENT="Amt Horn" HPOS="253" VPOS="733" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e8_hausnr" HPOS="253" VPOS="733" WIDTH="1" HEIGHT="53">
+          <String ID="s_e8_hausnr" CONTENT="2" HPOS="253" VPOS="733" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e8_nachname" HPOS="253" VPOS="733" WIDTH="170" HEIGHT="53">
+          <String ID="s_e8_nachname" CONTENT="Büngener" HPOS="253" VPOS="733" WIDTH="170" HEIGHT="53" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e8_vorname" HPOS="437" VPOS="737" WIDTH="150" HEIGHT="50">
+          <String ID="s_e8_vorname" CONTENT="Wilhelm" HPOS="437" VPOS="737" WIDTH="150" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e8_beruf" HPOS="600" VPOS="744" WIDTH="116" HEIGHT="46">
+          <String ID="s_e8_beruf" CONTENT="Ziegler." HPOS="600" VPOS="744" WIDTH="116" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_9" HPOS="220" VPOS="766" WIDTH="482" HEIGHT="57">
+        <TextLine ID="e9_ort" HPOS="220" VPOS="766" WIDTH="1" HEIGHT="49">
+          <String ID="s_e9_ort" CONTENT="Amt Horn" HPOS="220" VPOS="766" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e9_hausnr" HPOS="220" VPOS="766" WIDTH="2" HEIGHT="44">
+          <String ID="s_e9_hausnr" CONTENT="3" HPOS="220" VPOS="766" WIDTH="2" HEIGHT="44" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e9_nachname" HPOS="257" VPOS="770" WIDTH="94" HEIGHT="44">
+          <String ID="s_e9_nachname" CONTENT="Topp" HPOS="257" VPOS="770" WIDTH="94" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e9_vorname" HPOS="361" VPOS="773" WIDTH="154" HEIGHT="46">
+          <String ID="s_e9_vorname" CONTENT="Friedrich" HPOS="361" VPOS="773" WIDTH="154" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e9_beruf" HPOS="529" VPOS="774" WIDTH="173" HEIGHT="49">
+          <String ID="s_e9_beruf" CONTENT="Landwirth." HPOS="529" VPOS="774" WIDTH="173" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_10" HPOS="258" VPOS="807" WIDTH="561" HEIGHT="56">
+        <TextLine ID="e10_ort" HPOS="258" VPOS="807" WIDTH="1" HEIGHT="49">
+          <String ID="s_e10_ort" CONTENT="Amt Horn" HPOS="258" VPOS="807" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e10_hausnr" HPOS="258" VPOS="807" WIDTH="1" HEIGHT="49">
+          <String ID="s_e10_hausnr" CONTENT="3" HPOS="258" VPOS="807" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e10_nachname" HPOS="258" VPOS="807" WIDTH="154" HEIGHT="46">
+          <String ID="s_e10_nachname" CONTENT="Schröder" HPOS="258" VPOS="807" WIDTH="154" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e10_vorname" HPOS="423" VPOS="811" WIDTH="108" HEIGHT="46">
+          <String ID="s_e10_vorname" CONTENT="Herm." HPOS="423" VPOS="811" WIDTH="108" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e10_beruf" HPOS="539" VPOS="814" WIDTH="280" HEIGHT="49">
+          <String ID="s_e10_beruf" CONTENT="Invalidenrentner." HPOS="539" VPOS="814" WIDTH="280" HEIGHT="49" WC="0.50" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_11" HPOS="253" VPOS="844" WIDTH="519" HEIGHT="62">
+        <TextLine ID="e11_ort" HPOS="253" VPOS="844" WIDTH="1" HEIGHT="53">
+          <String ID="s_e11_ort" CONTENT="Amt Horn" HPOS="253" VPOS="844" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e11_hausnr" HPOS="253" VPOS="844" WIDTH="1" HEIGHT="53">
+          <String ID="s_e11_hausnr" CONTENT="3" HPOS="253" VPOS="844" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e11_nachname" HPOS="253" VPOS="844" WIDTH="153" HEIGHT="50">
+          <String ID="s_e11_nachname" CONTENT="Schröder" HPOS="253" VPOS="844" WIDTH="153" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e11_vorname" HPOS="419" VPOS="849" WIDTH="153" HEIGHT="50">
+          <String ID="s_e11_vorname" CONTENT="Wilhelm" HPOS="419" VPOS="849" WIDTH="153" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e11_beruf" HPOS="584" VPOS="853" WIDTH="188" HEIGHT="53">
+          <String ID="s_e11_beruf" CONTENT="Schuhmacher" HPOS="584" VPOS="853" WIDTH="188" HEIGHT="53" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_12" HPOS="257" VPOS="917" WIDTH="393" HEIGHT="49">
+        <TextLine ID="e12_ort" HPOS="257" VPOS="917" WIDTH="1" HEIGHT="45">
+          <String ID="s_e12_ort" CONTENT="Amt Horn" HPOS="257" VPOS="917" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e12_hausnr" HPOS="257" VPOS="917" WIDTH="1" HEIGHT="45">
+          <String ID="s_e12_hausnr" CONTENT="4" HPOS="257" VPOS="917" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e12_eigentuemer" HPOS="257" VPOS="917" WIDTH="1" HEIGHT="45">
+          <String ID="s_e12_eigentuemer" CONTENT="Eduard Hinder" HPOS="257" VPOS="917" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e12_nachname" HPOS="257" VPOS="917" WIDTH="119" HEIGHT="45">
+          <String ID="s_e12_nachname" CONTENT="Hinder" HPOS="257" VPOS="917" WIDTH="119" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e12_vorname" HPOS="390" VPOS="919" WIDTH="120" HEIGHT="45">
+          <String ID="s_e12_vorname" CONTENT="August" HPOS="390" VPOS="919" WIDTH="120" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e12_beruf" HPOS="524" VPOS="921" WIDTH="126" HEIGHT="45">
+          <String ID="s_e12_beruf" CONTENT="Pächter." HPOS="524" VPOS="921" WIDTH="126" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_13" HPOS="256" VPOS="954" WIDTH="408" HEIGHT="55">
+        <TextLine ID="e13_ort" HPOS="256" VPOS="954" WIDTH="1" HEIGHT="50">
+          <String ID="s_e13_ort" CONTENT="Amt Horn" HPOS="256" VPOS="954" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e13_hausnr" HPOS="256" VPOS="954" WIDTH="1" HEIGHT="50">
+          <String ID="s_e13_hausnr" CONTENT="4" HPOS="256" VPOS="954" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e13_eigentuemer" HPOS="256" VPOS="954" WIDTH="1" HEIGHT="50">
+          <String ID="s_e13_eigentuemer" CONTENT="Eduard Hinder" HPOS="256" VPOS="954" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e13_nachname" HPOS="256" VPOS="954" WIDTH="114" HEIGHT="46">
+          <String ID="s_e13_nachname" CONTENT="Bracht" HPOS="256" VPOS="954" WIDTH="114" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e13_vorname" HPOS="383" VPOS="955" WIDTH="149" HEIGHT="50">
+          <String ID="s_e13_vorname" CONTENT="Wilhelm" HPOS="383" VPOS="955" WIDTH="149" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e13_beruf" HPOS="548" VPOS="962" WIDTH="116" HEIGHT="47">
+          <String ID="s_e13_beruf" CONTENT="Ziegler." HPOS="548" VPOS="962" WIDTH="116" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_14" HPOS="252" VPOS="989" WIDTH="371" HEIGHT="51">
+        <TextLine ID="e14_ort" HPOS="252" VPOS="989" WIDTH="1" HEIGHT="46">
+          <String ID="s_e14_ort" CONTENT="Amt Horn" HPOS="252" VPOS="989" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e14_hausnr" HPOS="252" VPOS="989" WIDTH="1" HEIGHT="46">
+          <String ID="s_e14_hausnr" CONTENT="4" HPOS="252" VPOS="989" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e14_eigentuemer" HPOS="252" VPOS="989" WIDTH="1" HEIGHT="46">
+          <String ID="s_e14_eigentuemer" CONTENT="Eduard Hinder" HPOS="252" VPOS="989" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e14_nachname" HPOS="252" VPOS="989" WIDTH="118" HEIGHT="46">
+          <String ID="s_e14_nachname" CONTENT="Bracht" HPOS="252" VPOS="989" WIDTH="118" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e14_vorname" HPOS="384" VPOS="995" WIDTH="91" HEIGHT="42">
+          <String ID="s_e14_vorname" CONTENT="Lina" HPOS="384" VPOS="995" WIDTH="91" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e14_beruf" HPOS="487" VPOS="995" WIDTH="136" HEIGHT="45">
+          <String ID="s_e14_beruf" CONTENT="Näherin." HPOS="487" VPOS="995" WIDTH="136" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_15" HPOS="255" VPOS="1028" WIDTH="319" HEIGHT="48">
+        <TextLine ID="e15_ort" HPOS="255" VPOS="1028" WIDTH="1" HEIGHT="47">
+          <String ID="s_e15_ort" CONTENT="Amt Horn" HPOS="255" VPOS="1028" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e15_hausnr" HPOS="255" VPOS="1028" WIDTH="1" HEIGHT="47">
+          <String ID="s_e15_hausnr" CONTENT="4" HPOS="255" VPOS="1028" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e15_eigentuemer" HPOS="255" VPOS="1028" WIDTH="1" HEIGHT="47">
+          <String ID="s_e15_eigentuemer" CONTENT="Eduard Hinder" HPOS="255" VPOS="1028" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e15_nachname" HPOS="255" VPOS="1029" WIDTH="99" HEIGHT="42">
+          <String ID="s_e15_nachname" CONTENT="Harke" HPOS="255" VPOS="1029" WIDTH="99" HEIGHT="42" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e15_vorname" HPOS="368" VPOS="1028" WIDTH="82" HEIGHT="46">
+          <String ID="s_e15_vorname" CONTENT="Fritz" HPOS="368" VPOS="1028" WIDTH="82" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e15_beruf" HPOS="463" VPOS="1029" WIDTH="111" HEIGHT="47">
+          <String ID="s_e15_beruf" CONTENT="Knecht." HPOS="463" VPOS="1029" WIDTH="111" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_16" HPOS="253" VPOS="1064" WIDTH="433" HEIGHT="51">
+        <TextLine ID="e16_ort" HPOS="253" VPOS="1064" WIDTH="1" HEIGHT="48">
+          <String ID="s_e16_ort" CONTENT="Amt Horn" HPOS="253" VPOS="1064" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e16_hausnr" HPOS="253" VPOS="1064" WIDTH="1" HEIGHT="48">
+          <String ID="s_e16_hausnr" CONTENT="4" HPOS="253" VPOS="1064" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e16_eigentuemer" HPOS="253" VPOS="1064" WIDTH="1" HEIGHT="48">
+          <String ID="s_e16_eigentuemer" CONTENT="Eduard Hinder" HPOS="253" VPOS="1064" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e16_nachname" HPOS="253" VPOS="1064" WIDTH="158" HEIGHT="48">
+          <String ID="s_e16_nachname" CONTENT="Tiemann" HPOS="253" VPOS="1064" WIDTH="158" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e16_vorname" HPOS="423" VPOS="1067" WIDTH="130" HEIGHT="46">
+          <String ID="s_e16_vorname" CONTENT="Ludwig" HPOS="423" VPOS="1067" WIDTH="130" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e16_beruf" HPOS="568" VPOS="1069" WIDTH="118" HEIGHT="46">
+          <String ID="s_e16_beruf" CONTENT="Ziegler." HPOS="568" VPOS="1069" WIDTH="118" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_17" HPOS="220" VPOS="1095" WIDTH="562" HEIGHT="60">
+        <TextLine ID="e17_ort" HPOS="220" VPOS="1095" WIDTH="1" HEIGHT="46">
+          <String ID="s_e17_ort" CONTENT="Amt Horn" HPOS="220" VPOS="1095" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e17_hausnr" HPOS="220" VPOS="1095" WIDTH="1" HEIGHT="43">
+          <String ID="s_e17_hausnr" CONTENT="5" HPOS="220" VPOS="1095" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e17_nachname" HPOS="255" VPOS="1099" WIDTH="178" HEIGHT="46">
+          <String ID="s_e17_nachname" CONTENT="Wichmann" HPOS="255" VPOS="1099" WIDTH="178" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e17_vorname" HPOS="444" VPOS="1109" WIDTH="155" HEIGHT="41">
+          <String ID="s_e17_vorname" CONTENT="Friedrich" HPOS="444" VPOS="1109" WIDTH="155" HEIGHT="41" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e17_beruf" HPOS="612" VPOS="1110" WIDTH="170" HEIGHT="45">
+          <String ID="s_e17_beruf" CONTENT="Landwirth." HPOS="612" VPOS="1110" WIDTH="170" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_18" HPOS="256" VPOS="1141" WIDTH="348" HEIGHT="52">
+        <TextLine ID="e18_ort" HPOS="256" VPOS="1141" WIDTH="1" HEIGHT="46">
+          <String ID="s_e18_ort" CONTENT="Amt Horn" HPOS="256" VPOS="1141" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e18_hausnr" HPOS="256" VPOS="1141" WIDTH="1" HEIGHT="46">
+          <String ID="s_e18_hausnr" CONTENT="5" HPOS="256" VPOS="1141" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e18_nachname" HPOS="256" VPOS="1141" WIDTH="122" HEIGHT="46">
+          <String ID="s_e18_nachname" CONTENT="Kohsiek" HPOS="256" VPOS="1141" WIDTH="122" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e18_vorname" HPOS="390" VPOS="1145" WIDTH="82" HEIGHT="42">
+          <String ID="s_e18_vorname" CONTENT="Fritz" HPOS="390" VPOS="1145" WIDTH="82" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e18_beruf" HPOS="486" VPOS="1147" WIDTH="118" HEIGHT="46">
+          <String ID="s_e18_beruf" CONTENT="Ziegler." HPOS="486" VPOS="1147" WIDTH="118" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_19" HPOS="219" VPOS="1173" WIDTH="546" HEIGHT="55">
+        <TextLine ID="e19_ort" HPOS="219" VPOS="1173" WIDTH="1" HEIGHT="50">
+          <String ID="s_e19_ort" CONTENT="Amt Horn" HPOS="219" VPOS="1173" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e19_hausnr" HPOS="219" VPOS="1173" WIDTH="1" HEIGHT="38">
+          <String ID="s_e19_hausnr" CONTENT="6" HPOS="219" VPOS="1173" WIDTH="1" HEIGHT="38" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e19_nachname" HPOS="254" VPOS="1175" WIDTH="190" HEIGHT="50">
+          <String ID="s_e19_nachname" CONTENT="Windmann" HPOS="254" VPOS="1175" WIDTH="190" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e19_vorname" HPOS="455" VPOS="1178" WIDTH="124" HEIGHT="48">
+          <String ID="s_e19_vorname" CONTENT="August" HPOS="455" VPOS="1178" WIDTH="124" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e19_beruf" HPOS="593" VPOS="1181" WIDTH="172" HEIGHT="47">
+          <String ID="s_e19_beruf" CONTENT="Landwirth." HPOS="593" VPOS="1181" WIDTH="172" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_20" HPOS="252" VPOS="1208" WIDTH="457" HEIGHT="53">
+        <TextLine ID="e20_ort" HPOS="252" VPOS="1208" WIDTH="1" HEIGHT="48">
+          <String ID="s_e20_ort" CONTENT="Amt Horn" HPOS="252" VPOS="1208" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e20_hausnr" HPOS="252" VPOS="1208" WIDTH="1" HEIGHT="48">
+          <String ID="s_e20_hausnr" CONTENT="6" HPOS="252" VPOS="1208" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e20_nachname" HPOS="252" VPOS="1208" WIDTH="189" HEIGHT="48">
+          <String ID="s_e20_nachname" CONTENT="Windmann" HPOS="252" VPOS="1208" WIDTH="189" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e20_vorname" HPOS="455" VPOS="1216" WIDTH="122" HEIGHT="43">
+          <String ID="s_e20_vorname" CONTENT="Rudolf" HPOS="455" VPOS="1216" WIDTH="122" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e20_beruf" HPOS="589" VPOS="1221" WIDTH="120" HEIGHT="40">
+          <String ID="s_e20_beruf" CONTENT="Ziegler." HPOS="589" VPOS="1221" WIDTH="120" HEIGHT="40" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_21" HPOS="251" VPOS="1246" WIDTH="583" HEIGHT="56">
+        <TextLine ID="e21_ort" HPOS="251" VPOS="1246" WIDTH="1" HEIGHT="50">
+          <String ID="s_e21_ort" CONTENT="Amt Horn" HPOS="251" VPOS="1246" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e21_hausnr" HPOS="251" VPOS="1246" WIDTH="1" HEIGHT="50">
+          <String ID="s_e21_hausnr" CONTENT="6" HPOS="251" VPOS="1246" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e21_nachname" HPOS="251" VPOS="1246" WIDTH="147" HEIGHT="48">
+          <String ID="s_e21_nachname" CONTENT="Obensiek" HPOS="251" VPOS="1246" WIDTH="147" HEIGHT="48" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e21_vorname" HPOS="412" VPOS="1249" WIDTH="194" HEIGHT="50">
+          <String ID="s_e21_vorname" CONTENT="Wilhelmine" HPOS="412" VPOS="1249" WIDTH="194" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e21_beruf" HPOS="620" VPOS="1253" WIDTH="214" HEIGHT="49">
+          <String ID="s_e21_beruf" CONTENT="Tagelöhnerin." HPOS="620" VPOS="1253" WIDTH="214" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_22" HPOS="250" VPOS="1284" WIDTH="563" HEIGHT="59">
+        <TextLine ID="e22_ort" HPOS="250" VPOS="1284" WIDTH="1" HEIGHT="50">
+          <String ID="s_e22_ort" CONTENT="Amt Horn" HPOS="250" VPOS="1284" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e22_hausnr" HPOS="250" VPOS="1284" WIDTH="1" HEIGHT="50">
+          <String ID="s_e22_hausnr" CONTENT="6" HPOS="250" VPOS="1284" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e22_nachname" HPOS="250" VPOS="1284" WIDTH="166" HEIGHT="45">
+          <String ID="s_e22_nachname" CONTENT="Tiemann" HPOS="250" VPOS="1284" WIDTH="166" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e22_vorname" HPOS="428" VPOS="1289" WIDTH="156" HEIGHT="50">
+          <String ID="s_e22_vorname" CONTENT="Karoline" HPOS="428" VPOS="1289" WIDTH="156" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e22_beruf" HPOS="599" VPOS="1293" WIDTH="214" HEIGHT="50">
+          <String ID="s_e22_beruf" CONTENT="Tagelöhnerin." HPOS="599" VPOS="1293" WIDTH="214" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_23" HPOS="254" VPOS="1321" WIDTH="427" HEIGHT="54">
+        <TextLine ID="e23_ort" HPOS="254" VPOS="1321" WIDTH="1" HEIGHT="49">
+          <String ID="s_e23_ort" CONTENT="Amt Horn" HPOS="254" VPOS="1321" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e23_hausnr" HPOS="254" VPOS="1321" WIDTH="1" HEIGHT="49">
+          <String ID="s_e23_hausnr" CONTENT="6" HPOS="254" VPOS="1321" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e23_nachname" HPOS="254" VPOS="1321" WIDTH="153" HEIGHT="46">
+          <String ID="s_e23_nachname" CONTENT="Tiemann" HPOS="254" VPOS="1321" WIDTH="153" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e23_vorname" HPOS="420" VPOS="1322" WIDTH="122" HEIGHT="49">
+          <String ID="s_e23_vorname" CONTENT="Minna" HPOS="420" VPOS="1322" WIDTH="122" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e23_beruf" HPOS="551" VPOS="1329" WIDTH="130" HEIGHT="46">
+          <String ID="s_e23_beruf" CONTENT="Näherin." HPOS="551" VPOS="1329" WIDTH="130" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_24" HPOS="222" VPOS="1351" WIDTH="456" HEIGHT="60">
+        <TextLine ID="e24_ort" HPOS="222" VPOS="1351" WIDTH="1" HEIGHT="53">
+          <String ID="s_e24_ort" CONTENT="Amt Horn" HPOS="222" VPOS="1351" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e24_hausnr" HPOS="222" VPOS="1351" WIDTH="2" HEIGHT="44">
+          <String ID="s_e24_hausnr" CONTENT="7" HPOS="222" VPOS="1351" WIDTH="2" HEIGHT="44" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e24_nachname" HPOS="254" VPOS="1353" WIDTH="136" HEIGHT="53">
+          <String ID="s_e24_nachname" CONTENT="Middeke" HPOS="254" VPOS="1353" WIDTH="136" HEIGHT="53" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e24_vorname" HPOS="403" VPOS="1361" WIDTH="143" HEIGHT="50">
+          <String ID="s_e24_vorname" CONTENT="Heinrich" HPOS="403" VPOS="1361" WIDTH="143" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e24_beruf" HPOS="559" VPOS="1363" WIDTH="119" HEIGHT="46">
+          <String ID="s_e24_beruf" CONTENT="Brauer." HPOS="559" VPOS="1363" WIDTH="119" HEIGHT="46" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_25" HPOS="254" VPOS="1393" WIDTH="407" HEIGHT="55">
+        <TextLine ID="e25_ort" HPOS="254" VPOS="1393" WIDTH="1" HEIGHT="46">
+          <String ID="s_e25_ort" CONTENT="Amt Horn" HPOS="254" VPOS="1393" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e25_hausnr" HPOS="254" VPOS="1393" WIDTH="1" HEIGHT="46">
+          <String ID="s_e25_hausnr" CONTENT="7" HPOS="254" VPOS="1393" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e25_nachname" HPOS="254" VPOS="1393" WIDTH="122" HEIGHT="46">
+          <String ID="s_e25_nachname" CONTENT="Hinder" HPOS="254" VPOS="1393" WIDTH="122" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e25_vorname" HPOS="389" VPOS="1397" WIDTH="138" HEIGHT="46">
+          <String ID="s_e25_vorname" CONTENT="Heinrich" HPOS="389" VPOS="1397" WIDTH="138" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e25_beruf" HPOS="544" VPOS="1402" WIDTH="117" HEIGHT="46">
+          <String ID="s_e25_beruf" CONTENT="Ziegler." HPOS="544" VPOS="1402" WIDTH="117" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_26" HPOS="217" VPOS="1425" WIDTH="452" HEIGHT="62">
+        <TextLine ID="e26_ort" HPOS="217" VPOS="1425" WIDTH="1" HEIGHT="53">
+          <String ID="s_e26_ort" CONTENT="Amt Horn" HPOS="217" VPOS="1425" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e26_hausnr" HPOS="217" VPOS="1425" WIDTH="2" HEIGHT="50">
+          <String ID="s_e26_hausnr" CONTENT="8" HPOS="217" VPOS="1425" WIDTH="2" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e26_nachname" HPOS="252" VPOS="1425" WIDTH="101" HEIGHT="49">
+          <String ID="s_e26_nachname" CONTENT="Betge" HPOS="252" VPOS="1425" WIDTH="101" HEIGHT="49" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e26_vorname" HPOS="366" VPOS="1431" WIDTH="118" HEIGHT="53">
+          <String ID="s_e26_vorname" CONTENT="August" HPOS="366" VPOS="1431" WIDTH="118" HEIGHT="53" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e26_beruf" HPOS="496" VPOS="1434" WIDTH="173" HEIGHT="53">
+          <String ID="s_e26_beruf" CONTENT="Landwirth." HPOS="496" VPOS="1434" WIDTH="173" HEIGHT="53" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_27" HPOS="255" VPOS="1469" WIDTH="413" HEIGHT="47">
+        <TextLine ID="e27_ort" HPOS="255" VPOS="1469" WIDTH="1" HEIGHT="40">
+          <String ID="s_e27_ort" CONTENT="Amt Horn" HPOS="255" VPOS="1469" WIDTH="1" HEIGHT="40" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e27_hausnr" HPOS="255" VPOS="1469" WIDTH="1" HEIGHT="40">
+          <String ID="s_e27_hausnr" CONTENT="8" HPOS="255" VPOS="1469" WIDTH="1" HEIGHT="40" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e27_nachname" HPOS="255" VPOS="1469" WIDTH="109" HEIGHT="40">
+          <String ID="s_e27_nachname" CONTENT="Klaus" HPOS="255" VPOS="1469" WIDTH="109" HEIGHT="40" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e27_vorname" HPOS="376" VPOS="1473" WIDTH="163" HEIGHT="40">
+          <String ID="s_e27_vorname" CONTENT="Hermann" HPOS="376" VPOS="1473" WIDTH="163" HEIGHT="40" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e27_beruf" HPOS="551" VPOS="1478" WIDTH="117" HEIGHT="38">
+          <String ID="s_e27_beruf" CONTENT="Ziegler." HPOS="551" VPOS="1478" WIDTH="117" HEIGHT="38" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_28" HPOS="254" VPOS="1502" WIDTH="493" HEIGHT="53">
+        <TextLine ID="e28_ort" HPOS="254" VPOS="1502" WIDTH="1" HEIGHT="47">
+          <String ID="s_e28_ort" CONTENT="Amt Horn" HPOS="254" VPOS="1502" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e28_hausnr" HPOS="254" VPOS="1502" WIDTH="1" HEIGHT="47">
+          <String ID="s_e28_hausnr" CONTENT="8" HPOS="254" VPOS="1502" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e28_nachname" HPOS="254" VPOS="1502" WIDTH="150" HEIGHT="47">
+          <String ID="s_e28_nachname" CONTENT="Märtens" HPOS="254" VPOS="1502" WIDTH="150" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e28_vorname" HPOS="416" VPOS="1509" WIDTH="163" HEIGHT="43">
+          <String ID="s_e28_vorname" CONTENT="Hermann" HPOS="416" VPOS="1509" WIDTH="163" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e28_beruf" HPOS="589" VPOS="1509" WIDTH="158" HEIGHT="46">
+          <String ID="s_e28_beruf" CONTENT="Schneider." HPOS="589" VPOS="1509" WIDTH="158" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_29" HPOS="214" VPOS="1529" WIDTH="446" HEIGHT="65">
+        <TextLine ID="e29_ort" HPOS="214" VPOS="1529" WIDTH="1" HEIGHT="50">
+          <String ID="s_e29_ort" CONTENT="Amt Horn" HPOS="214" VPOS="1529" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e29_hausnr" HPOS="214" VPOS="1529" WIDTH="8" HEIGHT="48">
+          <String ID="s_e29_hausnr" CONTENT="9" HPOS="214" VPOS="1529" WIDTH="8" HEIGHT="48" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e29_nachname" HPOS="253" VPOS="1542" WIDTH="98" HEIGHT="46">
+          <String ID="s_e29_nachname" CONTENT="Flake" HPOS="253" VPOS="1542" WIDTH="98" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e29_vorname" HPOS="361" VPOS="1542" WIDTH="163" HEIGHT="50">
+          <String ID="s_e29_vorname" CONTENT="Hermann" HPOS="361" VPOS="1542" WIDTH="163" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e29_beruf" HPOS="539" VPOS="1545" WIDTH="121" HEIGHT="49">
+          <String ID="s_e29_beruf" CONTENT="Ziegler." HPOS="539" VPOS="1545" WIDTH="121" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_30" HPOS="252" VPOS="1574" WIDTH="510" HEIGHT="56">
+        <TextLine ID="e30_ort" HPOS="252" VPOS="1574" WIDTH="1" HEIGHT="49">
+          <String ID="s_e30_ort" CONTENT="Amt Horn" HPOS="252" VPOS="1574" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e30_hausnr" HPOS="252" VPOS="1574" WIDTH="1" HEIGHT="49">
+          <String ID="s_e30_hausnr" CONTENT="9" HPOS="252" VPOS="1574" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e30_nachname" HPOS="252" VPOS="1574" WIDTH="204" HEIGHT="49">
+          <String ID="s_e30_nachname" CONTENT="Rennemann" HPOS="252" VPOS="1574" WIDTH="204" HEIGHT="49" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e30_vorname" HPOS="468" VPOS="1584" WIDTH="165" HEIGHT="43">
+          <String ID="s_e30_vorname" CONTENT="Hermann" HPOS="468" VPOS="1584" WIDTH="165" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e30_beruf" HPOS="648" VPOS="1584" WIDTH="114" HEIGHT="46">
+          <String ID="s_e30_beruf" CONTENT="Ziegler." HPOS="648" VPOS="1584" WIDTH="114" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_31" HPOS="252" VPOS="1610" WIDTH="484" HEIGHT="53">
+        <TextLine ID="e31_ort" HPOS="252" VPOS="1610" WIDTH="1" HEIGHT="46">
+          <String ID="s_e31_ort" CONTENT="Amt Horn" HPOS="252" VPOS="1610" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e31_hausnr" HPOS="252" VPOS="1610" WIDTH="1" HEIGHT="46">
+          <String ID="s_e31_hausnr" CONTENT="9" HPOS="252" VPOS="1610" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e31_nachname" HPOS="252" VPOS="1610" WIDTH="154" HEIGHT="46">
+          <String ID="s_e31_nachname" CONTENT="Strätner" HPOS="252" VPOS="1610" WIDTH="154" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e31_vorname" HPOS="420" VPOS="1617" WIDTH="98" HEIGHT="42">
+          <String ID="s_e31_vorname" CONTENT="Adolf" HPOS="420" VPOS="1617" WIDTH="98" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e31_beruf" HPOS="529" VPOS="1621" WIDTH="207" HEIGHT="42">
+          <String ID="s_e31_beruf" CONTENT="Schuhmacher." HPOS="529" VPOS="1621" WIDTH="207" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_32" HPOS="204" VPOS="1636" WIDTH="554" HEIGHT="65">
+        <TextLine ID="e32_ort" HPOS="204" VPOS="1636" WIDTH="1" HEIGHT="53">
+          <String ID="s_e32_ort" CONTENT="Amt Horn" HPOS="204" VPOS="1636" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e32_hausnr" HPOS="204" VPOS="1636" WIDTH="17" HEIGHT="49">
+          <String ID="s_e32_hausnr" CONTENT="10" HPOS="204" VPOS="1636" WIDTH="17" HEIGHT="49" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e32_nachname" HPOS="250" VPOS="1643" WIDTH="158" HEIGHT="53">
+          <String ID="s_e32_nachname" CONTENT="Strätner" HPOS="250" VPOS="1643" WIDTH="158" HEIGHT="53" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e32_vorname" HPOS="420" VPOS="1650" WIDTH="153" HEIGHT="48">
+          <String ID="s_e32_vorname" CONTENT="Friedrich" HPOS="420" VPOS="1650" WIDTH="153" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e32_beruf" HPOS="588" VPOS="1657" WIDTH="170" HEIGHT="44">
+          <String ID="s_e32_beruf" CONTENT="Landwirth." HPOS="588" VPOS="1657" WIDTH="170" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_33" HPOS="208" VPOS="1677" WIDTH="490" HEIGHT="60">
+        <TextLine ID="e33_ort" HPOS="208" VPOS="1677" WIDTH="1" HEIGHT="47">
+          <String ID="s_e33_ort" CONTENT="Amt Horn" HPOS="208" VPOS="1677" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e33_hausnr" HPOS="208" VPOS="1677" WIDTH="20" HEIGHT="47">
+          <String ID="s_e33_hausnr" CONTENT="11" HPOS="208" VPOS="1677" WIDTH="20" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e33_nachname" HPOS="250" VPOS="1685" WIDTH="178" HEIGHT="45">
+          <String ID="s_e33_nachname" CONTENT="Kerkmann" HPOS="250" VPOS="1685" WIDTH="178" HEIGHT="45" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e33_vorname" HPOS="436" VPOS="1690" WIDTH="146" HEIGHT="44">
+          <String ID="s_e33_vorname" CONTENT="Heinrich" HPOS="436" VPOS="1690" WIDTH="146" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e33_beruf" HPOS="592" VPOS="1694" WIDTH="106" HEIGHT="43">
+          <String ID="s_e33_beruf" CONTENT="Heizer." HPOS="592" VPOS="1694" WIDTH="106" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_34" HPOS="201" VPOS="1717" WIDTH="563" HEIGHT="59">
+        <TextLine ID="e34_ort" HPOS="201" VPOS="1717" WIDTH="1" HEIGHT="51">
+          <String ID="s_e34_ort" CONTENT="Amt Horn" HPOS="201" VPOS="1717" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e34_hausnr" HPOS="201" VPOS="1717" WIDTH="18" HEIGHT="46">
+          <String ID="s_e34_hausnr" CONTENT="12" HPOS="201" VPOS="1717" WIDTH="18" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e34_nachname" HPOS="248" VPOS="1717" WIDTH="130" HEIGHT="50">
+          <String ID="s_e34_nachname" CONTENT="Reineke" HPOS="248" VPOS="1717" WIDTH="130" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e34_vorname" HPOS="392" VPOS="1721" WIDTH="147" HEIGHT="50">
+          <String ID="s_e34_vorname" CONTENT="Wilhelm" HPOS="392" VPOS="1721" WIDTH="147" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e34_beruf" HPOS="554" VPOS="1725" WIDTH="210" HEIGHT="51">
+          <String ID="s_e34_beruf" CONTENT="Ziegelmeister." HPOS="554" VPOS="1725" WIDTH="210" HEIGHT="51" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_35" HPOS="252" VPOS="1761" WIDTH="461" HEIGHT="49">
+        <TextLine ID="e35_ort" HPOS="252" VPOS="1761" WIDTH="1" HEIGHT="46">
+          <String ID="s_e35_ort" CONTENT="Amt Horn" HPOS="252" VPOS="1761" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e35_hausnr" HPOS="252" VPOS="1761" WIDTH="1" HEIGHT="46">
+          <String ID="s_e35_hausnr" CONTENT="12" HPOS="252" VPOS="1761" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e35_nachname" HPOS="252" VPOS="1761" WIDTH="182" HEIGHT="42">
+          <String ID="s_e35_nachname" CONTENT="Kuhlmann" HPOS="252" VPOS="1761" WIDTH="182" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e35_vorname" HPOS="442" VPOS="1761" WIDTH="152" HEIGHT="46">
+          <String ID="s_e35_vorname" CONTENT="Wilhelm" HPOS="442" VPOS="1761" WIDTH="152" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e35_beruf" HPOS="603" VPOS="1766" WIDTH="110" HEIGHT="44">
+          <String ID="s_e35_beruf" CONTENT="Knecht." HPOS="603" VPOS="1766" WIDTH="110" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_36" HPOS="252" VPOS="1793" WIDTH="476" HEIGHT="58">
+        <TextLine ID="e36_ort" HPOS="252" VPOS="1793" WIDTH="1" HEIGHT="51">
+          <String ID="s_e36_ort" CONTENT="Amt Horn" HPOS="252" VPOS="1793" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e36_hausnr" HPOS="252" VPOS="1793" WIDTH="1" HEIGHT="51">
+          <String ID="s_e36_hausnr" CONTENT="12" HPOS="252" VPOS="1793" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e36_nachname" HPOS="252" VPOS="1793" WIDTH="214" HEIGHT="51">
+          <String ID="s_e36_nachname" CONTENT="Meierjohann" HPOS="252" VPOS="1793" WIDTH="214" HEIGHT="51" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e36_vorname" HPOS="476" VPOS="1798" WIDTH="122" HEIGHT="50">
+          <String ID="s_e36_vorname" CONTENT="August" HPOS="476" VPOS="1798" WIDTH="122" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e36_beruf" HPOS="611" VPOS="1801" WIDTH="117" HEIGHT="50">
+          <String ID="s_e36_beruf" CONTENT="Ziegler." HPOS="611" VPOS="1801" WIDTH="117" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_37" HPOS="201" VPOS="1819" WIDTH="481" HEIGHT="64">
+        <TextLine ID="e37_ort" HPOS="201" VPOS="1819" WIDTH="1" HEIGHT="47">
+          <String ID="s_e37_ort" CONTENT="Amt Horn" HPOS="201" VPOS="1819" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e37_hausnr" HPOS="201" VPOS="1819" WIDTH="19" HEIGHT="47">
+          <String ID="s_e37_hausnr" CONTENT="19" HPOS="201" VPOS="1819" WIDTH="19" HEIGHT="47" WC="0.40" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e37_nachname" HPOS="250" VPOS="1832" WIDTH="189" HEIGHT="45">
+          <String ID="s_e37_nachname" CONTENT="Hausmann" HPOS="250" VPOS="1832" WIDTH="189" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e37_vorname" HPOS="451" VPOS="1835" WIDTH="100" HEIGHT="45">
+          <String ID="s_e37_vorname" CONTENT="Adolf" HPOS="451" VPOS="1835" WIDTH="100" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e37_beruf" HPOS="563" VPOS="1837" WIDTH="119" HEIGHT="46">
+          <String ID="s_e37_beruf" CONTENT="Ziegler." HPOS="563" VPOS="1837" WIDTH="119" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_38" HPOS="203" VPOS="1856" WIDTH="390" HEIGHT="63">
+        <TextLine ID="e38_ort" HPOS="203" VPOS="1856" WIDTH="1" HEIGHT="48">
+          <String ID="s_e38_ort" CONTENT="Amt Horn" HPOS="203" VPOS="1856" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e38_hausnr" HPOS="203" VPOS="1856" WIDTH="20" HEIGHT="48">
+          <String ID="s_e38_hausnr" CONTENT="14" HPOS="203" VPOS="1856" WIDTH="20" HEIGHT="48" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e38_nachname" HPOS="252" VPOS="1864" WIDTH="111" HEIGHT="46">
+          <String ID="s_e38_nachname" CONTENT="Weber" HPOS="252" VPOS="1864" WIDTH="111" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e38_vorname" HPOS="373" VPOS="1869" WIDTH="88" HEIGHT="46">
+          <String ID="s_e38_vorname" CONTENT="Karl" HPOS="373" VPOS="1869" WIDTH="88" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e38_beruf" HPOS="475" VPOS="1873" WIDTH="118" HEIGHT="46">
+          <String ID="s_e38_beruf" CONTENT="Ziegler." HPOS="475" VPOS="1873" WIDTH="118" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_39" HPOS="200" VPOS="1893" WIDTH="435" HEIGHT="66">
+        <TextLine ID="e39_ort" HPOS="200" VPOS="1893" WIDTH="1" HEIGHT="56">
+          <String ID="s_e39_ort" CONTENT="Amt Horn" HPOS="200" VPOS="1893" WIDTH="1" HEIGHT="56" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e39_hausnr" HPOS="200" VPOS="1893" WIDTH="22" HEIGHT="56">
+          <String ID="s_e39_hausnr" CONTENT="15" HPOS="200" VPOS="1893" WIDTH="22" HEIGHT="56" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e39_nachname" HPOS="252" VPOS="1901" WIDTH="117" HEIGHT="54">
+          <String ID="s_e39_nachname" CONTENT="Hinder" HPOS="252" VPOS="1901" WIDTH="117" HEIGHT="54" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e39_vorname" HPOS="382" VPOS="1904" WIDTH="122" HEIGHT="55">
+          <String ID="s_e39_vorname" CONTENT="August" HPOS="382" VPOS="1904" WIDTH="122" HEIGHT="55" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e39_beruf" HPOS="516" VPOS="1909" WIDTH="119" HEIGHT="49">
+          <String ID="s_e39_beruf" CONTENT="Ziegler." HPOS="516" VPOS="1909" WIDTH="119" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_40" HPOS="249" VPOS="1937" WIDTH="520" HEIGHT="62">
+        <TextLine ID="e40_ort" HPOS="249" VPOS="1937" WIDTH="1" HEIGHT="55">
+          <String ID="s_e40_ort" CONTENT="Amt Horn" HPOS="249" VPOS="1937" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e40_hausnr" HPOS="249" VPOS="1937" WIDTH="1" HEIGHT="55">
+          <String ID="s_e40_hausnr" CONTENT="15" HPOS="249" VPOS="1937" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e40_nachname" HPOS="249" VPOS="1937" WIDTH="110" HEIGHT="55">
+          <String ID="s_e40_nachname" CONTENT="Brand" HPOS="249" VPOS="1937" WIDTH="110" HEIGHT="55" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e40_vorname" HPOS="372" VPOS="1938" WIDTH="95" HEIGHT="54">
+          <String ID="s_e40_vorname" CONTENT="Ernst" HPOS="372" VPOS="1938" WIDTH="95" HEIGHT="54" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e40_beruf" HPOS="481" VPOS="1945" WIDTH="288" HEIGHT="54">
+          <String ID="s_e40_beruf" CONTENT="Heizer, Maschinist." HPOS="481" VPOS="1945" WIDTH="288" HEIGHT="54" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_41" HPOS="198" VPOS="1967" WIDTH="604" HEIGHT="64">
+        <TextLine ID="e41_ort" HPOS="198" VPOS="1967" WIDTH="1" HEIGHT="48">
+          <String ID="s_e41_ort" CONTENT="Amt Horn" HPOS="198" VPOS="1967" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e41_hausnr" HPOS="198" VPOS="1967" WIDTH="18" HEIGHT="47">
+          <String ID="s_e41_hausnr" CONTENT="16" HPOS="198" VPOS="1967" WIDTH="18" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e41_nachname" HPOS="246" VPOS="1976" WIDTH="153" HEIGHT="47">
+          <String ID="s_e41_nachname" CONTENT="Bögeholz" HPOS="246" VPOS="1976" WIDTH="153" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e41_vorname" HPOS="414" VPOS="1980" WIDTH="161" HEIGHT="47">
+          <String ID="s_e41_vorname" CONTENT="Bernhard" HPOS="414" VPOS="1980" WIDTH="161" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e41_beruf" HPOS="590" VPOS="1983" WIDTH="212" HEIGHT="48">
+          <String ID="s_e41_beruf" CONTENT="Ziegelmeister." HPOS="590" VPOS="1983" WIDTH="212" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_42" HPOS="250" VPOS="2015" WIDTH="548" HEIGHT="56">
+        <TextLine ID="e42_ort" HPOS="250" VPOS="2015" WIDTH="1" HEIGHT="52">
+          <String ID="s_e42_ort" CONTENT="Amt Horn" HPOS="250" VPOS="2015" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e42_hausnr" HPOS="250" VPOS="2015" WIDTH="1" HEIGHT="52">
+          <String ID="s_e42_hausnr" CONTENT="17" HPOS="250" VPOS="2015" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e42_nachname" HPOS="250" VPOS="2015" WIDTH="210" HEIGHT="52">
+          <String ID="s_e42_nachname" CONTENT="Meierjohann" HPOS="250" VPOS="2015" WIDTH="210" HEIGHT="52" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e42_vorname" HPOS="475" VPOS="2021" WIDTH="138" HEIGHT="50">
+          <String ID="s_e42_vorname" CONTENT="Heinrich" HPOS="475" VPOS="2021" WIDTH="138" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e42_beruf" HPOS="628" VPOS="2026" WIDTH="170" HEIGHT="44">
+          <String ID="s_e42_beruf" CONTENT="Landwirth." HPOS="628" VPOS="2026" WIDTH="170" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_43" HPOS="250" VPOS="2046" WIDTH="649" HEIGHT="65">
+        <TextLine ID="e43_ort" HPOS="250" VPOS="2046" WIDTH="1" HEIGHT="57">
+          <String ID="s_e43_ort" CONTENT="Amt Horn" HPOS="250" VPOS="2046" WIDTH="1" HEIGHT="57" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e43_hausnr" HPOS="250" VPOS="2046" WIDTH="1" HEIGHT="57">
+          <String ID="s_e43_hausnr" CONTENT="17" HPOS="250" VPOS="2046" WIDTH="1" HEIGHT="57" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e43_nachname" HPOS="250" VPOS="2046" WIDTH="218" HEIGHT="57">
+          <String ID="s_e43_nachname" CONTENT="Meierjohann" HPOS="250" VPOS="2046" WIDTH="218" HEIGHT="57" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e43_vorname" HPOS="482" VPOS="2056" WIDTH="116" HEIGHT="51">
+          <String ID="s_e43_vorname" CONTENT="Herm." HPOS="482" VPOS="2056" WIDTH="116" HEIGHT="51" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e43_beruf" HPOS="615" VPOS="2057" WIDTH="284" HEIGHT="54">
+          <String ID="s_e43_beruf" CONTENT="Leibz., Zimmerer." HPOS="615" VPOS="2057" WIDTH="284" HEIGHT="54" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_44" HPOS="201" VPOS="2069" WIDTH="393" HEIGHT="72">
+        <TextLine ID="e44_ort" HPOS="201" VPOS="2069" WIDTH="1" HEIGHT="58">
+          <String ID="s_e44_ort" CONTENT="Amt Horn" HPOS="201" VPOS="2069" WIDTH="1" HEIGHT="58" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e44_hausnr" HPOS="201" VPOS="2069" WIDTH="15" HEIGHT="58">
+          <String ID="s_e44_hausnr" CONTENT="18" HPOS="201" VPOS="2069" WIDTH="15" HEIGHT="58" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e44_nachname" HPOS="248" VPOS="2084" WIDTH="103" HEIGHT="53">
+          <String ID="s_e44_nachname" CONTENT="Klaas" HPOS="248" VPOS="2084" WIDTH="103" HEIGHT="53" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e44_vorname" HPOS="365" VPOS="2089" WIDTH="100" HEIGHT="52">
+          <String ID="s_e44_vorname" CONTENT="Adolf" HPOS="365" VPOS="2089" WIDTH="100" HEIGHT="52" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e44_beruf" HPOS="478" VPOS="2094" WIDTH="116" HEIGHT="47">
+          <String ID="s_e44_beruf" CONTENT="Ziegler." HPOS="478" VPOS="2094" WIDTH="116" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_45" HPOS="245" VPOS="2120" WIDTH="620" HEIGHT="57">
+        <TextLine ID="e45_ort" HPOS="245" VPOS="2120" WIDTH="1" HEIGHT="50">
+          <String ID="s_e45_ort" CONTENT="Amt Horn" HPOS="245" VPOS="2120" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e45_hausnr" HPOS="245" VPOS="2120" WIDTH="1" HEIGHT="50">
+          <String ID="s_e45_hausnr" CONTENT="18" HPOS="245" VPOS="2120" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e45_nachname" HPOS="245" VPOS="2120" WIDTH="184" HEIGHT="50">
+          <String ID="s_e45_nachname" CONTENT="Stockmeier" HPOS="245" VPOS="2120" WIDTH="184" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e45_vorname" HPOS="444" VPOS="2133" WIDTH="197" HEIGHT="40">
+          <String ID="s_e45_vorname" CONTENT="Wilhelmine" HPOS="444" VPOS="2133" WIDTH="197" HEIGHT="40" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e45_beruf" HPOS="655" VPOS="2135" WIDTH="210" HEIGHT="42">
+          <String ID="s_e45_beruf" CONTENT="Leibzüchterin." HPOS="655" VPOS="2135" WIDTH="210" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_46" HPOS="199" VPOS="2149" WIDTH="610" HEIGHT="70">
+        <TextLine ID="e46_ort" HPOS="199" VPOS="2149" WIDTH="1" HEIGHT="61">
+          <String ID="s_e46_ort" CONTENT="Amt Horn" HPOS="199" VPOS="2149" WIDTH="1" HEIGHT="61" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e46_hausnr" HPOS="199" VPOS="2149" WIDTH="14" HEIGHT="61">
+          <String ID="s_e46_hausnr" CONTENT="19" HPOS="199" VPOS="2149" WIDTH="14" HEIGHT="61" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e46_ortsteil" HPOS="252" VPOS="2159" WIDTH="101" HEIGHT="53">
+          <String ID="s_e46_ortsteil" CONTENT="Röhe" HPOS="252" VPOS="2159" WIDTH="101" HEIGHT="53" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e46_nachname" HPOS="386" VPOS="2165" WIDTH="126" HEIGHT="49">
+          <String ID="s_e46_nachname" CONTENT="Arendt" HPOS="386" VPOS="2165" WIDTH="126" HEIGHT="49" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e46_vorname" HPOS="521" VPOS="2165" WIDTH="154" HEIGHT="51">
+          <String ID="s_e46_vorname" CONTENT="Friedrich" HPOS="521" VPOS="2165" WIDTH="154" HEIGHT="51" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e46_beruf" HPOS="692" VPOS="2168" WIDTH="117" HEIGHT="51">
+          <String ID="s_e46_beruf" CONTENT="Ziegler." HPOS="692" VPOS="2168" WIDTH="117" HEIGHT="51" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_47" HPOS="244" VPOS="2193" WIDTH="398" HEIGHT="57">
+        <TextLine ID="e47_ort" HPOS="244" VPOS="2193" WIDTH="1" HEIGHT="50">
+          <String ID="s_e47_ort" CONTENT="Amt Horn" HPOS="244" VPOS="2193" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e47_hausnr" HPOS="244" VPOS="2193" WIDTH="1" HEIGHT="50">
+          <String ID="s_e47_hausnr" CONTENT="19" HPOS="244" VPOS="2193" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e47_ortsteil" HPOS="244" VPOS="2193" WIDTH="1" HEIGHT="50">
+          <String ID="s_e47_ortsteil" CONTENT="Röhe" HPOS="244" VPOS="2193" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e47_nachname" HPOS="244" VPOS="2193" WIDTH="156" HEIGHT="50">
+          <String ID="s_e47_nachname" CONTENT="Ostmann" HPOS="244" VPOS="2193" WIDTH="156" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e47_vorname" HPOS="416" VPOS="2199" WIDTH="99" HEIGHT="48">
+          <String ID="s_e47_vorname" CONTENT="Adolf" HPOS="416" VPOS="2199" WIDTH="99" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e47_beruf" HPOS="525" VPOS="2204" WIDTH="117" HEIGHT="46">
+          <String ID="s_e47_beruf" CONTENT="Ziegler." HPOS="525" VPOS="2204" WIDTH="117" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_48" HPOS="0" VPOS="2237" WIDTH="1" HEIGHT="10">
+        <TextLine ID="e48_ort" HPOS="0" VPOS="2237" WIDTH="1" HEIGHT="10">
+          <String ID="s_e48_ort" CONTENT="Amt Horn" HPOS="0" VPOS="2237" WIDTH="1" HEIGHT="10" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e48_text" HPOS="0" VPOS="2237" WIDTH="1" HEIGHT="10">
+          <String ID="s_e48_text" CONTENT="20 (Schulgemeinde Vahlhausen) Schule." HPOS="0" VPOS="2237" WIDTH="1" HEIGHT="10" WC="1.00" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_49" HPOS="189" VPOS="2274" WIDTH="624" HEIGHT="591">
+        <TextLine ID="e49_ort" HPOS="189" VPOS="2274" WIDTH="1" HEIGHT="69">
+          <String ID="s_e49_ort" CONTENT="Amt Horn" HPOS="189" VPOS="2274" WIDTH="1" HEIGHT="69" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e49_hausnr" HPOS="189" VPOS="2274" WIDTH="1" HEIGHT="69">
+          <String ID="s_e49_hausnr" CONTENT="19" HPOS="189" VPOS="2274" WIDTH="1" HEIGHT="69" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e49_ortsteil" HPOS="189" VPOS="2274" WIDTH="1" HEIGHT="69">
+          <String ID="s_e49_ortsteil" CONTENT="Röhe" HPOS="189" VPOS="2274" WIDTH="1" HEIGHT="69" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e49_nachname" HPOS="249" VPOS="2274" WIDTH="106" HEIGHT="53">
+          <String ID="s_e49_nachname" CONTENT="Deppe" HPOS="249" VPOS="2274" WIDTH="106" HEIGHT="53" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e49_vorname" HPOS="368" VPOS="2275" WIDTH="106" HEIGHT="54">
+          <String ID="s_e49_vorname" CONTENT="Georg" HPOS="368" VPOS="2275" WIDTH="106" HEIGHT="54" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e49_beruf" HPOS="490" VPOS="2277" WIDTH="104" HEIGHT="54">
+          <String ID="s_e49_beruf" CONTENT="Lehrer." HPOS="490" VPOS="2277" WIDTH="104" HEIGHT="54" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e49_zusatz" HPOS="189" VPOS="2796" WIDTH="624" HEIGHT="69">
+          <String ID="s_e49_zusatz" CONTENT="Amt D)orn. Amtsgemeinderath: Die Vorsteher der Bauerschaften und die Besitzer bezw. Pächter der selbständigen Rittergüter und Domänen unter Vorsitz des Amtshauptmanns, Landrath Piderit-Detmold." HPOS="189" VPOS="2796" WIDTH="624" HEIGHT="69" WC="1.00" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_50" HPOS="968" VPOS="350" WIDTH="695" HEIGHT="94">
+        <TextLine ID="e50_ort" HPOS="968" VPOS="350" WIDTH="1" HEIGHT="63">
+          <String ID="s_e50_ort" CONTENT="Amt Horn" HPOS="968" VPOS="350" WIDTH="1" HEIGHT="63" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e50_zusatz" HPOS="968" VPOS="381" WIDTH="695" HEIGHT="63">
+          <String ID="s_e50_zusatz" CONTENT="Einwohnerzahl 1895: 376. - Wohnplätze:" HPOS="968" VPOS="381" WIDTH="695" HEIGHT="63" WC="1.00" TAGREFS="SP_zusatz"/>
+        </TextLine>
+        <TextLine ID="e50_text" HPOS="968" VPOS="350" WIDTH="691" HEIGHT="49">
+          <String ID="s_e50_text" CONTENT="Wichmann Nr. 5. Vereinslokal: Kroos. -" HPOS="968" VPOS="350" WIDTH="691" HEIGHT="49" WC="1.00" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_51" HPOS="966" VPOS="423" WIDTH="647" HEIGHT="59">
+        <TextLine ID="e51_ort" HPOS="966" VPOS="423" WIDTH="1" HEIGHT="53">
+          <String ID="s_e51_ort" CONTENT="Amt Horn" HPOS="966" VPOS="423" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e51_gemeinde" HPOS="966" VPOS="423" WIDTH="1" HEIGHT="53">
+          <String ID="s_e51_gemeinde" CONTENT="Amt Horn" HPOS="966" VPOS="423" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e51_hausnr" HPOS="966" VPOS="423" WIDTH="1" HEIGHT="53">
+          <String ID="s_e51_hausnr" CONTENT="19" HPOS="966" VPOS="423" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e51_ortsteil" HPOS="966" VPOS="423" WIDTH="1" HEIGHT="53">
+          <String ID="s_e51_ortsteil" CONTENT="Röhe" HPOS="966" VPOS="423" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e51_nachname" HPOS="966" VPOS="423" WIDTH="130" HEIGHT="50">
+          <String ID="s_e51_nachname" CONTENT="Döhren" HPOS="966" VPOS="423" WIDTH="130" HEIGHT="50" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e51_vorname" HPOS="1109" VPOS="425" WIDTH="188" HEIGHT="52">
+          <String ID="s_e51_vorname" CONTENT="Röhe (39)" HPOS="1109" VPOS="425" WIDTH="188" HEIGHT="52" WC="0.90" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e51_beruf" HPOS="1314" VPOS="429" WIDTH="299" HEIGHT="53">
+          <String ID="s_e51_beruf" CONTENT="Vahlhausen (338)." HPOS="1314" VPOS="429" WIDTH="299" HEIGHT="53" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_52" HPOS="966" VPOS="485" WIDTH="461" HEIGHT="57">
+        <TextLine ID="e52_ort" HPOS="966" VPOS="485" WIDTH="1" HEIGHT="55">
+          <String ID="s_e52_ort" CONTENT="Amt Horn" HPOS="966" VPOS="485" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e52_gemeinde" HPOS="966" VPOS="485" WIDTH="1" HEIGHT="55">
+          <String ID="s_e52_gemeinde" CONTENT="Amt Horn" HPOS="966" VPOS="485" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e52_hausnr" HPOS="966" VPOS="493" WIDTH="22" HEIGHT="46">
+          <String ID="s_e52_hausnr" CONTENT="21" HPOS="966" VPOS="493" WIDTH="22" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e52_nachname" HPOS="1022" VPOS="485" WIDTH="108" HEIGHT="55">
+          <String ID="s_e52_nachname" CONTENT="Budde" HPOS="1022" VPOS="485" WIDTH="108" HEIGHT="55" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e52_vorname" HPOS="1144" VPOS="489" WIDTH="149" HEIGHT="53">
+          <String ID="s_e52_vorname" CONTENT="Friedrich" HPOS="1144" VPOS="489" WIDTH="149" HEIGHT="53" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e52_beruf" HPOS="1306" VPOS="491" WIDTH="121" HEIGHT="51">
+          <String ID="s_e52_beruf" CONTENT="Ziegler." HPOS="1306" VPOS="491" WIDTH="121" HEIGHT="51" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_53" HPOS="1020" VPOS="529" WIDTH="534" HEIGHT="54">
+        <TextLine ID="e53_ort" HPOS="1020" VPOS="529" WIDTH="1" HEIGHT="51">
+          <String ID="s_e53_ort" CONTENT="Amt Horn" HPOS="1020" VPOS="529" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e53_gemeinde" HPOS="1020" VPOS="529" WIDTH="1" HEIGHT="51">
+          <String ID="s_e53_gemeinde" CONTENT="Amt Horn" HPOS="1020" VPOS="529" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e53_hausnr" HPOS="1020" VPOS="529" WIDTH="1" HEIGHT="51">
+          <String ID="s_e53_hausnr" CONTENT="21" HPOS="1020" VPOS="529" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e53_nachname" HPOS="1020" VPOS="529" WIDTH="111" HEIGHT="46">
+          <String ID="s_e53_nachname" CONTENT="Budde" HPOS="1020" VPOS="529" WIDTH="111" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e53_vorname" HPOS="1144" VPOS="529" WIDTH="149" HEIGHT="48">
+          <String ID="s_e53_vorname" CONTENT="Friedrich" HPOS="1144" VPOS="529" WIDTH="149" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e53_beruf" HPOS="1310" VPOS="532" WIDTH="244" HEIGHT="51">
+          <String ID="s_e53_beruf" CONTENT="Leibz., Maurer." HPOS="1310" VPOS="532" WIDTH="244" HEIGHT="51" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_54" HPOS="966" VPOS="565" WIDTH="669" HEIGHT="57">
+        <TextLine ID="e54_ort" HPOS="966" VPOS="565" WIDTH="1" HEIGHT="54">
+          <String ID="s_e54_ort" CONTENT="Amt Horn" HPOS="966" VPOS="565" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e54_gemeinde" HPOS="966" VPOS="565" WIDTH="1" HEIGHT="54">
+          <String ID="s_e54_gemeinde" CONTENT="Amt Horn" HPOS="966" VPOS="565" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e54_hausnr" HPOS="966" VPOS="568" WIDTH="20" HEIGHT="43">
+          <String ID="s_e54_hausnr" CONTENT="22" HPOS="966" VPOS="568" WIDTH="20" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e54_nachname" HPOS="1023" VPOS="566" WIDTH="101" HEIGHT="48">
+          <String ID="s_e54_nachname" CONTENT="Rieke" HPOS="1023" VPOS="566" WIDTH="101" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e54_vorname" HPOS="1136" VPOS="565" WIDTH="90" HEIGHT="49">
+          <String ID="s_e54_vorname" CONTENT="Karl" HPOS="1136" VPOS="565" WIDTH="90" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e54_beruf" HPOS="1238" VPOS="568" WIDTH="397" HEIGHT="54">
+          <String ID="s_e54_beruf" CONTENT="Schmiedemstr., Invalide." HPOS="1238" VPOS="568" WIDTH="397" HEIGHT="54" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_55" HPOS="965" VPOS="599" WIDTH="689" HEIGHT="60">
+        <TextLine ID="e55_ort" HPOS="965" VPOS="599" WIDTH="1" HEIGHT="50">
+          <String ID="s_e55_ort" CONTENT="Amt Horn" HPOS="965" VPOS="599" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e55_gemeinde" HPOS="965" VPOS="599" WIDTH="1" HEIGHT="50">
+          <String ID="s_e55_gemeinde" CONTENT="Amt Horn" HPOS="965" VPOS="599" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e55_hausnr" HPOS="965" VPOS="602" WIDTH="23" HEIGHT="42">
+          <String ID="s_e55_hausnr" CONTENT="23" HPOS="965" VPOS="602" WIDTH="23" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e55_ortsteil" HPOS="1027" VPOS="599" WIDTH="100" HEIGHT="49">
+          <String ID="s_e55_ortsteil" CONTENT="Röhe" HPOS="1027" VPOS="599" WIDTH="100" HEIGHT="49" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e55_nachname" HPOS="1160" VPOS="603" WIDTH="156" HEIGHT="49">
+          <String ID="s_e55_nachname" CONTENT="Schröder" HPOS="1160" VPOS="603" WIDTH="156" HEIGHT="49" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e55_vorname" HPOS="1327" VPOS="606" WIDTH="103" HEIGHT="48">
+          <String ID="s_e55_vorname" CONTENT="Wilh." HPOS="1327" VPOS="606" WIDTH="103" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e55_beruf" HPOS="1444" VPOS="609" WIDTH="210" HEIGHT="50">
+          <String ID="s_e55_beruf" CONTENT="Ziegelmeister." HPOS="1444" VPOS="609" WIDTH="210" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_56" HPOS="965" VPOS="637" WIDTH="634" HEIGHT="57">
+        <TextLine ID="e56_ort" HPOS="965" VPOS="637" WIDTH="1" HEIGHT="50">
+          <String ID="s_e56_ort" CONTENT="Amt Horn" HPOS="965" VPOS="637" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e56_gemeinde" HPOS="965" VPOS="637" WIDTH="1" HEIGHT="50">
+          <String ID="s_e56_gemeinde" CONTENT="Amt Horn" HPOS="965" VPOS="637" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e56_hausnr" HPOS="965" VPOS="637" WIDTH="24" HEIGHT="50">
+          <String ID="s_e56_hausnr" CONTENT="24" HPOS="965" VPOS="637" WIDTH="24" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e56_ortsteil" HPOS="1029" VPOS="638" WIDTH="102" HEIGHT="50">
+          <String ID="s_e56_ortsteil" CONTENT="Röhe" HPOS="1029" VPOS="638" WIDTH="102" HEIGHT="50" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e56_nachname" HPOS="1160" VPOS="642" WIDTH="118" HEIGHT="48">
+          <String ID="s_e56_nachname" CONTENT="Klenke" HPOS="1160" VPOS="642" WIDTH="118" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e56_vorname" HPOS="1291" VPOS="645" WIDTH="87" HEIGHT="47">
+          <String ID="s_e56_vorname" CONTENT="Karl" HPOS="1291" VPOS="645" WIDTH="87" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e56_beruf" HPOS="1392" VPOS="648" WIDTH="207" HEIGHT="46">
+          <String ID="s_e56_beruf" CONTENT="Ziegelmeister." HPOS="1392" VPOS="648" WIDTH="207" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_57" HPOS="1020" VPOS="675" WIDTH="573" HEIGHT="52">
+        <TextLine ID="e57_ort" HPOS="1020" VPOS="675" WIDTH="1" HEIGHT="48">
+          <String ID="s_e57_ort" CONTENT="Amt Horn" HPOS="1020" VPOS="675" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e57_gemeinde" HPOS="1020" VPOS="675" WIDTH="1" HEIGHT="48">
+          <String ID="s_e57_gemeinde" CONTENT="Amt Horn" HPOS="1020" VPOS="675" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e57_hausnr" HPOS="1020" VPOS="675" WIDTH="1" HEIGHT="48">
+          <String ID="s_e57_hausnr" CONTENT="24" HPOS="1020" VPOS="675" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e57_ortsteil" HPOS="1020" VPOS="675" WIDTH="1" HEIGHT="48">
+          <String ID="s_e57_ortsteil" CONTENT="Röhe" HPOS="1020" VPOS="675" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e57_nachname" HPOS="1020" VPOS="675" WIDTH="117" HEIGHT="43">
+          <String ID="s_e57_nachname" CONTENT="Klenke" HPOS="1020" VPOS="675" WIDTH="117" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e57_vorname" HPOS="1149" VPOS="676" WIDTH="126" HEIGHT="45">
+          <String ID="s_e57_vorname" CONTENT="Simon" HPOS="1149" VPOS="676" WIDTH="126" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e57_beruf" HPOS="1290" VPOS="679" WIDTH="303" HEIGHT="48">
+          <String ID="s_e57_beruf" CONTENT="Leibz., Tagelöhner." HPOS="1290" VPOS="679" WIDTH="303" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_58" HPOS="966" VPOS="712" WIDTH="705" HEIGHT="55">
+        <TextLine ID="e58_ort" HPOS="966" VPOS="712" WIDTH="1" HEIGHT="54">
+          <String ID="s_e58_ort" CONTENT="Amt Horn" HPOS="966" VPOS="712" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e58_gemeinde" HPOS="966" VPOS="712" WIDTH="1" HEIGHT="54">
+          <String ID="s_e58_gemeinde" CONTENT="Amt Horn" HPOS="966" VPOS="712" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e58_hausnr" HPOS="966" VPOS="712" WIDTH="21" HEIGHT="48">
+          <String ID="s_e58_hausnr" CONTENT="25" HPOS="966" VPOS="712" WIDTH="21" HEIGHT="48" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e58_nachname" HPOS="1021" VPOS="712" WIDTH="122" HEIGHT="49">
+          <String ID="s_e58_nachname" CONTENT="Krüger" HPOS="1021" VPOS="712" WIDTH="122" HEIGHT="49" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e58_vorname" HPOS="1154" VPOS="712" WIDTH="138" HEIGHT="54">
+          <String ID="s_e58_vorname" CONTENT="Heinrich" HPOS="1154" VPOS="712" WIDTH="138" HEIGHT="54" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e58_beruf" HPOS="1307" VPOS="713" WIDTH="364" HEIGHT="54">
+          <String ID="s_e58_beruf" CONTENT="Ziegler, Hausschlachter." HPOS="1307" VPOS="713" WIDTH="364" HEIGHT="54" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_59" HPOS="1020" VPOS="746" WIDTH="566" HEIGHT="58">
+        <TextLine ID="e59_ort" HPOS="1020" VPOS="746" WIDTH="1" HEIGHT="50">
+          <String ID="s_e59_ort" CONTENT="Amt Horn" HPOS="1020" VPOS="746" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e59_gemeinde" HPOS="1020" VPOS="746" WIDTH="1" HEIGHT="50">
+          <String ID="s_e59_gemeinde" CONTENT="Amt Horn" HPOS="1020" VPOS="746" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e59_hausnr" HPOS="1020" VPOS="746" WIDTH="1" HEIGHT="50">
+          <String ID="s_e59_hausnr" CONTENT="25" HPOS="1020" VPOS="746" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e59_nachname" HPOS="1020" VPOS="746" WIDTH="156" HEIGHT="49">
+          <String ID="s_e59_nachname" CONTENT="Bögeholz" HPOS="1020" VPOS="746" WIDTH="156" HEIGHT="49" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e59_vorname" HPOS="1189" VPOS="749" WIDTH="152" HEIGHT="50">
+          <String ID="s_e59_vorname" CONTENT="Friedrich" HPOS="1189" VPOS="749" WIDTH="152" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e59_beruf" HPOS="1354" VPOS="760" WIDTH="232" HEIGHT="44">
+          <String ID="s_e59_beruf" CONTENT="Leibz., Ziegler." HPOS="1354" VPOS="760" WIDTH="232" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_60" HPOS="965" VPOS="781" WIDTH="705" HEIGHT="62">
+        <TextLine ID="e60_ort" HPOS="965" VPOS="781" WIDTH="1" HEIGHT="52">
+          <String ID="s_e60_ort" CONTENT="Amt Horn" HPOS="965" VPOS="781" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e60_gemeinde" HPOS="965" VPOS="781" WIDTH="1" HEIGHT="52">
+          <String ID="s_e60_gemeinde" CONTENT="Amt Horn" HPOS="965" VPOS="781" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e60_hausnr" HPOS="965" VPOS="781" WIDTH="22" HEIGHT="49">
+          <String ID="s_e60_hausnr" CONTENT="26" HPOS="965" VPOS="781" WIDTH="22" HEIGHT="49" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e60_ortsteil" HPOS="1026" VPOS="784" WIDTH="102" HEIGHT="49">
+          <String ID="s_e60_ortsteil" CONTENT="Röhe" HPOS="1026" VPOS="784" WIDTH="102" HEIGHT="49" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e60_nachname" HPOS="1139" VPOS="783" WIDTH="128" HEIGHT="52">
+          <String ID="s_e60_nachname" CONTENT="Ahrens" HPOS="1139" VPOS="783" WIDTH="128" HEIGHT="52" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e60_vorname" HPOS="1279" VPOS="786" WIDTH="126" HEIGHT="52">
+          <String ID="s_e60_vorname" CONTENT="Friedr." HPOS="1279" VPOS="786" WIDTH="126" HEIGHT="52" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e60_beruf" HPOS="1417" VPOS="791" WIDTH="253" HEIGHT="52">
+          <String ID="s_e60_beruf" CONTENT="Ziegelm., Landw." HPOS="1417" VPOS="791" WIDTH="253" HEIGHT="52" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_61" HPOS="965" VPOS="818" WIDTH="703" HEIGHT="59">
+        <TextLine ID="e61_ort" HPOS="965" VPOS="818" WIDTH="1" HEIGHT="51">
+          <String ID="s_e61_ort" CONTENT="Amt Horn" HPOS="965" VPOS="818" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e61_gemeinde" HPOS="965" VPOS="818" WIDTH="1" HEIGHT="51">
+          <String ID="s_e61_gemeinde" CONTENT="Amt Horn" HPOS="965" VPOS="818" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e61_hausnr" HPOS="965" VPOS="818" WIDTH="25" HEIGHT="43">
+          <String ID="s_e61_hausnr" CONTENT="27" HPOS="965" VPOS="818" WIDTH="25" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e61_ortsteil" HPOS="1030" VPOS="820" WIDTH="97" HEIGHT="50">
+          <String ID="s_e61_ortsteil" CONTENT="Röhe" HPOS="1030" VPOS="820" WIDTH="97" HEIGHT="50" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e61_nachname" HPOS="1170" VPOS="823" WIDTH="224" HEIGHT="51">
+          <String ID="s_e61_nachname" CONTENT="Meierjohann" HPOS="1170" VPOS="823" WIDTH="224" HEIGHT="51" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e61_vorname" HPOS="1409" VPOS="829" WIDTH="131" HEIGHT="48">
+          <String ID="s_e61_vorname" CONTENT="Friedr." HPOS="1409" VPOS="829" WIDTH="131" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e61_beruf" HPOS="1556" VPOS="832" WIDTH="112" HEIGHT="44">
+          <String ID="s_e61_beruf" CONTENT="Ziegler." HPOS="1556" VPOS="832" WIDTH="112" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_62" HPOS="1018" VPOS="858" WIDTH="551" HEIGHT="52">
+        <TextLine ID="e62_ort" HPOS="1018" VPOS="858" WIDTH="1" HEIGHT="51">
+          <String ID="s_e62_ort" CONTENT="Amt Horn" HPOS="1018" VPOS="858" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e62_gemeinde" HPOS="1018" VPOS="858" WIDTH="1" HEIGHT="51">
+          <String ID="s_e62_gemeinde" CONTENT="Amt Horn" HPOS="1018" VPOS="858" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e62_hausnr" HPOS="1018" VPOS="858" WIDTH="1" HEIGHT="51">
+          <String ID="s_e62_hausnr" CONTENT="27" HPOS="1018" VPOS="858" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e62_ortsteil" HPOS="1018" VPOS="858" WIDTH="1" HEIGHT="51">
+          <String ID="s_e62_ortsteil" CONTENT="Röhe" HPOS="1018" VPOS="858" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e62_nachname" HPOS="1018" VPOS="860" WIDTH="118" HEIGHT="50">
+          <String ID="s_e62_nachname" CONTENT="Hinder" HPOS="1018" VPOS="860" WIDTH="118" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e62_vorname" HPOS="1150" VPOS="858" WIDTH="195" HEIGHT="51">
+          <String ID="s_e62_vorname" CONTENT="Wilhelmine" HPOS="1150" VPOS="858" WIDTH="195" HEIGHT="51" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e62_beruf" HPOS="1358" VPOS="862" WIDTH="211" HEIGHT="46">
+          <String ID="s_e62_beruf" CONTENT="Leibzüchterin." HPOS="1358" VPOS="862" WIDTH="211" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_63" HPOS="965" VPOS="893" WIDTH="664" HEIGHT="62">
+        <TextLine ID="e63_ort" HPOS="965" VPOS="893" WIDTH="1" HEIGHT="57">
+          <String ID="s_e63_ort" CONTENT="Amt Horn" HPOS="965" VPOS="893" WIDTH="1" HEIGHT="57" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e63_gemeinde" HPOS="965" VPOS="893" WIDTH="1" HEIGHT="57">
+          <String ID="s_e63_gemeinde" CONTENT="Amt Horn" HPOS="965" VPOS="893" WIDTH="1" HEIGHT="57" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e63_hausnr" HPOS="965" VPOS="896" WIDTH="18" HEIGHT="43">
+          <String ID="s_e63_hausnr" CONTENT="28" HPOS="965" VPOS="896" WIDTH="18" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e63_nachname" HPOS="1019" VPOS="893" WIDTH="220" HEIGHT="54">
+          <String ID="s_e63_nachname" CONTENT="Stührenberg" HPOS="1019" VPOS="893" WIDTH="220" HEIGHT="54" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e63_vorname" HPOS="1252" VPOS="895" WIDTH="151" HEIGHT="57">
+          <String ID="s_e63_vorname" CONTENT="Wilhelm" HPOS="1252" VPOS="895" WIDTH="151" HEIGHT="57" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e63_beruf" HPOS="1418" VPOS="902" WIDTH="211" HEIGHT="53">
+          <String ID="s_e63_beruf" CONTENT="Ziegelmeister." HPOS="1418" VPOS="902" WIDTH="211" HEIGHT="53" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_64" HPOS="1021" VPOS="929" WIDTH="390" HEIGHT="57">
+        <TextLine ID="e64_ort" HPOS="1021" VPOS="929" WIDTH="1" HEIGHT="54">
+          <String ID="s_e64_ort" CONTENT="Amt Horn" HPOS="1021" VPOS="929" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e64_gemeinde" HPOS="1021" VPOS="929" WIDTH="1" HEIGHT="54">
+          <String ID="s_e64_gemeinde" CONTENT="Amt Horn" HPOS="1021" VPOS="929" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e64_hausnr" HPOS="1021" VPOS="929" WIDTH="1" HEIGHT="54">
+          <String ID="s_e64_hausnr" CONTENT="28" HPOS="1021" VPOS="929" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e64_nachname" HPOS="1021" VPOS="929" WIDTH="90" HEIGHT="54">
+          <String ID="s_e64_nachname" CONTENT="Puls" HPOS="1021" VPOS="929" WIDTH="90" HEIGHT="54" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e64_vorname" HPOS="1125" VPOS="932" WIDTH="150" HEIGHT="54">
+          <String ID="s_e64_vorname" CONTENT="Friedrich" HPOS="1125" VPOS="932" WIDTH="150" HEIGHT="54" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e64_beruf" HPOS="1294" VPOS="932" WIDTH="117" HEIGHT="54">
+          <String ID="s_e64_beruf" CONTENT="Ziegler." HPOS="1294" VPOS="932" WIDTH="117" HEIGHT="54" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_65" HPOS="962" VPOS="965" WIDTH="635" HEIGHT="56">
+        <TextLine ID="e65_ort" HPOS="962" VPOS="965" WIDTH="1" HEIGHT="49">
+          <String ID="s_e65_ort" CONTENT="Amt Horn" HPOS="962" VPOS="965" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e65_gemeinde" HPOS="962" VPOS="965" WIDTH="1" HEIGHT="49">
+          <String ID="s_e65_gemeinde" CONTENT="Amt Horn" HPOS="962" VPOS="965" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e65_hausnr" HPOS="962" VPOS="965" WIDTH="22" HEIGHT="44">
+          <String ID="s_e65_hausnr" CONTENT="29" HPOS="962" VPOS="965" WIDTH="22" HEIGHT="44" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e65_ortsteil" HPOS="1029" VPOS="965" WIDTH="98" HEIGHT="46">
+          <String ID="s_e65_ortsteil" CONTENT="Röhe" HPOS="1029" VPOS="965" WIDTH="98" HEIGHT="46" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e65_nachname" HPOS="1163" VPOS="966" WIDTH="134" HEIGHT="49">
+          <String ID="s_e65_nachname" CONTENT="Ahrens" HPOS="1163" VPOS="966" WIDTH="134" HEIGHT="49" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e65_vorname" HPOS="1309" VPOS="970" WIDTH="159" HEIGHT="48">
+          <String ID="s_e65_vorname" CONTENT="Friedrich" HPOS="1309" VPOS="970" WIDTH="159" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e65_beruf" HPOS="1480" VPOS="972" WIDTH="117" HEIGHT="49">
+          <String ID="s_e65_beruf" CONTENT="Ziegler." HPOS="1480" VPOS="972" WIDTH="117" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_66" HPOS="966" VPOS="1002" WIDTH="668" HEIGHT="59">
+        <TextLine ID="e66_ort" HPOS="966" VPOS="1002" WIDTH="1" HEIGHT="53">
+          <String ID="s_e66_ort" CONTENT="Amt Horn" HPOS="966" VPOS="1002" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e66_gemeinde" HPOS="966" VPOS="1002" WIDTH="1" HEIGHT="53">
+          <String ID="s_e66_gemeinde" CONTENT="Amt Horn" HPOS="966" VPOS="1002" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e66_hausnr" HPOS="966" VPOS="1002" WIDTH="18" HEIGHT="42">
+          <String ID="s_e66_hausnr" CONTENT="30" HPOS="966" VPOS="1002" WIDTH="18" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e66_nachname" HPOS="1022" VPOS="1005" WIDTH="111" HEIGHT="42">
+          <String ID="s_e66_nachname" CONTENT="Kroos" HPOS="1022" VPOS="1005" WIDTH="111" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e66_vorname" HPOS="1146" VPOS="1005" WIDTH="154" HEIGHT="47">
+          <String ID="s_e66_vorname" CONTENT="Karoline" HPOS="1146" VPOS="1005" WIDTH="154" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e66_beruf" HPOS="1315" VPOS="1008" WIDTH="319" HEIGHT="53">
+          <String ID="s_e66_beruf" CONTENT="Wwe., Landwirthin." HPOS="1315" VPOS="1008" WIDTH="319" HEIGHT="53" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_67" HPOS="964" VPOS="1039" WIDTH="634" HEIGHT="58">
+        <TextLine ID="e67_ort" HPOS="964" VPOS="1039" WIDTH="1" HEIGHT="51">
+          <String ID="s_e67_ort" CONTENT="Amt Horn" HPOS="964" VPOS="1039" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e67_gemeinde" HPOS="964" VPOS="1039" WIDTH="1" HEIGHT="51">
+          <String ID="s_e67_gemeinde" CONTENT="Amt Horn" HPOS="964" VPOS="1039" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e67_hausnr" HPOS="964" VPOS="1041" WIDTH="26" HEIGHT="45">
+          <String ID="s_e67_hausnr" CONTENT="31" HPOS="964" VPOS="1041" WIDTH="26" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e67_ortsteil" HPOS="1027" VPOS="1039" WIDTH="102" HEIGHT="49">
+          <String ID="s_e67_ortsteil" CONTENT="Röhe" HPOS="1027" VPOS="1039" WIDTH="102" HEIGHT="49" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e67_nachname" HPOS="1159" VPOS="1041" WIDTH="146" HEIGHT="51">
+          <String ID="s_e67_nachname" CONTENT="Gehring" HPOS="1159" VPOS="1041" WIDTH="146" HEIGHT="51" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e67_vorname" HPOS="1316" VPOS="1044" WIDTH="156" HEIGHT="51">
+          <String ID="s_e67_vorname" CONTENT="Wilhelm" HPOS="1316" VPOS="1044" WIDTH="156" HEIGHT="51" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e67_beruf" HPOS="1482" VPOS="1046" WIDTH="116" HEIGHT="51">
+          <String ID="s_e67_beruf" CONTENT="Ziegler." HPOS="1482" VPOS="1046" WIDTH="116" HEIGHT="51" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_68" HPOS="1020" VPOS="1074" WIDTH="605" HEIGHT="55">
+        <TextLine ID="e68_ort" HPOS="1020" VPOS="1074" WIDTH="1" HEIGHT="46">
+          <String ID="s_e68_ort" CONTENT="Amt Horn" HPOS="1020" VPOS="1074" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e68_gemeinde" HPOS="1020" VPOS="1074" WIDTH="1" HEIGHT="46">
+          <String ID="s_e68_gemeinde" CONTENT="Amt Horn" HPOS="1020" VPOS="1074" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e68_hausnr" HPOS="1020" VPOS="1074" WIDTH="1" HEIGHT="46">
+          <String ID="s_e68_hausnr" CONTENT="31" HPOS="1020" VPOS="1074" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e68_ortsteil" HPOS="1020" VPOS="1074" WIDTH="1" HEIGHT="46">
+          <String ID="s_e68_ortsteil" CONTENT="Röhe" HPOS="1020" VPOS="1074" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e68_nachname" HPOS="1020" VPOS="1074" WIDTH="144" HEIGHT="46">
+          <String ID="s_e68_nachname" CONTENT="Gehring" HPOS="1020" VPOS="1074" WIDTH="144" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e68_vorname" HPOS="1178" VPOS="1084" WIDTH="110" HEIGHT="39">
+          <String ID="s_e68_vorname" CONTENT="Louise" HPOS="1178" VPOS="1084" WIDTH="110" HEIGHT="39" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e68_beruf" HPOS="1301" VPOS="1085" WIDTH="324" HEIGHT="44">
+          <String ID="s_e68_beruf" CONTENT="Wwe., Leibzüchterin." HPOS="1301" VPOS="1085" WIDTH="324" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_69" HPOS="967" VPOS="1114" WIDTH="535" HEIGHT="56">
+        <TextLine ID="e69_ort" HPOS="967" VPOS="1114" WIDTH="1" HEIGHT="48">
+          <String ID="s_e69_ort" CONTENT="Amt Horn" HPOS="967" VPOS="1114" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e69_gemeinde" HPOS="967" VPOS="1114" WIDTH="1" HEIGHT="48">
+          <String ID="s_e69_gemeinde" CONTENT="Amt Horn" HPOS="967" VPOS="1114" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e69_hausnr" HPOS="967" VPOS="1114" WIDTH="16" HEIGHT="46">
+          <String ID="s_e69_hausnr" CONTENT="32" HPOS="967" VPOS="1114" WIDTH="16" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e69_nachname" HPOS="1018" VPOS="1116" WIDTH="92" HEIGHT="45">
+          <String ID="s_e69_nachname" CONTENT="Merk" HPOS="1018" VPOS="1116" WIDTH="92" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e69_vorname" HPOS="1122" VPOS="1118" WIDTH="152" HEIGHT="43">
+          <String ID="s_e69_vorname" CONTENT="Friedrich" HPOS="1122" VPOS="1118" WIDTH="152" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e69_beruf" HPOS="1288" VPOS="1122" WIDTH="214" HEIGHT="48">
+          <String ID="s_e69_beruf" CONTENT="Ziegelmeister." HPOS="1288" VPOS="1122" WIDTH="214" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_70" HPOS="1018" VPOS="1148" WIDTH="648" HEIGHT="64">
+        <TextLine ID="e70_ort" HPOS="1018" VPOS="1148" WIDTH="1" HEIGHT="56">
+          <String ID="s_e70_ort" CONTENT="Amt Horn" HPOS="1018" VPOS="1148" WIDTH="1" HEIGHT="56" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e70_gemeinde" HPOS="1018" VPOS="1148" WIDTH="1" HEIGHT="56">
+          <String ID="s_e70_gemeinde" CONTENT="Amt Horn" HPOS="1018" VPOS="1148" WIDTH="1" HEIGHT="56" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e70_hausnr" HPOS="1018" VPOS="1148" WIDTH="1" HEIGHT="56">
+          <String ID="s_e70_hausnr" CONTENT="32" HPOS="1018" VPOS="1148" WIDTH="1" HEIGHT="56" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e70_nachname" HPOS="1018" VPOS="1148" WIDTH="98" HEIGHT="52">
+          <String ID="s_e70_nachname" CONTENT="Merk" HPOS="1018" VPOS="1148" WIDTH="98" HEIGHT="52" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e70_vorname" HPOS="1130" VPOS="1151" WIDTH="198" HEIGHT="54">
+          <String ID="s_e70_vorname" CONTENT="Wilhelmine" HPOS="1130" VPOS="1151" WIDTH="198" HEIGHT="54" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e70_beruf" HPOS="1345" VPOS="1156" WIDTH="321" HEIGHT="56">
+          <String ID="s_e70_beruf" CONTENT="Wwe., Leibzüchterin." HPOS="1345" VPOS="1156" WIDTH="321" HEIGHT="56" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_71" HPOS="966" VPOS="1185" WIDTH="509" HEIGHT="54">
+        <TextLine ID="e71_ort" HPOS="966" VPOS="1185" WIDTH="1" HEIGHT="50">
+          <String ID="s_e71_ort" CONTENT="Amt Horn" HPOS="966" VPOS="1185" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e71_gemeinde" HPOS="966" VPOS="1185" WIDTH="1" HEIGHT="50">
+          <String ID="s_e71_gemeinde" CONTENT="Amt Horn" HPOS="966" VPOS="1185" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e71_hausnr" HPOS="966" VPOS="1187" WIDTH="18" HEIGHT="42">
+          <String ID="s_e71_hausnr" CONTENT="33" HPOS="966" VPOS="1187" WIDTH="18" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e71_nachname" HPOS="1018" VPOS="1185" WIDTH="173" HEIGHT="49">
+          <String ID="s_e71_nachname" CONTENT="Hollmann" HPOS="1018" VPOS="1185" WIDTH="173" HEIGHT="49" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e71_vorname" HPOS="1203" VPOS="1189" WIDTH="141" HEIGHT="48">
+          <String ID="s_e71_vorname" CONTENT="Heinrich" HPOS="1203" VPOS="1189" WIDTH="141" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e71_beruf" HPOS="1360" VPOS="1189" WIDTH="115" HEIGHT="50">
+          <String ID="s_e71_beruf" CONTENT="Ziegler." HPOS="1360" VPOS="1189" WIDTH="115" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_72" HPOS="1019" VPOS="1226" WIDTH="346" HEIGHT="49">
+        <TextLine ID="e72_ort" HPOS="1019" VPOS="1226" WIDTH="1" HEIGHT="46">
+          <String ID="s_e72_ort" CONTENT="Amt Horn" HPOS="1019" VPOS="1226" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e72_gemeinde" HPOS="1019" VPOS="1226" WIDTH="1" HEIGHT="46">
+          <String ID="s_e72_gemeinde" CONTENT="Amt Horn" HPOS="1019" VPOS="1226" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e72_hausnr" HPOS="1019" VPOS="1226" WIDTH="1" HEIGHT="46">
+          <String ID="s_e72_hausnr" CONTENT="33" HPOS="1019" VPOS="1226" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e72_nachname" HPOS="1019" VPOS="1226" WIDTH="91" HEIGHT="45">
+          <String ID="s_e72_nachname" CONTENT="Pape" HPOS="1019" VPOS="1226" WIDTH="91" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e72_vorname" HPOS="1125" VPOS="1229" WIDTH="118" HEIGHT="46">
+          <String ID="s_e72_vorname" CONTENT="August" HPOS="1125" VPOS="1229" WIDTH="118" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e72_beruf" HPOS="1252" VPOS="1231" WIDTH="113" HEIGHT="42">
+          <String ID="s_e72_beruf" CONTENT="Knecht." HPOS="1252" VPOS="1231" WIDTH="113" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_73" HPOS="1017" VPOS="1260" WIDTH="437" HEIGHT="47">
+        <TextLine ID="e73_ort" HPOS="1017" VPOS="1260" WIDTH="1" HEIGHT="45">
+          <String ID="s_e73_ort" CONTENT="Amt Horn" HPOS="1017" VPOS="1260" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e73_gemeinde" HPOS="1017" VPOS="1260" WIDTH="1" HEIGHT="45">
+          <String ID="s_e73_gemeinde" CONTENT="Amt Horn" HPOS="1017" VPOS="1260" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e73_hausnr" HPOS="1017" VPOS="1260" WIDTH="1" HEIGHT="45">
+          <String ID="s_e73_hausnr" CONTENT="33" HPOS="1017" VPOS="1260" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e73_nachname" HPOS="1017" VPOS="1260" WIDTH="188" HEIGHT="44">
+          <String ID="s_e73_nachname" CONTENT="Wehrmann" HPOS="1017" VPOS="1260" WIDTH="188" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e73_vorname" HPOS="1218" VPOS="1261" WIDTH="85" HEIGHT="45">
+          <String ID="s_e73_vorname" CONTENT="Lina" HPOS="1218" VPOS="1261" WIDTH="85" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e73_beruf" HPOS="1314" VPOS="1262" WIDTH="140" HEIGHT="45">
+          <String ID="s_e73_beruf" CONTENT="Näherin." HPOS="1314" VPOS="1262" WIDTH="140" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_74" HPOS="963" VPOS="1291" WIDTH="704" HEIGHT="65">
+        <TextLine ID="e74_ort" HPOS="963" VPOS="1291" WIDTH="1" HEIGHT="57">
+          <String ID="s_e74_ort" CONTENT="Amt Horn" HPOS="963" VPOS="1291" WIDTH="1" HEIGHT="57" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e74_gemeinde" HPOS="963" VPOS="1291" WIDTH="1" HEIGHT="57">
+          <String ID="s_e74_gemeinde" CONTENT="Amt Horn" HPOS="963" VPOS="1291" WIDTH="1" HEIGHT="57" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e74_hausnr" HPOS="963" VPOS="1291" WIDTH="22" HEIGHT="48">
+          <String ID="s_e74_hausnr" CONTENT="34" HPOS="963" VPOS="1291" WIDTH="22" HEIGHT="48" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e74_ortsteil" HPOS="1023" VPOS="1293" WIDTH="142" HEIGHT="51">
+          <String ID="s_e74_ortsteil" CONTENT="Döhren" HPOS="1023" VPOS="1293" WIDTH="142" HEIGHT="51" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e74_nachname" HPOS="1188" VPOS="1297" WIDTH="109" HEIGHT="50">
+          <String ID="s_e74_nachname" CONTENT="Sobbe" HPOS="1188" VPOS="1297" WIDTH="109" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e74_vorname" HPOS="1310" VPOS="1299" WIDTH="98" HEIGHT="48">
+          <String ID="s_e74_vorname" CONTENT="Wilh." HPOS="1310" VPOS="1299" WIDTH="98" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e74_beruf" HPOS="1422" VPOS="1299" WIDTH="245" HEIGHT="57">
+          <String ID="s_e74_beruf" CONTENT="Jnvalidenrentn." HPOS="1422" VPOS="1299" WIDTH="245" HEIGHT="57" WC="0.40" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_75" HPOS="962" VPOS="1329" WIDTH="644" HEIGHT="63">
+        <TextLine ID="e75_ort" HPOS="962" VPOS="1329" WIDTH="1" HEIGHT="51">
+          <String ID="s_e75_ort" CONTENT="Amt Horn" HPOS="962" VPOS="1329" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e75_gemeinde" HPOS="962" VPOS="1329" WIDTH="1" HEIGHT="51">
+          <String ID="s_e75_gemeinde" CONTENT="Amt Horn" HPOS="962" VPOS="1329" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e75_hausnr" HPOS="962" VPOS="1329" WIDTH="22" HEIGHT="46">
+          <String ID="s_e75_hausnr" CONTENT="35" HPOS="962" VPOS="1329" WIDTH="22" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e75_ortsteil" HPOS="1026" VPOS="1331" WIDTH="98" HEIGHT="50">
+          <String ID="s_e75_ortsteil" CONTENT="Röhe" HPOS="1026" VPOS="1331" WIDTH="98" HEIGHT="50" WC="0.90" TAGREFS="SP_ortsteil" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e75_nachname" HPOS="1162" VPOS="1333" WIDTH="198" HEIGHT="51">
+          <String ID="s_e75_nachname" CONTENT="Linnemann" HPOS="1162" VPOS="1333" WIDTH="198" HEIGHT="51" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e75_vorname" HPOS="1374" VPOS="1338" WIDTH="105" HEIGHT="49">
+          <String ID="s_e75_vorname" CONTENT="Wilh." HPOS="1374" VPOS="1338" WIDTH="105" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e75_beruf" HPOS="1496" VPOS="1341" WIDTH="110" HEIGHT="51">
+          <String ID="s_e75_beruf" CONTENT="Ziegler." HPOS="1496" VPOS="1341" WIDTH="110" HEIGHT="51" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_76" HPOS="964" VPOS="1372" WIDTH="500" HEIGHT="46">
+        <TextLine ID="e76_ort" HPOS="964" VPOS="1372" WIDTH="1" HEIGHT="42">
+          <String ID="s_e76_ort" CONTENT="Amt Horn" HPOS="964" VPOS="1372" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e76_gemeinde" HPOS="964" VPOS="1372" WIDTH="1" HEIGHT="42">
+          <String ID="s_e76_gemeinde" CONTENT="Amt Horn" HPOS="964" VPOS="1372" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e76_hausnr" HPOS="964" VPOS="1372" WIDTH="20" HEIGHT="40">
+          <String ID="s_e76_hausnr" CONTENT="36" HPOS="964" VPOS="1372" WIDTH="20" HEIGHT="40" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e76_nachname" HPOS="1018" VPOS="1373" WIDTH="164" HEIGHT="42">
+          <String ID="s_e76_nachname" CONTENT="Tintelnot" HPOS="1018" VPOS="1373" WIDTH="164" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e76_vorname" HPOS="1193" VPOS="1377" WIDTH="142" HEIGHT="40">
+          <String ID="s_e76_vorname" CONTENT="Heinrich" HPOS="1193" VPOS="1377" WIDTH="142" HEIGHT="40" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e76_beruf" HPOS="1348" VPOS="1379" WIDTH="116" HEIGHT="39">
+          <String ID="s_e76_beruf" CONTENT="Ziegler." HPOS="1348" VPOS="1379" WIDTH="116" HEIGHT="39" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_77" HPOS="1015" VPOS="1405" WIDTH="475" HEIGHT="50">
+        <TextLine ID="e77_ort" HPOS="1015" VPOS="1405" WIDTH="1" HEIGHT="46">
+          <String ID="s_e77_ort" CONTENT="Amt Horn" HPOS="1015" VPOS="1405" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e77_gemeinde" HPOS="1015" VPOS="1405" WIDTH="1" HEIGHT="46">
+          <String ID="s_e77_gemeinde" CONTENT="Amt Horn" HPOS="1015" VPOS="1405" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e77_hausnr" HPOS="1015" VPOS="1405" WIDTH="1" HEIGHT="46">
+          <String ID="s_e77_hausnr" CONTENT="36" HPOS="1015" VPOS="1405" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e77_nachname" HPOS="1015" VPOS="1405" WIDTH="199" HEIGHT="45">
+          <String ID="s_e77_nachname" CONTENT="Linnemöller" HPOS="1015" VPOS="1405" WIDTH="199" HEIGHT="45" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e77_vorname" HPOS="1229" VPOS="1407" WIDTH="145" HEIGHT="46">
+          <String ID="s_e77_vorname" CONTENT="Wilhelm" HPOS="1229" VPOS="1407" WIDTH="145" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e77_beruf" HPOS="1385" VPOS="1409" WIDTH="105" HEIGHT="46">
+          <String ID="s_e77_beruf" CONTENT="Knecht." HPOS="1385" VPOS="1409" WIDTH="105" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_78" HPOS="962" VPOS="1445" WIDTH="515" HEIGHT="46">
+        <TextLine ID="e78_ort" HPOS="962" VPOS="1445" WIDTH="1" HEIGHT="40">
+          <String ID="s_e78_ort" CONTENT="Amt Horn" HPOS="962" VPOS="1445" WIDTH="1" HEIGHT="40" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e78_gemeinde" HPOS="962" VPOS="1445" WIDTH="1" HEIGHT="40">
+          <String ID="s_e78_gemeinde" CONTENT="Amt Horn" HPOS="962" VPOS="1445" WIDTH="1" HEIGHT="40" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e78_hausnr" HPOS="962" VPOS="1445" WIDTH="22" HEIGHT="38">
+          <String ID="s_e78_hausnr" CONTENT="37" HPOS="962" VPOS="1445" WIDTH="22" HEIGHT="38" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e78_nachname" HPOS="1017" VPOS="1446" WIDTH="110" HEIGHT="39">
+          <String ID="s_e78_nachname" CONTENT="Kroos" HPOS="1017" VPOS="1446" WIDTH="110" HEIGHT="39" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e78_vorname" HPOS="1137" VPOS="1449" WIDTH="156" HEIGHT="39">
+          <String ID="s_e78_vorname" CONTENT="Friedrich" HPOS="1137" VPOS="1449" WIDTH="156" HEIGHT="39" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e78_beruf" HPOS="1305" VPOS="1451" WIDTH="172" HEIGHT="40">
+          <String ID="s_e78_beruf" CONTENT="Landwirth." HPOS="1305" VPOS="1451" WIDTH="172" HEIGHT="40" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_79" HPOS="963" VPOS="1476" WIDTH="611" HEIGHT="60">
+        <TextLine ID="e79_ort" HPOS="963" VPOS="1476" WIDTH="1" HEIGHT="53">
+          <String ID="s_e79_ort" CONTENT="Amt Horn" HPOS="963" VPOS="1476" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e79_gemeinde" HPOS="963" VPOS="1476" WIDTH="1" HEIGHT="53">
+          <String ID="s_e79_gemeinde" CONTENT="Amt Horn" HPOS="963" VPOS="1476" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e79_hausnr" HPOS="963" VPOS="1479" WIDTH="21" HEIGHT="42">
+          <String ID="s_e79_hausnr" CONTENT="38" HPOS="963" VPOS="1479" WIDTH="21" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e79_nachname" HPOS="1020" VPOS="1476" WIDTH="179" HEIGHT="51">
+          <String ID="s_e79_nachname" CONTENT="Schnittger" HPOS="1020" VPOS="1476" WIDTH="179" HEIGHT="51" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e79_vorname" HPOS="1212" VPOS="1480" WIDTH="146" HEIGHT="50">
+          <String ID="s_e79_vorname" CONTENT="Heinrich" HPOS="1212" VPOS="1480" WIDTH="146" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e79_beruf" HPOS="1369" VPOS="1483" WIDTH="205" HEIGHT="53">
+          <String ID="s_e79_beruf" CONTENT="Ziegelmeister." HPOS="1369" VPOS="1483" WIDTH="205" HEIGHT="53" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_80" HPOS="1017" VPOS="1518" WIDTH="529" HEIGHT="49">
+        <TextLine ID="e80_ort" HPOS="1017" VPOS="1518" WIDTH="1" HEIGHT="42">
+          <String ID="s_e80_ort" CONTENT="Amt Horn" HPOS="1017" VPOS="1518" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e80_gemeinde" HPOS="1017" VPOS="1518" WIDTH="1" HEIGHT="42">
+          <String ID="s_e80_gemeinde" CONTENT="Amt Horn" HPOS="1017" VPOS="1518" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e80_hausnr" HPOS="1017" VPOS="1518" WIDTH="1" HEIGHT="42">
+          <String ID="s_e80_hausnr" CONTENT="38" HPOS="1017" VPOS="1518" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e80_nachname" HPOS="1017" VPOS="1518" WIDTH="93" HEIGHT="42">
+          <String ID="s_e80_nachname" CONTENT="Puls" HPOS="1017" VPOS="1518" WIDTH="93" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e80_vorname" HPOS="1122" VPOS="1521" WIDTH="194" HEIGHT="42">
+          <String ID="s_e80_vorname" CONTENT="Wilhelmine" HPOS="1122" VPOS="1521" WIDTH="194" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e80_beruf" HPOS="1330" VPOS="1525" WIDTH="216" HEIGHT="42">
+          <String ID="s_e80_beruf" CONTENT="Tagelöhnerin." HPOS="1330" VPOS="1525" WIDTH="216" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_81" HPOS="1018" VPOS="1557" WIDTH="418" HEIGHT="44">
+        <TextLine ID="e81_ort" HPOS="1018" VPOS="1557" WIDTH="1" HEIGHT="41">
+          <String ID="s_e81_ort" CONTENT="Amt Horn" HPOS="1018" VPOS="1557" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e81_gemeinde" HPOS="1018" VPOS="1557" WIDTH="1" HEIGHT="41">
+          <String ID="s_e81_gemeinde" CONTENT="Amt Horn" HPOS="1018" VPOS="1557" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e81_hausnr" HPOS="1018" VPOS="1557" WIDTH="1" HEIGHT="41">
+          <String ID="s_e81_hausnr" CONTENT="38" HPOS="1018" VPOS="1557" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e81_nachname" HPOS="1018" VPOS="1557" WIDTH="126" HEIGHT="40">
+          <String ID="s_e81_nachname" CONTENT="Helweg" HPOS="1018" VPOS="1557" WIDTH="126" HEIGHT="40" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e81_vorname" HPOS="1154" VPOS="1558" WIDTH="153" HEIGHT="41">
+          <String ID="s_e81_vorname" CONTENT="Friedrich" HPOS="1154" VPOS="1558" WIDTH="153" HEIGHT="41" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e81_beruf" HPOS="1320" VPOS="1561" WIDTH="116" HEIGHT="40">
+          <String ID="s_e81_beruf" CONTENT="Ziegler." HPOS="1320" VPOS="1561" WIDTH="116" HEIGHT="40" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_82" HPOS="962" VPOS="1587" WIDTH="464" HEIGHT="52">
+        <TextLine ID="e82_ort" HPOS="962" VPOS="1587" WIDTH="1" HEIGHT="49">
+          <String ID="s_e82_ort" CONTENT="Amt Horn" HPOS="962" VPOS="1587" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e82_gemeinde" HPOS="962" VPOS="1587" WIDTH="1" HEIGHT="49">
+          <String ID="s_e82_gemeinde" CONTENT="Amt Horn" HPOS="962" VPOS="1587" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e82_hausnr" HPOS="962" VPOS="1587" WIDTH="22" HEIGHT="49">
+          <String ID="s_e82_hausnr" CONTENT="39" HPOS="962" VPOS="1587" WIDTH="22" HEIGHT="49" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e82_nachname" HPOS="1018" VPOS="1589" WIDTH="122" HEIGHT="46">
+          <String ID="s_e82_nachname" CONTENT="Hinder" HPOS="1018" VPOS="1589" WIDTH="122" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e82_vorname" HPOS="1153" VPOS="1597" WIDTH="150" HEIGHT="42">
+          <String ID="s_e82_vorname" CONTENT="Friedrich" HPOS="1153" VPOS="1597" WIDTH="150" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e82_beruf" HPOS="1316" VPOS="1597" WIDTH="110" HEIGHT="40">
+          <String ID="s_e82_beruf" CONTENT="Knecht." HPOS="1316" VPOS="1597" WIDTH="110" HEIGHT="40" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_83" HPOS="1018" VPOS="1625" WIDTH="411" HEIGHT="48">
+        <TextLine ID="e83_ort" HPOS="1018" VPOS="1625" WIDTH="1" HEIGHT="46">
+          <String ID="s_e83_ort" CONTENT="Amt Horn" HPOS="1018" VPOS="1625" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e83_gemeinde" HPOS="1018" VPOS="1625" WIDTH="1" HEIGHT="46">
+          <String ID="s_e83_gemeinde" CONTENT="Amt Horn" HPOS="1018" VPOS="1625" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e83_hausnr" HPOS="1018" VPOS="1625" WIDTH="1" HEIGHT="46">
+          <String ID="s_e83_hausnr" CONTENT="39" HPOS="1018" VPOS="1625" WIDTH="1" HEIGHT="46" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e83_nachname" HPOS="1018" VPOS="1625" WIDTH="118" HEIGHT="45">
+          <String ID="s_e83_nachname" CONTENT="Hinder" HPOS="1018" VPOS="1625" WIDTH="118" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e83_vorname" HPOS="1148" VPOS="1626" WIDTH="150" HEIGHT="46">
+          <String ID="s_e83_vorname" CONTENT="Wilhelm" HPOS="1148" VPOS="1626" WIDTH="150" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e83_beruf" HPOS="1310" VPOS="1629" WIDTH="119" HEIGHT="44">
+          <String ID="s_e83_beruf" CONTENT="Ziegler." HPOS="1310" VPOS="1629" WIDTH="119" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_84" HPOS="1016" VPOS="1661" WIDTH="428" HEIGHT="48">
+        <TextLine ID="e84_ort" HPOS="1016" VPOS="1661" WIDTH="1" HEIGHT="46">
+          <String ID="s_e84_ort" CONTENT="Amt Horn" HPOS="1016" VPOS="1661" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e84_gemeinde" HPOS="1016" VPOS="1661" WIDTH="1" HEIGHT="46">
+          <String ID="s_e84_gemeinde" CONTENT="Amt Horn" HPOS="1016" VPOS="1661" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e84_hausnr" HPOS="1016" VPOS="1661" WIDTH="1" HEIGHT="46">
+          <String ID="s_e84_hausnr" CONTENT="39" HPOS="1016" VPOS="1661" WIDTH="1" HEIGHT="46" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e84_nachname" HPOS="1016" VPOS="1661" WIDTH="135" HEIGHT="44">
+          <String ID="s_e84_nachname" CONTENT="Wieneke" HPOS="1016" VPOS="1661" WIDTH="135" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e84_vorname" HPOS="1166" VPOS="1662" WIDTH="147" HEIGHT="45">
+          <String ID="s_e84_vorname" CONTENT="Wilhelm" HPOS="1166" VPOS="1662" WIDTH="147" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e84_beruf" HPOS="1329" VPOS="1663" WIDTH="115" HEIGHT="46">
+          <String ID="s_e84_beruf" CONTENT="Ziegler." HPOS="1329" VPOS="1663" WIDTH="115" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_85" HPOS="961" VPOS="1697" WIDTH="610" HEIGHT="51">
+        <TextLine ID="e85_ort" HPOS="961" VPOS="1697" WIDTH="1" HEIGHT="47">
+          <String ID="s_e85_ort" CONTENT="Amt Horn" HPOS="961" VPOS="1697" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e85_gemeinde" HPOS="961" VPOS="1697" WIDTH="1" HEIGHT="47">
+          <String ID="s_e85_gemeinde" CONTENT="Amt Horn" HPOS="961" VPOS="1697" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e85_hausnr" HPOS="961" VPOS="1700" WIDTH="18" HEIGHT="41">
+          <String ID="s_e85_hausnr" CONTENT="40" HPOS="961" VPOS="1700" WIDTH="18" HEIGHT="41" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e85_nachname" HPOS="1013" VPOS="1697" WIDTH="116" HEIGHT="45">
+          <String ID="s_e85_nachname" CONTENT="Rissiek" HPOS="1013" VPOS="1697" WIDTH="116" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e85_vorname" HPOS="1142" VPOS="1697" WIDTH="148" HEIGHT="47">
+          <String ID="s_e85_vorname" CONTENT="Wilhelm" HPOS="1142" VPOS="1697" WIDTH="148" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e85_beruf" HPOS="1301" VPOS="1701" WIDTH="270" HEIGHT="47">
+          <String ID="s_e85_beruf" CONTENT="Schneidermeister." HPOS="1301" VPOS="1701" WIDTH="270" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_86" HPOS="1014" VPOS="1740" WIDTH="466" HEIGHT="43">
+        <TextLine ID="e86_ort" HPOS="1014" VPOS="1740" WIDTH="1" HEIGHT="42">
+          <String ID="s_e86_ort" CONTENT="Amt Horn" HPOS="1014" VPOS="1740" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e86_gemeinde" HPOS="1014" VPOS="1740" WIDTH="1" HEIGHT="42">
+          <String ID="s_e86_gemeinde" CONTENT="Amt Horn" HPOS="1014" VPOS="1740" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e86_hausnr" HPOS="1014" VPOS="1740" WIDTH="1" HEIGHT="42">
+          <String ID="s_e86_hausnr" CONTENT="40" HPOS="1014" VPOS="1740" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e86_nachname" HPOS="1014" VPOS="1740" WIDTH="114" HEIGHT="42">
+          <String ID="s_e86_nachname" CONTENT="Rissiek" HPOS="1014" VPOS="1740" WIDTH="114" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e86_vorname" HPOS="1142" VPOS="1741" WIDTH="147" HEIGHT="41">
+          <String ID="s_e86_vorname" CONTENT="Wilhelm" HPOS="1142" VPOS="1741" WIDTH="147" HEIGHT="41" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e86_beruf" HPOS="1303" VPOS="1743" WIDTH="177" HEIGHT="40">
+          <String ID="s_e86_beruf" CONTENT="Leibzüchter." HPOS="1303" VPOS="1743" WIDTH="177" HEIGHT="40" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_87" HPOS="960" VPOS="1776" WIDTH="707" HEIGHT="46">
+        <TextLine ID="e87_ort" HPOS="960" VPOS="1776" WIDTH="1" HEIGHT="42">
+          <String ID="s_e87_ort" CONTENT="Amt Horn" HPOS="960" VPOS="1776" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e87_gemeinde" HPOS="960" VPOS="1776" WIDTH="1" HEIGHT="42">
+          <String ID="s_e87_gemeinde" CONTENT="Amt Horn" HPOS="960" VPOS="1776" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e87_hausnr" HPOS="960" VPOS="1776" WIDTH="22" HEIGHT="39">
+          <String ID="s_e87_hausnr" CONTENT="41" HPOS="960" VPOS="1776" WIDTH="22" HEIGHT="39" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e87_nachname" HPOS="1014" VPOS="1777" WIDTH="112" HEIGHT="40">
+          <String ID="s_e87_nachname" CONTENT="Kroos" HPOS="1014" VPOS="1777" WIDTH="112" HEIGHT="40" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e87_vorname" HPOS="1139" VPOS="1778" WIDTH="152" HEIGHT="40">
+          <String ID="s_e87_vorname" CONTENT="Wilhelm" HPOS="1139" VPOS="1778" WIDTH="152" HEIGHT="40" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e87_beruf" HPOS="1304" VPOS="1780" WIDTH="363" HEIGHT="42">
+          <String ID="s_e87_beruf" CONTENT="Gastwirth, Kaufmann." HPOS="1304" VPOS="1780" WIDTH="363" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_88" HPOS="962" VPOS="1805" WIDTH="533" HEIGHT="59">
+        <TextLine ID="e88_ort" HPOS="962" VPOS="1805" WIDTH="1" HEIGHT="54">
+          <String ID="s_e88_ort" CONTENT="Amt Horn" HPOS="962" VPOS="1805" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e88_gemeinde" HPOS="962" VPOS="1805" WIDTH="1" HEIGHT="54">
+          <String ID="s_e88_gemeinde" CONTENT="Amt Horn" HPOS="962" VPOS="1805" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e88_hausnr" HPOS="962" VPOS="1805" WIDTH="18" HEIGHT="46">
+          <String ID="s_e88_hausnr" CONTENT="42" HPOS="962" VPOS="1805" WIDTH="18" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e88_nachname" HPOS="1014" VPOS="1806" WIDTH="90" HEIGHT="49">
+          <String ID="s_e88_nachname" CONTENT="Topp" HPOS="1014" VPOS="1806" WIDTH="90" HEIGHT="49" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e88_vorname" HPOS="1118" VPOS="1810" WIDTH="118" HEIGHT="47">
+          <String ID="s_e88_vorname" CONTENT="August" HPOS="1118" VPOS="1810" WIDTH="118" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e88_beruf" HPOS="1253" VPOS="1810" WIDTH="242" HEIGHT="54">
+          <String ID="s_e88_beruf" CONTENT="Zimmermeister." HPOS="1253" VPOS="1810" WIDTH="242" HEIGHT="54" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_89" HPOS="1014" VPOS="1847" WIDTH="486" HEIGHT="47">
+        <TextLine ID="e89_ort" HPOS="1014" VPOS="1847" WIDTH="1" HEIGHT="42">
+          <String ID="s_e89_ort" CONTENT="Amt Horn" HPOS="1014" VPOS="1847" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e89_gemeinde" HPOS="1014" VPOS="1847" WIDTH="1" HEIGHT="42">
+          <String ID="s_e89_gemeinde" CONTENT="Amt Horn" HPOS="1014" VPOS="1847" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e89_hausnr" HPOS="1014" VPOS="1847" WIDTH="1" HEIGHT="42">
+          <String ID="s_e89_hausnr" CONTENT="42" HPOS="1014" VPOS="1847" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e89_nachname" HPOS="1014" VPOS="1847" WIDTH="108" HEIGHT="42">
+          <String ID="s_e89_nachname" CONTENT="Beine" HPOS="1014" VPOS="1847" WIDTH="108" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e89_vorname" HPOS="1133" VPOS="1849" WIDTH="144" HEIGHT="42">
+          <String ID="s_e89_vorname" CONTENT="Heinrich" HPOS="1133" VPOS="1849" WIDTH="144" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e89_beruf" HPOS="1291" VPOS="1853" WIDTH="209" HEIGHT="41">
+          <String ID="s_e89_beruf" CONTENT="Ziegelmeister." HPOS="1291" VPOS="1853" WIDTH="209" HEIGHT="41" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_90" HPOS="1013" VPOS="1882" WIDTH="425" HEIGHT="48">
+        <TextLine ID="e90_ort" HPOS="1013" VPOS="1882" WIDTH="1" HEIGHT="46">
+          <String ID="s_e90_ort" CONTENT="Amt Horn" HPOS="1013" VPOS="1882" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e90_gemeinde" HPOS="1013" VPOS="1882" WIDTH="1" HEIGHT="46">
+          <String ID="s_e90_gemeinde" CONTENT="Amt Horn" HPOS="1013" VPOS="1882" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e90_hausnr" HPOS="1013" VPOS="1882" WIDTH="1" HEIGHT="46">
+          <String ID="s_e90_hausnr" CONTENT="42" HPOS="1013" VPOS="1882" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e90_nachname" HPOS="1013" VPOS="1883" WIDTH="120" HEIGHT="44">
+          <String ID="s_e90_nachname" CONTENT="Hinder" HPOS="1013" VPOS="1883" WIDTH="120" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e90_vorname" HPOS="1148" VPOS="1882" WIDTH="111" HEIGHT="46">
+          <String ID="s_e90_vorname" CONTENT="Louise" HPOS="1148" VPOS="1882" WIDTH="111" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e90_beruf" HPOS="1271" VPOS="1885" WIDTH="167" HEIGHT="45">
+          <String ID="s_e90_beruf" CONTENT="Rentnerin." HPOS="1271" VPOS="1885" WIDTH="167" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_91" HPOS="958" VPOS="1917" WIDTH="449" HEIGHT="54">
+        <TextLine ID="e91_ort" HPOS="958" VPOS="1917" WIDTH="1" HEIGHT="52">
+          <String ID="s_e91_ort" CONTENT="Amt Horn" HPOS="958" VPOS="1917" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e91_gemeinde" HPOS="958" VPOS="1917" WIDTH="1" HEIGHT="52">
+          <String ID="s_e91_gemeinde" CONTENT="Amt Horn" HPOS="958" VPOS="1917" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e91_hausnr" HPOS="958" VPOS="1921" WIDTH="20" HEIGHT="46">
+          <String ID="s_e91_hausnr" CONTENT="44" HPOS="958" VPOS="1921" WIDTH="20" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e91_nachname" HPOS="1012" VPOS="1919" WIDTH="102" HEIGHT="46">
+          <String ID="s_e91_nachname" CONTENT="Klare" HPOS="1012" VPOS="1919" WIDTH="102" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e91_vorname" HPOS="1129" VPOS="1917" WIDTH="146" HEIGHT="51">
+          <String ID="s_e91_vorname" CONTENT="Wilhelm" HPOS="1129" VPOS="1917" WIDTH="146" HEIGHT="51" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e91_beruf" HPOS="1289" VPOS="1919" WIDTH="118" HEIGHT="52">
+          <String ID="s_e91_beruf" CONTENT="Ziegler." HPOS="1289" VPOS="1919" WIDTH="118" HEIGHT="52" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_92" HPOS="1015" VPOS="1952" WIDTH="396" HEIGHT="53">
+        <TextLine ID="e92_ort" HPOS="1015" VPOS="1952" WIDTH="1" HEIGHT="53">
+          <String ID="s_e92_ort" CONTENT="Amt Horn" HPOS="1015" VPOS="1952" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e92_gemeinde" HPOS="1015" VPOS="1952" WIDTH="1" HEIGHT="53">
+          <String ID="s_e92_gemeinde" CONTENT="Amt Horn" HPOS="1015" VPOS="1952" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e92_hausnr" HPOS="1015" VPOS="1952" WIDTH="1" HEIGHT="53">
+          <String ID="s_e92_hausnr" CONTENT="44" HPOS="1015" VPOS="1952" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e92_nachname" HPOS="1015" VPOS="1952" WIDTH="127" HEIGHT="53">
+          <String ID="s_e92_nachname" CONTENT="Müther" HPOS="1015" VPOS="1952" WIDTH="127" HEIGHT="53" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e92_vorname" HPOS="1157" VPOS="1957" WIDTH="122" HEIGHT="47">
+          <String ID="s_e92_vorname" CONTENT="Simon" HPOS="1157" VPOS="1957" WIDTH="122" HEIGHT="47" WC="0.85" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e92_beruf" HPOS="1295" VPOS="1957" WIDTH="116" HEIGHT="48">
+          <String ID="s_e92_beruf" CONTENT="Ziegler." HPOS="1295" VPOS="1957" WIDTH="116" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_93" HPOS="958" VPOS="1989" WIDTH="465" HEIGHT="56">
+        <TextLine ID="e93_ort" HPOS="958" VPOS="1989" WIDTH="1" HEIGHT="52">
+          <String ID="s_e93_ort" CONTENT="Amt Horn" HPOS="958" VPOS="1989" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e93_gemeinde" HPOS="958" VPOS="1989" WIDTH="1" HEIGHT="52">
+          <String ID="s_e93_gemeinde" CONTENT="Amt Horn" HPOS="958" VPOS="1989" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e93_hausnr" HPOS="958" VPOS="1989" WIDTH="21" HEIGHT="49">
+          <String ID="s_e93_hausnr" CONTENT="45" HPOS="958" VPOS="1989" WIDTH="21" HEIGHT="49" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e93_nachname" HPOS="1015" VPOS="1989" WIDTH="104" HEIGHT="48">
+          <String ID="s_e93_nachname" CONTENT="Fricke" HPOS="1015" VPOS="1989" WIDTH="104" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e93_vorname" HPOS="1130" VPOS="1994" WIDTH="162" HEIGHT="50">
+          <String ID="s_e93_vorname" CONTENT="Hermann" HPOS="1130" VPOS="1994" WIDTH="162" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e93_beruf" HPOS="1306" VPOS="1993" WIDTH="117" HEIGHT="52">
+          <String ID="s_e93_beruf" CONTENT="Ziegler." HPOS="1306" VPOS="1993" WIDTH="117" HEIGHT="52" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_94" HPOS="1010" VPOS="2030" WIDTH="412" HEIGHT="50">
+        <TextLine ID="e94_ort" HPOS="1010" VPOS="2030" WIDTH="1" HEIGHT="46">
+          <String ID="s_e94_ort" CONTENT="Amt Horn" HPOS="1010" VPOS="2030" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e94_gemeinde" HPOS="1010" VPOS="2030" WIDTH="1" HEIGHT="46">
+          <String ID="s_e94_gemeinde" CONTENT="Amt Horn" HPOS="1010" VPOS="2030" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e94_hausnr" HPOS="1010" VPOS="2030" WIDTH="1" HEIGHT="46">
+          <String ID="s_e94_hausnr" CONTENT="45" HPOS="1010" VPOS="2030" WIDTH="1" HEIGHT="46" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e94_nachname" HPOS="1010" VPOS="2030" WIDTH="102" HEIGHT="46">
+          <String ID="s_e94_nachname" CONTENT="Fricke" HPOS="1010" VPOS="2030" WIDTH="102" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e94_vorname" HPOS="1128" VPOS="2033" WIDTH="121" HEIGHT="46">
+          <String ID="s_e94_vorname" CONTENT="Minna" HPOS="1128" VPOS="2033" WIDTH="121" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e94_beruf" HPOS="1261" VPOS="2036" WIDTH="161" HEIGHT="44">
+          <String ID="s_e94_beruf" CONTENT="Hebamme." HPOS="1261" VPOS="2036" WIDTH="161" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_95" HPOS="1010" VPOS="2063" WIDTH="643" HEIGHT="95">
+        <TextLine ID="e95_ort" HPOS="1010" VPOS="2063" WIDTH="1" HEIGHT="56">
+          <String ID="s_e95_ort" CONTENT="Amt Horn" HPOS="1010" VPOS="2063" WIDTH="1" HEIGHT="56" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e95_gemeinde" HPOS="1010" VPOS="2063" WIDTH="1" HEIGHT="56">
+          <String ID="s_e95_gemeinde" CONTENT="Amt Horn" HPOS="1010" VPOS="2063" WIDTH="1" HEIGHT="56" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e95_hausnr" HPOS="1010" VPOS="2063" WIDTH="1" HEIGHT="56">
+          <String ID="s_e95_hausnr" CONTENT="45" HPOS="1010" VPOS="2063" WIDTH="1" HEIGHT="56" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e95_nachname" HPOS="1010" VPOS="2063" WIDTH="163" HEIGHT="52">
+          <String ID="s_e95_nachname" CONTENT="Strätner" HPOS="1010" VPOS="2063" WIDTH="163" HEIGHT="52" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e95_vorname" HPOS="1187" VPOS="2067" WIDTH="163" HEIGHT="50">
+          <String ID="s_e95_vorname" CONTENT="Hermann" HPOS="1187" VPOS="2067" WIDTH="163" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e95_beruf" HPOS="1368" VPOS="2065" WIDTH="285" HEIGHT="56">
+          <String ID="s_e95_beruf" CONTENT="Ziegler. Vertreter" HPOS="1368" VPOS="2065" WIDTH="285" HEIGHT="56" WC="0.85" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e95_zusatz" HPOS="1046" VPOS="2104" WIDTH="489" HEIGHT="54">
+          <String ID="s_e95_zusatz" CONTENT="der Lipp schen Landes-Zeitung." HPOS="1046" VPOS="2104" WIDTH="489" HEIGHT="54" WC="0.92" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_96" HPOS="958" VPOS="2135" WIDTH="462" HEIGHT="51">
+        <TextLine ID="e96_ort" HPOS="958" VPOS="2135" WIDTH="1" HEIGHT="47">
+          <String ID="s_e96_ort" CONTENT="Amt Horn" HPOS="958" VPOS="2135" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e96_gemeinde" HPOS="958" VPOS="2135" WIDTH="1" HEIGHT="47">
+          <String ID="s_e96_gemeinde" CONTENT="Amt Horn" HPOS="958" VPOS="2135" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e96_hausnr" HPOS="958" VPOS="2137" WIDTH="18" HEIGHT="42">
+          <String ID="s_e96_hausnr" CONTENT="46" HPOS="958" VPOS="2137" WIDTH="18" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e96_nachname" HPOS="1010" VPOS="2135" WIDTH="183" HEIGHT="47">
+          <String ID="s_e96_nachname" CONTENT="Stockmeier" HPOS="1010" VPOS="2135" WIDTH="183" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e96_vorname" HPOS="1204" VPOS="2138" WIDTH="86" HEIGHT="46">
+          <String ID="s_e96_vorname" CONTENT="Fritz" HPOS="1204" VPOS="2138" WIDTH="86" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e96_beruf" HPOS="1304" VPOS="2140" WIDTH="116" HEIGHT="46">
+          <String ID="s_e96_beruf" CONTENT="Ziegler." HPOS="1304" VPOS="2140" WIDTH="116" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_97" HPOS="1010" VPOS="2175" WIDTH="355" HEIGHT="46">
+        <TextLine ID="e97_ort" HPOS="1010" VPOS="2175" WIDTH="1" HEIGHT="45">
+          <String ID="s_e97_ort" CONTENT="Amt Horn" HPOS="1010" VPOS="2175" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e97_gemeinde" HPOS="1010" VPOS="2175" WIDTH="1" HEIGHT="45">
+          <String ID="s_e97_gemeinde" CONTENT="Amt Horn" HPOS="1010" VPOS="2175" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e97_hausnr" HPOS="1010" VPOS="2175" WIDTH="1" HEIGHT="45">
+          <String ID="s_e97_hausnr" CONTENT="46" HPOS="1010" VPOS="2175" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e97_nachname" HPOS="1010" VPOS="2175" WIDTH="123" HEIGHT="45">
+          <String ID="s_e97_nachname" CONTENT="Reuter" HPOS="1010" VPOS="2175" WIDTH="123" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e97_vorname" HPOS="1146" VPOS="2178" WIDTH="86" HEIGHT="42">
+          <String ID="s_e97_vorname" CONTENT="Karl" HPOS="1146" VPOS="2178" WIDTH="86" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e97_beruf" HPOS="1247" VPOS="2180" WIDTH="118" HEIGHT="41">
+          <String ID="s_e97_beruf" CONTENT="Ziegler." HPOS="1247" VPOS="2180" WIDTH="118" HEIGHT="41" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_98" HPOS="955" VPOS="2209" WIDTH="480" HEIGHT="50">
+        <TextLine ID="e98_ort" HPOS="955" VPOS="2209" WIDTH="1" HEIGHT="48">
+          <String ID="s_e98_ort" CONTENT="Amt Horn" HPOS="955" VPOS="2209" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e98_gemeinde" HPOS="955" VPOS="2209" WIDTH="1" HEIGHT="48">
+          <String ID="s_e98_gemeinde" CONTENT="Amt Horn" HPOS="955" VPOS="2209" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e98_hausnr" HPOS="955" VPOS="2211" WIDTH="26" HEIGHT="44">
+          <String ID="s_e98_hausnr" CONTENT="47" HPOS="955" VPOS="2211" WIDTH="26" HEIGHT="44" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e98_nachname" HPOS="1013" VPOS="2209" WIDTH="131" HEIGHT="48">
+          <String ID="s_e98_nachname" CONTENT="Redeker" HPOS="1013" VPOS="2209" WIDTH="131" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e98_vorname" HPOS="1157" VPOS="2213" WIDTH="151" HEIGHT="46">
+          <String ID="s_e98_vorname" CONTENT="Wilhelm" HPOS="1157" VPOS="2213" WIDTH="151" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e98_beruf" HPOS="1321" VPOS="2212" WIDTH="114" HEIGHT="47">
+          <String ID="s_e98_beruf" CONTENT="Ziegler." HPOS="1321" VPOS="2212" WIDTH="114" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_99" HPOS="951" VPOS="2246" WIDTH="697" HEIGHT="623">
+        <TextLine ID="e99_ort" HPOS="951" VPOS="2246" WIDTH="1" HEIGHT="62">
+          <String ID="s_e99_ort" CONTENT="Amt Horn" HPOS="951" VPOS="2246" WIDTH="1" HEIGHT="62" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e99_gemeinde" HPOS="951" VPOS="2246" WIDTH="1" HEIGHT="62">
+          <String ID="s_e99_gemeinde" CONTENT="Amt Horn" HPOS="951" VPOS="2246" WIDTH="1" HEIGHT="62" WC="0.90" TAGREFS="SP_gemeinde" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e99_hausnr" HPOS="951" VPOS="2246" WIDTH="1" HEIGHT="62">
+          <String ID="s_e99_hausnr" CONTENT="47" HPOS="951" VPOS="2246" WIDTH="1" HEIGHT="62" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e99_nachname" HPOS="1011" VPOS="2247" WIDTH="110" HEIGHT="61">
+          <String ID="s_e99_nachname" CONTENT="Bracht" HPOS="1011" VPOS="2247" WIDTH="110" HEIGHT="61" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e99_vorname" HPOS="1138" VPOS="2246" WIDTH="148" HEIGHT="62">
+          <String ID="s_e99_vorname" CONTENT="Friedrich" HPOS="1138" VPOS="2246" WIDTH="148" HEIGHT="62" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e99_beruf" HPOS="1302" VPOS="2249" WIDTH="121" HEIGHT="59">
+          <String ID="s_e99_beruf" CONTENT="Ziegler." HPOS="1302" VPOS="2249" WIDTH="121" HEIGHT="59" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e99_zusatz" HPOS="951" VPOS="2815" WIDTH="697" HEIGHT="54">
+          <String ID="s_e99_zusatz" CONTENT="Polizeidiener: Klasmeier-Meinberg, Hunecke-Schlangen. - Steuerbezirk: Detmold; Untererheber für die einzelnen Gemeinden: die Bauerrichter; Steuerexekutoren: die Polizeidiener. - Veranla" HPOS="951" VPOS="2815" WIDTH="697" HEIGHT="54" WC="1.00" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      </PrintSpace>
+    </Page>
+  </Layout>
+</alto>

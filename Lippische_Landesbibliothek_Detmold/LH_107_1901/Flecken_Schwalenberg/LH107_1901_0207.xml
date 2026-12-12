@@ -1,0 +1,2408 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alto xmlns="http://www.loc.gov/standards/alto/ns-v4#"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v4# http://www.loc.gov/standards/alto/v4/alto-4-2.xsd">
+  <Description>
+    <MeasurementUnit>pixel</MeasurementUnit>
+    <sourceImageInformation>
+      <fileName>https://s2w.hbz-nrw.de/download/webcache/0/985126</fileName>
+    </sourceImageInformation>
+    <Processing ID="P1">
+      <processingCategory>contentGeneration</processingCategory>
+      <processingAgency>Nils Lüpke</processingAgency>
+      <processingStepDescription>Satzspiegel automatisch erkannt, Fraktur durch Kraken gelesen (hausliste), Korrektur gegen den Band</processingStepDescription>
+      <processingStepSettings>Engine: Kraken (austriannewspapers)</processingStepSettings>
+      <processingSoftware>
+        <softwareCreator>Nils Lüpke</softwareCreator>
+        <softwareName>ahnenforschung-owl.nilsluepke.de</softwareName>
+        <softwareVersion>Kraken</softwareVersion>
+        <applicationDescription>ahnenforschung-owl.nilsluepke.de</applicationDescription>
+      </processingSoftware>
+    </Processing>
+  </Description>
+  <Tags>
+    <OtherTag ID="SP_ort" TYPE="column" LABEL="Ort"/>
+    <OtherTag ID="SP_strasse" TYPE="column" LABEL="Straße"/>
+    <OtherTag ID="SP_hausnr" TYPE="column" LABEL="Haus-Nr."/>
+    <OtherTag ID="SP_eigentuemer" TYPE="column" LABEL="Eigentümer"/>
+    <OtherTag ID="SP_nachname" TYPE="column" LABEL="Name"/>
+    <OtherTag ID="SP_vorname" TYPE="column" LABEL="Vorname"/>
+    <OtherTag ID="SP_beruf" TYPE="column" LABEL="Stand oder Gewerbe"/>
+    <OtherTag ID="SP_zusatz" TYPE="column" LABEL="Zusatz"/>
+    <NamedEntityTag ID="ORT_s_6bf037434e" TYPE="location" LABEL="In der Tränke, Schwalenberg" DESCRIPTION="nur Straße; 1901: in der Tränke 133; die Hausnummern zählen 1901 durch den ganzen Ort; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.877447,9.203807"/>
+    <NamedEntityTag ID="ORT_s_d108640f20" TYPE="location" LABEL="Polhof, Schwalenberg" DESCRIPTION="nur Straße; 1901: Polhof 126; die Hausnummern zählen 1901 durch den ganzen Ort; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.878888,9.197636"/>
+    <OtherTag ID="CERTAINTY_STREET_LEVEL" TYPE="certainty" LABEL="STREET_LEVEL"/>
+  </Tags>
+  <Layout>
+    <Page ID="seite_207" PRINTED_IMG_NR="197" PHYSICAL_IMG_NR="207" WIDTH="2315" HEIGHT="3060"
+          ACCURACY="98.3">
+      <PrintSpace HPOS="0" VPOS="0" WIDTH="2315" HEIGHT="3060">
+      <TextBlock ID="eintrag_0" HPOS="221" VPOS="377" WIDTH="686" HEIGHT="57">
+        <TextLine ID="e0_ort" HPOS="221" VPOS="377" WIDTH="1" HEIGHT="51">
+          <String ID="s_e0_ort" CONTENT="Flecken Schwalenberg" HPOS="221" VPOS="377" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e0_strasse" HPOS="282" VPOS="377" WIDTH="244" HEIGHT="51">
+          <String ID="s_e0_strasse" CONTENT="Klingenbergst" HPOS="282" VPOS="377" WIDTH="244" HEIGHT="51" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e0_hausnr" HPOS="221" VPOS="377" WIDTH="22" HEIGHT="42">
+          <String ID="s_e0_hausnr" CONTENT="69" HPOS="221" VPOS="377" WIDTH="22" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e0_nachname" HPOS="554" VPOS="381" WIDTH="118" HEIGHT="50">
+          <String ID="s_e0_nachname" CONTENT="Möller" HPOS="554" VPOS="381" WIDTH="118" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e0_vorname" HPOS="686" VPOS="383" WIDTH="72" HEIGHT="47">
+          <String ID="s_e0_vorname" CONTENT="Hch." HPOS="686" VPOS="383" WIDTH="72" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e0_beruf" HPOS="773" VPOS="385" WIDTH="134" HEIGHT="49">
+          <String ID="s_e0_beruf" CONTENT="Arbeiter." HPOS="773" VPOS="385" WIDTH="134" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_1" HPOS="274" VPOS="416" WIDTH="517" HEIGHT="50">
+        <TextLine ID="e1_ort" HPOS="274" VPOS="416" WIDTH="1" HEIGHT="45">
+          <String ID="s_e1_ort" CONTENT="Flecken Schwalenberg" HPOS="274" VPOS="416" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e1_strasse" HPOS="274" VPOS="416" WIDTH="1" HEIGHT="45">
+          <String ID="s_e1_strasse" CONTENT="Klingenbergst" HPOS="274" VPOS="416" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e1_hausnr" HPOS="274" VPOS="416" WIDTH="1" HEIGHT="45">
+          <String ID="s_e1_hausnr" CONTENT="69" HPOS="274" VPOS="416" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e1_nachname" HPOS="274" VPOS="416" WIDTH="234" HEIGHT="45">
+          <String ID="s_e1_nachname" CONTENT="Schockenbaum" HPOS="274" VPOS="416" WIDTH="234" HEIGHT="45" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e1_vorname" HPOS="521" VPOS="421" WIDTH="177" HEIGHT="44">
+          <String ID="s_e1_vorname" CONTENT="Katharine" HPOS="521" VPOS="421" WIDTH="177" HEIGHT="44" WC="0.90" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e1_beruf" HPOS="710" VPOS="424" WIDTH="81" HEIGHT="42">
+          <String ID="s_e1_beruf" CONTENT="Wwe." HPOS="710" VPOS="424" WIDTH="81" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_2" HPOS="227" VPOS="444" WIDTH="678" HEIGHT="58">
+        <TextLine ID="e2_ort" HPOS="227" VPOS="444" WIDTH="1" HEIGHT="54">
+          <String ID="s_e2_ort" CONTENT="Flecken Schwalenberg" HPOS="227" VPOS="444" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e2_strasse" HPOS="275" VPOS="447" WIDTH="208" HEIGHT="54">
+          <String ID="s_e2_strasse" CONTENT="am Burgbg" HPOS="275" VPOS="447" WIDTH="208" HEIGHT="54" WC="0.60" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e2_hausnr" HPOS="227" VPOS="444" WIDTH="19" HEIGHT="46">
+          <String ID="s_e2_hausnr" CONTENT="70" HPOS="227" VPOS="444" WIDTH="19" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e2_nachname" HPOS="506" VPOS="450" WIDTH="208" HEIGHT="52">
+          <String ID="s_e2_nachname" CONTENT="Tippenhauer" HPOS="506" VPOS="450" WIDTH="208" HEIGHT="52" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e2_vorname" HPOS="724" VPOS="454" WIDTH="102" HEIGHT="48">
+          <String ID="s_e2_vorname" CONTENT="Amal." HPOS="724" VPOS="454" WIDTH="102" HEIGHT="48" WC="0.90" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e2_beruf" HPOS="839" VPOS="455" WIDTH="66" HEIGHT="46">
+          <String ID="s_e2_beruf" CONTENT="Ww." HPOS="839" VPOS="455" WIDTH="66" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_3" HPOS="272" VPOS="522" WIDTH="635" HEIGHT="90">
+        <TextLine ID="e3_ort" HPOS="272" VPOS="522" WIDTH="1" HEIGHT="53">
+          <String ID="s_e3_ort" CONTENT="Flecken Schwalenberg" HPOS="272" VPOS="522" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e3_strasse" HPOS="272" VPOS="522" WIDTH="1" HEIGHT="53">
+          <String ID="s_e3_strasse" CONTENT="Chausseestr" HPOS="272" VPOS="522" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e3_hausnr" HPOS="272" VPOS="522" WIDTH="1" HEIGHT="53">
+          <String ID="s_e3_hausnr" CONTENT="71" HPOS="272" VPOS="522" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e3_eigentuemer" HPOS="272" VPOS="522" WIDTH="1" HEIGHT="53">
+          <String ID="s_e3_eigentuemer" CONTENT="Fürstliche Rentkammer" HPOS="272" VPOS="522" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e3_nachname" HPOS="275" VPOS="522" WIDTH="156" HEIGHT="45">
+          <String ID="s_e3_nachname" CONTENT="Billerbeck" HPOS="275" VPOS="522" WIDTH="156" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e3_vorname" HPOS="446" VPOS="524" WIDTH="101" HEIGHT="44">
+          <String ID="s_e3_vorname" CONTENT="Louis" HPOS="446" VPOS="524" WIDTH="101" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e3_beruf" HPOS="559" VPOS="524" WIDTH="144" HEIGHT="46">
+          <String ID="s_e3_beruf" CONTENT="Rendant." HPOS="559" VPOS="524" WIDTH="144" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e3_zusatz" HPOS="272" VPOS="559" WIDTH="635" HEIGHT="53">
+          <String ID="s_e3_zusatz" CONTENT="Nebenrendantur der Landes-Sparkasse." HPOS="272" VPOS="559" WIDTH="635" HEIGHT="53" WC="0.94" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_4" HPOS="218" VPOS="592" WIDTH="688" HEIGHT="54">
+        <TextLine ID="e4_ort" HPOS="218" VPOS="592" WIDTH="1" HEIGHT="52">
+          <String ID="s_e4_ort" CONTENT="Flecken Schwalenberg" HPOS="218" VPOS="592" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e4_strasse" HPOS="279" VPOS="592" WIDTH="229" HEIGHT="52">
+          <String ID="s_e4_strasse" CONTENT="Klingenbergstr" HPOS="279" VPOS="592" WIDTH="229" HEIGHT="52" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e4_hausnr" HPOS="218" VPOS="592" WIDTH="20" HEIGHT="42">
+          <String ID="s_e4_hausnr" CONTENT="72" HPOS="218" VPOS="592" WIDTH="20" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e4_nachname" HPOS="546" VPOS="598" WIDTH="114" HEIGHT="47">
+          <String ID="s_e4_nachname" CONTENT="Römer" HPOS="546" VPOS="598" WIDTH="114" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e4_vorname" HPOS="669" VPOS="599" WIDTH="95" HEIGHT="46">
+          <String ID="s_e4_vorname" CONTENT="Aug." HPOS="669" VPOS="599" WIDTH="95" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e4_beruf" HPOS="778" VPOS="604" WIDTH="128" HEIGHT="42">
+          <String ID="s_e4_beruf" CONTENT="Schuhm." HPOS="778" VPOS="604" WIDTH="128" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_5" HPOS="222" VPOS="625" WIDTH="684" HEIGHT="62">
+        <TextLine ID="e5_ort" HPOS="222" VPOS="625" WIDTH="1" HEIGHT="52">
+          <String ID="s_e5_ort" CONTENT="Flecken Schwalenberg" HPOS="222" VPOS="625" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e5_strasse" HPOS="276" VPOS="630" WIDTH="211" HEIGHT="52">
+          <String ID="s_e5_strasse" CONTENT="Neuethorstr" HPOS="276" VPOS="630" WIDTH="211" HEIGHT="52" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e5_hausnr" HPOS="222" VPOS="625" WIDTH="18" HEIGHT="46">
+          <String ID="s_e5_hausnr" CONTENT="73" HPOS="222" VPOS="625" WIDTH="18" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e5_nachname" HPOS="515" VPOS="632" WIDTH="154" HEIGHT="50">
+          <String ID="s_e5_nachname" CONTENT="Wöhning" HPOS="515" VPOS="632" WIDTH="154" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e5_vorname" HPOS="682" VPOS="636" WIDTH="82" HEIGHT="51">
+          <String ID="s_e5_vorname" CONTENT="Fritz" HPOS="682" VPOS="636" WIDTH="82" HEIGHT="51" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e5_beruf" HPOS="776" VPOS="639" WIDTH="130" HEIGHT="47">
+          <String ID="s_e5_beruf" CONTENT="Maurer." HPOS="776" VPOS="639" WIDTH="130" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_6" HPOS="274" VPOS="674" WIDTH="336" HEIGHT="39">
+        <TextLine ID="e6_ort" HPOS="274" VPOS="674" WIDTH="1" HEIGHT="39">
+          <String ID="s_e6_ort" CONTENT="Flecken Schwalenberg" HPOS="274" VPOS="674" WIDTH="1" HEIGHT="39" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e6_strasse" HPOS="274" VPOS="674" WIDTH="1" HEIGHT="39">
+          <String ID="s_e6_strasse" CONTENT="Neuethorstr" HPOS="274" VPOS="674" WIDTH="1" HEIGHT="39" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e6_hausnr" HPOS="274" VPOS="674" WIDTH="1" HEIGHT="39">
+          <String ID="s_e6_hausnr" CONTENT="73" HPOS="274" VPOS="674" WIDTH="1" HEIGHT="39" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e6_nachname" HPOS="274" VPOS="674" WIDTH="110" HEIGHT="39">
+          <String ID="s_e6_nachname" CONTENT="Drüke" HPOS="274" VPOS="674" WIDTH="110" HEIGHT="39" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e6_vorname" HPOS="393" VPOS="675" WIDTH="126" HEIGHT="38">
+          <String ID="s_e6_vorname" CONTENT="Sophie" HPOS="393" VPOS="675" WIDTH="126" HEIGHT="38" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e6_beruf" HPOS="532" VPOS="675" WIDTH="78" HEIGHT="38">
+          <String ID="s_e6_beruf" CONTENT="Wwe." HPOS="532" VPOS="675" WIDTH="78" HEIGHT="38" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_7" HPOS="223" VPOS="698" WIDTH="680" HEIGHT="62">
+        <TextLine ID="e7_ort" HPOS="223" VPOS="698" WIDTH="1" HEIGHT="57">
+          <String ID="s_e7_ort" CONTENT="Flecken Schwalenberg" HPOS="223" VPOS="698" WIDTH="1" HEIGHT="57" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e7_strasse" HPOS="280" VPOS="699" WIDTH="199" HEIGHT="57">
+          <String ID="s_e7_strasse" CONTENT="Chausseestr" HPOS="280" VPOS="699" WIDTH="199" HEIGHT="57" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e7_hausnr" HPOS="223" VPOS="698" WIDTH="16" HEIGHT="47">
+          <String ID="s_e7_hausnr" CONTENT="74" HPOS="223" VPOS="698" WIDTH="16" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e7_nachname" HPOS="512" VPOS="703" WIDTH="173" HEIGHT="51">
+          <String ID="s_e7_nachname" CONTENT="Eichmann" HPOS="512" VPOS="703" WIDTH="173" HEIGHT="51" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e7_vorname" HPOS="699" VPOS="704" WIDTH="74" HEIGHT="51">
+          <String ID="s_e7_vorname" CONTENT="Hch." HPOS="699" VPOS="704" WIDTH="74" HEIGHT="51" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e7_beruf" HPOS="793" VPOS="706" WIDTH="110" HEIGHT="54">
+          <String ID="s_e7_beruf" CONTENT="Ziegler." HPOS="793" VPOS="706" WIDTH="110" HEIGHT="54" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_8" HPOS="217" VPOS="737" WIDTH="689" HEIGHT="63">
+        <TextLine ID="e8_ort" HPOS="217" VPOS="737" WIDTH="1" HEIGHT="50">
+          <String ID="s_e8_ort" CONTENT="Flecken Schwalenberg" HPOS="217" VPOS="737" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e8_strasse" HPOS="276" VPOS="739" WIDTH="247" HEIGHT="50">
+          <String ID="s_e8_strasse" CONTENT="Klingenbergst" HPOS="276" VPOS="739" WIDTH="247" HEIGHT="50" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e8_hausnr" HPOS="217" VPOS="737" WIDTH="21" HEIGHT="43">
+          <String ID="s_e8_hausnr" CONTENT="75" HPOS="217" VPOS="737" WIDTH="21" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e8_nachname" HPOS="549" VPOS="747" WIDTH="127" HEIGHT="45">
+          <String ID="s_e8_nachname" CONTENT="Krüger" HPOS="549" VPOS="747" WIDTH="127" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e8_vorname" HPOS="688" VPOS="751" WIDTH="87" HEIGHT="46">
+          <String ID="s_e8_vorname" CONTENT="Karl" HPOS="688" VPOS="751" WIDTH="87" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e8_beruf" HPOS="791" VPOS="754" WIDTH="115" HEIGHT="46">
+          <String ID="s_e8_beruf" CONTENT="Ziegler." HPOS="791" VPOS="754" WIDTH="115" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_9" HPOS="275" VPOS="776" WIDTH="458" HEIGHT="52">
+        <TextLine ID="e9_ort" HPOS="275" VPOS="776" WIDTH="1" HEIGHT="48">
+          <String ID="s_e9_ort" CONTENT="Flecken Schwalenberg" HPOS="275" VPOS="776" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e9_strasse" HPOS="275" VPOS="776" WIDTH="1" HEIGHT="48">
+          <String ID="s_e9_strasse" CONTENT="Klingenbergst" HPOS="275" VPOS="776" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e9_hausnr" HPOS="275" VPOS="776" WIDTH="1" HEIGHT="48">
+          <String ID="s_e9_hausnr" CONTENT="75" HPOS="275" VPOS="776" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e9_nachname" HPOS="275" VPOS="776" WIDTH="158" HEIGHT="47">
+          <String ID="s_e9_nachname" CONTENT="Klaproth" HPOS="275" VPOS="776" WIDTH="158" HEIGHT="47" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e9_vorname" HPOS="446" VPOS="778" WIDTH="154" HEIGHT="48">
+          <String ID="s_e9_vorname" CONTENT="Wilhelm" HPOS="446" VPOS="778" WIDTH="154" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e9_beruf" HPOS="615" VPOS="783" WIDTH="118" HEIGHT="45">
+          <String ID="s_e9_beruf" CONTENT="Ziegler." HPOS="615" VPOS="783" WIDTH="118" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_10" HPOS="225" VPOS="808" WIDTH="680" HEIGHT="57">
+        <TextLine ID="e10_ort" HPOS="225" VPOS="808" WIDTH="1" HEIGHT="52">
+          <String ID="s_e10_ort" CONTENT="Flecken Schwalenberg" HPOS="225" VPOS="808" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e10_strasse" HPOS="278" VPOS="809" WIDTH="156" HEIGHT="52">
+          <String ID="s_e10_strasse" CONTENT="Mittelst" HPOS="278" VPOS="809" WIDTH="156" HEIGHT="52" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e10_hausnr" HPOS="225" VPOS="808" WIDTH="14" HEIGHT="45">
+          <String ID="s_e10_hausnr" CONTENT="76" HPOS="225" VPOS="808" WIDTH="14" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e10_nachname" HPOS="475" VPOS="814" WIDTH="117" HEIGHT="48">
+          <String ID="s_e10_nachname" CONTENT="Bicker" HPOS="475" VPOS="814" WIDTH="117" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e10_vorname" HPOS="606" VPOS="815" WIDTH="67" HEIGHT="48">
+          <String ID="s_e10_vorname" CONTENT="Hch." HPOS="606" VPOS="815" WIDTH="67" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e10_beruf" HPOS="687" VPOS="815" WIDTH="218" HEIGHT="50">
+          <String ID="s_e10_beruf" CONTENT="Weber u. Ldw." HPOS="687" VPOS="815" WIDTH="218" HEIGHT="50" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_11" HPOS="221" VPOS="847" WIDTH="684" HEIGHT="53">
+        <TextLine ID="e11_ort" HPOS="221" VPOS="847" WIDTH="1" HEIGHT="46">
+          <String ID="s_e11_ort" CONTENT="Flecken Schwalenberg" HPOS="221" VPOS="847" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e11_strasse" HPOS="278" VPOS="847" WIDTH="168" HEIGHT="46">
+          <String ID="s_e11_strasse" CONTENT="Mittelstr" HPOS="278" VPOS="847" WIDTH="168" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e11_hausnr" HPOS="221" VPOS="847" WIDTH="22" HEIGHT="43">
+          <String ID="s_e11_hausnr" CONTENT="77" HPOS="221" VPOS="847" WIDTH="22" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e11_nachname" HPOS="478" VPOS="849" WIDTH="122" HEIGHT="46">
+          <String ID="s_e11_nachname" CONTENT="Müller" HPOS="478" VPOS="849" WIDTH="122" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e11_vorname" HPOS="616" VPOS="851" WIDTH="105" HEIGHT="46">
+          <String ID="s_e11_vorname" CONTENT="Konr." HPOS="616" VPOS="851" WIDTH="105" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e11_beruf" HPOS="736" VPOS="861" WIDTH="169" HEIGHT="39">
+          <String ID="s_e11_beruf" CONTENT="Landwirth." HPOS="736" VPOS="861" WIDTH="169" HEIGHT="39" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_12" HPOS="275" VPOS="886" WIDTH="352" HEIGHT="44">
+        <TextLine ID="e12_ort" HPOS="275" VPOS="886" WIDTH="1" HEIGHT="42">
+          <String ID="s_e12_ort" CONTENT="Flecken Schwalenberg" HPOS="275" VPOS="886" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e12_strasse" HPOS="275" VPOS="886" WIDTH="1" HEIGHT="42">
+          <String ID="s_e12_strasse" CONTENT="Mittelstr" HPOS="275" VPOS="886" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e12_hausnr" HPOS="275" VPOS="886" WIDTH="1" HEIGHT="42">
+          <String ID="s_e12_hausnr" CONTENT="77" HPOS="275" VPOS="886" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e12_nachname" HPOS="275" VPOS="886" WIDTH="119" HEIGHT="42">
+          <String ID="s_e12_nachname" CONTENT="Müller" HPOS="275" VPOS="886" WIDTH="119" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e12_vorname" HPOS="406" VPOS="890" WIDTH="126" HEIGHT="39">
+          <String ID="s_e12_vorname" CONTENT="Sophie" HPOS="406" VPOS="890" WIDTH="126" HEIGHT="39" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e12_beruf" HPOS="542" VPOS="894" WIDTH="85" HEIGHT="36">
+          <String ID="s_e12_beruf" CONTENT="Wwe." HPOS="542" VPOS="894" WIDTH="85" HEIGHT="36" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_13" HPOS="222" VPOS="918" WIDTH="641" HEIGHT="60">
+        <TextLine ID="e13_ort" HPOS="222" VPOS="918" WIDTH="1" HEIGHT="54">
+          <String ID="s_e13_ort" CONTENT="Flecken Schwalenberg" HPOS="222" VPOS="918" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e13_strasse" HPOS="277" VPOS="919" WIDTH="170" HEIGHT="54">
+          <String ID="s_e13_strasse" CONTENT="Mittelstr" HPOS="277" VPOS="919" WIDTH="170" HEIGHT="54" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e13_hausnr" HPOS="222" VPOS="918" WIDTH="16" HEIGHT="51">
+          <String ID="s_e13_hausnr" CONTENT="78" HPOS="222" VPOS="918" WIDTH="16" HEIGHT="51" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e13_nachname" HPOS="478" VPOS="921" WIDTH="96" HEIGHT="52">
+          <String ID="s_e13_nachname" CONTENT="Tölle" HPOS="478" VPOS="921" WIDTH="96" HEIGHT="52" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e13_vorname" HPOS="586" VPOS="926" WIDTH="86" HEIGHT="52">
+          <String ID="s_e13_vorname" CONTENT="Fritz" HPOS="586" VPOS="926" WIDTH="86" HEIGHT="52" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e13_beruf" HPOS="690" VPOS="924" WIDTH="173" HEIGHT="54">
+          <String ID="s_e13_beruf" CONTENT="Landwirth." HPOS="690" VPOS="924" WIDTH="173" HEIGHT="54" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_14" HPOS="273" VPOS="956" WIDTH="385" HEIGHT="54">
+        <TextLine ID="e14_ort" HPOS="273" VPOS="956" WIDTH="1" HEIGHT="50">
+          <String ID="s_e14_ort" CONTENT="Flecken Schwalenberg" HPOS="273" VPOS="956" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e14_strasse" HPOS="273" VPOS="956" WIDTH="1" HEIGHT="50">
+          <String ID="s_e14_strasse" CONTENT="Mittelstr" HPOS="273" VPOS="956" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e14_hausnr" HPOS="273" VPOS="956" WIDTH="1" HEIGHT="50">
+          <String ID="s_e14_hausnr" CONTENT="78" HPOS="273" VPOS="956" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e14_nachname" HPOS="273" VPOS="956" WIDTH="94" HEIGHT="48">
+          <String ID="s_e14_nachname" CONTENT="Tölle" HPOS="273" VPOS="956" WIDTH="94" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e14_vorname" HPOS="380" VPOS="959" WIDTH="179" HEIGHT="50">
+          <String ID="s_e14_vorname" CONTENT="Katharina" HPOS="380" VPOS="959" WIDTH="179" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e14_beruf" HPOS="576" VPOS="961" WIDTH="82" HEIGHT="49">
+          <String ID="s_e14_beruf" CONTENT="Wwe." HPOS="576" VPOS="961" WIDTH="82" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_15" HPOS="221" VPOS="989" WIDTH="683" HEIGHT="58">
+        <TextLine ID="e15_ort" HPOS="221" VPOS="989" WIDTH="1" HEIGHT="54">
+          <String ID="s_e15_ort" CONTENT="Flecken Schwalenberg" HPOS="221" VPOS="989" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e15_strasse" HPOS="274" VPOS="991" WIDTH="152" HEIGHT="54">
+          <String ID="s_e15_strasse" CONTENT="Mittelst" HPOS="274" VPOS="991" WIDTH="152" HEIGHT="54" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e15_hausnr" HPOS="221" VPOS="989" WIDTH="16" HEIGHT="47">
+          <String ID="s_e15_hausnr" CONTENT="79" HPOS="221" VPOS="989" WIDTH="16" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e15_nachname" HPOS="461" VPOS="995" WIDTH="218" HEIGHT="50">
+          <String ID="s_e15_nachname" CONTENT="Tippenhauer" HPOS="461" VPOS="995" WIDTH="218" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e15_vorname" HPOS="694" VPOS="996" WIDTH="81" HEIGHT="50">
+          <String ID="s_e15_vorname" CONTENT="Hm." HPOS="694" VPOS="996" WIDTH="81" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e15_beruf" HPOS="792" VPOS="997" WIDTH="112" HEIGHT="50">
+          <String ID="s_e15_beruf" CONTENT="Landw." HPOS="792" VPOS="997" WIDTH="112" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_16" HPOS="212" VPOS="1023" WIDTH="690" HEIGHT="59">
+        <TextLine ID="e16_ort" HPOS="212" VPOS="1023" WIDTH="1" HEIGHT="46">
+          <String ID="s_e16_ort" CONTENT="Flecken Schwalenberg" HPOS="212" VPOS="1023" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e16_strasse" HPOS="276" VPOS="1030" WIDTH="169" HEIGHT="46">
+          <String ID="s_e16_strasse" CONTENT="Mittelstr" HPOS="276" VPOS="1030" WIDTH="169" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e16_hausnr" HPOS="212" VPOS="1023" WIDTH="28" HEIGHT="46">
+          <String ID="s_e16_hausnr" CONTENT="80" HPOS="212" VPOS="1023" WIDTH="28" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e16_nachname" HPOS="491" VPOS="1034" WIDTH="170" HEIGHT="45">
+          <String ID="s_e16_nachname" CONTENT="Meinberg" HPOS="491" VPOS="1034" WIDTH="170" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e16_vorname" HPOS="674" VPOS="1035" WIDTH="135" HEIGHT="45">
+          <String ID="s_e16_vorname" CONTENT="Amalie" HPOS="674" VPOS="1035" WIDTH="135" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e16_beruf" HPOS="824" VPOS="1039" WIDTH="78" HEIGHT="43">
+          <String ID="s_e16_beruf" CONTENT="Wwe." HPOS="824" VPOS="1039" WIDTH="78" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_17" HPOS="214" VPOS="1058" WIDTH="635" HEIGHT="59">
+        <TextLine ID="e17_ort" HPOS="214" VPOS="1058" WIDTH="1" HEIGHT="44">
+          <String ID="s_e17_ort" CONTENT="Flecken Schwalenberg" HPOS="214" VPOS="1058" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e17_strasse" HPOS="274" VPOS="1071" WIDTH="169" HEIGHT="40">
+          <String ID="s_e17_strasse" CONTENT="Mittelstr" HPOS="274" VPOS="1071" WIDTH="169" HEIGHT="40" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e17_hausnr" HPOS="214" VPOS="1058" WIDTH="26" HEIGHT="44">
+          <String ID="s_e17_hausnr" CONTENT="81" HPOS="214" VPOS="1058" WIDTH="26" HEIGHT="44" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e17_nachname" HPOS="470" VPOS="1073" WIDTH="136" HEIGHT="41">
+          <String ID="s_e17_nachname" CONTENT="Schulze" HPOS="470" VPOS="1073" WIDTH="136" HEIGHT="41" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e17_vorname" HPOS="617" VPOS="1075" WIDTH="82" HEIGHT="40">
+          <String ID="s_e17_vorname" CONTENT="Chr." HPOS="617" VPOS="1075" WIDTH="82" HEIGHT="40" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e17_beruf" HPOS="711" VPOS="1076" WIDTH="138" HEIGHT="41">
+          <String ID="s_e17_beruf" CONTENT="Maurer." HPOS="711" VPOS="1076" WIDTH="138" HEIGHT="41" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_18" HPOS="213" VPOS="1095" WIDTH="690" HEIGHT="60">
+        <TextLine ID="e18_ort" HPOS="213" VPOS="1095" WIDTH="1" HEIGHT="49">
+          <String ID="s_e18_ort" CONTENT="Flecken Schwalenberg" HPOS="213" VPOS="1095" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e18_strasse" HPOS="270" VPOS="1100" WIDTH="152" HEIGHT="49">
+          <String ID="s_e18_strasse" CONTENT="Mittelst" HPOS="270" VPOS="1100" WIDTH="152" HEIGHT="49" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e18_hausnr" HPOS="213" VPOS="1095" WIDTH="23" HEIGHT="48">
+          <String ID="s_e18_hausnr" CONTENT="82" HPOS="213" VPOS="1095" WIDTH="23" HEIGHT="48" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e18_nachname" HPOS="462" VPOS="1106" WIDTH="155" HEIGHT="46">
+          <String ID="s_e18_nachname" CONTENT="Michaelis" HPOS="462" VPOS="1106" WIDTH="155" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e18_vorname" HPOS="626" VPOS="1110" WIDTH="105" HEIGHT="44">
+          <String ID="s_e18_vorname" CONTENT="Michel" HPOS="626" VPOS="1110" WIDTH="105" HEIGHT="44" WC="0.90" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e18_beruf" HPOS="740" VPOS="1113" WIDTH="163" HEIGHT="42">
+          <String ID="s_e18_beruf" CONTENT="Handelsm." HPOS="740" VPOS="1113" WIDTH="163" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_19" HPOS="217" VPOS="1136" WIDTH="684" HEIGHT="57">
+        <TextLine ID="e19_ort" HPOS="217" VPOS="1136" WIDTH="1" HEIGHT="47">
+          <String ID="s_e19_ort" CONTENT="Flecken Schwalenberg" HPOS="217" VPOS="1136" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e19_strasse" HPOS="274" VPOS="1141" WIDTH="202" HEIGHT="47">
+          <String ID="s_e19_strasse" CONTENT="Chausseestr" HPOS="274" VPOS="1141" WIDTH="202" HEIGHT="47" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e19_hausnr" HPOS="217" VPOS="1136" WIDTH="17" HEIGHT="46">
+          <String ID="s_e19_hausnr" CONTENT="83" HPOS="217" VPOS="1136" WIDTH="17" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e19_nachname" HPOS="513" VPOS="1147" WIDTH="104" HEIGHT="43">
+          <String ID="s_e19_nachname" CONTENT="Tölle" HPOS="513" VPOS="1147" WIDTH="104" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e19_vorname" HPOS="629" VPOS="1149" WIDTH="146" HEIGHT="42">
+          <String ID="s_e19_vorname" CONTENT="Dietrich" HPOS="629" VPOS="1149" WIDTH="146" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e19_beruf" HPOS="790" VPOS="1152" WIDTH="111" HEIGHT="41">
+          <String ID="s_e19_beruf" CONTENT="Landw." HPOS="790" VPOS="1152" WIDTH="111" HEIGHT="41" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_20" HPOS="218" VPOS="1175" WIDTH="674" HEIGHT="59">
+        <TextLine ID="e20_ort" HPOS="218" VPOS="1175" WIDTH="1" HEIGHT="52">
+          <String ID="s_e20_ort" CONTENT="Flecken Schwalenberg" HPOS="218" VPOS="1175" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e20_strasse" HPOS="279" VPOS="1176" WIDTH="174" HEIGHT="49">
+          <String ID="s_e20_strasse" CONTENT="Klingbgst" HPOS="279" VPOS="1176" WIDTH="174" HEIGHT="49" WC="0.60" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e20_hausnr" HPOS="218" VPOS="1175" WIDTH="22" HEIGHT="43">
+          <String ID="s_e20_hausnr" CONTENT="84" HPOS="218" VPOS="1175" WIDTH="22" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e20_nachname" HPOS="478" VPOS="1180" WIDTH="192" HEIGHT="52">
+          <String ID="s_e20_nachname" CONTENT="Altenberend" HPOS="478" VPOS="1180" WIDTH="192" HEIGHT="52" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e20_vorname" HPOS="679" VPOS="1185" WIDTH="62" HEIGHT="49">
+          <String ID="s_e20_vorname" CONTENT="Hch." HPOS="679" VPOS="1185" WIDTH="62" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e20_beruf" HPOS="751" VPOS="1187" WIDTH="141" HEIGHT="46">
+          <String ID="s_e20_beruf" CONTENT="Schneider" HPOS="751" VPOS="1187" WIDTH="141" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_21" HPOS="263" VPOS="1212" WIDTH="427" HEIGHT="52">
+        <TextLine ID="e21_ort" HPOS="263" VPOS="1212" WIDTH="1" HEIGHT="49">
+          <String ID="s_e21_ort" CONTENT="Flecken Schwalenberg" HPOS="263" VPOS="1212" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e21_strasse" HPOS="263" VPOS="1212" WIDTH="1" HEIGHT="49">
+          <String ID="s_e21_strasse" CONTENT="Klingbgst" HPOS="263" VPOS="1212" WIDTH="1" HEIGHT="49" WC="0.60" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e21_hausnr" HPOS="263" VPOS="1212" WIDTH="1" HEIGHT="49">
+          <String ID="s_e21_hausnr" CONTENT="84" HPOS="263" VPOS="1212" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e21_nachname" HPOS="263" VPOS="1212" WIDTH="206" HEIGHT="49">
+          <String ID="s_e21_nachname" CONTENT="Altenberend" HPOS="263" VPOS="1212" WIDTH="206" HEIGHT="49" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e21_vorname" HPOS="482" VPOS="1215" WIDTH="114" HEIGHT="47">
+          <String ID="s_e21_vorname" CONTENT="Louise" HPOS="482" VPOS="1215" WIDTH="114" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e21_beruf" HPOS="610" VPOS="1218" WIDTH="80" HEIGHT="46">
+          <String ID="s_e21_beruf" CONTENT="Wwe." HPOS="610" VPOS="1218" WIDTH="80" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_22" HPOS="214" VPOS="1245" WIDTH="685" HEIGHT="56">
+        <TextLine ID="e22_ort" HPOS="214" VPOS="1245" WIDTH="1" HEIGHT="54">
+          <String ID="s_e22_ort" CONTENT="Flecken Schwalenberg" HPOS="214" VPOS="1245" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e22_strasse" HPOS="268" VPOS="1247" WIDTH="217" HEIGHT="54">
+          <String ID="s_e22_strasse" CONTENT="Klingenbergstr" HPOS="268" VPOS="1247" WIDTH="217" HEIGHT="54" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e22_hausnr" HPOS="214" VPOS="1245" WIDTH="18" HEIGHT="47">
+          <String ID="s_e22_hausnr" CONTENT="85" HPOS="214" VPOS="1245" WIDTH="18" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e22_nachname" HPOS="519" VPOS="1250" WIDTH="142" HEIGHT="51">
+          <String ID="s_e22_nachname" CONTENT="Homuth" HPOS="519" VPOS="1250" WIDTH="142" HEIGHT="51" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e22_vorname" HPOS="675" VPOS="1249" WIDTH="91" HEIGHT="52">
+          <String ID="s_e22_vorname" CONTENT="Aug." HPOS="675" VPOS="1249" WIDTH="91" HEIGHT="52" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e22_beruf" HPOS="785" VPOS="1253" WIDTH="114" HEIGHT="48">
+          <String ID="s_e22_beruf" CONTENT="Ziegler." HPOS="785" VPOS="1253" WIDTH="114" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_23" HPOS="206" VPOS="1277" WIDTH="693" HEIGHT="64">
+        <TextLine ID="e23_ort" HPOS="206" VPOS="1277" WIDTH="1" HEIGHT="48">
+          <String ID="s_e23_ort" CONTENT="Flecken Schwalenberg" HPOS="206" VPOS="1277" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e23_strasse" HPOS="270" VPOS="1287" WIDTH="158" HEIGHT="45">
+          <String ID="s_e23_strasse" CONTENT="Neuethorstr" HPOS="270" VPOS="1287" WIDTH="158" HEIGHT="45" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e23_hausnr" HPOS="206" VPOS="1277" WIDTH="27" HEIGHT="48">
+          <String ID="s_e23_hausnr" CONTENT="86" HPOS="206" VPOS="1277" WIDTH="27" HEIGHT="48" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e23_nachname" HPOS="467" VPOS="1292" WIDTH="177" HEIGHT="47">
+          <String ID="s_e23_nachname" CONTENT="Wortmann" HPOS="467" VPOS="1292" WIDTH="177" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e23_vorname" HPOS="650" VPOS="1295" WIDTH="74" HEIGHT="46">
+          <String ID="s_e23_vorname" CONTENT="Chr." HPOS="650" VPOS="1295" WIDTH="74" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e23_beruf" HPOS="736" VPOS="1298" WIDTH="163" HEIGHT="42">
+          <String ID="s_e23_beruf" CONTENT="Zimmerm." HPOS="736" VPOS="1298" WIDTH="163" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_24" HPOS="266" VPOS="1319" WIDTH="424" HEIGHT="56">
+        <TextLine ID="e24_ort" HPOS="266" VPOS="1319" WIDTH="1" HEIGHT="52">
+          <String ID="s_e24_ort" CONTENT="Flecken Schwalenberg" HPOS="266" VPOS="1319" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e24_strasse" HPOS="266" VPOS="1319" WIDTH="1" HEIGHT="52">
+          <String ID="s_e24_strasse" CONTENT="Neuethorstr" HPOS="266" VPOS="1319" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e24_hausnr" HPOS="266" VPOS="1319" WIDTH="1" HEIGHT="52">
+          <String ID="s_e24_hausnr" CONTENT="86" HPOS="266" VPOS="1319" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e24_nachname" HPOS="266" VPOS="1319" WIDTH="122" HEIGHT="50">
+          <String ID="s_e24_nachname" CONTENT="Römer" HPOS="266" VPOS="1319" WIDTH="122" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e24_vorname" HPOS="401" VPOS="1323" WIDTH="158" HEIGHT="46">
+          <String ID="s_e24_vorname" CONTENT="Christian" HPOS="401" VPOS="1323" WIDTH="158" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e24_beruf" HPOS="576" VPOS="1323" WIDTH="114" HEIGHT="52">
+          <String ID="s_e24_beruf" CONTENT="Ziegler." HPOS="576" VPOS="1323" WIDTH="114" HEIGHT="52" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_25" HPOS="266" VPOS="1393" WIDTH="506" HEIGHT="51">
+        <TextLine ID="e25_ort" HPOS="266" VPOS="1393" WIDTH="1" HEIGHT="46">
+          <String ID="s_e25_ort" CONTENT="Flecken Schwalenberg" HPOS="266" VPOS="1393" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e25_strasse" HPOS="266" VPOS="1393" WIDTH="1" HEIGHT="46">
+          <String ID="s_e25_strasse" CONTENT="Klingenbergstr" HPOS="266" VPOS="1393" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e25_hausnr" HPOS="266" VPOS="1393" WIDTH="1" HEIGHT="46">
+          <String ID="s_e25_hausnr" CONTENT="87" HPOS="266" VPOS="1393" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e25_eigentuemer" HPOS="266" VPOS="1393" WIDTH="1" HEIGHT="46">
+          <String ID="s_e25_eigentuemer" CONTENT="Jüdische Gem." HPOS="266" VPOS="1393" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e25_nachname" HPOS="266" VPOS="1393" WIDTH="174" HEIGHT="46">
+          <String ID="s_e25_nachname" CONTENT="Binnheim" HPOS="266" VPOS="1393" WIDTH="174" HEIGHT="46" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e25_vorname" HPOS="451" VPOS="1399" WIDTH="127" HEIGHT="42">
+          <String ID="s_e25_vorname" CONTENT="Julius" HPOS="451" VPOS="1399" WIDTH="127" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e25_beruf" HPOS="590" VPOS="1403" WIDTH="182" HEIGHT="41">
+          <String ID="s_e25_beruf" CONTENT="Kaufmann." HPOS="590" VPOS="1403" WIDTH="182" HEIGHT="41" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_26" HPOS="267" VPOS="1429" WIDTH="632" HEIGHT="56">
+        <TextLine ID="e26_ort" HPOS="267" VPOS="1429" WIDTH="1" HEIGHT="52">
+          <String ID="s_e26_ort" CONTENT="Flecken Schwalenberg" HPOS="267" VPOS="1429" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e26_strasse" HPOS="267" VPOS="1429" WIDTH="230" HEIGHT="52">
+          <String ID="s_e26_strasse" CONTENT="Klingenbergstr" HPOS="267" VPOS="1429" WIDTH="230" HEIGHT="52" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e26_hausnr" HPOS="267" VPOS="1429" WIDTH="1" HEIGHT="52">
+          <String ID="s_e26_hausnr" CONTENT="88" HPOS="267" VPOS="1429" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e26_nachname" HPOS="530" VPOS="1436" WIDTH="186" HEIGHT="47">
+          <String ID="s_e26_nachname" CONTENT="Eikermann" HPOS="530" VPOS="1436" WIDTH="186" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e26_vorname" HPOS="729" VPOS="1435" WIDTH="87" HEIGHT="50">
+          <String ID="s_e26_vorname" CONTENT="Karl" HPOS="729" VPOS="1435" WIDTH="87" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e26_beruf" HPOS="833" VPOS="1437" WIDTH="66" HEIGHT="48">
+          <String ID="s_e26_beruf" CONTENT="Arb." HPOS="833" VPOS="1437" WIDTH="66" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_27" HPOS="210" VPOS="1459" WIDTH="687" HEIGHT="57">
+        <TextLine ID="e27_ort" HPOS="210" VPOS="1459" WIDTH="1" HEIGHT="44">
+          <String ID="s_e27_ort" CONTENT="Flecken Schwalenberg" HPOS="210" VPOS="1459" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e27_strasse" HPOS="266" VPOS="1469" WIDTH="229" HEIGHT="44">
+          <String ID="s_e27_strasse" CONTENT="Klingenbergstr" HPOS="266" VPOS="1469" WIDTH="229" HEIGHT="44" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e27_hausnr" HPOS="210" VPOS="1459" WIDTH="21" HEIGHT="43">
+          <String ID="s_e27_hausnr" CONTENT="89" HPOS="210" VPOS="1459" WIDTH="21" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e27_nachname" HPOS="537" VPOS="1473" WIDTH="167" HEIGHT="42">
+          <String ID="s_e27_nachname" CONTENT="Meinberg" HPOS="537" VPOS="1473" WIDTH="167" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e27_vorname" HPOS="718" VPOS="1476" WIDTH="102" HEIGHT="39">
+          <String ID="s_e27_vorname" CONTENT="Louis" HPOS="718" VPOS="1476" WIDTH="102" HEIGHT="39" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e27_beruf" HPOS="834" VPOS="1478" WIDTH="63" HEIGHT="38">
+          <String ID="s_e27_beruf" CONTENT="Arb." HPOS="834" VPOS="1478" WIDTH="63" HEIGHT="38" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_28" HPOS="206" VPOS="1499" WIDTH="692" HEIGHT="58">
+        <TextLine ID="e28_ort" HPOS="206" VPOS="1499" WIDTH="1" HEIGHT="50">
+          <String ID="s_e28_ort" CONTENT="Flecken Schwalenberg" HPOS="206" VPOS="1499" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e28_strasse" HPOS="265" VPOS="1503" WIDTH="180" HEIGHT="50">
+          <String ID="s_e28_strasse" CONTENT="Klingbgst" HPOS="265" VPOS="1503" WIDTH="180" HEIGHT="50" WC="0.60" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e28_hausnr" HPOS="206" VPOS="1499" WIDTH="18" HEIGHT="44">
+          <String ID="s_e28_hausnr" CONTENT="90" HPOS="206" VPOS="1499" WIDTH="18" HEIGHT="44" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e28_nachname" HPOS="484" VPOS="1504" WIDTH="203" HEIGHT="50">
+          <String ID="s_e28_nachname" CONTENT="Tippenhauer" HPOS="484" VPOS="1504" WIDTH="203" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e28_vorname" HPOS="694" VPOS="1507" WIDTH="62" HEIGHT="49">
+          <String ID="s_e28_vorname" CONTENT="Wh." HPOS="694" VPOS="1507" WIDTH="62" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e28_beruf" HPOS="765" VPOS="1507" WIDTH="133" HEIGHT="50">
+          <String ID="s_e28_beruf" CONTENT="Böttcher." HPOS="765" VPOS="1507" WIDTH="133" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_29" HPOS="266" VPOS="1542" WIDTH="354" HEIGHT="47">
+        <TextLine ID="e29_ort" HPOS="266" VPOS="1542" WIDTH="1" HEIGHT="43">
+          <String ID="s_e29_ort" CONTENT="Flecken Schwalenberg" HPOS="266" VPOS="1542" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e29_strasse" HPOS="266" VPOS="1542" WIDTH="1" HEIGHT="43">
+          <String ID="s_e29_strasse" CONTENT="Klingbgst" HPOS="266" VPOS="1542" WIDTH="1" HEIGHT="43" WC="0.60" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e29_hausnr" HPOS="266" VPOS="1542" WIDTH="1" HEIGHT="43">
+          <String ID="s_e29_hausnr" CONTENT="90" HPOS="266" VPOS="1542" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e29_nachname" HPOS="266" VPOS="1542" WIDTH="121" HEIGHT="43">
+          <String ID="s_e29_nachname" CONTENT="Gehrke" HPOS="266" VPOS="1542" WIDTH="121" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e29_vorname" HPOS="397" VPOS="1545" WIDTH="128" HEIGHT="43">
+          <String ID="s_e29_vorname" CONTENT="Amalie" HPOS="397" VPOS="1545" WIDTH="128" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e29_beruf" HPOS="539" VPOS="1547" WIDTH="81" HEIGHT="42">
+          <String ID="s_e29_beruf" CONTENT="Wwe." HPOS="539" VPOS="1547" WIDTH="81" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_30" HPOS="209" VPOS="1563" WIDTH="679" HEIGHT="100">
+        <TextLine ID="e30_ort" HPOS="209" VPOS="1563" WIDTH="1" HEIGHT="53">
+          <String ID="s_e30_ort" CONTENT="Flecken Schwalenberg" HPOS="209" VPOS="1563" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e30_strasse" HPOS="269" VPOS="1577" WIDTH="171" HEIGHT="45">
+          <String ID="s_e30_strasse" CONTENT="Mittelstr" HPOS="269" VPOS="1577" WIDTH="171" HEIGHT="45" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e30_hausnr" HPOS="209" VPOS="1563" WIDTH="30" HEIGHT="53">
+          <String ID="s_e30_hausnr" CONTENT="91" HPOS="209" VPOS="1563" WIDTH="30" HEIGHT="53" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e30_nachname" HPOS="476" VPOS="1581" WIDTH="156" HEIGHT="44">
+          <String ID="s_e30_nachname" CONTENT="Bachrach" HPOS="476" VPOS="1581" WIDTH="156" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e30_vorname" HPOS="644" VPOS="1583" WIDTH="149" HEIGHT="45">
+          <String ID="s_e30_vorname" CONTENT="Samson" HPOS="644" VPOS="1583" WIDTH="149" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e30_beruf" HPOS="809" VPOS="1587" WIDTH="79" HEIGHT="44">
+          <String ID="s_e30_beruf" CONTENT="Kaufmann." HPOS="809" VPOS="1587" WIDTH="79" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e30_zusatz" HPOS="298" VPOS="1615" WIDTH="458" HEIGHT="48">
+          <String ID="s_e30_zusatz" CONTENT="Siehe Inserat." HPOS="298" VPOS="1615" WIDTH="458" HEIGHT="48" WC="0.99" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_31" HPOS="210" VPOS="1643" WIDTH="652" HEIGHT="61">
+        <TextLine ID="e31_ort" HPOS="210" VPOS="1643" WIDTH="1" HEIGHT="54">
+          <String ID="s_e31_ort" CONTENT="Flecken Schwalenberg" HPOS="210" VPOS="1643" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e31_strasse" HPOS="265" VPOS="1645" WIDTH="168" HEIGHT="52">
+          <String ID="s_e31_strasse" CONTENT="Mittelstr" HPOS="265" VPOS="1645" WIDTH="168" HEIGHT="52" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e31_hausnr" HPOS="210" VPOS="1643" WIDTH="17" HEIGHT="45">
+          <String ID="s_e31_hausnr" CONTENT="92" HPOS="210" VPOS="1643" WIDTH="17" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e31_nachname" HPOS="465" VPOS="1652" WIDTH="85" HEIGHT="46">
+          <String ID="s_e31_nachname" CONTENT="Koch" HPOS="465" VPOS="1652" WIDTH="85" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e31_vorname" HPOS="563" VPOS="1649" WIDTH="121" HEIGHT="54">
+          <String ID="s_e31_vorname" CONTENT="August" HPOS="563" VPOS="1649" WIDTH="121" HEIGHT="54" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e31_beruf" HPOS="698" VPOS="1650" WIDTH="164" HEIGHT="54">
+          <String ID="s_e31_beruf" CONTENT="Kürschner." HPOS="698" VPOS="1650" WIDTH="164" HEIGHT="54" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_32" HPOS="258" VPOS="1683" WIDTH="426" HEIGHT="48">
+        <TextLine ID="e32_ort" HPOS="258" VPOS="1683" WIDTH="1" HEIGHT="46">
+          <String ID="s_e32_ort" CONTENT="Flecken Schwalenberg" HPOS="258" VPOS="1683" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e32_strasse" HPOS="258" VPOS="1683" WIDTH="1" HEIGHT="46">
+          <String ID="s_e32_strasse" CONTENT="Mittelstr" HPOS="258" VPOS="1683" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e32_hausnr" HPOS="258" VPOS="1683" WIDTH="1" HEIGHT="46">
+          <String ID="s_e32_hausnr" CONTENT="92" HPOS="258" VPOS="1683" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e32_nachname" HPOS="258" VPOS="1683" WIDTH="143" HEIGHT="46">
+          <String ID="s_e32_nachname" CONTENT="Schmidt" HPOS="258" VPOS="1683" WIDTH="143" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e32_vorname" HPOS="417" VPOS="1687" WIDTH="110" HEIGHT="43">
+          <String ID="s_e32_vorname" CONTENT="Marie" HPOS="417" VPOS="1687" WIDTH="110" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e32_beruf" HPOS="542" VPOS="1690" WIDTH="142" HEIGHT="41">
+          <String ID="s_e32_beruf" CONTENT="Lehrerin." HPOS="542" VPOS="1690" WIDTH="142" HEIGHT="41" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_33" HPOS="206" VPOS="1710" WIDTH="625" HEIGHT="61">
+        <TextLine ID="e33_ort" HPOS="206" VPOS="1710" WIDTH="1" HEIGHT="47">
+          <String ID="s_e33_ort" CONTENT="Flecken Schwalenberg" HPOS="206" VPOS="1710" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e33_strasse" HPOS="266" VPOS="1719" WIDTH="168" HEIGHT="45">
+          <String ID="s_e33_strasse" CONTENT="Mittelstr" HPOS="266" VPOS="1719" WIDTH="168" HEIGHT="45" WC="0.60" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e33_hausnr" HPOS="206" VPOS="1710" WIDTH="24" HEIGHT="47">
+          <String ID="s_e33_hausnr" CONTENT="93" HPOS="206" VPOS="1710" WIDTH="24" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e33_nachname" HPOS="467" VPOS="1719" WIDTH="100" HEIGHT="47">
+          <String ID="s_e33_nachname" CONTENT="Kopp" HPOS="467" VPOS="1719" WIDTH="100" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e33_vorname" HPOS="578" VPOS="1723" WIDTH="119" HEIGHT="46">
+          <String ID="s_e33_vorname" CONTENT="Heinr." HPOS="578" VPOS="1723" WIDTH="119" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e33_beruf" HPOS="711" VPOS="1726" WIDTH="120" HEIGHT="45">
+          <String ID="s_e33_beruf" CONTENT="Ziegler." HPOS="711" VPOS="1726" WIDTH="120" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_34" HPOS="208" VPOS="1746" WIDTH="675" HEIGHT="60">
+        <TextLine ID="e34_ort" HPOS="208" VPOS="1746" WIDTH="1" HEIGHT="47">
+          <String ID="s_e34_ort" CONTENT="Flecken Schwalenberg" HPOS="208" VPOS="1746" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e34_strasse" HPOS="263" VPOS="1755" WIDTH="167" HEIGHT="46">
+          <String ID="s_e34_strasse" CONTENT="Mittelstr" HPOS="263" VPOS="1755" WIDTH="167" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e34_hausnr" HPOS="208" VPOS="1746" WIDTH="22" HEIGHT="47">
+          <String ID="s_e34_hausnr" CONTENT="94" HPOS="208" VPOS="1746" WIDTH="22" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e34_nachname" HPOS="462" VPOS="1758" WIDTH="170" HEIGHT="45">
+          <String ID="s_e34_nachname" CONTENT="Martheus" HPOS="462" VPOS="1758" WIDTH="170" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e34_vorname" HPOS="645" VPOS="1760" WIDTH="88" HEIGHT="44">
+          <String ID="s_e34_vorname" CONTENT="Aug." HPOS="645" VPOS="1760" WIDTH="88" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e34_beruf" HPOS="745" VPOS="1760" WIDTH="138" HEIGHT="46">
+          <String ID="s_e34_beruf" CONTENT="Drechsler" HPOS="745" VPOS="1760" WIDTH="138" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_35" HPOS="206" VPOS="1784" WIDTH="686" HEIGHT="60">
+        <TextLine ID="e35_ort" HPOS="206" VPOS="1784" WIDTH="1" HEIGHT="51">
+          <String ID="s_e35_ort" CONTENT="Flecken Schwalenberg" HPOS="206" VPOS="1784" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e35_strasse" HPOS="262" VPOS="1790" WIDTH="148" HEIGHT="51">
+          <String ID="s_e35_strasse" CONTENT="Altethorstr" HPOS="262" VPOS="1790" WIDTH="148" HEIGHT="51" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e35_hausnr" HPOS="206" VPOS="1784" WIDTH="22" HEIGHT="42">
+          <String ID="s_e35_hausnr" CONTENT="95" HPOS="206" VPOS="1784" WIDTH="22" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e35_nachname" HPOS="450" VPOS="1795" WIDTH="148" HEIGHT="48">
+          <String ID="s_e35_nachname" CONTENT="Schröder" HPOS="450" VPOS="1795" WIDTH="148" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e35_vorname" HPOS="606" VPOS="1798" WIDTH="75" HEIGHT="45">
+          <String ID="s_e35_vorname" CONTENT="Fritz" HPOS="606" VPOS="1798" WIDTH="75" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e35_beruf" HPOS="695" VPOS="1800" WIDTH="197" HEIGHT="44">
+          <String ID="s_e35_beruf" CONTENT="Bürstenbind." HPOS="695" VPOS="1800" WIDTH="197" HEIGHT="44" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_36" HPOS="206" VPOS="1818" WIDTH="686" HEIGHT="67">
+        <TextLine ID="e36_ort" HPOS="206" VPOS="1818" WIDTH="1" HEIGHT="50">
+          <String ID="s_e36_ort" CONTENT="Flecken Schwalenberg" HPOS="206" VPOS="1818" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e36_strasse" HPOS="273" VPOS="1831" WIDTH="200" HEIGHT="45">
+          <String ID="s_e36_strasse" CONTENT="Altethorstr" HPOS="273" VPOS="1831" WIDTH="200" HEIGHT="45" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e36_hausnr" HPOS="206" VPOS="1818" WIDTH="42" HEIGHT="50">
+          <String ID="s_e36_hausnr" CONTENT="96a" HPOS="206" VPOS="1818" WIDTH="42" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e36_nachname" HPOS="501" VPOS="1836" WIDTH="110" HEIGHT="42">
+          <String ID="s_e36_nachname" CONTENT="Bohne" HPOS="501" VPOS="1836" WIDTH="110" HEIGHT="42" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e36_vorname" HPOS="622" VPOS="1839" WIDTH="98" HEIGHT="42">
+          <String ID="s_e36_vorname" CONTENT="Wilh." HPOS="622" VPOS="1839" WIDTH="98" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e36_beruf" HPOS="732" VPOS="1841" WIDTH="160" HEIGHT="44">
+          <String ID="s_e36_beruf" CONTENT="Klempner." HPOS="732" VPOS="1841" WIDTH="160" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_37" HPOS="205" VPOS="1867" WIDTH="679" HEIGHT="86">
+        <TextLine ID="e37_ort" HPOS="205" VPOS="1867" WIDTH="1" HEIGHT="51">
+          <String ID="s_e37_ort" CONTENT="Flecken Schwalenberg" HPOS="205" VPOS="1867" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e37_strasse" HPOS="262" VPOS="1867" WIDTH="202" HEIGHT="51">
+          <String ID="s_e37_strasse" CONTENT="Altethorstr" HPOS="262" VPOS="1867" WIDTH="202" HEIGHT="51" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e37_hausnr" HPOS="205" VPOS="1867" WIDTH="40" HEIGHT="45">
+          <String ID="s_e37_hausnr" CONTENT="96b" HPOS="205" VPOS="1867" WIDTH="40" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e37_nachname" HPOS="504" VPOS="1871" WIDTH="174" HEIGHT="50">
+          <String ID="s_e37_nachname" CONTENT="Holzkamp" HPOS="504" VPOS="1871" WIDTH="174" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e37_vorname" HPOS="691" VPOS="1874" WIDTH="94" HEIGHT="50">
+          <String ID="s_e37_vorname" CONTENT="Fritz" HPOS="691" VPOS="1874" WIDTH="94" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e37_beruf" HPOS="798" VPOS="1875" WIDTH="86" HEIGHT="49">
+          <String ID="s_e37_beruf" CONTENT="Kaufmann." HPOS="798" VPOS="1875" WIDTH="86" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e37_zusatz" HPOS="293" VPOS="1903" WIDTH="457" HEIGHT="50">
+          <String ID="s_e37_zusatz" CONTENT="Siehe Inserat." HPOS="293" VPOS="1903" WIDTH="457" HEIGHT="50" WC="0.93" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_38" HPOS="263" VPOS="1972" WIDTH="615" HEIGHT="57">
+        <TextLine ID="e38_ort" HPOS="263" VPOS="1972" WIDTH="1" HEIGHT="52">
+          <String ID="s_e38_ort" CONTENT="Flecken Schwalenberg" HPOS="263" VPOS="1972" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e38_strasse" HPOS="263" VPOS="1972" WIDTH="194" HEIGHT="52">
+          <String ID="s_e38_strasse" CONTENT="Altethorstr" HPOS="263" VPOS="1972" WIDTH="194" HEIGHT="52" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e38_hausnr" HPOS="263" VPOS="1972" WIDTH="1" HEIGHT="52">
+          <String ID="s_e38_hausnr" CONTENT="98" HPOS="263" VPOS="1972" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e38_nachname" HPOS="493" VPOS="1977" WIDTH="159" HEIGHT="50">
+          <String ID="s_e38_nachname" CONTENT="Niemann" HPOS="493" VPOS="1977" WIDTH="159" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e38_vorname" HPOS="666" VPOS="1980" WIDTH="83" HEIGHT="48">
+          <String ID="s_e38_vorname" CONTENT="Chr." HPOS="666" VPOS="1980" WIDTH="83" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e38_beruf" HPOS="760" VPOS="1979" WIDTH="118" HEIGHT="50">
+          <String ID="s_e38_beruf" CONTENT="Schmied" HPOS="760" VPOS="1979" WIDTH="118" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_39" HPOS="206" VPOS="1998" WIDTH="649" HEIGHT="63">
+        <TextLine ID="e39_ort" HPOS="206" VPOS="1998" WIDTH="1" HEIGHT="46">
+          <String ID="s_e39_ort" CONTENT="Flecken Schwalenberg" HPOS="206" VPOS="1998" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e39_strasse" HPOS="262" VPOS="2009" WIDTH="206" HEIGHT="46">
+          <String ID="s_e39_strasse" CONTENT="Neuethorstr" HPOS="262" VPOS="2009" WIDTH="206" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e39_hausnr" HPOS="206" VPOS="1998" WIDTH="18" HEIGHT="46">
+          <String ID="s_e39_hausnr" CONTENT="99" HPOS="206" VPOS="1998" WIDTH="18" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e39_nachname" HPOS="507" VPOS="2016" WIDTH="95" HEIGHT="41">
+          <String ID="s_e39_nachname" CONTENT="Tölle" HPOS="507" VPOS="2016" WIDTH="95" HEIGHT="41" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e39_vorname" HPOS="614" VPOS="2019" WIDTH="92" HEIGHT="39">
+          <String ID="s_e39_vorname" CONTENT="Karl" HPOS="614" VPOS="2019" WIDTH="92" HEIGHT="39" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e39_beruf" HPOS="721" VPOS="2022" WIDTH="134" HEIGHT="39">
+          <String ID="s_e39_beruf" CONTENT="Maurer." HPOS="721" VPOS="2022" WIDTH="134" HEIGHT="39" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_40" HPOS="257" VPOS="2084" WIDTH="499" HEIGHT="59">
+        <TextLine ID="e40_ort" HPOS="257" VPOS="2084" WIDTH="1" HEIGHT="54">
+          <String ID="s_e40_ort" CONTENT="Flecken Schwalenberg" HPOS="257" VPOS="2084" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e40_strasse" HPOS="257" VPOS="2084" WIDTH="1" HEIGHT="54">
+          <String ID="s_e40_strasse" CONTENT="Neuethorstr" HPOS="257" VPOS="2084" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e40_hausnr" HPOS="257" VPOS="2084" WIDTH="1" HEIGHT="54">
+          <String ID="s_e40_hausnr" CONTENT="100" HPOS="257" VPOS="2084" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e40_eigentuemer" HPOS="257" VPOS="2084" WIDTH="1" HEIGHT="54">
+          <String ID="s_e40_eigentuemer" CONTENT="K. Kreienmeier, Derendorf" HPOS="257" VPOS="2084" WIDTH="1" HEIGHT="54" WC="0.80" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e40_nachname" HPOS="257" VPOS="2084" WIDTH="206" HEIGHT="54">
+          <String ID="s_e40_nachname" CONTENT="Kreienmeier" HPOS="257" VPOS="2084" WIDTH="206" HEIGHT="54" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e40_vorname" HPOS="474" VPOS="2089" WIDTH="148" HEIGHT="51">
+          <String ID="s_e40_vorname" CONTENT="Wilhelm" HPOS="474" VPOS="2089" WIDTH="148" HEIGHT="51" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e40_beruf" HPOS="638" VPOS="2094" WIDTH="118" HEIGHT="49">
+          <String ID="s_e40_beruf" CONTENT="Ziegler." HPOS="638" VPOS="2094" WIDTH="118" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_41" HPOS="257" VPOS="2120" WIDTH="479" HEIGHT="53">
+        <TextLine ID="e41_ort" HPOS="257" VPOS="2120" WIDTH="1" HEIGHT="47">
+          <String ID="s_e41_ort" CONTENT="Flecken Schwalenberg" HPOS="257" VPOS="2120" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e41_strasse" HPOS="257" VPOS="2120" WIDTH="1" HEIGHT="47">
+          <String ID="s_e41_strasse" CONTENT="Neuethorstr" HPOS="257" VPOS="2120" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e41_hausnr" HPOS="257" VPOS="2120" WIDTH="1" HEIGHT="47">
+          <String ID="s_e41_hausnr" CONTENT="100" HPOS="257" VPOS="2120" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e41_eigentuemer" HPOS="257" VPOS="2120" WIDTH="1" HEIGHT="47">
+          <String ID="s_e41_eigentuemer" CONTENT="K. Kreienmeier, Derendorf" HPOS="257" VPOS="2120" WIDTH="1" HEIGHT="47" WC="0.80" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e41_nachname" HPOS="257" VPOS="2120" WIDTH="192" HEIGHT="47">
+          <String ID="s_e41_nachname" CONTENT="Mundhenke" HPOS="257" VPOS="2120" WIDTH="192" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e41_vorname" HPOS="460" VPOS="2126" WIDTH="145" HEIGHT="45">
+          <String ID="s_e41_vorname" CONTENT="Heinrich" HPOS="460" VPOS="2126" WIDTH="145" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e41_beruf" HPOS="618" VPOS="2128" WIDTH="118" HEIGHT="45">
+          <String ID="s_e41_beruf" CONTENT="Ziegler." HPOS="618" VPOS="2128" WIDTH="118" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_42" HPOS="198" VPOS="2154" WIDTH="689" HEIGHT="63">
+        <TextLine ID="e42_ort" HPOS="198" VPOS="2154" WIDTH="1" HEIGHT="58">
+          <String ID="s_e42_ort" CONTENT="Flecken Schwalenberg" HPOS="198" VPOS="2154" WIDTH="1" HEIGHT="58" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e42_strasse" HPOS="322" VPOS="2158" WIDTH="146" HEIGHT="55">
+          <String ID="s_e42_strasse" CONTENT="Altethorstr" HPOS="322" VPOS="2158" WIDTH="146" HEIGHT="55" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e42_hausnr" HPOS="198" VPOS="2154" WIDTH="95" HEIGHT="45">
+          <String ID="s_e42_hausnr" CONTENT="101/102" HPOS="198" VPOS="2154" WIDTH="95" HEIGHT="45" WC="0.50" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e42_nachname" HPOS="503" VPOS="2159" WIDTH="258" HEIGHT="58">
+          <String ID="s_e42_nachname" CONTENT="Kleinsorge" HPOS="503" VPOS="2159" WIDTH="258" HEIGHT="58" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e42_vorname" HPOS="773" VPOS="2162" WIDTH="114" HEIGHT="54">
+          <String ID="s_e42_vorname" CONTENT="Chr." HPOS="773" VPOS="2162" WIDTH="114" HEIGHT="54" WC="0.90" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e42_beruf" HPOS="198" VPOS="2154" WIDTH="1" HEIGHT="58">
+          <String ID="s_e42_beruf" CONTENT="Färber." HPOS="198" VPOS="2154" WIDTH="1" HEIGHT="58" WC="0.55" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_43" HPOS="258" VPOS="2193" WIDTH="590" HEIGHT="58">
+        <TextLine ID="e43_ort" HPOS="258" VPOS="2193" WIDTH="1" HEIGHT="49">
+          <String ID="s_e43_ort" CONTENT="Flecken Schwalenberg" HPOS="258" VPOS="2193" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e43_strasse" HPOS="258" VPOS="2193" WIDTH="200" HEIGHT="49">
+          <String ID="s_e43_strasse" CONTENT="Altethorstr" HPOS="258" VPOS="2193" WIDTH="200" HEIGHT="49" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e43_hausnr" HPOS="258" VPOS="2193" WIDTH="1" HEIGHT="49">
+          <String ID="s_e43_hausnr" CONTENT="103" HPOS="258" VPOS="2193" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e43_nachname" HPOS="493" VPOS="2200" WIDTH="115" HEIGHT="46">
+          <String ID="s_e43_nachname" CONTENT="Bunte" HPOS="493" VPOS="2200" WIDTH="115" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e43_vorname" HPOS="624" VPOS="2200" WIDTH="90" HEIGHT="48">
+          <String ID="s_e43_vorname" CONTENT="Fritz" HPOS="624" VPOS="2200" WIDTH="90" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e43_beruf" HPOS="730" VPOS="2203" WIDTH="118" HEIGHT="48">
+          <String ID="s_e43_beruf" CONTENT="Ziegler." HPOS="730" VPOS="2203" WIDTH="118" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_44" HPOS="189" VPOS="2219" WIDTH="697" HEIGHT="99">
+        <TextLine ID="e44_ort" HPOS="189" VPOS="2219" WIDTH="1" HEIGHT="58">
+          <String ID="s_e44_ort" CONTENT="Flecken Schwalenberg" HPOS="189" VPOS="2219" WIDTH="1" HEIGHT="58" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e44_strasse" HPOS="263" VPOS="2228" WIDTH="150" HEIGHT="55">
+          <String ID="s_e44_strasse" CONTENT="Altethorstr" HPOS="263" VPOS="2228" WIDTH="150" HEIGHT="55" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e44_hausnr" HPOS="189" VPOS="2219" WIDTH="36" HEIGHT="54">
+          <String ID="s_e44_hausnr" CONTENT="104" HPOS="189" VPOS="2219" WIDTH="36" HEIGHT="54" WC="0.85" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e44_nachname" HPOS="440" VPOS="2233" WIDTH="216" HEIGHT="56">
+          <String ID="s_e44_nachname" CONTENT="Schlingmann" HPOS="440" VPOS="2233" WIDTH="216" HEIGHT="56" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e44_vorname" HPOS="670" VPOS="2234" WIDTH="102" HEIGHT="58">
+          <String ID="s_e44_vorname" CONTENT="Gottl." HPOS="670" VPOS="2234" WIDTH="102" HEIGHT="58" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e44_beruf" HPOS="788" VPOS="2239" WIDTH="98" HEIGHT="52">
+          <String ID="s_e44_beruf" CONTENT="Wirth." HPOS="788" VPOS="2239" WIDTH="98" HEIGHT="52" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e44_zusatz" HPOS="350" VPOS="2276" WIDTH="290" HEIGHT="42">
+          <String ID="s_e44_zusatz" CONTENT="Siehe Inserat." HPOS="350" VPOS="2276" WIDTH="290" HEIGHT="42" WC="0.95" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_45" HPOS="189" VPOS="2287" WIDTH="692" HEIGHT="106">
+        <TextLine ID="e45_ort" HPOS="189" VPOS="2287" WIDTH="1" HEIGHT="62">
+          <String ID="s_e45_ort" CONTENT="Flecken Schwalenberg" HPOS="189" VPOS="2287" WIDTH="1" HEIGHT="62" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e45_strasse" HPOS="263" VPOS="2299" WIDTH="200" HEIGHT="55">
+          <String ID="s_e45_strasse" CONTENT="Altethorstr" HPOS="263" VPOS="2299" WIDTH="200" HEIGHT="55" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e45_hausnr" HPOS="189" VPOS="2287" WIDTH="39" HEIGHT="62">
+          <String ID="s_e45_hausnr" CONTENT="105" HPOS="189" VPOS="2287" WIDTH="39" HEIGHT="62" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e45_nachname" HPOS="493" VPOS="2304" WIDTH="186" HEIGHT="52">
+          <String ID="s_e45_nachname" CONTENT="Mühlenhof" HPOS="493" VPOS="2304" WIDTH="186" HEIGHT="52" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e45_vorname" HPOS="694" VPOS="2311" WIDTH="84" HEIGHT="50">
+          <String ID="s_e45_vorname" CONTENT="Karl" HPOS="694" VPOS="2311" WIDTH="84" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e45_beruf" HPOS="792" VPOS="2311" WIDTH="89" HEIGHT="54">
+          <String ID="s_e45_beruf" CONTENT="Bäckerei" HPOS="792" VPOS="2311" WIDTH="89" HEIGHT="54" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e45_zusatz" HPOS="287" VPOS="2343" WIDTH="570" HEIGHT="50">
+          <String ID="s_e45_zusatz" CONTENT="und Café. - Siehe Inserat." HPOS="287" VPOS="2343" WIDTH="570" HEIGHT="50" WC="0.95" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_46" HPOS="253" VPOS="2375" WIDTH="467" HEIGHT="58">
+        <TextLine ID="e46_ort" HPOS="253" VPOS="2375" WIDTH="1" HEIGHT="50">
+          <String ID="s_e46_ort" CONTENT="Flecken Schwalenberg" HPOS="253" VPOS="2375" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e46_strasse" HPOS="253" VPOS="2375" WIDTH="1" HEIGHT="50">
+          <String ID="s_e46_strasse" CONTENT="Altethorstr" HPOS="253" VPOS="2375" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e46_hausnr" HPOS="253" VPOS="2375" WIDTH="1" HEIGHT="50">
+          <String ID="s_e46_hausnr" CONTENT="105" HPOS="253" VPOS="2375" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e46_nachname" HPOS="253" VPOS="2375" WIDTH="102" HEIGHT="46">
+          <String ID="s_e46_nachname" CONTENT="Bolte" HPOS="253" VPOS="2375" WIDTH="102" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e46_vorname" HPOS="366" VPOS="2379" WIDTH="153" HEIGHT="48">
+          <String ID="s_e46_vorname" CONTENT="Wilhelm" HPOS="366" VPOS="2379" WIDTH="153" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e46_beruf" HPOS="531" VPOS="2383" WIDTH="189" HEIGHT="50">
+          <String ID="s_e46_beruf" CONTENT="Tagelöhner." HPOS="531" VPOS="2383" WIDTH="189" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_47" HPOS="254" VPOS="2413" WIDTH="470" HEIGHT="55">
+        <TextLine ID="e47_ort" HPOS="254" VPOS="2413" WIDTH="1" HEIGHT="50">
+          <String ID="s_e47_ort" CONTENT="Flecken Schwalenberg" HPOS="254" VPOS="2413" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e47_strasse" HPOS="254" VPOS="2413" WIDTH="1" HEIGHT="50">
+          <String ID="s_e47_strasse" CONTENT="Altethorstr" HPOS="254" VPOS="2413" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e47_hausnr" HPOS="254" VPOS="2413" WIDTH="1" HEIGHT="50">
+          <String ID="s_e47_hausnr" CONTENT="105" HPOS="254" VPOS="2413" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e47_nachname" HPOS="254" VPOS="2413" WIDTH="168" HEIGHT="47">
+          <String ID="s_e47_nachname" CONTENT="Neumann" HPOS="254" VPOS="2413" WIDTH="168" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e47_vorname" HPOS="433" VPOS="2417" WIDTH="198" HEIGHT="50">
+          <String ID="s_e47_vorname" CONTENT="Wilhelmine" HPOS="433" VPOS="2417" WIDTH="198" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e47_beruf" HPOS="642" VPOS="2422" WIDTH="82" HEIGHT="46">
+          <String ID="s_e47_beruf" CONTENT="Wwe." HPOS="642" VPOS="2422" WIDTH="82" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_48" HPOS="253" VPOS="2484" WIDTH="384" HEIGHT="55">
+        <TextLine ID="e48_ort" HPOS="253" VPOS="2484" WIDTH="1" HEIGHT="47">
+          <String ID="s_e48_ort" CONTENT="Flecken Schwalenberg" HPOS="253" VPOS="2484" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e48_strasse" HPOS="253" VPOS="2484" WIDTH="1" HEIGHT="47">
+          <String ID="s_e48_strasse" CONTENT="Altethorstr" HPOS="253" VPOS="2484" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e48_hausnr" HPOS="253" VPOS="2484" WIDTH="1" HEIGHT="47">
+          <String ID="s_e48_hausnr" CONTENT="106" HPOS="253" VPOS="2484" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e48_eigentuemer" HPOS="253" VPOS="2484" WIDTH="1" HEIGHT="47">
+          <String ID="s_e48_eigentuemer" CONTENT="Heinr. Deppe, Linden." HPOS="253" VPOS="2484" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e48_nachname" HPOS="253" VPOS="2484" WIDTH="114" HEIGHT="47">
+          <String ID="s_e48_nachname" CONTENT="Deppe" HPOS="253" VPOS="2484" WIDTH="114" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e48_vorname" HPOS="378" VPOS="2490" WIDTH="127" HEIGHT="46">
+          <String ID="s_e48_vorname" CONTENT="Minna" HPOS="378" VPOS="2490" WIDTH="127" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e48_beruf" HPOS="515" VPOS="2494" WIDTH="122" HEIGHT="45">
+          <String ID="s_e48_beruf" CONTENT="Wittwe." HPOS="515" VPOS="2494" WIDTH="122" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_49" HPOS="192" VPOS="2512" WIDTH="692" HEIGHT="67">
+        <TextLine ID="e49_ort" HPOS="192" VPOS="2512" WIDTH="1" HEIGHT="53">
+          <String ID="s_e49_ort" CONTENT="Flecken Schwalenberg" HPOS="192" VPOS="2512" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e49_strasse" HPOS="254" VPOS="2521" WIDTH="182" HEIGHT="53">
+          <String ID="s_e49_strasse" CONTENT="Altethorst" HPOS="254" VPOS="2521" WIDTH="182" HEIGHT="53" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e49_hausnr" HPOS="192" VPOS="2512" WIDTH="33" HEIGHT="46">
+          <String ID="s_e49_hausnr" CONTENT="107" HPOS="192" VPOS="2512" WIDTH="33" HEIGHT="46" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e49_nachname" HPOS="466" VPOS="2527" WIDTH="116" HEIGHT="52">
+          <String ID="s_e49_nachname" CONTENT="Pieper" HPOS="466" VPOS="2527" WIDTH="116" HEIGHT="52" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e49_vorname" HPOS="594" VPOS="2530" WIDTH="85" HEIGHT="49">
+          <String ID="s_e49_vorname" CONTENT="Fritz" HPOS="594" VPOS="2530" WIDTH="85" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e49_beruf" HPOS="690" VPOS="2533" WIDTH="194" HEIGHT="46">
+          <String ID="s_e49_beruf" CONTENT="Sattl., Tap." HPOS="690" VPOS="2533" WIDTH="194" HEIGHT="46" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_50" HPOS="254" VPOS="2557" WIDTH="486" HEIGHT="58">
+        <TextLine ID="e50_ort" HPOS="254" VPOS="2557" WIDTH="1" HEIGHT="55">
+          <String ID="s_e50_ort" CONTENT="Flecken Schwalenberg" HPOS="254" VPOS="2557" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e50_strasse" HPOS="254" VPOS="2557" WIDTH="1" HEIGHT="55">
+          <String ID="s_e50_strasse" CONTENT="Altethorst" HPOS="254" VPOS="2557" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e50_hausnr" HPOS="254" VPOS="2557" WIDTH="1" HEIGHT="55">
+          <String ID="s_e50_hausnr" CONTENT="107" HPOS="254" VPOS="2557" WIDTH="1" HEIGHT="55" WC="0.80" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e50_nachname" HPOS="254" VPOS="2557" WIDTH="142" HEIGHT="55">
+          <String ID="s_e50_nachname" CONTENT="Leifholz" HPOS="254" VPOS="2557" WIDTH="142" HEIGHT="55" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e50_vorname" HPOS="410" VPOS="2563" WIDTH="162" HEIGHT="50">
+          <String ID="s_e50_vorname" CONTENT="Wilhelm" HPOS="410" VPOS="2563" WIDTH="162" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e50_beruf" HPOS="581" VPOS="2565" WIDTH="159" HEIGHT="50">
+          <String ID="s_e50_beruf" CONTENT="Schneider." HPOS="581" VPOS="2565" WIDTH="159" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_51" HPOS="190" VPOS="2586" WIDTH="695" HEIGHT="134">
+        <TextLine ID="e51_ort" HPOS="190" VPOS="2586" WIDTH="1" HEIGHT="56">
+          <String ID="s_e51_ort" CONTENT="Flecken Schwalenberg" HPOS="190" VPOS="2586" WIDTH="1" HEIGHT="56" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e51_strasse" HPOS="260" VPOS="2599" WIDTH="198" HEIGHT="55">
+          <String ID="s_e51_strasse" CONTENT="Altethorstr" HPOS="260" VPOS="2599" WIDTH="198" HEIGHT="55" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e51_hausnr" HPOS="190" VPOS="2586" WIDTH="31" HEIGHT="56">
+          <String ID="s_e51_hausnr" CONTENT="158" HPOS="190" VPOS="2586" WIDTH="31" HEIGHT="56" WC="0.62" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e51_nachname" HPOS="503" VPOS="2602" WIDTH="121" HEIGHT="53">
+          <String ID="s_e51_nachname" CONTENT="Meier" HPOS="503" VPOS="2602" WIDTH="121" HEIGHT="53" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e51_vorname" HPOS="639" VPOS="2603" WIDTH="133" HEIGHT="51">
+          <String ID="s_e51_vorname" CONTENT="Sophie" HPOS="639" VPOS="2603" WIDTH="133" HEIGHT="51" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e51_beruf" HPOS="791" VPOS="2604" WIDTH="94" HEIGHT="47">
+          <String ID="s_e51_beruf" CONTENT="Wwe." HPOS="791" VPOS="2604" WIDTH="94" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e51_zusatz" HPOS="284" VPOS="2669" WIDTH="178" HEIGHT="51">
+          <String ID="s_e51_zusatz" CONTENT="Gastwirthschaft und Hotel. - Siehe Inserat." HPOS="284" VPOS="2669" WIDTH="178" HEIGHT="51" WC="0.62" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_52" HPOS="232" VPOS="2703" WIDTH="651" HEIGHT="139">
+        <TextLine ID="e52_ort" HPOS="232" VPOS="2703" WIDTH="1" HEIGHT="65">
+          <String ID="s_e52_ort" CONTENT="Flecken Schwalenberg" HPOS="232" VPOS="2703" WIDTH="1" HEIGHT="65" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e52_strasse" HPOS="266" VPOS="2703" WIDTH="170" HEIGHT="54">
+          <String ID="s_e52_strasse" CONTENT="Altethorst" HPOS="266" VPOS="2703" WIDTH="170" HEIGHT="54" WC="0.60" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e52_hausnr" HPOS="232" VPOS="2703" WIDTH="1" HEIGHT="65">
+          <String ID="s_e52_hausnr" CONTENT="109" HPOS="232" VPOS="2703" WIDTH="1" HEIGHT="65" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e52_nachname" HPOS="470" VPOS="2704" WIDTH="162" HEIGHT="58">
+          <String ID="s_e52_nachname" CONTENT="Wöhning" HPOS="470" VPOS="2704" WIDTH="162" HEIGHT="58" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e52_vorname" HPOS="647" VPOS="2706" WIDTH="86" HEIGHT="58">
+          <String ID="s_e52_vorname" CONTENT="Frd." HPOS="647" VPOS="2706" WIDTH="86" HEIGHT="58" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e52_beruf" HPOS="748" VPOS="2710" WIDTH="135" HEIGHT="55">
+          <String ID="s_e52_beruf" CONTENT="Polizeid." HPOS="748" VPOS="2710" WIDTH="135" HEIGHT="55" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e52_zusatz" HPOS="232" VPOS="2777" WIDTH="628" HEIGHT="65">
+          <String ID="s_e52_zusatz" CONTENT="Mittelstr.) Klinge, Heinrich, Ziegler. a (Altethorstr.) Homuth, Diet., Ziegler" HPOS="232" VPOS="2777" WIDTH="628" HEIGHT="65" WC="0.99" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_53" HPOS="247" VPOS="2817" WIDTH="441" HEIGHT="58">
+        <TextLine ID="e53_ort" HPOS="247" VPOS="2817" WIDTH="1" HEIGHT="51">
+          <String ID="s_e53_ort" CONTENT="Flecken Schwalenberg" HPOS="247" VPOS="2817" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e53_strasse" HPOS="247" VPOS="2817" WIDTH="1" HEIGHT="51">
+          <String ID="s_e53_strasse" CONTENT="Altethorstr" HPOS="247" VPOS="2817" WIDTH="1" HEIGHT="51" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e53_hausnr" HPOS="247" VPOS="2817" WIDTH="1" HEIGHT="51">
+          <String ID="s_e53_hausnr" CONTENT="109" HPOS="247" VPOS="2817" WIDTH="1" HEIGHT="51" WC="0.50" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e53_nachname" HPOS="247" VPOS="2817" WIDTH="145" HEIGHT="51">
+          <String ID="s_e53_nachname" CONTENT="Homuth" HPOS="247" VPOS="2817" WIDTH="145" HEIGHT="51" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e53_vorname" HPOS="403" VPOS="2822" WIDTH="88" HEIGHT="50">
+          <String ID="s_e53_vorname" CONTENT="Karl" HPOS="403" VPOS="2822" WIDTH="88" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e53_beruf" HPOS="506" VPOS="2825" WIDTH="182" HEIGHT="50">
+          <String ID="s_e53_beruf" CONTENT="Tagelöhner." HPOS="506" VPOS="2825" WIDTH="182" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_54" HPOS="976" VPOS="388" WIDTH="682" HEIGHT="51">
+        <TextLine ID="e54_ort" HPOS="976" VPOS="388" WIDTH="1" HEIGHT="43">
+          <String ID="s_e54_ort" CONTENT="Flecken Schwalenberg" HPOS="976" VPOS="388" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e54_strasse" HPOS="1065" VPOS="390" WIDTH="147" HEIGHT="41">
+          <String ID="s_e54_strasse" CONTENT="Altethorstr" HPOS="1065" VPOS="390" WIDTH="147" HEIGHT="41" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e54_hausnr" HPOS="976" VPOS="388" WIDTH="56" HEIGHT="39">
+          <String ID="s_e54_hausnr" CONTENT="111b" HPOS="976" VPOS="388" WIDTH="56" HEIGHT="39" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e54_nachname" HPOS="1238" VPOS="391" WIDTH="158" HEIGHT="43">
+          <String ID="s_e54_nachname" CONTENT="Meinberg" HPOS="1238" VPOS="391" WIDTH="158" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e54_vorname" HPOS="1409" VPOS="395" WIDTH="106" HEIGHT="42">
+          <String ID="s_e54_vorname" CONTENT="Dietr." HPOS="1409" VPOS="395" WIDTH="106" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e54_beruf" HPOS="1523" VPOS="396" WIDTH="135" HEIGHT="43">
+          <String ID="s_e54_beruf" CONTENT="Flurschütz" HPOS="1523" VPOS="396" WIDTH="135" HEIGHT="43" WC="0.85" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_55" HPOS="970" VPOS="420" WIDTH="670" HEIGHT="57">
+        <TextLine ID="e55_ort" HPOS="970" VPOS="420" WIDTH="1" HEIGHT="53">
+          <String ID="s_e55_ort" CONTENT="Flecken Schwalenberg" HPOS="970" VPOS="420" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e55_strasse" HPOS="1050" VPOS="421" WIDTH="180" HEIGHT="50">
+          <String ID="s_e55_strasse" CONTENT="Altethorst" HPOS="1050" VPOS="421" WIDTH="180" HEIGHT="50" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e55_hausnr" HPOS="970" VPOS="420" WIDTH="38" HEIGHT="49">
+          <String ID="s_e55_hausnr" CONTENT="112" HPOS="970" VPOS="420" WIDTH="38" HEIGHT="49" WC="1.00" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e55_nachname" HPOS="1279" VPOS="424" WIDTH="361" HEIGHT="53">
+          <String ID="s_e55_nachname" CONTENT="(Chr. Kleinsorge Nr. 101" HPOS="1279" VPOS="424" WIDTH="361" HEIGHT="53" WC="0.70" TAGREFS="SP_nachname"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_56" HPOS="1038" VPOS="464" WIDTH="488" HEIGHT="41">
+        <TextLine ID="e56_ort" HPOS="1038" VPOS="464" WIDTH="1" HEIGHT="41">
+          <String ID="s_e56_ort" CONTENT="Flecken Schwalenberg" HPOS="1038" VPOS="464" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e56_strasse" HPOS="1038" VPOS="464" WIDTH="1" HEIGHT="41">
+          <String ID="s_e56_strasse" CONTENT="Altethorst" HPOS="1038" VPOS="464" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e56_hausnr" HPOS="1038" VPOS="464" WIDTH="1" HEIGHT="41">
+          <String ID="s_e56_hausnr" CONTENT="112" HPOS="1038" VPOS="464" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e56_eigentuemer" HPOS="1038" VPOS="464" WIDTH="1" HEIGHT="41">
+          <String ID="s_e56_eigentuemer" CONTENT="Chr.Kleinsorge Nr. 101" HPOS="1038" VPOS="464" WIDTH="1" HEIGHT="41" WC="0.60" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e56_nachname" HPOS="1038" VPOS="464" WIDTH="174" HEIGHT="38">
+          <String ID="s_e56_nachname" CONTENT="Beckmann" HPOS="1038" VPOS="464" WIDTH="174" HEIGHT="38" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e56_vorname" HPOS="1222" VPOS="464" WIDTH="94" HEIGHT="38">
+          <String ID="s_e56_vorname" CONTENT="Karl" HPOS="1222" VPOS="464" WIDTH="94" HEIGHT="38" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e56_beruf" HPOS="1328" VPOS="464" WIDTH="198" HEIGHT="41">
+          <String ID="s_e56_beruf" CONTENT="Rentmeister." HPOS="1328" VPOS="464" WIDTH="198" HEIGHT="41" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_57" HPOS="1039" VPOS="531" WIDTH="524" HEIGHT="52">
+        <TextLine ID="e57_ort" HPOS="1039" VPOS="531" WIDTH="1" HEIGHT="50">
+          <String ID="s_e57_ort" CONTENT="Flecken Schwalenberg" HPOS="1039" VPOS="531" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e57_strasse" HPOS="1039" VPOS="531" WIDTH="1" HEIGHT="50">
+          <String ID="s_e57_strasse" CONTENT="Chausseestr" HPOS="1039" VPOS="531" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e57_hausnr" HPOS="1039" VPOS="531" WIDTH="1" HEIGHT="50">
+          <String ID="s_e57_hausnr" CONTENT="113" HPOS="1039" VPOS="531" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e57_eigentuemer" HPOS="1039" VPOS="531" WIDTH="1" HEIGHT="50">
+          <String ID="s_e57_eigentuemer" CONTENT="Ww. Müller" HPOS="1039" VPOS="531" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e57_nachname" HPOS="1039" VPOS="531" WIDTH="99" HEIGHT="47">
+          <String ID="s_e57_nachname" CONTENT="Tölle" HPOS="1039" VPOS="531" WIDTH="99" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e57_vorname" HPOS="1152" VPOS="532" WIDTH="165" HEIGHT="49">
+          <String ID="s_e57_vorname" CONTENT="Christian" HPOS="1152" VPOS="532" WIDTH="165" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e57_beruf" HPOS="1334" VPOS="533" WIDTH="229" HEIGHT="50">
+          <String ID="s_e57_beruf" CONTENT="Zimmermann." HPOS="1334" VPOS="533" WIDTH="229" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_58" HPOS="970" VPOS="571" WIDTH="648" HEIGHT="51">
+        <TextLine ID="e58_ort" HPOS="970" VPOS="571" WIDTH="1" HEIGHT="49">
+          <String ID="s_e58_ort" CONTENT="Flecken Schwalenberg" HPOS="970" VPOS="571" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e58_strasse" HPOS="1042" VPOS="571" WIDTH="211" HEIGHT="49">
+          <String ID="s_e58_strasse" CONTENT="Neuethorstr" HPOS="1042" VPOS="571" WIDTH="211" HEIGHT="49" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e58_hausnr" HPOS="970" VPOS="571" WIDTH="34" HEIGHT="41">
+          <String ID="s_e58_hausnr" CONTENT="114" HPOS="970" VPOS="571" WIDTH="34" HEIGHT="41" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e58_nachname" HPOS="1282" VPOS="574" WIDTH="94" HEIGHT="48">
+          <String ID="s_e58_nachname" CONTENT="Kopp" HPOS="1282" VPOS="574" WIDTH="94" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e58_vorname" HPOS="1389" VPOS="575" WIDTH="88" HEIGHT="46">
+          <String ID="s_e58_vorname" CONTENT="Karl" HPOS="1389" VPOS="575" WIDTH="88" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e58_beruf" HPOS="1492" VPOS="576" WIDTH="126" HEIGHT="42">
+          <String ID="s_e58_beruf" CONTENT="Ziegler." HPOS="1492" VPOS="576" WIDTH="126" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_59" HPOS="1038" VPOS="603" WIDTH="403" HEIGHT="47">
+        <TextLine ID="e59_ort" HPOS="1038" VPOS="603" WIDTH="1" HEIGHT="46">
+          <String ID="s_e59_ort" CONTENT="Flecken Schwalenberg" HPOS="1038" VPOS="603" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e59_strasse" HPOS="1038" VPOS="603" WIDTH="1" HEIGHT="46">
+          <String ID="s_e59_strasse" CONTENT="Neuethorstr" HPOS="1038" VPOS="603" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e59_hausnr" HPOS="1038" VPOS="603" WIDTH="1" HEIGHT="46">
+          <String ID="s_e59_hausnr" CONTENT="114" HPOS="1038" VPOS="603" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e59_nachname" HPOS="1038" VPOS="609" WIDTH="102" HEIGHT="41">
+          <String ID="s_e59_nachname" CONTENT="Bolte" HPOS="1038" VPOS="609" WIDTH="102" HEIGHT="41" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e59_vorname" HPOS="1153" VPOS="603" WIDTH="150" HEIGHT="46">
+          <String ID="s_e59_vorname" CONTENT="Heinrich" HPOS="1153" VPOS="603" WIDTH="150" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e59_beruf" HPOS="1318" VPOS="606" WIDTH="123" HEIGHT="44">
+          <String ID="s_e59_beruf" CONTENT="Ziegler." HPOS="1318" VPOS="606" WIDTH="123" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_60" HPOS="971" VPOS="637" WIDTH="681" HEIGHT="61">
+        <TextLine ID="e60_ort" HPOS="971" VPOS="637" WIDTH="1" HEIGHT="56">
+          <String ID="s_e60_ort" CONTENT="Flecken Schwalenberg" HPOS="971" VPOS="637" WIDTH="1" HEIGHT="56" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e60_strasse" HPOS="1042" VPOS="637" WIDTH="157" HEIGHT="56">
+          <String ID="s_e60_strasse" CONTENT="Neuethorstr" HPOS="1042" VPOS="637" WIDTH="157" HEIGHT="56" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e60_hausnr" HPOS="971" VPOS="638" WIDTH="34" HEIGHT="49">
+          <String ID="s_e60_hausnr" CONTENT="115" HPOS="971" VPOS="638" WIDTH="34" HEIGHT="49" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e60_nachname" HPOS="1237" VPOS="640" WIDTH="183" HEIGHT="54">
+          <String ID="s_e60_nachname" CONTENT="Gutenberg" HPOS="1237" VPOS="640" WIDTH="183" HEIGHT="54" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e60_vorname" HPOS="1435" VPOS="643" WIDTH="101" HEIGHT="54">
+          <String ID="s_e60_vorname" CONTENT="Wilh." HPOS="1435" VPOS="643" WIDTH="101" HEIGHT="54" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e60_beruf" HPOS="1554" VPOS="644" WIDTH="98" HEIGHT="54">
+          <String ID="s_e60_beruf" CONTENT="Ziegler." HPOS="1554" VPOS="644" WIDTH="98" HEIGHT="54" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_61" HPOS="1038" VPOS="682" WIDTH="453" HEIGHT="46">
+        <TextLine ID="e61_ort" HPOS="1038" VPOS="682" WIDTH="1" HEIGHT="46">
+          <String ID="s_e61_ort" CONTENT="Flecken Schwalenberg" HPOS="1038" VPOS="682" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e61_strasse" HPOS="1038" VPOS="682" WIDTH="1" HEIGHT="46">
+          <String ID="s_e61_strasse" CONTENT="Neuethorstr" HPOS="1038" VPOS="682" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e61_hausnr" HPOS="1038" VPOS="682" WIDTH="1" HEIGHT="46">
+          <String ID="s_e61_hausnr" CONTENT="115" HPOS="1038" VPOS="682" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e61_nachname" HPOS="1038" VPOS="682" WIDTH="186" HEIGHT="46">
+          <String ID="s_e61_nachname" CONTENT="Gutenberg" HPOS="1038" VPOS="682" WIDTH="186" HEIGHT="46" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e61_vorname" HPOS="1235" VPOS="684" WIDTH="157" HEIGHT="42">
+          <String ID="s_e61_vorname" CONTENT="Christine" HPOS="1235" VPOS="684" WIDTH="157" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e61_beruf" HPOS="1406" VPOS="686" WIDTH="85" HEIGHT="38">
+          <String ID="s_e61_beruf" CONTENT="Wwe." HPOS="1406" VPOS="686" WIDTH="85" HEIGHT="38" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_62" HPOS="970" VPOS="711" WIDTH="679" HEIGHT="52">
+        <TextLine ID="e62_ort" HPOS="970" VPOS="711" WIDTH="1" HEIGHT="48">
+          <String ID="s_e62_ort" CONTENT="Flecken Schwalenberg" HPOS="970" VPOS="711" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e62_strasse" HPOS="1042" VPOS="712" WIDTH="210" HEIGHT="47">
+          <String ID="s_e62_strasse" CONTENT="Neuethorstr" HPOS="1042" VPOS="712" WIDTH="210" HEIGHT="47" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e62_hausnr" HPOS="970" VPOS="711" WIDTH="33" HEIGHT="47">
+          <String ID="s_e62_hausnr" CONTENT="116" HPOS="970" VPOS="711" WIDTH="33" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e62_nachname" HPOS="1286" VPOS="713" WIDTH="118" HEIGHT="48">
+          <String ID="s_e62_nachname" CONTENT="Röhne" HPOS="1286" VPOS="713" WIDTH="118" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e62_vorname" HPOS="1418" VPOS="717" WIDTH="85" HEIGHT="45">
+          <String ID="s_e62_vorname" CONTENT="Sof." HPOS="1418" VPOS="717" WIDTH="85" HEIGHT="45" WC="0.90" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e62_beruf" HPOS="1515" VPOS="719" WIDTH="134" HEIGHT="44">
+          <String ID="s_e62_beruf" CONTENT="Plätterin." HPOS="1515" VPOS="719" WIDTH="134" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_63" HPOS="1037" VPOS="750" WIDTH="430" HEIGHT="50">
+        <TextLine ID="e63_ort" HPOS="1037" VPOS="750" WIDTH="1" HEIGHT="50">
+          <String ID="s_e63_ort" CONTENT="Flecken Schwalenberg" HPOS="1037" VPOS="750" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e63_strasse" HPOS="1037" VPOS="750" WIDTH="1" HEIGHT="50">
+          <String ID="s_e63_strasse" CONTENT="Neuethorstr" HPOS="1037" VPOS="750" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e63_hausnr" HPOS="1037" VPOS="750" WIDTH="1" HEIGHT="50">
+          <String ID="s_e63_hausnr" CONTENT="116" HPOS="1037" VPOS="750" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e63_nachname" HPOS="1037" VPOS="750" WIDTH="142" HEIGHT="50">
+          <String ID="s_e63_nachname" CONTENT="Strüber" HPOS="1037" VPOS="750" WIDTH="142" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e63_vorname" HPOS="1195" VPOS="753" WIDTH="118" HEIGHT="46">
+          <String ID="s_e63_vorname" CONTENT="August" HPOS="1195" VPOS="753" WIDTH="118" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e63_beruf" HPOS="1330" VPOS="755" WIDTH="137" HEIGHT="41">
+          <String ID="s_e63_beruf" CONTENT="Maurer." HPOS="1330" VPOS="755" WIDTH="137" HEIGHT="41" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_64" HPOS="968" VPOS="784" WIDTH="683" HEIGHT="52">
+        <TextLine ID="e64_ort" HPOS="968" VPOS="784" WIDTH="1" HEIGHT="46">
+          <String ID="s_e64_ort" CONTENT="Flecken Schwalenberg" HPOS="968" VPOS="784" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e64_strasse" HPOS="1040" VPOS="784" WIDTH="198" HEIGHT="46">
+          <String ID="s_e64_strasse" CONTENT="Altethorstr" HPOS="1040" VPOS="784" WIDTH="198" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e64_hausnr" HPOS="968" VPOS="787" WIDTH="39" HEIGHT="42">
+          <String ID="s_e64_hausnr" CONTENT="117" HPOS="968" VPOS="787" WIDTH="39" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e64_nachname" HPOS="1270" VPOS="787" WIDTH="168" HEIGHT="46">
+          <String ID="s_e64_nachname" CONTENT="Beckmeier" HPOS="1270" VPOS="787" WIDTH="168" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e64_vorname" HPOS="1454" VPOS="791" WIDTH="74" HEIGHT="42">
+          <String ID="s_e64_vorname" CONTENT="Hch." HPOS="1454" VPOS="791" WIDTH="74" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e64_beruf" HPOS="1543" VPOS="791" WIDTH="108" HEIGHT="45">
+          <String ID="s_e64_beruf" CONTENT="Maurer." HPOS="1543" VPOS="791" WIDTH="108" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_65" HPOS="970" VPOS="821" WIDTH="668" HEIGHT="53">
+        <TextLine ID="e65_ort" HPOS="970" VPOS="821" WIDTH="1" HEIGHT="53">
+          <String ID="s_e65_ort" CONTENT="Flecken Schwalenberg" HPOS="970" VPOS="821" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e65_strasse" HPOS="1039" VPOS="821" WIDTH="198" HEIGHT="53">
+          <String ID="s_e65_strasse" CONTENT="Altethorstr" HPOS="1039" VPOS="821" WIDTH="198" HEIGHT="53" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e65_hausnr" HPOS="970" VPOS="823" WIDTH="31" HEIGHT="42">
+          <String ID="s_e65_hausnr" CONTENT="118" HPOS="970" VPOS="823" WIDTH="31" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e65_nachname" HPOS="1275" VPOS="824" WIDTH="86" HEIGHT="50">
+          <String ID="s_e65_nachname" CONTENT="Butz" HPOS="1275" VPOS="824" WIDTH="86" HEIGHT="50" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e65_vorname" HPOS="1378" VPOS="825" WIDTH="102" HEIGHT="49">
+          <String ID="s_e65_vorname" CONTENT="Peter" HPOS="1378" VPOS="825" WIDTH="102" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e65_beruf" HPOS="1494" VPOS="826" WIDTH="144" HEIGHT="48">
+          <String ID="s_e65_beruf" CONTENT="Strumpfw." HPOS="1494" VPOS="826" WIDTH="144" HEIGHT="48" WC="0.80" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_66" HPOS="965" VPOS="856" WIDTH="686" HEIGHT="54">
+        <TextLine ID="e66_ort" HPOS="965" VPOS="856" WIDTH="1" HEIGHT="46">
+          <String ID="s_e66_ort" CONTENT="Flecken Schwalenberg" HPOS="965" VPOS="856" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e66_strasse" HPOS="1044" VPOS="858" WIDTH="199" HEIGHT="46">
+          <String ID="s_e66_strasse" CONTENT="Altethorstr" HPOS="1044" VPOS="858" WIDTH="199" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e66_hausnr" HPOS="965" VPOS="856" WIDTH="38" HEIGHT="43">
+          <String ID="s_e66_hausnr" CONTENT="119" HPOS="965" VPOS="856" WIDTH="38" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e66_nachname" HPOS="1276" VPOS="862" WIDTH="164" HEIGHT="45">
+          <String ID="s_e66_nachname" CONTENT="Meinberg" HPOS="1276" VPOS="862" WIDTH="164" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e66_vorname" HPOS="1452" VPOS="862" WIDTH="102" HEIGHT="46">
+          <String ID="s_e66_vorname" CONTENT="Wilh." HPOS="1452" VPOS="862" WIDTH="102" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e66_beruf" HPOS="1566" VPOS="866" WIDTH="85" HEIGHT="44">
+          <String ID="s_e66_beruf" CONTENT="Inval." HPOS="1566" VPOS="866" WIDTH="85" HEIGHT="44" WC="0.40" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_67" HPOS="1034" VPOS="895" WIDTH="619" HEIGHT="53">
+        <TextLine ID="e67_ort" HPOS="1034" VPOS="895" WIDTH="1" HEIGHT="52">
+          <String ID="s_e67_ort" CONTENT="Flecken Schwalenberg" HPOS="1034" VPOS="895" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e67_strasse" HPOS="1034" VPOS="895" WIDTH="1" HEIGHT="52">
+          <String ID="s_e67_strasse" CONTENT="Altethorstr" HPOS="1034" VPOS="895" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e67_hausnr" HPOS="1034" VPOS="895" WIDTH="1" HEIGHT="52">
+          <String ID="s_e67_hausnr" CONTENT="119" HPOS="1034" VPOS="895" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e67_nachname" HPOS="1034" VPOS="895" WIDTH="174" HEIGHT="48">
+          <String ID="s_e67_nachname" CONTENT="Fürchtnich" HPOS="1034" VPOS="895" WIDTH="174" HEIGHT="48" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e67_vorname" HPOS="1221" VPOS="895" WIDTH="121" HEIGHT="51">
+          <String ID="s_e67_vorname" CONTENT="August" HPOS="1221" VPOS="895" WIDTH="121" HEIGHT="51" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e67_beruf" HPOS="1355" VPOS="896" WIDTH="298" HEIGHT="52">
+          <String ID="s_e67_beruf" CONTENT="Musiker u. Barbier." HPOS="1355" VPOS="896" WIDTH="298" HEIGHT="52" WC="0.80" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_68" HPOS="970" VPOS="932" WIDTH="678" HEIGHT="50">
+        <TextLine ID="e68_ort" HPOS="970" VPOS="932" WIDTH="1" HEIGHT="47">
+          <String ID="s_e68_ort" CONTENT="Flecken Schwalenberg" HPOS="970" VPOS="932" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e68_strasse" HPOS="1038" VPOS="932" WIDTH="209" HEIGHT="46">
+          <String ID="s_e68_strasse" CONTENT="Neuethorstr" HPOS="1038" VPOS="932" WIDTH="209" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e68_hausnr" HPOS="970" VPOS="932" WIDTH="30" HEIGHT="44">
+          <String ID="s_e68_hausnr" CONTENT="120" HPOS="970" VPOS="932" WIDTH="30" HEIGHT="44" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e68_nachname" HPOS="1283" VPOS="933" WIDTH="153" HEIGHT="47">
+          <String ID="s_e68_nachname" CONTENT="Strüber" HPOS="1283" VPOS="933" WIDTH="153" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e68_vorname" HPOS="1448" VPOS="935" WIDTH="90" HEIGHT="46">
+          <String ID="s_e68_vorname" CONTENT="Chr." HPOS="1448" VPOS="935" WIDTH="90" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e68_beruf" HPOS="1550" VPOS="937" WIDTH="98" HEIGHT="45">
+          <String ID="s_e68_beruf" CONTENT="Ziegler" HPOS="1550" VPOS="937" WIDTH="98" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_69" HPOS="1034" VPOS="967" WIDTH="618" HEIGHT="50">
+        <TextLine ID="e69_ort" HPOS="1034" VPOS="967" WIDTH="1" HEIGHT="48">
+          <String ID="s_e69_ort" CONTENT="Flecken Schwalenberg" HPOS="1034" VPOS="967" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e69_strasse" HPOS="1034" VPOS="967" WIDTH="1" HEIGHT="48">
+          <String ID="s_e69_strasse" CONTENT="Neuethorstr" HPOS="1034" VPOS="967" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e69_hausnr" HPOS="1034" VPOS="967" WIDTH="1" HEIGHT="48">
+          <String ID="s_e69_hausnr" CONTENT="120" HPOS="1034" VPOS="967" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e69_nachname" HPOS="1034" VPOS="967" WIDTH="138" HEIGHT="47">
+          <String ID="s_e69_nachname" CONTENT="Strüber" HPOS="1034" VPOS="967" WIDTH="138" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e69_vorname" HPOS="1188" VPOS="968" WIDTH="117" HEIGHT="46">
+          <String ID="s_e69_vorname" CONTENT="Minna" HPOS="1188" VPOS="968" WIDTH="117" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e69_beruf" HPOS="1318" VPOS="969" WIDTH="334" HEIGHT="48">
+          <String ID="s_e69_beruf" CONTENT="Ww. [u. Hausschl." HPOS="1318" VPOS="969" WIDTH="334" HEIGHT="48" WC="0.40" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_70" HPOS="964" VPOS="1006" WIDTH="698" HEIGHT="52">
+        <TextLine ID="e70_ort" HPOS="964" VPOS="1006" WIDTH="1" HEIGHT="50">
+          <String ID="s_e70_ort" CONTENT="Flecken Schwalenberg" HPOS="964" VPOS="1006" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e70_strasse" HPOS="1042" VPOS="1007" WIDTH="195" HEIGHT="48">
+          <String ID="s_e70_strasse" CONTENT="Neuethorst" HPOS="1042" VPOS="1007" WIDTH="195" HEIGHT="48" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e70_hausnr" HPOS="964" VPOS="1008" WIDTH="44" HEIGHT="42">
+          <String ID="s_e70_hausnr" CONTENT="121" HPOS="964" VPOS="1008" WIDTH="44" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e70_nachname" HPOS="1273" VPOS="1006" WIDTH="163" HEIGHT="50">
+          <String ID="s_e70_nachname" CONTENT="Durgeloh" HPOS="1273" VPOS="1006" WIDTH="163" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e70_vorname" HPOS="1449" VPOS="1009" WIDTH="88" HEIGHT="48">
+          <String ID="s_e70_vorname" CONTENT="Karl" HPOS="1449" VPOS="1009" WIDTH="88" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e70_beruf" HPOS="1550" VPOS="1013" WIDTH="112" HEIGHT="45">
+          <String ID="s_e70_beruf" CONTENT="Nachtw." HPOS="1550" VPOS="1013" WIDTH="112" HEIGHT="45" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_71" HPOS="962" VPOS="1038" WIDTH="663" HEIGHT="51">
+        <TextLine ID="e71_ort" HPOS="962" VPOS="1038" WIDTH="1" HEIGHT="48">
+          <String ID="s_e71_ort" CONTENT="Flecken Schwalenberg" HPOS="962" VPOS="1038" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e71_strasse" HPOS="1038" VPOS="1039" WIDTH="202" HEIGHT="48">
+          <String ID="s_e71_strasse" CONTENT="Chausseestr" HPOS="1038" VPOS="1039" WIDTH="202" HEIGHT="48" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e71_hausnr" HPOS="962" VPOS="1038" WIDTH="35" HEIGHT="46">
+          <String ID="s_e71_hausnr" CONTENT="122" HPOS="962" VPOS="1038" WIDTH="35" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e71_nachname" HPOS="1270" VPOS="1041" WIDTH="120" HEIGHT="46">
+          <String ID="s_e71_nachname" CONTENT="Rissiek" HPOS="1270" VPOS="1041" WIDTH="120" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e71_vorname" HPOS="1403" VPOS="1043" WIDTH="85" HEIGHT="46">
+          <String ID="s_e71_vorname" CONTENT="Chr." HPOS="1403" VPOS="1043" WIDTH="85" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e71_beruf" HPOS="1501" VPOS="1043" WIDTH="124" HEIGHT="46">
+          <String ID="s_e71_beruf" CONTENT="Ziegler." HPOS="1501" VPOS="1043" WIDTH="124" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_72" HPOS="1035" VPOS="1079" WIDTH="549" HEIGHT="44">
+        <TextLine ID="e72_ort" HPOS="1035" VPOS="1079" WIDTH="1" HEIGHT="44">
+          <String ID="s_e72_ort" CONTENT="Flecken Schwalenberg" HPOS="1035" VPOS="1079" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e72_strasse" HPOS="1035" VPOS="1079" WIDTH="1" HEIGHT="44">
+          <String ID="s_e72_strasse" CONTENT="Chausseestr" HPOS="1035" VPOS="1079" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e72_hausnr" HPOS="1035" VPOS="1079" WIDTH="1" HEIGHT="44">
+          <String ID="s_e72_hausnr" CONTENT="122" HPOS="1035" VPOS="1079" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e72_nachname" HPOS="1035" VPOS="1079" WIDTH="123" HEIGHT="44">
+          <String ID="s_e72_nachname" CONTENT="Müller" HPOS="1035" VPOS="1079" WIDTH="123" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e72_vorname" HPOS="1170" VPOS="1081" WIDTH="112" HEIGHT="42">
+          <String ID="s_e72_vorname" CONTENT="Louise" HPOS="1170" VPOS="1081" WIDTH="112" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e72_beruf" HPOS="1297" VPOS="1083" WIDTH="287" HEIGHT="40">
+          <String ID="s_e72_beruf" CONTENT="Wwe., Arbeiterin." HPOS="1297" VPOS="1083" WIDTH="287" HEIGHT="40" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_73" HPOS="967" VPOS="1115" WIDTH="691" HEIGHT="45">
+        <TextLine ID="e73_ort" HPOS="967" VPOS="1115" WIDTH="1" HEIGHT="45">
+          <String ID="s_e73_ort" CONTENT="Flecken Schwalenberg" HPOS="967" VPOS="1115" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e73_strasse" HPOS="1038" VPOS="1115" WIDTH="186" HEIGHT="41">
+          <String ID="s_e73_strasse" CONTENT="Chausseest" HPOS="1038" VPOS="1115" WIDTH="186" HEIGHT="41" WC="0.60" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e73_hausnr" HPOS="967" VPOS="1115" WIDTH="31" HEIGHT="39">
+          <String ID="s_e73_hausnr" CONTENT="123" HPOS="967" VPOS="1115" WIDTH="31" HEIGHT="39" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e73_nachname" HPOS="1247" VPOS="1115" WIDTH="197" HEIGHT="43">
+          <String ID="s_e73_nachname" CONTENT="Kreienmeier" HPOS="1247" VPOS="1115" WIDTH="197" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e73_vorname" HPOS="1452" VPOS="1115" WIDTH="82" HEIGHT="44">
+          <String ID="s_e73_vorname" CONTENT="Aug." HPOS="1452" VPOS="1115" WIDTH="82" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e73_beruf" HPOS="1546" VPOS="1115" WIDTH="112" HEIGHT="45">
+          <String ID="s_e73_beruf" CONTENT="Landw." HPOS="1546" VPOS="1115" WIDTH="112" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_74" HPOS="963" VPOS="1149" WIDTH="683" HEIGHT="54">
+        <TextLine ID="e74_ort" HPOS="963" VPOS="1149" WIDTH="1" HEIGHT="49">
+          <String ID="s_e74_ort" CONTENT="Flecken Schwalenberg" HPOS="963" VPOS="1149" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e74_strasse" HPOS="1035" VPOS="1151" WIDTH="209" HEIGHT="49">
+          <String ID="s_e74_strasse" CONTENT="Neuethorstr" HPOS="1035" VPOS="1151" WIDTH="209" HEIGHT="49" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e74_hausnr" HPOS="963" VPOS="1149" WIDTH="33" HEIGHT="48">
+          <String ID="s_e74_hausnr" CONTENT="124" HPOS="963" VPOS="1149" WIDTH="33" HEIGHT="48" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e74_nachname" HPOS="1277" VPOS="1154" WIDTH="91" HEIGHT="46">
+          <String ID="s_e74_nachname" CONTENT="Tölle" HPOS="1277" VPOS="1154" WIDTH="91" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e74_vorname" HPOS="1381" VPOS="1156" WIDTH="66" HEIGHT="45">
+          <String ID="s_e74_vorname" CONTENT="Fr." HPOS="1381" VPOS="1156" WIDTH="66" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e74_beruf" HPOS="1456" VPOS="1157" WIDTH="190" HEIGHT="46">
+          <String ID="s_e74_beruf" CONTENT="Schuhmacher." HPOS="1456" VPOS="1157" WIDTH="190" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_75" HPOS="962" VPOS="1184" WIDTH="697" HEIGHT="120">
+        <TextLine ID="e75_ort" HPOS="962" VPOS="1184" WIDTH="1" HEIGHT="52">
+          <String ID="s_e75_ort" CONTENT="Flecken Schwalenberg" HPOS="962" VPOS="1184" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e75_strasse" HPOS="1053" VPOS="1184" WIDTH="209" HEIGHT="52">
+          <String ID="s_e75_strasse" CONTENT="Neuethorstr" HPOS="1053" VPOS="1184" WIDTH="209" HEIGHT="52" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e75_hausnr" HPOS="962" VPOS="1185" WIDTH="56" HEIGHT="47">
+          <String ID="s_e75_hausnr" CONTENT="125a" HPOS="962" VPOS="1185" WIDTH="56" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e75_nachname" HPOS="1290" VPOS="1187" WIDTH="122" HEIGHT="50">
+          <String ID="s_e75_nachname" CONTENT="Richter" HPOS="1290" VPOS="1187" WIDTH="122" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e75_vorname" HPOS="1425" VPOS="1189" WIDTH="146" HEIGHT="46">
+          <String ID="s_e75_vorname" CONTENT="Wilhelm" HPOS="1425" VPOS="1189" WIDTH="146" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e75_beruf" HPOS="1585" VPOS="1190" WIDTH="74" HEIGHT="46">
+          <String ID="s_e75_beruf" CONTENT="Gastwirth." HPOS="1585" VPOS="1190" WIDTH="74" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e75_zusatz" HPOS="1063" VPOS="1258" WIDTH="300" HEIGHT="46">
+          <String ID="s_e75_zusatz" CONTENT="&quot;Lippischer Hof.&quot; Siehe Inserat." HPOS="1063" VPOS="1258" WIDTH="300" HEIGHT="46" WC="1.00" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_76" HPOS="1027" VPOS="1291" WIDTH="513" HEIGHT="49">
+        <TextLine ID="e76_ort" HPOS="1027" VPOS="1291" WIDTH="1" HEIGHT="46">
+          <String ID="s_e76_ort" CONTENT="Flecken Schwalenberg" HPOS="1027" VPOS="1291" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e76_strasse" HPOS="1027" VPOS="1291" WIDTH="1" HEIGHT="46">
+          <String ID="s_e76_strasse" CONTENT="Neuethorstr" HPOS="1027" VPOS="1291" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e76_hausnr" HPOS="1027" VPOS="1291" WIDTH="1" HEIGHT="46">
+          <String ID="s_e76_hausnr" CONTENT="125a" HPOS="1027" VPOS="1291" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e76_nachname" HPOS="1027" VPOS="1291" WIDTH="141" HEIGHT="45">
+          <String ID="s_e76_nachname" CONTENT="Schäber" HPOS="1027" VPOS="1291" WIDTH="141" HEIGHT="45" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e76_vorname" HPOS="1183" VPOS="1295" WIDTH="165" HEIGHT="43">
+          <String ID="s_e76_vorname" CONTENT="Hermann" HPOS="1183" VPOS="1295" WIDTH="165" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e76_beruf" HPOS="1362" VPOS="1294" WIDTH="178" HEIGHT="46">
+          <String ID="s_e76_beruf" CONTENT="Landwirth." HPOS="1362" VPOS="1294" WIDTH="178" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_77" HPOS="962" VPOS="1327" WIDTH="698" HEIGHT="52">
+        <TextLine ID="e77_ort" HPOS="962" VPOS="1327" WIDTH="1" HEIGHT="48">
+          <String ID="s_e77_ort" CONTENT="Flecken Schwalenberg" HPOS="962" VPOS="1327" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e77_strasse" HPOS="1040" VPOS="1328" WIDTH="210" HEIGHT="48">
+          <String ID="s_e77_strasse" CONTENT="Neuethorstr" HPOS="1040" VPOS="1328" WIDTH="210" HEIGHT="48" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e77_hausnr" HPOS="962" VPOS="1327" WIDTH="50" HEIGHT="48">
+          <String ID="s_e77_hausnr" CONTENT="1256" HPOS="962" VPOS="1327" WIDTH="50" HEIGHT="48" WC="0.50" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e77_nachname" HPOS="1295" VPOS="1334" WIDTH="157" HEIGHT="44">
+          <String ID="s_e77_nachname" CONTENT="Meinberg" HPOS="1295" VPOS="1334" WIDTH="157" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e77_vorname" HPOS="1465" VPOS="1337" WIDTH="82" HEIGHT="41">
+          <String ID="s_e77_vorname" CONTENT="Karl" HPOS="1465" VPOS="1337" WIDTH="82" HEIGHT="41" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e77_beruf" HPOS="1559" VPOS="1339" WIDTH="101" HEIGHT="40">
+          <String ID="s_e77_beruf" CONTENT="Maler." HPOS="1559" VPOS="1339" WIDTH="101" HEIGHT="40" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_78" TAGREFS="ORT_s_d108640f20 CERTAINTY_STREET_LEVEL" HPOS="964" VPOS="1363" WIDTH="696" HEIGHT="58">
+        <TextLine ID="e78_ort" HPOS="964" VPOS="1363" WIDTH="1" HEIGHT="48">
+          <String ID="s_e78_ort" CONTENT="Flecken Schwalenberg" HPOS="964" VPOS="1363" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e78_strasse" HPOS="1042" VPOS="1365" WIDTH="128" HEIGHT="46">
+          <String ID="s_e78_strasse" CONTENT="Polhof" HPOS="1042" VPOS="1365" WIDTH="128" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e78_hausnr" HPOS="964" VPOS="1363" WIDTH="37" HEIGHT="47">
+          <String ID="s_e78_hausnr" CONTENT="126" HPOS="964" VPOS="1363" WIDTH="37" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e78_nachname" HPOS="1183" VPOS="1368" WIDTH="209" HEIGHT="48">
+          <String ID="s_e78_nachname" CONTENT="Schlütsmeier" HPOS="1183" VPOS="1368" WIDTH="209" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e78_vorname" HPOS="1402" VPOS="1372" WIDTH="70" HEIGHT="46">
+          <String ID="s_e78_vorname" CONTENT="Fdr." HPOS="1402" VPOS="1372" WIDTH="70" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e78_beruf" HPOS="1483" VPOS="1374" WIDTH="177" HEIGHT="47">
+          <String ID="s_e78_beruf" CONTENT="Zimmermst." HPOS="1483" VPOS="1374" WIDTH="177" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_79" HPOS="959" VPOS="1401" WIDTH="701" HEIGHT="56">
+        <TextLine ID="e79_ort" HPOS="959" VPOS="1401" WIDTH="1" HEIGHT="50">
+          <String ID="s_e79_ort" CONTENT="Flecken Schwalenberg" HPOS="959" VPOS="1401" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e79_strasse" HPOS="1029" VPOS="1401" WIDTH="188" HEIGHT="50">
+          <String ID="s_e79_strasse" CONTENT="Chausseest" HPOS="1029" VPOS="1401" WIDTH="188" HEIGHT="50" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e79_hausnr" HPOS="959" VPOS="1401" WIDTH="35" HEIGHT="46">
+          <String ID="s_e79_hausnr" CONTENT="127" HPOS="959" VPOS="1401" WIDTH="35" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e79_nachname" HPOS="1244" VPOS="1403" WIDTH="153" HEIGHT="50">
+          <String ID="s_e79_nachname" CONTENT="Wöhning" HPOS="1244" VPOS="1403" WIDTH="153" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e79_vorname" HPOS="1411" VPOS="1407" WIDTH="73" HEIGHT="47">
+          <String ID="s_e79_vorname" CONTENT="Hch." HPOS="1411" VPOS="1407" WIDTH="73" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e79_beruf" HPOS="1501" VPOS="1410" WIDTH="159" HEIGHT="47">
+          <String ID="s_e79_beruf" CONTENT="Zimmerm." HPOS="1501" VPOS="1410" WIDTH="159" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_80" HPOS="1028" VPOS="1443" WIDTH="617" HEIGHT="43">
+        <TextLine ID="e80_ort" HPOS="1028" VPOS="1443" WIDTH="1" HEIGHT="43">
+          <String ID="s_e80_ort" CONTENT="Flecken Schwalenberg" HPOS="1028" VPOS="1443" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e80_strasse" HPOS="1028" VPOS="1443" WIDTH="1" HEIGHT="43">
+          <String ID="s_e80_strasse" CONTENT="Chausseest" HPOS="1028" VPOS="1443" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e80_hausnr" HPOS="1028" VPOS="1443" WIDTH="1" HEIGHT="43">
+          <String ID="s_e80_hausnr" CONTENT="127" HPOS="1028" VPOS="1443" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e80_nachname" HPOS="1028" VPOS="1443" WIDTH="155" HEIGHT="38">
+          <String ID="s_e80_nachname" CONTENT="Wöhning" HPOS="1028" VPOS="1443" WIDTH="155" HEIGHT="38" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e80_vorname" HPOS="1196" VPOS="1443" WIDTH="68" HEIGHT="39">
+          <String ID="s_e80_vorname" CONTENT="sen." HPOS="1196" VPOS="1443" WIDTH="68" HEIGHT="39" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e80_beruf" HPOS="1276" VPOS="1443" WIDTH="369" HEIGHT="43">
+          <String ID="s_e80_beruf" CONTENT="Christian, Zimmermann" HPOS="1276" VPOS="1443" WIDTH="369" HEIGHT="43" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_81" HPOS="958" VPOS="1471" WIDTH="702" HEIGHT="53">
+        <TextLine ID="e81_ort" HPOS="958" VPOS="1471" WIDTH="1" HEIGHT="48">
+          <String ID="s_e81_ort" CONTENT="Flecken Schwalenberg" HPOS="958" VPOS="1471" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e81_strasse" HPOS="1021" VPOS="1471" WIDTH="201" HEIGHT="47">
+          <String ID="s_e81_strasse" CONTENT="Chausseestr" HPOS="1021" VPOS="1471" WIDTH="201" HEIGHT="47" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e81_hausnr" HPOS="958" VPOS="1476" WIDTH="30" HEIGHT="40">
+          <String ID="s_e81_hausnr" CONTENT="128" HPOS="958" VPOS="1476" WIDTH="30" HEIGHT="40" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e81_nachname" HPOS="1263" VPOS="1476" WIDTH="120" HEIGHT="44">
+          <String ID="s_e81_nachname" CONTENT="Mahler" HPOS="1263" VPOS="1476" WIDTH="120" HEIGHT="44" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e81_vorname" HPOS="1392" VPOS="1476" WIDTH="268" HEIGHT="48">
+          <String ID="s_e81_vorname" CONTENT="Hm." HPOS="1392" VPOS="1476" WIDTH="268" HEIGHT="48" WC="0.85" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e81_beruf" HPOS="958" VPOS="1471" WIDTH="1" HEIGHT="48">
+          <String ID="s_e81_beruf" CONTENT="Sattl.u.Tap." HPOS="958" VPOS="1471" WIDTH="1" HEIGHT="48" WC="0.55" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_82" HPOS="1025" VPOS="1510" WIDTH="635" HEIGHT="50">
+        <TextLine ID="e82_ort" HPOS="1025" VPOS="1510" WIDTH="1" HEIGHT="45">
+          <String ID="s_e82_ort" CONTENT="Flecken Schwalenberg" HPOS="1025" VPOS="1510" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e82_strasse" HPOS="1025" VPOS="1510" WIDTH="1" HEIGHT="45">
+          <String ID="s_e82_strasse" CONTENT="Chausseestr" HPOS="1025" VPOS="1510" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e82_hausnr" HPOS="1025" VPOS="1510" WIDTH="1" HEIGHT="45">
+          <String ID="s_e82_hausnr" CONTENT="128" HPOS="1025" VPOS="1510" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e82_nachname" HPOS="1025" VPOS="1510" WIDTH="159" HEIGHT="45">
+          <String ID="s_e82_nachname" CONTENT="Wöhning" HPOS="1025" VPOS="1510" WIDTH="159" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e82_vorname" HPOS="1198" VPOS="1513" WIDTH="50" HEIGHT="42">
+          <String ID="s_e82_vorname" CONTENT="jr." HPOS="1198" VPOS="1513" WIDTH="50" HEIGHT="42" WC="0.80" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e82_beruf" HPOS="1263" VPOS="1515" WIDTH="397" HEIGHT="45">
+          <String ID="s_e82_beruf" CONTENT="Christian, Zimmermann." HPOS="1263" VPOS="1515" WIDTH="397" HEIGHT="45" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_83" HPOS="958" VPOS="1551" WIDTH="662" HEIGHT="49">
+        <TextLine ID="e83_ort" HPOS="958" VPOS="1551" WIDTH="1" HEIGHT="47">
+          <String ID="s_e83_ort" CONTENT="Flecken Schwalenberg" HPOS="958" VPOS="1551" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e83_strasse" HPOS="1030" VPOS="1552" WIDTH="210" HEIGHT="47">
+          <String ID="s_e83_strasse" CONTENT="Neuethorstr" HPOS="1030" VPOS="1552" WIDTH="210" HEIGHT="47" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e83_hausnr" HPOS="958" VPOS="1551" WIDTH="31" HEIGHT="46">
+          <String ID="s_e83_hausnr" CONTENT="129" HPOS="958" VPOS="1551" WIDTH="31" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e83_nachname" HPOS="1272" VPOS="1555" WIDTH="96" HEIGHT="45">
+          <String ID="s_e83_nachname" CONTENT="Stock" HPOS="1272" VPOS="1555" WIDTH="96" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e83_vorname" HPOS="1381" VPOS="1556" WIDTH="102" HEIGHT="42">
+          <String ID="s_e83_vorname" CONTENT="Adolf" HPOS="1381" VPOS="1556" WIDTH="102" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e83_beruf" HPOS="1498" VPOS="1557" WIDTH="122" HEIGHT="42">
+          <String ID="s_e83_beruf" CONTENT="Ziegler." HPOS="1498" VPOS="1557" WIDTH="122" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_84" HPOS="1024" VPOS="1586" WIDTH="467" HEIGHT="45">
+        <TextLine ID="e84_ort" HPOS="1024" VPOS="1586" WIDTH="1" HEIGHT="42">
+          <String ID="s_e84_ort" CONTENT="Flecken Schwalenberg" HPOS="1024" VPOS="1586" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e84_strasse" HPOS="1024" VPOS="1586" WIDTH="1" HEIGHT="42">
+          <String ID="s_e84_strasse" CONTENT="Neuethorstr" HPOS="1024" VPOS="1586" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e84_hausnr" HPOS="1024" VPOS="1586" WIDTH="1" HEIGHT="42">
+          <String ID="s_e84_hausnr" CONTENT="129" HPOS="1024" VPOS="1586" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e84_nachname" HPOS="1024" VPOS="1586" WIDTH="97" HEIGHT="42">
+          <String ID="s_e84_nachname" CONTENT="Stock" HPOS="1024" VPOS="1586" WIDTH="97" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e84_vorname" HPOS="1133" VPOS="1587" WIDTH="168" HEIGHT="42">
+          <String ID="s_e84_vorname" CONTENT="Hermann" HPOS="1133" VPOS="1587" WIDTH="168" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e84_beruf" HPOS="1313" VPOS="1591" WIDTH="178" HEIGHT="40">
+          <String ID="s_e84_beruf" CONTENT="Landwirth." HPOS="1313" VPOS="1591" WIDTH="178" HEIGHT="40" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_85" HPOS="1023" VPOS="1660" WIDTH="391" HEIGHT="43">
+        <TextLine ID="e85_ort" HPOS="1023" VPOS="1660" WIDTH="1" HEIGHT="42">
+          <String ID="s_e85_ort" CONTENT="Flecken Schwalenberg" HPOS="1023" VPOS="1660" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e85_strasse" HPOS="1023" VPOS="1660" WIDTH="1" HEIGHT="42">
+          <String ID="s_e85_strasse" CONTENT="Mittelstr" HPOS="1023" VPOS="1660" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e85_hausnr" HPOS="1023" VPOS="1660" WIDTH="1" HEIGHT="42">
+          <String ID="s_e85_hausnr" CONTENT="130" HPOS="1023" VPOS="1660" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e85_eigentuemer" HPOS="1023" VPOS="1660" WIDTH="1" HEIGHT="42">
+          <String ID="s_e85_eigentuemer" CONTENT="Fritz Tippenhauer Nr. 44" HPOS="1023" VPOS="1660" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e85_nachname" HPOS="1023" VPOS="1660" WIDTH="114" HEIGHT="42">
+          <String ID="s_e85_nachname" CONTENT="Runte" HPOS="1023" VPOS="1660" WIDTH="114" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e85_vorname" HPOS="1151" VPOS="1663" WIDTH="90" HEIGHT="40">
+          <String ID="s_e85_vorname" CONTENT="Karl" HPOS="1151" VPOS="1663" WIDTH="90" HEIGHT="40" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e85_beruf" HPOS="1254" VPOS="1664" WIDTH="160" HEIGHT="38">
+          <String ID="s_e85_beruf" CONTENT="Schneider." HPOS="1254" VPOS="1664" WIDTH="160" HEIGHT="38" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_86" HPOS="955" VPOS="1692" WIDTH="703" HEIGHT="50">
+        <TextLine ID="e86_ort" HPOS="955" VPOS="1692" WIDTH="1" HEIGHT="50">
+          <String ID="s_e86_ort" CONTENT="Flecken Schwalenberg" HPOS="955" VPOS="1692" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e86_strasse" HPOS="1027" VPOS="1692" WIDTH="208" HEIGHT="50">
+          <String ID="s_e86_strasse" CONTENT="Neuethorstr" HPOS="1027" VPOS="1692" WIDTH="208" HEIGHT="50" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e86_hausnr" HPOS="955" VPOS="1692" WIDTH="38" HEIGHT="50">
+          <String ID="s_e86_hausnr" CONTENT="131" HPOS="955" VPOS="1692" WIDTH="38" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e86_nachname" HPOS="1273" VPOS="1692" WIDTH="113" HEIGHT="50">
+          <String ID="s_e86_nachname" CONTENT="Bunte" HPOS="1273" VPOS="1692" WIDTH="113" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e86_vorname" HPOS="1399" VPOS="1695" WIDTH="117" HEIGHT="47">
+          <String ID="s_e86_vorname" CONTENT="Heinr." HPOS="1399" VPOS="1695" WIDTH="117" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e86_beruf" HPOS="1530" VPOS="1695" WIDTH="128" HEIGHT="46">
+          <String ID="s_e86_beruf" CONTENT="Schäfer." HPOS="1530" VPOS="1695" WIDTH="128" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_87" HPOS="954" VPOS="1729" WIDTH="681" HEIGHT="48">
+        <TextLine ID="e87_ort" HPOS="954" VPOS="1729" WIDTH="1" HEIGHT="48">
+          <String ID="s_e87_ort" CONTENT="Flecken Schwalenberg" HPOS="954" VPOS="1729" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e87_strasse" HPOS="1028" VPOS="1731" WIDTH="208" HEIGHT="46">
+          <String ID="s_e87_strasse" CONTENT="Neuethorstr" HPOS="1028" VPOS="1731" WIDTH="208" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e87_hausnr" HPOS="954" VPOS="1729" WIDTH="32" HEIGHT="48">
+          <String ID="s_e87_hausnr" CONTENT="132" HPOS="954" VPOS="1729" WIDTH="32" HEIGHT="48" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e87_nachname" HPOS="1268" VPOS="1735" WIDTH="100" HEIGHT="42">
+          <String ID="s_e87_nachname" CONTENT="Heide" HPOS="1268" VPOS="1735" WIDTH="100" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e87_vorname" HPOS="1381" VPOS="1731" WIDTH="115" HEIGHT="46">
+          <String ID="s_e87_vorname" CONTENT="Heinr." HPOS="1381" VPOS="1731" WIDTH="115" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e87_beruf" HPOS="1512" VPOS="1733" WIDTH="123" HEIGHT="44">
+          <String ID="s_e87_beruf" CONTENT="Ziegler." HPOS="1512" VPOS="1733" WIDTH="123" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_88" TAGREFS="ORT_s_6bf037434e CERTAINTY_STREET_LEVEL" HPOS="956" VPOS="1767" WIDTH="701" HEIGHT="58">
+        <TextLine ID="e88_ort" HPOS="956" VPOS="1767" WIDTH="1" HEIGHT="55">
+          <String ID="s_e88_ort" CONTENT="Flecken Schwalenberg" HPOS="956" VPOS="1767" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e88_strasse" HPOS="1026" VPOS="1767" WIDTH="242" HEIGHT="53">
+          <String ID="s_e88_strasse" CONTENT="in der Tränke" HPOS="1026" VPOS="1767" WIDTH="242" HEIGHT="53" WC="0.60" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e88_hausnr" HPOS="956" VPOS="1768" WIDTH="31" HEIGHT="42">
+          <String ID="s_e88_hausnr" CONTENT="133" HPOS="956" VPOS="1768" WIDTH="31" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e88_nachname" HPOS="1298" VPOS="1767" WIDTH="106" HEIGHT="50">
+          <String ID="s_e88_nachname" CONTENT="Bunte" HPOS="1298" VPOS="1767" WIDTH="106" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e88_vorname" HPOS="1419" VPOS="1768" WIDTH="106" HEIGHT="55">
+          <String ID="s_e88_vorname" CONTENT="Gottl." HPOS="1419" VPOS="1768" WIDTH="106" HEIGHT="55" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e88_beruf" HPOS="1539" VPOS="1770" WIDTH="118" HEIGHT="55">
+          <String ID="s_e88_beruf" CONTENT="Ziegler." HPOS="1539" VPOS="1770" WIDTH="118" HEIGHT="55" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_89" TAGREFS="ORT_s_6bf037434e CERTAINTY_STREET_LEVEL" HPOS="1021" VPOS="1803" WIDTH="354" HEIGHT="45">
+        <TextLine ID="e89_ort" HPOS="1021" VPOS="1803" WIDTH="1" HEIGHT="45">
+          <String ID="s_e89_ort" CONTENT="Flecken Schwalenberg" HPOS="1021" VPOS="1803" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e89_strasse" HPOS="1021" VPOS="1803" WIDTH="1" HEIGHT="45">
+          <String ID="s_e89_strasse" CONTENT="in der Tränke" HPOS="1021" VPOS="1803" WIDTH="1" HEIGHT="45" WC="0.60" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e89_hausnr" HPOS="1021" VPOS="1803" WIDTH="1" HEIGHT="45">
+          <String ID="s_e89_hausnr" CONTENT="133" HPOS="1021" VPOS="1803" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e89_nachname" HPOS="1021" VPOS="1804" WIDTH="122" HEIGHT="42">
+          <String ID="s_e89_nachname" CONTENT="Schüre" HPOS="1021" VPOS="1804" WIDTH="122" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e89_vorname" HPOS="1155" VPOS="1803" WIDTH="87" HEIGHT="44">
+          <String ID="s_e89_vorname" CONTENT="Karl" HPOS="1155" VPOS="1803" WIDTH="87" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e89_beruf" HPOS="1257" VPOS="1803" WIDTH="118" HEIGHT="45">
+          <String ID="s_e89_beruf" CONTENT="Ziegler." HPOS="1257" VPOS="1803" WIDTH="118" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_90" HPOS="953" VPOS="1836" WIDTH="705" HEIGHT="56">
+        <TextLine ID="e90_ort" HPOS="953" VPOS="1836" WIDTH="1" HEIGHT="52">
+          <String ID="s_e90_ort" CONTENT="Flecken Schwalenberg" HPOS="953" VPOS="1836" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e90_strasse" HPOS="1025" VPOS="1836" WIDTH="199" HEIGHT="50">
+          <String ID="s_e90_strasse" CONTENT="Altethorstr" HPOS="1025" VPOS="1836" WIDTH="199" HEIGHT="50" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e90_hausnr" HPOS="953" VPOS="1836" WIDTH="34" HEIGHT="48">
+          <String ID="s_e90_hausnr" CONTENT="134" HPOS="953" VPOS="1836" WIDTH="34" HEIGHT="48" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e90_nachname" HPOS="1251" VPOS="1839" WIDTH="223" HEIGHT="51">
+          <String ID="s_e90_nachname" CONTENT="Schlütsmeier" HPOS="1251" VPOS="1839" WIDTH="223" HEIGHT="51" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e90_vorname" HPOS="1488" VPOS="1840" WIDTH="72" HEIGHT="51">
+          <String ID="s_e90_vorname" CONTENT="Hel." HPOS="1488" VPOS="1840" WIDTH="72" HEIGHT="51" WC="0.90" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e90_beruf" HPOS="1577" VPOS="1840" WIDTH="81" HEIGHT="52">
+          <String ID="s_e90_beruf" CONTENT="Wwe." HPOS="1577" VPOS="1840" WIDTH="81" HEIGHT="52" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_91" HPOS="1020" VPOS="1878" WIDTH="638" HEIGHT="48">
+        <TextLine ID="e91_ort" HPOS="1020" VPOS="1878" WIDTH="1" HEIGHT="47">
+          <String ID="s_e91_ort" CONTENT="Flecken Schwalenberg" HPOS="1020" VPOS="1878" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e91_strasse" HPOS="1020" VPOS="1878" WIDTH="1" HEIGHT="47">
+          <String ID="s_e91_strasse" CONTENT="Altethorstr" HPOS="1020" VPOS="1878" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e91_hausnr" HPOS="1020" VPOS="1878" WIDTH="1" HEIGHT="47">
+          <String ID="s_e91_hausnr" CONTENT="134" HPOS="1020" VPOS="1878" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e91_nachname" HPOS="1020" VPOS="1878" WIDTH="167" HEIGHT="47">
+          <String ID="s_e91_nachname" CONTENT="Neumann" HPOS="1020" VPOS="1878" WIDTH="167" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e91_vorname" HPOS="1200" VPOS="1879" WIDTH="80" HEIGHT="46">
+          <String ID="s_e91_vorname" CONTENT="Jos." HPOS="1200" VPOS="1879" WIDTH="80" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e91_beruf" HPOS="1290" VPOS="1879" WIDTH="368" HEIGHT="47">
+          <String ID="s_e91_beruf" CONTENT="Sattler u. Tapezierer." HPOS="1290" VPOS="1879" WIDTH="368" HEIGHT="47" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_92" HPOS="1020" VPOS="1920" WIDTH="462" HEIGHT="39">
+        <TextLine ID="e92_ort" HPOS="1020" VPOS="1920" WIDTH="1" HEIGHT="37">
+          <String ID="s_e92_ort" CONTENT="Flecken Schwalenberg" HPOS="1020" VPOS="1920" WIDTH="1" HEIGHT="37" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e92_strasse" HPOS="1020" VPOS="1920" WIDTH="1" HEIGHT="37">
+          <String ID="s_e92_strasse" CONTENT="Altethorstr" HPOS="1020" VPOS="1920" WIDTH="1" HEIGHT="37" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e92_hausnr" HPOS="1020" VPOS="1920" WIDTH="1" HEIGHT="37">
+          <String ID="s_e92_hausnr" CONTENT="134" HPOS="1020" VPOS="1920" WIDTH="1" HEIGHT="37" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e92_nachname" HPOS="1020" VPOS="1920" WIDTH="143" HEIGHT="36">
+          <String ID="s_e92_nachname" CONTENT="Schaper" HPOS="1020" VPOS="1920" WIDTH="143" HEIGHT="36" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e92_vorname" HPOS="1173" VPOS="1921" WIDTH="157" HEIGHT="37">
+          <String ID="s_e92_vorname" CONTENT="Friedrich" HPOS="1173" VPOS="1921" WIDTH="157" HEIGHT="37" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e92_beruf" HPOS="1340" VPOS="1923" WIDTH="142" HEIGHT="36">
+          <String ID="s_e92_beruf" CONTENT="Arbeiter." HPOS="1340" VPOS="1923" WIDTH="142" HEIGHT="36" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_93" HPOS="954" VPOS="1947" WIDTH="704" HEIGHT="58">
+        <TextLine ID="e93_ort" HPOS="954" VPOS="1947" WIDTH="1" HEIGHT="51">
+          <String ID="s_e93_ort" CONTENT="Flecken Schwalenberg" HPOS="954" VPOS="1947" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e93_strasse" HPOS="1037" VPOS="1948" WIDTH="198" HEIGHT="48">
+          <String ID="s_e93_strasse" CONTENT="Altethorstr" HPOS="1037" VPOS="1948" WIDTH="198" HEIGHT="48" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e93_hausnr" HPOS="954" VPOS="1947" WIDTH="52" HEIGHT="45">
+          <String ID="s_e93_hausnr" CONTENT="135a" HPOS="954" VPOS="1947" WIDTH="52" HEIGHT="45" WC="0.50" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e93_nachname" HPOS="1273" VPOS="1951" WIDTH="171" HEIGHT="50">
+          <String ID="s_e93_nachname" CONTENT="Durgeloh" HPOS="1273" VPOS="1951" WIDTH="171" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e93_vorname" HPOS="1458" VPOS="1952" WIDTH="110" HEIGHT="51">
+          <String ID="s_e93_vorname" CONTENT="Konr." HPOS="1458" VPOS="1952" WIDTH="110" HEIGHT="51" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e93_beruf" HPOS="1584" VPOS="1954" WIDTH="74" HEIGHT="51">
+          <String ID="s_e93_beruf" CONTENT="Hirt." HPOS="1584" VPOS="1954" WIDTH="74" HEIGHT="51" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_94" HPOS="957" VPOS="1989" WIDTH="699" HEIGHT="52">
+        <TextLine ID="e94_ort" HPOS="957" VPOS="1989" WIDTH="1" HEIGHT="50">
+          <String ID="s_e94_ort" CONTENT="Flecken Schwalenberg" HPOS="957" VPOS="1989" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e94_strasse" HPOS="1036" VPOS="1989" WIDTH="183" HEIGHT="45">
+          <String ID="s_e94_strasse" CONTENT="Altethorst" HPOS="1036" VPOS="1989" WIDTH="183" HEIGHT="45" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e94_hausnr" HPOS="957" VPOS="1989" WIDTH="49" HEIGHT="42">
+          <String ID="s_e94_hausnr" CONTENT="135b" HPOS="957" VPOS="1989" WIDTH="49" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e94_nachname" HPOS="1240" VPOS="1989" WIDTH="204" HEIGHT="49">
+          <String ID="s_e94_nachname" CONTENT="Stapperfend" HPOS="1240" VPOS="1989" WIDTH="204" HEIGHT="49" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e94_vorname" HPOS="1457" VPOS="1989" WIDTH="79" HEIGHT="50">
+          <String ID="s_e94_vorname" CONTENT="Karl" HPOS="1457" VPOS="1989" WIDTH="79" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e94_beruf" HPOS="1548" VPOS="1998" WIDTH="108" HEIGHT="43">
+          <String ID="s_e94_beruf" CONTENT="Maler." HPOS="1548" VPOS="1998" WIDTH="108" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_95" HPOS="1018" VPOS="2026" WIDTH="496" HEIGHT="44">
+        <TextLine ID="e95_ort" HPOS="1018" VPOS="2026" WIDTH="1" HEIGHT="41">
+          <String ID="s_e95_ort" CONTENT="Flecken Schwalenberg" HPOS="1018" VPOS="2026" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e95_strasse" HPOS="1018" VPOS="2026" WIDTH="1" HEIGHT="41">
+          <String ID="s_e95_strasse" CONTENT="Altethorst" HPOS="1018" VPOS="2026" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e95_hausnr" HPOS="1018" VPOS="2026" WIDTH="1" HEIGHT="41">
+          <String ID="s_e95_hausnr" CONTENT="135b" HPOS="1018" VPOS="2026" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e95_nachname" HPOS="1018" VPOS="2026" WIDTH="150" HEIGHT="41">
+          <String ID="s_e95_nachname" CONTENT="Wiegard" HPOS="1018" VPOS="2026" WIDTH="150" HEIGHT="41" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e95_vorname" HPOS="1178" VPOS="2028" WIDTH="166" HEIGHT="40">
+          <String ID="s_e95_vorname" CONTENT="Bernhard" HPOS="1178" VPOS="2028" WIDTH="166" HEIGHT="40" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e95_beruf" HPOS="1357" VPOS="2031" WIDTH="157" HEIGHT="39">
+          <String ID="s_e95_beruf" CONTENT="Briefbote." HPOS="1357" VPOS="2031" WIDTH="157" HEIGHT="39" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_96" HPOS="952" VPOS="2059" WIDTH="704" HEIGHT="55">
+        <TextLine ID="e96_ort" HPOS="952" VPOS="2059" WIDTH="1" HEIGHT="46">
+          <String ID="s_e96_ort" CONTENT="Flecken Schwalenberg" HPOS="952" VPOS="2059" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e96_strasse" HPOS="1022" VPOS="2061" WIDTH="193" HEIGHT="45">
+          <String ID="s_e96_strasse" CONTENT="Neuethorst" HPOS="1022" VPOS="2061" WIDTH="193" HEIGHT="45" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e96_hausnr" HPOS="952" VPOS="2059" WIDTH="32" HEIGHT="46">
+          <String ID="s_e96_hausnr" CONTENT="136" HPOS="952" VPOS="2059" WIDTH="32" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e96_nachname" HPOS="1250" VPOS="2064" WIDTH="214" HEIGHT="45">
+          <String ID="s_e96_nachname" CONTENT="Tippenhauer" HPOS="1250" VPOS="2064" WIDTH="214" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e96_vorname" HPOS="1478" VPOS="2067" WIDTH="78" HEIGHT="46">
+          <String ID="s_e96_vorname" CONTENT="Hch." HPOS="1478" VPOS="2067" WIDTH="78" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e96_beruf" HPOS="1568" VPOS="2068" WIDTH="88" HEIGHT="46">
+          <String ID="s_e96_beruf" CONTENT="Ziegl." HPOS="1568" VPOS="2068" WIDTH="88" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_97" HPOS="954" VPOS="2096" WIDTH="701" HEIGHT="56">
+        <TextLine ID="e97_ort" HPOS="954" VPOS="2096" WIDTH="1" HEIGHT="54">
+          <String ID="s_e97_ort" CONTENT="Flecken Schwalenberg" HPOS="954" VPOS="2096" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e97_strasse" HPOS="1023" VPOS="2096" WIDTH="202" HEIGHT="52">
+          <String ID="s_e97_strasse" CONTENT="Chausseestr" HPOS="1023" VPOS="2096" WIDTH="202" HEIGHT="52" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e97_hausnr" HPOS="954" VPOS="2097" WIDTH="31" HEIGHT="45">
+          <String ID="s_e97_hausnr" CONTENT="137" HPOS="954" VPOS="2097" WIDTH="31" HEIGHT="45" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e97_nachname" HPOS="1256" VPOS="2096" WIDTH="139" HEIGHT="54">
+          <String ID="s_e97_nachname" CONTENT="Leifholz" HPOS="1256" VPOS="2096" WIDTH="139" HEIGHT="54" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e97_vorname" HPOS="1409" VPOS="2099" WIDTH="111" HEIGHT="51">
+          <String ID="s_e97_vorname" CONTENT="Heinr." HPOS="1409" VPOS="2099" WIDTH="111" HEIGHT="51" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e97_beruf" HPOS="1538" VPOS="2099" WIDTH="117" HEIGHT="53">
+          <String ID="s_e97_beruf" CONTENT="Ziegler." HPOS="1538" VPOS="2099" WIDTH="117" HEIGHT="53" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_98" HPOS="1018" VPOS="2135" WIDTH="524" HEIGHT="46">
+        <TextLine ID="e98_ort" HPOS="1018" VPOS="2135" WIDTH="1" HEIGHT="44">
+          <String ID="s_e98_ort" CONTENT="Flecken Schwalenberg" HPOS="1018" VPOS="2135" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e98_strasse" HPOS="1018" VPOS="2135" WIDTH="1" HEIGHT="44">
+          <String ID="s_e98_strasse" CONTENT="Chausseestr" HPOS="1018" VPOS="2135" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e98_hausnr" HPOS="1018" VPOS="2135" WIDTH="1" HEIGHT="44">
+          <String ID="s_e98_hausnr" CONTENT="137" HPOS="1018" VPOS="2135" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e98_nachname" HPOS="1018" VPOS="2135" WIDTH="215" HEIGHT="44">
+          <String ID="s_e98_nachname" CONTENT="Leifholz sen." HPOS="1018" VPOS="2135" WIDTH="215" HEIGHT="44" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e98_vorname" HPOS="1245" VPOS="2138" WIDTH="142" HEIGHT="42">
+          <String ID="s_e98_vorname" CONTENT="Heinrich" HPOS="1245" VPOS="2138" WIDTH="142" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e98_beruf" HPOS="1400" VPOS="2140" WIDTH="142" HEIGHT="41">
+          <String ID="s_e98_beruf" CONTENT="Arbeiter." HPOS="1400" VPOS="2140" WIDTH="142" HEIGHT="41" WC="0.85" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_99" HPOS="950" VPOS="2170" WIDTH="693" HEIGHT="48">
+        <TextLine ID="e99_ort" HPOS="950" VPOS="2170" WIDTH="1" HEIGHT="47">
+          <String ID="s_e99_ort" CONTENT="Flecken Schwalenberg" HPOS="950" VPOS="2170" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e99_strasse" HPOS="1030" VPOS="2171" WIDTH="202" HEIGHT="47">
+          <String ID="s_e99_strasse" CONTENT="Chausseestr" HPOS="1030" VPOS="2171" WIDTH="202" HEIGHT="47" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e99_hausnr" HPOS="950" VPOS="2170" WIDTH="35" HEIGHT="42">
+          <String ID="s_e99_hausnr" CONTENT="138" HPOS="950" VPOS="2170" WIDTH="35" HEIGHT="42" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e99_nachname" HPOS="1267" VPOS="2175" WIDTH="122" HEIGHT="43">
+          <String ID="s_e99_nachname" CONTENT="Humke" HPOS="1267" VPOS="2175" WIDTH="122" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e99_vorname" HPOS="1406" VPOS="2176" WIDTH="86" HEIGHT="40">
+          <String ID="s_e99_vorname" CONTENT="Chr." HPOS="1406" VPOS="2176" WIDTH="86" HEIGHT="40" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e99_beruf" HPOS="1505" VPOS="2177" WIDTH="138" HEIGHT="38">
+          <String ID="s_e99_beruf" CONTENT="Schneider" HPOS="1505" VPOS="2177" WIDTH="138" HEIGHT="38" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_100" HPOS="954" VPOS="2202" WIDTH="687" HEIGHT="55">
+        <TextLine ID="e100_ort" HPOS="954" VPOS="2202" WIDTH="1" HEIGHT="54">
+          <String ID="s_e100_ort" CONTENT="Flecken Schwalenberg" HPOS="954" VPOS="2202" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e100_strasse" HPOS="1026" VPOS="2202" WIDTH="186" HEIGHT="54">
+          <String ID="s_e100_strasse" CONTENT="Chausseest" HPOS="1026" VPOS="2202" WIDTH="186" HEIGHT="54" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e100_hausnr" HPOS="954" VPOS="2205" WIDTH="37" HEIGHT="46">
+          <String ID="s_e100_hausnr" CONTENT="139" HPOS="954" VPOS="2205" WIDTH="37" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e100_nachname" HPOS="1238" VPOS="2211" WIDTH="255" HEIGHT="45">
+          <String ID="s_e100_nachname" CONTENT="Gronemann" HPOS="1238" VPOS="2211" WIDTH="255" HEIGHT="45" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e100_vorname" HPOS="1238" VPOS="2211" WIDTH="255" HEIGHT="45">
+          <String ID="s_e100_vorname" CONTENT="Ftz." HPOS="1238" VPOS="2211" WIDTH="255" HEIGHT="45" WC="0.85" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e100_beruf" HPOS="1504" VPOS="2212" WIDTH="137" HEIGHT="45">
+          <String ID="s_e100_beruf" CONTENT="Mühlbes." HPOS="1504" VPOS="2212" WIDTH="137" HEIGHT="45" WC="0.70" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_101" HPOS="953" VPOS="2243" WIDTH="633" HEIGHT="51">
+        <TextLine ID="e101_ort" HPOS="953" VPOS="2243" WIDTH="1" HEIGHT="51">
+          <String ID="s_e101_ort" CONTENT="Flecken Schwalenberg" HPOS="953" VPOS="2243" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e101_strasse" HPOS="1022" VPOS="2243" WIDTH="202" HEIGHT="50">
+          <String ID="s_e101_strasse" CONTENT="Chausseestr" HPOS="1022" VPOS="2243" WIDTH="202" HEIGHT="50" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e101_hausnr" HPOS="953" VPOS="2245" WIDTH="36" HEIGHT="40">
+          <String ID="s_e101_hausnr" CONTENT="141" HPOS="953" VPOS="2245" WIDTH="36" HEIGHT="40" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e101_nachname" HPOS="1255" VPOS="2243" WIDTH="93" HEIGHT="48">
+          <String ID="s_e101_nachname" CONTENT="Vogt" HPOS="1255" VPOS="2243" WIDTH="93" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e101_vorname" HPOS="1362" VPOS="2243" WIDTH="90" HEIGHT="51">
+          <String ID="s_e101_vorname" CONTENT="Karl" HPOS="1362" VPOS="2243" WIDTH="90" HEIGHT="51" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e101_beruf" HPOS="1464" VPOS="2251" WIDTH="122" HEIGHT="41">
+          <String ID="s_e101_beruf" CONTENT="Ziegler." HPOS="1464" VPOS="2251" WIDTH="122" HEIGHT="41" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_102" HPOS="961" VPOS="2279" WIDTH="688" HEIGHT="47">
+        <TextLine ID="e102_ort" HPOS="961" VPOS="2279" WIDTH="1" HEIGHT="40">
+          <String ID="s_e102_ort" CONTENT="Flecken Schwalenberg" HPOS="961" VPOS="2279" WIDTH="1" HEIGHT="40" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e102_strasse" HPOS="1033" VPOS="2281" WIDTH="107" HEIGHT="40">
+          <String ID="s_e102_strasse" CONTENT="Chssst" HPOS="1033" VPOS="2281" WIDTH="107" HEIGHT="40" WC="0.60" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e102_hausnr" HPOS="961" VPOS="2279" WIDTH="32" HEIGHT="40">
+          <String ID="s_e102_hausnr" CONTENT="142" HPOS="961" VPOS="2279" WIDTH="32" HEIGHT="40" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e102_nachname" HPOS="1162" VPOS="2283" WIDTH="203" HEIGHT="40">
+          <String ID="s_e102_nachname" CONTENT="Stapperfend" HPOS="1162" VPOS="2283" WIDTH="203" HEIGHT="40" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e102_vorname" HPOS="1370" VPOS="2285" WIDTH="206" HEIGHT="40">
+          <String ID="s_e102_vorname" CONTENT="Sim. Maler" HPOS="1370" VPOS="2285" WIDTH="206" HEIGHT="40" WC="0.40" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e102_beruf" HPOS="1583" VPOS="2288" WIDTH="66" HEIGHT="38">
+          <String ID="s_e102_beruf" CONTENT="Tpz." HPOS="1583" VPOS="2288" WIDTH="66" HEIGHT="38" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_103" HPOS="949" VPOS="2315" WIDTH="703" HEIGHT="53">
+        <TextLine ID="e103_ort" HPOS="949" VPOS="2315" WIDTH="1" HEIGHT="53">
+          <String ID="s_e103_ort" CONTENT="Flecken Schwalenberg" HPOS="949" VPOS="2315" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e103_strasse" HPOS="1021" VPOS="2316" WIDTH="202" HEIGHT="49">
+          <String ID="s_e103_strasse" CONTENT="Chausseestr" HPOS="1021" VPOS="2316" WIDTH="202" HEIGHT="49" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e103_hausnr" HPOS="949" VPOS="2317" WIDTH="33" HEIGHT="41">
+          <String ID="s_e103_hausnr" CONTENT="143" HPOS="949" VPOS="2317" WIDTH="33" HEIGHT="41" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e103_nachname" HPOS="1259" VPOS="2315" WIDTH="94" HEIGHT="47">
+          <String ID="s_e103_nachname" CONTENT="Vogt" HPOS="1259" VPOS="2315" WIDTH="94" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e103_vorname" HPOS="1366" VPOS="2315" WIDTH="154" HEIGHT="53">
+          <String ID="s_e103_vorname" CONTENT="Wilhelm" HPOS="1366" VPOS="2315" WIDTH="154" HEIGHT="53" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e103_beruf" HPOS="1536" VPOS="2322" WIDTH="116" HEIGHT="42">
+          <String ID="s_e103_beruf" CONTENT="Ziegler." HPOS="1536" VPOS="2322" WIDTH="116" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_104" HPOS="951" VPOS="2352" WIDTH="701" HEIGHT="50">
+        <TextLine ID="e104_ort" HPOS="951" VPOS="2352" WIDTH="1" HEIGHT="50">
+          <String ID="s_e104_ort" CONTENT="Flecken Schwalenberg" HPOS="951" VPOS="2352" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e104_strasse" HPOS="1021" VPOS="2353" WIDTH="146" HEIGHT="49">
+          <String ID="s_e104_strasse" CONTENT="Unterest" HPOS="1021" VPOS="2353" WIDTH="146" HEIGHT="49" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e104_hausnr" HPOS="951" VPOS="2352" WIDTH="33" HEIGHT="50">
+          <String ID="s_e104_hausnr" CONTENT="144" HPOS="951" VPOS="2352" WIDTH="33" HEIGHT="50" WC="0.50" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e104_nachname" HPOS="1206" VPOS="2355" WIDTH="192" HEIGHT="46">
+          <String ID="s_e104_nachname" CONTENT="Wortmann" HPOS="1206" VPOS="2355" WIDTH="192" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e104_vorname" HPOS="1414" VPOS="2356" WIDTH="93" HEIGHT="45">
+          <String ID="s_e104_vorname" CONTENT="Fritz" HPOS="1414" VPOS="2356" WIDTH="93" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e104_beruf" HPOS="1524" VPOS="2357" WIDTH="128" HEIGHT="43">
+          <String ID="s_e104_beruf" CONTENT="Maurer." HPOS="1524" VPOS="2357" WIDTH="128" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_105" HPOS="1016" VPOS="2388" WIDTH="554" HEIGHT="53">
+        <TextLine ID="e105_ort" HPOS="1016" VPOS="2388" WIDTH="1" HEIGHT="50">
+          <String ID="s_e105_ort" CONTENT="Flecken Schwalenberg" HPOS="1016" VPOS="2388" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e105_strasse" HPOS="1016" VPOS="2388" WIDTH="1" HEIGHT="50">
+          <String ID="s_e105_strasse" CONTENT="Unterest" HPOS="1016" VPOS="2388" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e105_hausnr" HPOS="1016" VPOS="2388" WIDTH="1" HEIGHT="50">
+          <String ID="s_e105_hausnr" CONTENT="144" HPOS="1016" VPOS="2388" WIDTH="1" HEIGHT="50" WC="0.50" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e105_nachname" HPOS="1016" VPOS="2388" WIDTH="116" HEIGHT="46">
+          <String ID="s_e105_nachname" CONTENT="Brand" HPOS="1016" VPOS="2388" WIDTH="116" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e105_vorname" HPOS="1149" VPOS="2389" WIDTH="152" HEIGHT="50">
+          <String ID="s_e105_vorname" CONTENT="Karoline" HPOS="1149" VPOS="2389" WIDTH="152" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e105_beruf" HPOS="1318" VPOS="2391" WIDTH="252" HEIGHT="50">
+          <String ID="s_e105_beruf" CONTENT="Wwe. (Lehrer)." HPOS="1318" VPOS="2391" WIDTH="252" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_106" HPOS="1014" VPOS="2421" WIDTH="421" HEIGHT="50">
+        <TextLine ID="e106_ort" HPOS="1014" VPOS="2421" WIDTH="1" HEIGHT="50">
+          <String ID="s_e106_ort" CONTENT="Flecken Schwalenberg" HPOS="1014" VPOS="2421" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e106_strasse" HPOS="1014" VPOS="2421" WIDTH="1" HEIGHT="50">
+          <String ID="s_e106_strasse" CONTENT="Unterest" HPOS="1014" VPOS="2421" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e106_hausnr" HPOS="1014" VPOS="2421" WIDTH="1" HEIGHT="50">
+          <String ID="s_e106_hausnr" CONTENT="144" HPOS="1014" VPOS="2421" WIDTH="1" HEIGHT="50" WC="0.50" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e106_nachname" HPOS="1014" VPOS="2421" WIDTH="126" HEIGHT="50">
+          <String ID="s_e106_nachname" CONTENT="Müller" HPOS="1014" VPOS="2421" WIDTH="126" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e106_vorname" HPOS="1150" VPOS="2424" WIDTH="146" HEIGHT="46">
+          <String ID="s_e106_vorname" CONTENT="Heinrich" HPOS="1150" VPOS="2424" WIDTH="146" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e106_beruf" HPOS="1310" VPOS="2428" WIDTH="125" HEIGHT="42">
+          <String ID="s_e106_beruf" CONTENT="Ziegler." HPOS="1310" VPOS="2428" WIDTH="125" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_107" HPOS="949" VPOS="2457" WIDTH="704" HEIGHT="58">
+        <TextLine ID="e107_ort" HPOS="949" VPOS="2457" WIDTH="1" HEIGHT="56">
+          <String ID="s_e107_ort" CONTENT="Flecken Schwalenberg" HPOS="949" VPOS="2457" WIDTH="1" HEIGHT="56" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e107_strasse" HPOS="1019" VPOS="2457" WIDTH="109" HEIGHT="55">
+          <String ID="s_e107_strasse" CONTENT="Chssst" HPOS="1019" VPOS="2457" WIDTH="109" HEIGHT="55" WC="0.60" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e107_hausnr" HPOS="949" VPOS="2459" WIDTH="34" HEIGHT="46">
+          <String ID="s_e107_hausnr" CONTENT="145" HPOS="949" VPOS="2459" WIDTH="34" HEIGHT="46" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e107_nachname" HPOS="1169" VPOS="2459" WIDTH="131" HEIGHT="51">
+          <String ID="s_e107_nachname" CONTENT="Müller" HPOS="1169" VPOS="2459" WIDTH="131" HEIGHT="51" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e107_vorname" HPOS="1318" VPOS="2461" WIDTH="105" HEIGHT="52">
+          <String ID="s_e107_vorname" CONTENT="Frdr." HPOS="1318" VPOS="2461" WIDTH="105" HEIGHT="52" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e107_beruf" HPOS="1442" VPOS="2459" WIDTH="211" HEIGHT="56">
+          <String ID="s_e107_beruf" CONTENT="Postschaffner." HPOS="1442" VPOS="2459" WIDTH="211" HEIGHT="56" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_108" HPOS="1018" VPOS="2499" WIDTH="566" HEIGHT="44">
+        <TextLine ID="e108_ort" HPOS="1018" VPOS="2499" WIDTH="1" HEIGHT="44">
+          <String ID="s_e108_ort" CONTENT="Flecken Schwalenberg" HPOS="1018" VPOS="2499" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e108_strasse" HPOS="1018" VPOS="2499" WIDTH="1" HEIGHT="44">
+          <String ID="s_e108_strasse" CONTENT="Chssst" HPOS="1018" VPOS="2499" WIDTH="1" HEIGHT="44" WC="0.60" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e108_hausnr" HPOS="1018" VPOS="2499" WIDTH="1" HEIGHT="44">
+          <String ID="s_e108_hausnr" CONTENT="145" HPOS="1018" VPOS="2499" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e108_nachname" HPOS="1018" VPOS="2499" WIDTH="127" HEIGHT="42">
+          <String ID="s_e108_nachname" CONTENT="Hiemer" HPOS="1018" VPOS="2499" WIDTH="127" HEIGHT="42" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e108_vorname" HPOS="1156" VPOS="2501" WIDTH="64" HEIGHT="39">
+          <String ID="s_e108_vorname" CONTENT="Fr." HPOS="1156" VPOS="2501" WIDTH="64" HEIGHT="39" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e108_beruf" HPOS="1234" VPOS="2499" WIDTH="350" HEIGHT="44">
+          <String ID="s_e108_beruf" CONTENT="Händler u. Hauderer." HPOS="1234" VPOS="2499" WIDTH="350" HEIGHT="44" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_109" HPOS="1013" VPOS="2535" WIDTH="625" HEIGHT="43">
+        <TextLine ID="e109_ort" HPOS="1013" VPOS="2535" WIDTH="1" HEIGHT="43">
+          <String ID="s_e109_ort" CONTENT="Flecken Schwalenberg" HPOS="1013" VPOS="2535" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e109_strasse" HPOS="1013" VPOS="2535" WIDTH="1" HEIGHT="43">
+          <String ID="s_e109_strasse" CONTENT="Chssst" HPOS="1013" VPOS="2535" WIDTH="1" HEIGHT="43" WC="0.60" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e109_hausnr" HPOS="1013" VPOS="2535" WIDTH="1" HEIGHT="43">
+          <String ID="s_e109_hausnr" CONTENT="145" HPOS="1013" VPOS="2535" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e109_nachname" HPOS="1013" VPOS="2535" WIDTH="150" HEIGHT="42">
+          <String ID="s_e109_nachname" CONTENT="Nicklaus" HPOS="1013" VPOS="2535" WIDTH="150" HEIGHT="42" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e109_vorname" HPOS="1178" VPOS="2536" WIDTH="101" HEIGHT="41">
+          <String ID="s_e109_vorname" CONTENT="Gust." HPOS="1178" VPOS="2536" WIDTH="101" HEIGHT="41" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e109_beruf" HPOS="1293" VPOS="2535" WIDTH="345" HEIGHT="43">
+          <String ID="s_e109_beruf" CONTENT="Molkereiunternehmer." HPOS="1293" VPOS="2535" WIDTH="345" HEIGHT="43" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_110" HPOS="948" VPOS="2570" WIDTH="702" HEIGHT="53">
+        <TextLine ID="e110_ort" HPOS="948" VPOS="2570" WIDTH="1" HEIGHT="51">
+          <String ID="s_e110_ort" CONTENT="Flecken Schwalenberg" HPOS="948" VPOS="2570" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e110_strasse" HPOS="1018" VPOS="2570" WIDTH="208" HEIGHT="50">
+          <String ID="s_e110_strasse" CONTENT="Neuethorstr" HPOS="1018" VPOS="2570" WIDTH="208" HEIGHT="50" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e110_hausnr" HPOS="948" VPOS="2570" WIDTH="32" HEIGHT="49">
+          <String ID="s_e110_hausnr" CONTENT="146" HPOS="948" VPOS="2570" WIDTH="32" HEIGHT="49" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e110_nachname" HPOS="1262" VPOS="2571" WIDTH="134" HEIGHT="51">
+          <String ID="s_e110_nachname" CONTENT="Laporte" HPOS="1262" VPOS="2571" WIDTH="134" HEIGHT="51" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e110_vorname" HPOS="1409" VPOS="2573" WIDTH="95" HEIGHT="50">
+          <String ID="s_e110_vorname" CONTENT="Sim." HPOS="1409" VPOS="2573" WIDTH="95" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e110_beruf" HPOS="1518" VPOS="2573" WIDTH="132" HEIGHT="50">
+          <String ID="s_e110_beruf" CONTENT="Maurer." HPOS="1518" VPOS="2573" WIDTH="132" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_111" HPOS="1015" VPOS="2643" WIDTH="358" HEIGHT="50">
+        <TextLine ID="e111_ort" HPOS="1015" VPOS="2643" WIDTH="1" HEIGHT="49">
+          <String ID="s_e111_ort" CONTENT="Flecken Schwalenberg" HPOS="1015" VPOS="2643" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e111_strasse" HPOS="1015" VPOS="2643" WIDTH="1" HEIGHT="49">
+          <String ID="s_e111_strasse" CONTENT="Chausseestr" HPOS="1015" VPOS="2643" WIDTH="1" HEIGHT="49" WC="0.80" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e111_hausnr" HPOS="1015" VPOS="2643" WIDTH="1" HEIGHT="49">
+          <String ID="s_e111_hausnr" CONTENT="147" HPOS="1015" VPOS="2643" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e111_nachname" HPOS="1015" VPOS="2644" WIDTH="122" HEIGHT="49">
+          <String ID="s_e111_nachname" CONTENT="Humke" HPOS="1015" VPOS="2644" WIDTH="122" HEIGHT="49" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e111_vorname" HPOS="1150" VPOS="2643" WIDTH="125" HEIGHT="48">
+          <String ID="s_e111_vorname" CONTENT="Minna" HPOS="1150" VPOS="2643" WIDTH="125" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e111_beruf" HPOS="1289" VPOS="2649" WIDTH="84" HEIGHT="41">
+          <String ID="s_e111_beruf" CONTENT="Wwe." HPOS="1289" VPOS="2649" WIDTH="84" HEIGHT="41" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_112" HPOS="946" VPOS="2675" WIDTH="706" HEIGHT="58">
+        <TextLine ID="e112_ort" HPOS="946" VPOS="2675" WIDTH="1" HEIGHT="55">
+          <String ID="s_e112_ort" CONTENT="Flecken Schwalenberg" HPOS="946" VPOS="2675" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e112_strasse" HPOS="1019" VPOS="2679" WIDTH="182" HEIGHT="51">
+          <String ID="s_e112_strasse" CONTENT="Chausseest" HPOS="1019" VPOS="2679" WIDTH="182" HEIGHT="51" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e112_hausnr" HPOS="946" VPOS="2675" WIDTH="33" HEIGHT="50">
+          <String ID="s_e112_hausnr" CONTENT="148" HPOS="946" VPOS="2675" WIDTH="33" HEIGHT="50" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e112_nachname" HPOS="1234" VPOS="2677" WIDTH="215" HEIGHT="55">
+          <String ID="s_e112_nachname" CONTENT="Tippenhauer" HPOS="1234" VPOS="2677" WIDTH="215" HEIGHT="55" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e112_vorname" HPOS="1464" VPOS="2679" WIDTH="84" HEIGHT="54">
+          <String ID="s_e112_vorname" CONTENT="Fritz" HPOS="1464" VPOS="2679" WIDTH="84" HEIGHT="54" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e112_beruf" HPOS="1566" VPOS="2681" WIDTH="86" HEIGHT="50">
+          <String ID="s_e112_beruf" CONTENT="Ziegl." HPOS="1566" VPOS="2681" WIDTH="86" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_113" HPOS="947" VPOS="2753" WIDTH="702" HEIGHT="52">
+        <TextLine ID="e113_ort" HPOS="947" VPOS="2753" WIDTH="1" HEIGHT="50">
+          <String ID="s_e113_ort" CONTENT="Flecken Schwalenberg" HPOS="947" VPOS="2753" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e113_strasse" HPOS="1020" VPOS="2753" WIDTH="153" HEIGHT="45">
+          <String ID="s_e113_strasse" CONTENT="Chausseestr" HPOS="1020" VPOS="2753" WIDTH="153" HEIGHT="45" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e113_hausnr" HPOS="947" VPOS="2754" WIDTH="30" HEIGHT="41">
+          <String ID="s_e113_hausnr" CONTENT="150" HPOS="947" VPOS="2754" WIDTH="30" HEIGHT="41" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e113_nachname" HPOS="1209" VPOS="2753" WIDTH="159" HEIGHT="49">
+          <String ID="s_e113_nachname" CONTENT="Wöhning" HPOS="1209" VPOS="2753" WIDTH="159" HEIGHT="49" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e113_vorname" HPOS="1382" VPOS="2755" WIDTH="90" HEIGHT="49">
+          <String ID="s_e113_vorname" CONTENT="Fritz" HPOS="1382" VPOS="2755" WIDTH="90" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e113_beruf" HPOS="1488" VPOS="2755" WIDTH="161" HEIGHT="50">
+          <String ID="s_e113_beruf" CONTENT="Zimmerm." HPOS="1488" VPOS="2755" WIDTH="161" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_114" HPOS="941" VPOS="2787" WIDTH="708" HEIGHT="50">
+        <TextLine ID="e114_ort" HPOS="941" VPOS="2787" WIDTH="1" HEIGHT="44">
+          <String ID="s_e114_ort" CONTENT="Flecken Schwalenberg" HPOS="941" VPOS="2787" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e114_strasse" HPOS="1018" VPOS="2787" WIDTH="182" HEIGHT="44">
+          <String ID="s_e114_strasse" CONTENT="Chausseest" HPOS="1018" VPOS="2787" WIDTH="182" HEIGHT="44" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e114_hausnr" HPOS="941" VPOS="2787" WIDTH="38" HEIGHT="42">
+          <String ID="s_e114_hausnr" CONTENT="151" HPOS="941" VPOS="2787" WIDTH="38" HEIGHT="42" WC="0.85" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e114_nachname" HPOS="1238" VPOS="2790" WIDTH="162" HEIGHT="44">
+          <String ID="s_e114_nachname" CONTENT="Schwenke" HPOS="1238" VPOS="2790" WIDTH="162" HEIGHT="44" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e114_vorname" HPOS="1415" VPOS="2792" WIDTH="91" HEIGHT="42">
+          <String ID="s_e114_vorname" CONTENT="Karl" HPOS="1415" VPOS="2792" WIDTH="91" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e114_beruf" HPOS="1521" VPOS="2795" WIDTH="128" HEIGHT="42">
+          <String ID="s_e114_beruf" CONTENT="Maurer." HPOS="1521" VPOS="2795" WIDTH="128" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_115" HPOS="944" VPOS="2824" WIDTH="703" HEIGHT="51">
+        <TextLine ID="e115_ort" HPOS="944" VPOS="2824" WIDTH="1" HEIGHT="46">
+          <String ID="s_e115_ort" CONTENT="Flecken Schwalenberg" HPOS="944" VPOS="2824" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e115_strasse" HPOS="944" VPOS="2824" WIDTH="1" HEIGHT="46">
+          <String ID="s_e115_strasse" CONTENT="Chausseest" HPOS="944" VPOS="2824" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_strasse" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e115_hausnr" HPOS="944" VPOS="2825" WIDTH="37" HEIGHT="43">
+          <String ID="s_e115_hausnr" CONTENT="152" HPOS="944" VPOS="2825" WIDTH="37" HEIGHT="43" WC="0.90" TAGREFS="SP_hausnr"/>
+        </TextLine>
+        <TextLine ID="e115_eigentuemer" HPOS="1024" VPOS="2824" WIDTH="165" HEIGHT="46">
+          <String ID="s_e115_eigentuemer" CONTENT="a. Burgb." HPOS="1024" VPOS="2824" WIDTH="165" HEIGHT="46" WC="0.90" TAGREFS="SP_eigentuemer" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e115_nachname" HPOS="1223" VPOS="2827" WIDTH="202" HEIGHT="45">
+          <String ID="s_e115_nachname" CONTENT="Bornemann" HPOS="1223" VPOS="2827" WIDTH="202" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e115_vorname" HPOS="1440" VPOS="2827" WIDTH="66" HEIGHT="46">
+          <String ID="s_e115_vorname" CONTENT="Ad." HPOS="1440" VPOS="2827" WIDTH="66" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e115_beruf" HPOS="1521" VPOS="2829" WIDTH="126" HEIGHT="46">
+          <String ID="s_e115_beruf" CONTENT="Steinbr." HPOS="1521" VPOS="2829" WIDTH="126" HEIGHT="46" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      </PrintSpace>
+    </Page>
+  </Layout>
+</alto>

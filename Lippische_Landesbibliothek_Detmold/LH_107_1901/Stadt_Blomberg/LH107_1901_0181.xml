@@ -1,0 +1,2208 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alto xmlns="http://www.loc.gov/standards/alto/ns-v4#"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v4# http://www.loc.gov/standards/alto/v4/alto-4-2.xsd">
+  <Description>
+    <MeasurementUnit>pixel</MeasurementUnit>
+    <sourceImageInformation>
+      <fileName>https://s2w.hbz-nrw.de/download/webcache/0/985098</fileName>
+    </sourceImageInformation>
+    <Processing ID="P1">
+      <processingCategory>contentGeneration</processingCategory>
+      <processingAgency>Nils Lüpke</processingAgency>
+      <processingStepDescription>Satzspiegel automatisch erkannt, Fraktur durch Kraken gelesen (einwohner), Korrektur gegen den Band</processingStepDescription>
+      <processingStepSettings>Engine: Kraken (austriannewspapers)</processingStepSettings>
+      <processingSoftware>
+        <softwareCreator>Nils Lüpke</softwareCreator>
+        <softwareName>ahnenforschung-owl.nilsluepke.de</softwareName>
+        <softwareVersion>Kraken</softwareVersion>
+        <applicationDescription>ahnenforschung-owl.nilsluepke.de</applicationDescription>
+      </processingSoftware>
+    </Processing>
+  </Description>
+  <Tags>
+    <OtherTag ID="SP_ort" TYPE="column" LABEL="Ort"/>
+    <OtherTag ID="SP_nachname" TYPE="column" LABEL="Name"/>
+    <OtherTag ID="SP_firma" TYPE="column" LABEL="Firma"/>
+    <OtherTag ID="SP_vorname" TYPE="column" LABEL="Vorname"/>
+    <OtherTag ID="SP_beruf" TYPE="column" LABEL="Stand oder Gewerbe"/>
+    <OtherTag ID="SP_adresse" TYPE="column" LABEL="Wohnung"/>
+    <OtherTag ID="SP_zusatz" TYPE="column" LABEL="Zusatz"/>
+    <OtherTag ID="SP_text" TYPE="column" LABEL="Text"/>
+    <NamedEntityTag ID="ORT_h_006945d9bb" TYPE="location" LABEL="Gartenstraße 24, Blomberg" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Gartenstraße 24; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.945091,9.092880"/>
+    <NamedEntityTag ID="ORT_h_0082bf1b04" TYPE="location" LABEL="Kuhstraße 35, Blomberg" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Kuhstraße 35; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.941411,9.092210"/>
+    <NamedEntityTag ID="ORT_h_127a6a9672" TYPE="location" LABEL="Petersilienstraße 24, Blomberg" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Petersilienstraße 24; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.944502,9.091225"/>
+    <NamedEntityTag ID="ORT_h_1565eb0085" TYPE="location" LABEL="Gartenstraße 51, Blomberg" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Gartenstraße 51; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.945392,9.092602"/>
+    <NamedEntityTag ID="ORT_h_25712970cb" TYPE="location" LABEL="Schiederstraße 4, Blomberg" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Schiederstraße 4; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.940033,9.092200"/>
+    <NamedEntityTag ID="ORT_h_2b983d7276" TYPE="location" LABEL="Gartenstraße 18, Blomberg" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Gartenstraße 18; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.944866,9.093329"/>
+    <NamedEntityTag ID="ORT_h_4d566cef63" TYPE="location" LABEL="Schiederstraße 2, Blomberg" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Schiederstraße 2; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.940064,9.091890"/>
+    <NamedEntityTag ID="ORT_h_4efe8399a3" TYPE="location" LABEL="Kuhstraße 23, Blomberg" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Kuhstraße 23; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.942109,9.092394"/>
+    <NamedEntityTag ID="ORT_h_4fe0ce0304" TYPE="location" LABEL="Gartenstraße 4, Blomberg" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Gartenstraße 4; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.944259,9.093885"/>
+    <NamedEntityTag ID="ORT_h_591e1858aa" TYPE="location" LABEL="Gartenstraße 6, Blomberg" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Gartenstraße 6; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.944346,9.093865"/>
+    <NamedEntityTag ID="ORT_h_60587dedc1" TYPE="location" LABEL="Huxwiedestraße 12, Blomberg" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Huxwiedestraße 12; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.945470,9.093858"/>
+    <NamedEntityTag ID="ORT_h_618c351c61" TYPE="location" LABEL="Kirchhofstraße 2, Blomberg" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Kirchhof 2; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.944113,9.090297"/>
+    <NamedEntityTag ID="ORT_h_62c776f894" TYPE="location" LABEL="Schulstraße 3, Blomberg" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Schulstraße 3; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.944813,9.090197"/>
+    <NamedEntityTag ID="ORT_h_62d0495e1e" TYPE="location" LABEL="Petersilienstraße 27, Blomberg" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Petersilienstraße 27; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.944487,9.091854"/>
+    <NamedEntityTag ID="ORT_h_6feba41b49" TYPE="location" LABEL="Kurzer Steinweg 21, Blomberg" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Kurzer Steinweg 21; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.943261,9.093402"/>
+    <NamedEntityTag ID="ORT_h_709115a91e" TYPE="location" LABEL="Petersilienstraße 19, Blomberg" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Petersilienstraße 19; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.944266,9.092357"/>
+    <NamedEntityTag ID="ORT_h_7244278d87" TYPE="location" LABEL="Kurzer Steinweg 14, Blomberg" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Kurzer Steinweg 14; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.943519,9.092519"/>
+    <NamedEntityTag ID="ORT_h_744f88222a" TYPE="location" LABEL="Im Siebenbürgen 10, Blomberg" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Im Siebenbürgen 10; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.941691,9.090611"/>
+    <NamedEntityTag ID="ORT_h_7474fe77c6" TYPE="location" LABEL="Schulstraße 5, Blomberg" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Schulstraße 5; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.944824,9.090094"/>
+    <NamedEntityTag ID="ORT_h_74be443099" TYPE="location" LABEL="Neubourggasse 3, Blomberg" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Neubourggasse 3; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.942755,9.091922"/>
+    <NamedEntityTag ID="ORT_h_7555915234" TYPE="location" LABEL="Friedrichstraße 5, Blomberg" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Friedrichstraße 5; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.945380,9.090293"/>
+    <NamedEntityTag ID="ORT_h_7d94d76377" TYPE="location" LABEL="Kirchhofstraße 6, Blomberg" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Kirchhof 6; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.944026,9.089765"/>
+    <NamedEntityTag ID="ORT_h_800acf603e" TYPE="location" LABEL="Im Haspel 2, Blomberg" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Im Haspel 2; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.944327,9.091204"/>
+    <NamedEntityTag ID="ORT_h_812226a202" TYPE="location" LABEL="Gartenstraße 27, Blomberg" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Gartenstraße 27; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.944743,9.093823"/>
+    <NamedEntityTag ID="ORT_h_86482f13e2" TYPE="location" LABEL="Gartenstraße 10, Blomberg" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Gartenstraße 10; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.944477,9.093788"/>
+    <NamedEntityTag ID="ORT_h_9376dcd760" TYPE="location" LABEL="Braugasse 4, Blomberg" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Braugasse 4; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.943950,9.091586"/>
+    <NamedEntityTag ID="ORT_h_9c98ec9550" TYPE="location" LABEL="Braugasse 3, Blomberg" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Braugasse 3; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.943845,9.091685"/>
+    <NamedEntityTag ID="ORT_h_b22d45537d" TYPE="location" LABEL="Schulstraße 12, Blomberg" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Schulstraße 12; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.944266,9.089829"/>
+    <NamedEntityTag ID="ORT_h_b2aa37d1fe" TYPE="location" LABEL="Bruchstraße 7, Blomberg" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Bruchstraße 7; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.946854,9.090706"/>
+    <NamedEntityTag ID="ORT_h_c44096d2c6" TYPE="location" LABEL="Schulstraße 2, Blomberg" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Schulstraße 2; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.944660,9.090300"/>
+    <NamedEntityTag ID="ORT_h_c588b566e3" TYPE="location" LABEL="Kuhstraße 6, Blomberg" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Kuhstraße 6; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.942872,9.092855"/>
+    <NamedEntityTag ID="ORT_h_cfc755273b" TYPE="location" LABEL="Gartenstraße 32, Blomberg" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Gartenstraße 32; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.945328,9.092224"/>
+    <NamedEntityTag ID="ORT_h_d181fd4255" TYPE="location" LABEL="Petersilienstraße 39, Blomberg" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Petersilienstraße 39; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.944780,9.091119"/>
+    <NamedEntityTag ID="ORT_h_de8ce4d4f2" TYPE="location" LABEL="Neubourggasse 4, Blomberg" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Neubourggasse 4; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.942916,9.092110"/>
+    <NamedEntityTag ID="ORT_h_df26e1f438" TYPE="location" LABEL="Schiederstraße 7, Blomberg" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Schiederstraße 7; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.938862,9.093403"/>
+    <NamedEntityTag ID="ORT_h_e10e25ecce" TYPE="location" LABEL="Kuhstraße 33, Blomberg" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Kuhstraße 33; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.941495,9.092230"/>
+    <NamedEntityTag ID="ORT_h_e6bec5999b" TYPE="location" LABEL="Kuhstraße 14, Blomberg" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Kuhstraße 14; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.942525,9.092888"/>
+    <NamedEntityTag ID="ORT_h_e96c38c002" TYPE="location" LABEL="Gartenstraße 47, Blomberg" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Gartenstraße 47; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.945332,9.092781"/>
+    <NamedEntityTag ID="ORT_h_ec4f14ff47" TYPE="location" LABEL="Kuhstraße 8, Blomberg" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Kuhstraße 8; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.942768,9.092850"/>
+    <NamedEntityTag ID="ORT_h_f811546e28" TYPE="location" LABEL="Petersilienstraße 22, Blomberg" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Petersilienstraße 22; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.944447,9.091273"/>
+    <NamedEntityTag ID="ORT_h_f9121c03e4" TYPE="location" LABEL="Gartenstraße 1, Blomberg" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Gartenstraße 1; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.943545,9.094586"/>
+    <NamedEntityTag ID="ORT_h_fcd0385c85" TYPE="location" LABEL="Petersilienstraße 25, Blomberg" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Petersilienstraße 25; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.944448,9.092062"/>
+    <NamedEntityTag ID="ORT_h_fce588c864" TYPE="location" LABEL="Pideritplatz 2, Blomberg" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Pideritplatz 2; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.943411,9.089269"/>
+    <NamedEntityTag ID="ORT_h_febd88a602" TYPE="location" LABEL="Pideritplatz 4, Blomberg" DESCRIPTION="hausgenau laut heutiger Anschrift; 1901: Pideritplatz 4; Nummer seit 1901 nicht abgeglichen; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.943335,9.088693"/>
+    <NamedEntityTag ID="ORT_s_8e8d35712e" TYPE="location" LABEL="Hagenstraße, Blomberg" DESCRIPTION="nur Straße; 1901: Hagenstraße; ohne Hausnummer; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.945692,9.094613"/>
+    <NamedEntityTag ID="ORT_s_a53fc82577" TYPE="location" LABEL="Schiederstraße, Blomberg" DESCRIPTION="nur Straße; 1901: Schiederstraße; ohne Hausnummer; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.938148,9.096058"/>
+    <NamedEntityTag ID="ORT_s_dbea0f1b7a" TYPE="location" LABEL="Im Haspel, Blomberg" DESCRIPTION="nur Straße; 1901: Im Haspel 5; Hausnummer nicht gefunden; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.944260,9.091349"/>
+    <NamedEntityTag ID="ORT_s_e37b3293d9" TYPE="location" LABEL="Langer Steinweg, Blomberg" DESCRIPTION="nur Straße; 1901: Langer Steinweg 39; Hausnummer nicht gefunden; Koordinate: OpenStreetMap über OpenCage" URI="geo:51.942171,9.091451"/>
+    <OtherTag ID="CERTAINTY_HOUSE_LEVEL" TYPE="certainty" LABEL="HOUSE_LEVEL"/>
+    <OtherTag ID="CERTAINTY_STREET_LEVEL" TYPE="certainty" LABEL="STREET_LEVEL"/>
+  </Tags>
+  <Layout>
+    <Page ID="seite_181" PRINTED_IMG_NR="171" PHYSICAL_IMG_NR="181" WIDTH="2315" HEIGHT="3060"
+          ACCURACY="97.7">
+      <PrintSpace HPOS="0" VPOS="0" WIDTH="2315" HEIGHT="3060">
+      <TextBlock ID="eintrag_0" HPOS="179" VPOS="355" WIDTH="700" HEIGHT="117">
+        <TextLine ID="e0_ort" HPOS="179" VPOS="355" WIDTH="1" HEIGHT="49">
+          <String ID="s_e0_ort" CONTENT="Stadt Blomberg" HPOS="179" VPOS="355" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e0_zusatz" HPOS="245" VPOS="423" WIDTH="634" HEIGHT="49">
+          <String ID="s_e0_zusatz" CONTENT="Wöbbel und C. Lehne) Getreidehandlg., Am Bahnhof. - Fernsp. Anschl. Nr. 11." HPOS="245" VPOS="423" WIDTH="634" HEIGHT="49" WC="0.99" TAGREFS="SP_zusatz"/>
+        </TextLine>
+        <TextLine ID="e0_text" HPOS="179" VPOS="355" WIDTH="688" HEIGHT="44">
+          <String ID="s_e0_text" CONTENT="Fa.: Bunte &amp; Lehne (Inh.: A. Bunte-" HPOS="179" VPOS="355" WIDTH="688" HEIGHT="44" WC="0.99" TAGREFS="SP_text"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_1" TAGREFS="ORT_s_8e8d35712e CERTAINTY_STREET_LEVEL" HPOS="176" VPOS="454" WIDTH="630" HEIGHT="56">
+        <TextLine ID="e1_ort" HPOS="176" VPOS="454" WIDTH="1" HEIGHT="55">
+          <String ID="s_e1_ort" CONTENT="Stadt Blomberg" HPOS="176" VPOS="454" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e1_nachname" HPOS="176" VPOS="457" WIDTH="96" HEIGHT="48">
+          <String ID="s_e1_nachname" CONTENT="Burg" HPOS="176" VPOS="457" WIDTH="96" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e1_vorname" HPOS="283" VPOS="456" WIDTH="127" HEIGHT="54">
+          <String ID="s_e1_vorname" CONTENT="Friedr." HPOS="283" VPOS="456" WIDTH="127" HEIGHT="54" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e1_beruf" HPOS="425" VPOS="454" WIDTH="222" HEIGHT="55">
+          <String ID="s_e1_beruf" CONTENT="Postschaffner" HPOS="425" VPOS="454" WIDTH="222" HEIGHT="55" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e1_adresse" HPOS="662" VPOS="454" WIDTH="144" HEIGHT="54">
+          <String ID="s_e1_adresse" CONTENT="Hagenstr." HPOS="662" VPOS="454" WIDTH="144" HEIGHT="54" WC="0.95" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_2" HPOS="178" VPOS="493" WIDTH="693" HEIGHT="51">
+        <TextLine ID="e2_ort" HPOS="178" VPOS="493" WIDTH="1" HEIGHT="50">
+          <String ID="s_e2_ort" CONTENT="Stadt Blomberg" HPOS="178" VPOS="493" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e2_nachname" HPOS="178" VPOS="493" WIDTH="152" HEIGHT="48">
+          <String ID="s_e2_nachname" CONTENT="Burgdorf" HPOS="178" VPOS="493" WIDTH="152" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e2_vorname" HPOS="339" VPOS="494" WIDTH="76" HEIGHT="49">
+          <String ID="s_e2_vorname" CONTENT="Hch." HPOS="339" VPOS="494" WIDTH="76" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e2_adresse" HPOS="429" VPOS="494" WIDTH="442" HEIGHT="50">
+          <String ID="s_e2_adresse" CONTENT="Zimmerm. A. d. gr.Mauer1 1" HPOS="429" VPOS="494" WIDTH="442" HEIGHT="50" WC="0.40" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_3" HPOS="235" VPOS="529" WIDTH="481" HEIGHT="45">
+        <TextLine ID="e3_ort" HPOS="235" VPOS="529" WIDTH="1" HEIGHT="45">
+          <String ID="s_e3_ort" CONTENT="Stadt Blomberg" HPOS="235" VPOS="529" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e3_nachname" HPOS="235" VPOS="529" WIDTH="1" HEIGHT="45">
+          <String ID="s_e3_nachname" CONTENT="Burgdorf" HPOS="235" VPOS="529" WIDTH="1" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e3_vorname" HPOS="235" VPOS="530" WIDTH="142" HEIGHT="44">
+          <String ID="s_e3_vorname" CONTENT="Karoline" HPOS="235" VPOS="530" WIDTH="142" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e3_beruf" HPOS="394" VPOS="530" WIDTH="102" HEIGHT="43">
+          <String ID="s_e3_beruf" CONTENT="Wwe." HPOS="394" VPOS="530" WIDTH="102" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e3_adresse" HPOS="509" VPOS="529" WIDTH="207" HEIGHT="45">
+          <String ID="s_e3_adresse" CONTENT="Am Brink 4." HPOS="509" VPOS="529" WIDTH="207" HEIGHT="45" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_4" HPOS="236" VPOS="562" WIDTH="556" HEIGHT="54">
+        <TextLine ID="e4_ort" HPOS="236" VPOS="562" WIDTH="1" HEIGHT="54">
+          <String ID="s_e4_ort" CONTENT="Stadt Blomberg" HPOS="236" VPOS="562" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e4_nachname" HPOS="236" VPOS="562" WIDTH="1" HEIGHT="54">
+          <String ID="s_e4_nachname" CONTENT="Burgdorf" HPOS="236" VPOS="562" WIDTH="1" HEIGHT="54" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e4_vorname" HPOS="236" VPOS="562" WIDTH="126" HEIGHT="54">
+          <String ID="s_e4_vorname" CONTENT="Ludwig" HPOS="236" VPOS="562" WIDTH="126" HEIGHT="54" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e4_beruf" HPOS="380" VPOS="566" WIDTH="136" HEIGHT="50">
+          <String ID="s_e4_beruf" CONTENT="Maurer" HPOS="380" VPOS="566" WIDTH="136" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e4_adresse" HPOS="535" VPOS="564" WIDTH="257" HEIGHT="52">
+          <String ID="s_e4_adresse" CONTENT="Neuethorstr. 67." HPOS="535" VPOS="564" WIDTH="257" HEIGHT="52" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_5" TAGREFS="ORT_h_fce588c864 CERTAINTY_HOUSE_LEVEL" HPOS="178" VPOS="597" WIDTH="702" HEIGHT="56">
+        <TextLine ID="e5_ort" HPOS="178" VPOS="597" WIDTH="1" HEIGHT="56">
+          <String ID="s_e5_ort" CONTENT="Stadt Blomberg" HPOS="178" VPOS="597" WIDTH="1" HEIGHT="56" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e5_nachname" HPOS="178" VPOS="598" WIDTH="98" HEIGHT="47">
+          <String ID="s_e5_nachname" CONTENT="Busse" HPOS="178" VPOS="598" WIDTH="98" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e5_vorname" HPOS="293" VPOS="598" WIDTH="110" HEIGHT="50">
+          <String ID="s_e5_vorname" CONTENT="Wilh." HPOS="293" VPOS="598" WIDTH="110" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e5_beruf" HPOS="418" VPOS="599" WIDTH="213" HEIGHT="51">
+          <String ID="s_e5_beruf" CONTENT="Gerichtssekr." HPOS="418" VPOS="599" WIDTH="213" HEIGHT="51" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e5_adresse" HPOS="645" VPOS="597" WIDTH="235" HEIGHT="56">
+          <String ID="s_e5_adresse" CONTENT="Pideritplatz 2." HPOS="645" VPOS="597" WIDTH="235" HEIGHT="56" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_6" HPOS="182" VPOS="664" WIDTH="700" HEIGHT="58">
+        <TextLine ID="e6_ort" HPOS="182" VPOS="664" WIDTH="1" HEIGHT="58">
+          <String ID="s_e6_ort" CONTENT="Stadt Blomberg" HPOS="182" VPOS="664" WIDTH="1" HEIGHT="58" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e6_nachname" HPOS="182" VPOS="664" WIDTH="117" HEIGHT="58">
+          <String ID="s_e6_nachname" CONTENT="Capelle" HPOS="182" VPOS="664" WIDTH="117" HEIGHT="58" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e6_vorname" HPOS="312" VPOS="666" WIDTH="102" HEIGHT="55">
+          <String ID="s_e6_vorname" CONTENT="Adolf" HPOS="312" VPOS="666" WIDTH="102" HEIGHT="55" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e6_beruf" HPOS="430" VPOS="666" WIDTH="168" HEIGHT="55">
+          <String ID="s_e6_beruf" CONTENT="Gastwirth" HPOS="430" VPOS="666" WIDTH="168" HEIGHT="55" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e6_adresse" HPOS="613" VPOS="664" WIDTH="269" HEIGHT="58">
+          <String ID="s_e6_adresse" CONTENT="Am Heuthor 11." HPOS="613" VPOS="664" WIDTH="269" HEIGHT="58" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_7" HPOS="239" VPOS="714" WIDTH="548" HEIGHT="42">
+        <TextLine ID="e7_ort" HPOS="239" VPOS="714" WIDTH="1" HEIGHT="42">
+          <String ID="s_e7_ort" CONTENT="Stadt Blomberg" HPOS="239" VPOS="714" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e7_nachname" HPOS="239" VPOS="714" WIDTH="1" HEIGHT="42">
+          <String ID="s_e7_nachname" CONTENT="Capelle" HPOS="239" VPOS="714" WIDTH="1" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e7_vorname" HPOS="239" VPOS="714" WIDTH="101" HEIGHT="37">
+          <String ID="s_e7_vorname" CONTENT="Adolf" HPOS="239" VPOS="714" WIDTH="101" HEIGHT="37" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e7_beruf" HPOS="354" VPOS="714" WIDTH="182" HEIGHT="41">
+          <String ID="s_e7_beruf" CONTENT="Landwirth" HPOS="354" VPOS="714" WIDTH="182" HEIGHT="41" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e7_adresse" HPOS="550" VPOS="714" WIDTH="237" HEIGHT="42">
+          <String ID="s_e7_adresse" CONTENT="Feldmark 335." HPOS="550" VPOS="714" WIDTH="237" HEIGHT="42" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_8" TAGREFS="ORT_h_618c351c61 CERTAINTY_HOUSE_LEVEL" HPOS="238" VPOS="742" WIDTH="576" HEIGHT="46">
+        <TextLine ID="e8_ort" HPOS="238" VPOS="742" WIDTH="1" HEIGHT="46">
+          <String ID="s_e8_ort" CONTENT="Stadt Blomberg" HPOS="238" VPOS="742" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e8_nachname" HPOS="238" VPOS="742" WIDTH="1" HEIGHT="46">
+          <String ID="s_e8_nachname" CONTENT="Capelle" HPOS="238" VPOS="742" WIDTH="1" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e8_vorname" HPOS="238" VPOS="743" WIDTH="98" HEIGHT="44">
+          <String ID="s_e8_vorname" CONTENT="Adolf" HPOS="238" VPOS="743" WIDTH="98" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e8_beruf" HPOS="351" VPOS="743" WIDTH="131" HEIGHT="44">
+          <String ID="s_e8_beruf" CONTENT="Tischler" HPOS="351" VPOS="743" WIDTH="131" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e8_adresse" HPOS="498" VPOS="742" WIDTH="316" HEIGHT="46">
+          <String ID="s_e8_adresse" CONTENT="Hint. d. Kirchhof 2." HPOS="498" VPOS="742" WIDTH="316" HEIGHT="46" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_9" TAGREFS="ORT_h_744f88222a CERTAINTY_HOUSE_LEVEL" HPOS="241" VPOS="780" WIDTH="607" HEIGHT="48">
+        <TextLine ID="e9_ort" HPOS="241" VPOS="780" WIDTH="1" HEIGHT="47">
+          <String ID="s_e9_ort" CONTENT="Stadt Blomberg" HPOS="241" VPOS="780" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e9_nachname" HPOS="241" VPOS="780" WIDTH="1" HEIGHT="47">
+          <String ID="s_e9_nachname" CONTENT="Capelle" HPOS="241" VPOS="780" WIDTH="1" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e9_vorname" HPOS="241" VPOS="780" WIDTH="94" HEIGHT="44">
+          <String ID="s_e9_vorname" CONTENT="Ernst" HPOS="241" VPOS="780" WIDTH="94" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e9_beruf" HPOS="352" VPOS="781" WIDTH="124" HEIGHT="47">
+          <String ID="s_e9_beruf" CONTENT="Ziegler" HPOS="352" VPOS="781" WIDTH="124" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e9_adresse" HPOS="490" VPOS="782" WIDTH="358" HEIGHT="46">
+          <String ID="s_e9_adresse" CONTENT="Im Siebenbürgen 10." HPOS="490" VPOS="782" WIDTH="358" HEIGHT="46" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_10" TAGREFS="ORT_h_62c776f894 CERTAINTY_HOUSE_LEVEL" HPOS="238" VPOS="814" WIDTH="514" HEIGHT="45">
+        <TextLine ID="e10_ort" HPOS="238" VPOS="814" WIDTH="1" HEIGHT="45">
+          <String ID="s_e10_ort" CONTENT="Stadt Blomberg" HPOS="238" VPOS="814" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e10_nachname" HPOS="238" VPOS="814" WIDTH="1" HEIGHT="45">
+          <String ID="s_e10_nachname" CONTENT="Capelle" HPOS="238" VPOS="814" WIDTH="1" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e10_vorname" HPOS="238" VPOS="814" WIDTH="150" HEIGHT="45">
+          <String ID="s_e10_vorname" CONTENT="Friedrich" HPOS="238" VPOS="814" WIDTH="150" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e10_beruf" HPOS="403" VPOS="821" WIDTH="146" HEIGHT="38">
+          <String ID="s_e10_beruf" CONTENT="Arbeiter" HPOS="403" VPOS="821" WIDTH="146" HEIGHT="38" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e10_adresse" HPOS="561" VPOS="814" WIDTH="191" HEIGHT="45">
+          <String ID="s_e10_adresse" CONTENT="Schulstr. 3." HPOS="561" VPOS="814" WIDTH="191" HEIGHT="45" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_11" HPOS="239" VPOS="848" WIDTH="613" HEIGHT="46">
+        <TextLine ID="e11_ort" HPOS="239" VPOS="848" WIDTH="1" HEIGHT="45">
+          <String ID="s_e11_ort" CONTENT="Stadt Blomberg" HPOS="239" VPOS="848" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e11_nachname" HPOS="239" VPOS="848" WIDTH="1" HEIGHT="45">
+          <String ID="s_e11_nachname" CONTENT="Capelle" HPOS="239" VPOS="848" WIDTH="1" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e11_vorname" HPOS="239" VPOS="853" WIDTH="82" HEIGHT="41">
+          <String ID="s_e11_vorname" CONTENT="Frd." HPOS="239" VPOS="853" WIDTH="82" HEIGHT="41" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e11_beruf" HPOS="332" VPOS="848" WIDTH="291" HEIGHT="45">
+          <String ID="s_e11_beruf" CONTENT="Dreschmasch.-Bes." HPOS="332" VPOS="848" WIDTH="291" HEIGHT="45" WC="0.85" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e11_adresse" HPOS="641" VPOS="848" WIDTH="211" HEIGHT="43">
+          <String ID="s_e11_adresse" CONTENT="Am Heuthor." HPOS="641" VPOS="848" WIDTH="211" HEIGHT="43" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_12" TAGREFS="ORT_h_6feba41b49 CERTAINTY_HOUSE_LEVEL" HPOS="239" VPOS="884" WIDTH="638" HEIGHT="51">
+        <TextLine ID="e12_ort" HPOS="239" VPOS="884" WIDTH="1" HEIGHT="50">
+          <String ID="s_e12_ort" CONTENT="Stadt Blomberg" HPOS="239" VPOS="884" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e12_nachname" HPOS="239" VPOS="884" WIDTH="1" HEIGHT="50">
+          <String ID="s_e12_nachname" CONTENT="Capelle" HPOS="239" VPOS="884" WIDTH="1" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e12_vorname" HPOS="239" VPOS="885" WIDTH="342" HEIGHT="50">
+          <String ID="s_e12_vorname" CONTENT="Friedr." HPOS="239" VPOS="885" WIDTH="342" HEIGHT="50" WC="0.90" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e12_beruf" HPOS="239" VPOS="884" WIDTH="1" HEIGHT="50">
+          <String ID="s_e12_beruf" CONTENT="Lederhändler" HPOS="239" VPOS="884" WIDTH="1" HEIGHT="50" WC="0.55" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e12_adresse" HPOS="595" VPOS="884" WIDTH="282" HEIGHT="50">
+          <String ID="s_e12_adresse" CONTENT="KurzerSeinweg 21" HPOS="595" VPOS="884" WIDTH="282" HEIGHT="50" WC="0.80" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_13" TAGREFS="ORT_h_c588b566e3 CERTAINTY_HOUSE_LEVEL" HPOS="240" VPOS="922" WIDTH="512" HEIGHT="42">
+        <TextLine ID="e13_ort" HPOS="240" VPOS="922" WIDTH="1" HEIGHT="42">
+          <String ID="s_e13_ort" CONTENT="Stadt Blomberg" HPOS="240" VPOS="922" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e13_nachname" HPOS="240" VPOS="922" WIDTH="1" HEIGHT="42">
+          <String ID="s_e13_nachname" CONTENT="Capelle" HPOS="240" VPOS="922" WIDTH="1" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e13_vorname" HPOS="240" VPOS="922" WIDTH="142" HEIGHT="42">
+          <String ID="s_e13_vorname" CONTENT="Heinrich" HPOS="240" VPOS="922" WIDTH="142" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e13_beruf" HPOS="393" VPOS="923" WIDTH="185" HEIGHT="40">
+          <String ID="s_e13_beruf" CONTENT="Fuhrmann" HPOS="393" VPOS="923" WIDTH="185" HEIGHT="40" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e13_adresse" HPOS="592" VPOS="926" WIDTH="160" HEIGHT="37">
+          <String ID="s_e13_adresse" CONTENT="Kuhstr. 6." HPOS="592" VPOS="926" WIDTH="160" HEIGHT="37" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_14" HPOS="239" VPOS="958" WIDTH="647" HEIGHT="45">
+        <TextLine ID="e14_ort" HPOS="239" VPOS="958" WIDTH="1" HEIGHT="44">
+          <String ID="s_e14_ort" CONTENT="Stadt Blomberg" HPOS="239" VPOS="958" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e14_nachname" HPOS="239" VPOS="958" WIDTH="1" HEIGHT="44">
+          <String ID="s_e14_nachname" CONTENT="Capelle" HPOS="239" VPOS="958" WIDTH="1" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e14_vorname" HPOS="239" VPOS="961" WIDTH="146" HEIGHT="42">
+          <String ID="s_e14_vorname" CONTENT="Heinrich" HPOS="239" VPOS="961" WIDTH="146" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e14_beruf" HPOS="397" VPOS="960" WIDTH="222" HEIGHT="42">
+          <String ID="s_e14_beruf" CONTENT="Schuhmacher" HPOS="397" VPOS="960" WIDTH="222" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e14_adresse" HPOS="631" VPOS="958" WIDTH="255" HEIGHT="44">
+          <String ID="s_e14_adresse" CONTENT="Am Heuthor 1." HPOS="631" VPOS="958" WIDTH="255" HEIGHT="44" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_15" HPOS="239" VPOS="995" WIDTH="647" HEIGHT="47">
+        <TextLine ID="e15_ort" HPOS="239" VPOS="995" WIDTH="1" HEIGHT="47">
+          <String ID="s_e15_ort" CONTENT="Stadt Blomberg" HPOS="239" VPOS="995" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e15_nachname" HPOS="239" VPOS="995" WIDTH="1" HEIGHT="47">
+          <String ID="s_e15_nachname" CONTENT="Capelle" HPOS="239" VPOS="995" WIDTH="1" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e15_vorname" HPOS="239" VPOS="995" WIDTH="93" HEIGHT="42">
+          <String ID="s_e15_vorname" CONTENT="Karl" HPOS="239" VPOS="995" WIDTH="93" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e15_beruf" HPOS="348" VPOS="995" WIDTH="266" HEIGHT="47">
+          <String ID="s_e15_beruf" CONTENT="Schuhmchrmstr." HPOS="348" VPOS="995" WIDTH="266" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e15_adresse" HPOS="631" VPOS="995" WIDTH="255" HEIGHT="47">
+          <String ID="s_e15_adresse" CONTENT="Neuethorstr 35." HPOS="631" VPOS="995" WIDTH="255" HEIGHT="47" WC="0.80" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_16" HPOS="184" VPOS="1022" WIDTH="668" HEIGHT="62">
+        <TextLine ID="e16_ort" HPOS="184" VPOS="1022" WIDTH="1" HEIGHT="59">
+          <String ID="s_e16_ort" CONTENT="Stadt Blomberg" HPOS="184" VPOS="1022" WIDTH="1" HEIGHT="59" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e16_nachname" HPOS="184" VPOS="1026" WIDTH="122" HEIGHT="56">
+          <String ID="s_e16_nachname" CONTENT="Conrad" HPOS="184" VPOS="1026" WIDTH="122" HEIGHT="56" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e16_vorname" HPOS="319" VPOS="1026" WIDTH="98" HEIGHT="58">
+          <String ID="s_e16_vorname" CONTENT="Gust." HPOS="319" VPOS="1026" WIDTH="98" HEIGHT="58" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e16_beruf" HPOS="431" VPOS="1026" WIDTH="132" HEIGHT="54">
+          <String ID="s_e16_beruf" CONTENT="Tischler" HPOS="431" VPOS="1026" WIDTH="132" HEIGHT="54" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e16_adresse" HPOS="578" VPOS="1022" WIDTH="274" HEIGHT="59">
+          <String ID="s_e16_adresse" CONTENT="Neuethorstr. 106." HPOS="578" VPOS="1022" WIDTH="274" HEIGHT="59" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_17" HPOS="187" VPOS="1094" WIDTH="702" HEIGHT="50">
+        <TextLine ID="e17_ort" HPOS="187" VPOS="1094" WIDTH="1" HEIGHT="50">
+          <String ID="s_e17_ort" CONTENT="Stadt Blomberg" HPOS="187" VPOS="1094" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e17_nachname" HPOS="187" VPOS="1094" WIDTH="104" HEIGHT="48">
+          <String ID="s_e17_nachname" CONTENT="Deppe" HPOS="187" VPOS="1094" WIDTH="104" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e17_vorname" HPOS="303" VPOS="1094" WIDTH="128" HEIGHT="49">
+          <String ID="s_e17_vorname" CONTENT="Friedr." HPOS="303" VPOS="1094" WIDTH="128" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e17_beruf" HPOS="445" VPOS="1098" WIDTH="229" HEIGHT="45">
+          <String ID="s_e17_beruf" CONTENT="Zimmermann" HPOS="445" VPOS="1098" WIDTH="229" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e17_adresse" HPOS="688" VPOS="1094" WIDTH="201" HEIGHT="50">
+          <String ID="s_e17_adresse" CONTENT="Thurmstr. 2." HPOS="688" VPOS="1094" WIDTH="201" HEIGHT="50" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_18" TAGREFS="ORT_h_c44096d2c6 CERTAINTY_HOUSE_LEVEL" HPOS="241" VPOS="1136" WIDTH="593" HEIGHT="50">
+        <TextLine ID="e18_ort" HPOS="241" VPOS="1136" WIDTH="1" HEIGHT="50">
+          <String ID="s_e18_ort" CONTENT="Stadt Blomberg" HPOS="241" VPOS="1136" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e18_nachname" HPOS="241" VPOS="1136" WIDTH="1" HEIGHT="50">
+          <String ID="s_e18_nachname" CONTENT="Deppe" HPOS="241" VPOS="1136" WIDTH="1" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e18_vorname" HPOS="241" VPOS="1137" WIDTH="147" HEIGHT="48">
+          <String ID="s_e18_vorname" CONTENT="Heinrich" HPOS="241" VPOS="1137" WIDTH="147" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e18_beruf" HPOS="401" VPOS="1136" WIDTH="232" HEIGHT="50">
+          <String ID="s_e18_beruf" CONTENT="Zimmermann" HPOS="401" VPOS="1136" WIDTH="232" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e18_adresse" HPOS="646" VPOS="1136" WIDTH="188" HEIGHT="46">
+          <String ID="s_e18_adresse" CONTENT="Schulstr. 2." HPOS="646" VPOS="1136" WIDTH="188" HEIGHT="46" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_19" TAGREFS="ORT_h_b22d45537d CERTAINTY_HOUSE_LEVEL" HPOS="240" VPOS="1168" WIDTH="437" HEIGHT="47">
+        <TextLine ID="e19_ort" HPOS="240" VPOS="1168" WIDTH="1" HEIGHT="47">
+          <String ID="s_e19_ort" CONTENT="Stadt Blomberg" HPOS="240" VPOS="1168" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e19_nachname" HPOS="240" VPOS="1168" WIDTH="1" HEIGHT="47">
+          <String ID="s_e19_nachname" CONTENT="Deppe" HPOS="240" VPOS="1168" WIDTH="1" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e19_vorname" HPOS="240" VPOS="1168" WIDTH="86" HEIGHT="47">
+          <String ID="s_e19_vorname" CONTENT="Karl" HPOS="240" VPOS="1168" WIDTH="86" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e19_beruf" HPOS="339" VPOS="1175" WIDTH="123" HEIGHT="40">
+          <String ID="s_e19_beruf" CONTENT="Kantor" HPOS="339" VPOS="1175" WIDTH="123" HEIGHT="40" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e19_adresse" HPOS="476" VPOS="1177" WIDTH="201" HEIGHT="38">
+          <String ID="s_e19_adresse" CONTENT="Schulstr. 12." HPOS="476" VPOS="1177" WIDTH="201" HEIGHT="38" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_20" HPOS="239" VPOS="1205" WIDTH="517" HEIGHT="46">
+        <TextLine ID="e20_ort" HPOS="239" VPOS="1205" WIDTH="1" HEIGHT="46">
+          <String ID="s_e20_ort" CONTENT="Stadt Blomberg" HPOS="239" VPOS="1205" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e20_nachname" HPOS="239" VPOS="1205" WIDTH="1" HEIGHT="46">
+          <String ID="s_e20_nachname" CONTENT="Deppe" HPOS="239" VPOS="1205" WIDTH="1" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e20_vorname" HPOS="239" VPOS="1205" WIDTH="86" HEIGHT="46">
+          <String ID="s_e20_vorname" CONTENT="Otto" HPOS="239" VPOS="1205" WIDTH="86" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e20_beruf" HPOS="336" VPOS="1205" WIDTH="205" HEIGHT="46">
+          <String ID="s_e20_beruf" CONTENT="Sattlermstr." HPOS="336" VPOS="1205" WIDTH="205" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e20_adresse" HPOS="553" VPOS="1205" WIDTH="203" HEIGHT="46">
+          <String ID="s_e20_adresse" CONTENT="Winkelstr. 1." HPOS="553" VPOS="1205" WIDTH="203" HEIGHT="46" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_21" TAGREFS="ORT_h_800acf603e CERTAINTY_HOUSE_LEVEL" HPOS="243" VPOS="1238" WIDTH="540" HEIGHT="53">
+        <TextLine ID="e21_ort" HPOS="243" VPOS="1238" WIDTH="1" HEIGHT="51">
+          <String ID="s_e21_ort" CONTENT="Stadt Blomberg" HPOS="243" VPOS="1238" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e21_nachname" HPOS="243" VPOS="1238" WIDTH="1" HEIGHT="51">
+          <String ID="s_e21_nachname" CONTENT="Deppe" HPOS="243" VPOS="1238" WIDTH="1" HEIGHT="51" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e21_vorname" HPOS="243" VPOS="1238" WIDTH="147" HEIGHT="51">
+          <String ID="s_e21_vorname" CONTENT="Wilhelm" HPOS="243" VPOS="1238" WIDTH="147" HEIGHT="51" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e21_beruf" HPOS="404" VPOS="1245" WIDTH="140" HEIGHT="46">
+          <String ID="s_e21_beruf" CONTENT="Maurer" HPOS="404" VPOS="1245" WIDTH="140" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e21_adresse" HPOS="555" VPOS="1243" WIDTH="228" HEIGHT="48">
+          <String ID="s_e21_adresse" CONTENT="Im Haspel 2." HPOS="555" VPOS="1243" WIDTH="228" HEIGHT="48" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_22" HPOS="189" VPOS="1270" WIDTH="687" HEIGHT="55">
+        <TextLine ID="e22_ort" HPOS="189" VPOS="1270" WIDTH="1" HEIGHT="55">
+          <String ID="s_e22_ort" CONTENT="Stadt Blomberg" HPOS="189" VPOS="1270" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e22_nachname" HPOS="189" VPOS="1273" WIDTH="110" HEIGHT="47">
+          <String ID="s_e22_nachname" CONTENT="Detert" HPOS="189" VPOS="1273" WIDTH="110" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e22_vorname" HPOS="311" VPOS="1276" WIDTH="115" HEIGHT="46">
+          <String ID="s_e22_vorname" CONTENT="Heinr." HPOS="311" VPOS="1276" WIDTH="115" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e22_beruf" HPOS="440" VPOS="1276" WIDTH="196" HEIGHT="48">
+          <String ID="s_e22_beruf" CONTENT="Stellmacher" HPOS="440" VPOS="1276" WIDTH="196" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e22_adresse" HPOS="654" VPOS="1270" WIDTH="222" HEIGHT="55">
+          <String ID="s_e22_adresse" CONTENT="Neuethorstr. 47" HPOS="654" VPOS="1270" WIDTH="222" HEIGHT="55" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_23" TAGREFS="ORT_h_127a6a9672 CERTAINTY_HOUSE_LEVEL" HPOS="191" VPOS="1309" WIDTH="684" HEIGHT="46">
+        <TextLine ID="e23_ort" HPOS="191" VPOS="1309" WIDTH="1" HEIGHT="45">
+          <String ID="s_e23_ort" CONTENT="Stadt Blomberg" HPOS="191" VPOS="1309" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e23_nachname" HPOS="191" VPOS="1309" WIDTH="134" HEIGHT="45">
+          <String ID="s_e23_nachname" CONTENT="Diedrich" HPOS="191" VPOS="1309" WIDTH="134" HEIGHT="45" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e23_vorname" HPOS="335" VPOS="1315" WIDTH="102" HEIGHT="39">
+          <String ID="s_e23_vorname" CONTENT="Willy" HPOS="335" VPOS="1315" WIDTH="102" HEIGHT="39" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e23_beruf" HPOS="452" VPOS="1314" WIDTH="172" HEIGHT="41">
+          <String ID="s_e23_beruf" CONTENT="Stuhlarb." HPOS="452" VPOS="1314" WIDTH="172" HEIGHT="41" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e23_adresse" HPOS="635" VPOS="1311" WIDTH="240" HEIGHT="44">
+          <String ID="s_e23_adresse" CONTENT="Petersilienstr.24" HPOS="635" VPOS="1311" WIDTH="240" HEIGHT="44" WC="0.50" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_24" TAGREFS="ORT_h_e6bec5999b CERTAINTY_HOUSE_LEVEL" HPOS="189" VPOS="1344" WIDTH="701" HEIGHT="48">
+        <TextLine ID="e24_ort" HPOS="189" VPOS="1344" WIDTH="1" HEIGHT="48">
+          <String ID="s_e24_ort" CONTENT="Stadt Blomberg" HPOS="189" VPOS="1344" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e24_nachname" HPOS="189" VPOS="1344" WIDTH="165" HEIGHT="46">
+          <String ID="s_e24_nachname" CONTENT="Diekmann" HPOS="189" VPOS="1344" WIDTH="165" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e24_vorname" HPOS="365" VPOS="1348" WIDTH="122" HEIGHT="43">
+          <String ID="s_e24_vorname" CONTENT="August" HPOS="365" VPOS="1348" WIDTH="122" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e24_beruf" HPOS="499" VPOS="1346" WIDTH="199" HEIGHT="45">
+          <String ID="s_e24_beruf" CONTENT="Stellmacher" HPOS="499" VPOS="1346" WIDTH="199" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e24_adresse" HPOS="711" VPOS="1344" WIDTH="179" HEIGHT="48">
+          <String ID="s_e24_adresse" CONTENT="Kuhstr. 14." HPOS="711" VPOS="1344" WIDTH="179" HEIGHT="48" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_25" HPOS="245" VPOS="1383" WIDTH="646" HEIGHT="51">
+        <TextLine ID="e25_ort" HPOS="245" VPOS="1383" WIDTH="1" HEIGHT="51">
+          <String ID="s_e25_ort" CONTENT="Stadt Blomberg" HPOS="245" VPOS="1383" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e25_nachname" HPOS="245" VPOS="1383" WIDTH="1" HEIGHT="51">
+          <String ID="s_e25_nachname" CONTENT="Diekmann" HPOS="245" VPOS="1383" WIDTH="1" HEIGHT="51" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e25_vorname" HPOS="245" VPOS="1384" WIDTH="87" HEIGHT="48">
+          <String ID="s_e25_vorname" CONTENT="Carl" HPOS="245" VPOS="1384" WIDTH="87" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e25_beruf" HPOS="346" VPOS="1383" WIDTH="205" HEIGHT="51">
+          <String ID="s_e25_beruf" CONTENT="Färbereibes." HPOS="346" VPOS="1383" WIDTH="205" HEIGHT="51" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e25_adresse" HPOS="565" VPOS="1383" WIDTH="326" HEIGHT="48">
+          <String ID="s_e25_adresse" CONTENT="Langer Steinw. 20." HPOS="565" VPOS="1383" WIDTH="326" HEIGHT="48" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_26" HPOS="242" VPOS="1419" WIDTH="651" HEIGHT="122">
+        <TextLine ID="e26_ort" HPOS="242" VPOS="1419" WIDTH="1" HEIGHT="51">
+          <String ID="s_e26_ort" CONTENT="Stadt Blomberg" HPOS="242" VPOS="1419" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e26_nachname" HPOS="242" VPOS="1419" WIDTH="1" HEIGHT="51">
+          <String ID="s_e26_nachname" CONTENT="Diekmann" HPOS="242" VPOS="1419" WIDTH="1" HEIGHT="51" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e26_vorname" HPOS="242" VPOS="1419" WIDTH="162" HEIGHT="45">
+          <String ID="s_e26_vorname" CONTENT="Charlotte" HPOS="242" VPOS="1419" WIDTH="162" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e26_beruf" HPOS="416" VPOS="1426" WIDTH="106" HEIGHT="38">
+          <String ID="s_e26_beruf" CONTENT="Wwe." HPOS="416" VPOS="1426" WIDTH="106" HEIGHT="38" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e26_adresse" HPOS="535" VPOS="1419" WIDTH="234" HEIGHT="45">
+          <String ID="s_e26_adresse" CONTENT="Am Brink 16." HPOS="535" VPOS="1419" WIDTH="234" HEIGHT="45" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+        <TextLine ID="e26_zusatz" HPOS="248" VPOS="1490" WIDTH="645" HEIGHT="51">
+          <String ID="s_e26_zusatz" CONTENT="sen., Friedr., Rentner Langer Steinw. 25 jun., Friedr. Kfm., Langer Steinw. 25." HPOS="248" VPOS="1490" WIDTH="645" HEIGHT="51" WC="1.00" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_27" TAGREFS="ORT_h_d181fd4255 CERTAINTY_HOUSE_LEVEL" HPOS="191" VPOS="1522" WIDTH="699" HEIGHT="56">
+        <TextLine ID="e27_ort" HPOS="191" VPOS="1522" WIDTH="1" HEIGHT="53">
+          <String ID="s_e27_ort" CONTENT="Stadt Blomberg" HPOS="191" VPOS="1522" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e27_nachname" HPOS="191" VPOS="1522" WIDTH="143" HEIGHT="51">
+          <String ID="s_e27_nachname" CONTENT="Dierking" HPOS="191" VPOS="1522" WIDTH="143" HEIGHT="51" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e27_vorname" HPOS="348" VPOS="1534" WIDTH="70" HEIGHT="42">
+          <String ID="s_e27_vorname" CONTENT="Ad." HPOS="348" VPOS="1534" WIDTH="70" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e27_beruf" HPOS="431" VPOS="1525" WIDTH="190" HEIGHT="53">
+          <String ID="s_e27_beruf" CONTENT="Leineweber" HPOS="431" VPOS="1525" WIDTH="190" HEIGHT="53" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e27_adresse" HPOS="635" VPOS="1522" WIDTH="255" HEIGHT="52">
+          <String ID="s_e27_adresse" CONTENT="Petersilienst. 39." HPOS="635" VPOS="1522" WIDTH="255" HEIGHT="52" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_28" HPOS="246" VPOS="1562" WIDTH="440" HEIGHT="48">
+        <TextLine ID="e28_ort" HPOS="246" VPOS="1562" WIDTH="1" HEIGHT="47">
+          <String ID="s_e28_ort" CONTENT="Stadt Blomberg" HPOS="246" VPOS="1562" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e28_nachname" HPOS="246" VPOS="1562" WIDTH="1" HEIGHT="47">
+          <String ID="s_e28_nachname" CONTENT="Dierking" HPOS="246" VPOS="1562" WIDTH="1" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e28_vorname" HPOS="246" VPOS="1562" WIDTH="86" HEIGHT="47">
+          <String ID="s_e28_vorname" CONTENT="Lina" HPOS="246" VPOS="1562" WIDTH="86" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e28_beruf" HPOS="348" VPOS="1563" WIDTH="102" HEIGHT="47">
+          <String ID="s_e28_beruf" CONTENT="Wwe." HPOS="348" VPOS="1563" WIDTH="102" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e28_adresse" HPOS="467" VPOS="1566" WIDTH="219" HEIGHT="43">
+          <String ID="s_e28_adresse" CONTENT="Winkelstr. 22." HPOS="467" VPOS="1566" WIDTH="219" HEIGHT="43" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_29" HPOS="245" VPOS="1594" WIDTH="636" HEIGHT="54">
+        <TextLine ID="e29_ort" HPOS="245" VPOS="1594" WIDTH="1" HEIGHT="53">
+          <String ID="s_e29_ort" CONTENT="Stadt Blomberg" HPOS="245" VPOS="1594" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e29_nachname" HPOS="245" VPOS="1594" WIDTH="1" HEIGHT="53">
+          <String ID="s_e29_nachname" CONTENT="Dierking" HPOS="245" VPOS="1594" WIDTH="1" HEIGHT="53" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e29_vorname" HPOS="245" VPOS="1594" WIDTH="72" HEIGHT="53">
+          <String ID="s_e29_vorname" CONTENT="Th." HPOS="245" VPOS="1594" WIDTH="72" HEIGHT="53" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e29_beruf" HPOS="331" VPOS="1598" WIDTH="261" HEIGHT="50">
+          <String ID="s_e29_beruf" CONTENT="Oberlandmesser" HPOS="331" VPOS="1598" WIDTH="261" HEIGHT="50" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e29_adresse" HPOS="610" VPOS="1596" WIDTH="271" HEIGHT="47">
+          <String ID="s_e29_adresse" CONTENT="Burg Blomberg." HPOS="610" VPOS="1596" WIDTH="271" HEIGHT="47" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_30" HPOS="191" VPOS="1629" WIDTH="686" HEIGHT="55">
+        <TextLine ID="e30_ort" HPOS="191" VPOS="1629" WIDTH="1" HEIGHT="53">
+          <String ID="s_e30_ort" CONTENT="Stadt Blomberg" HPOS="191" VPOS="1629" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e30_nachname" HPOS="191" VPOS="1629" WIDTH="94" HEIGHT="50">
+          <String ID="s_e30_nachname" CONTENT="Disse" HPOS="191" VPOS="1629" WIDTH="94" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e30_vorname" HPOS="292" VPOS="1633" WIDTH="118" HEIGHT="51">
+          <String ID="s_e30_vorname" CONTENT="Heinr." HPOS="292" VPOS="1633" WIDTH="118" HEIGHT="51" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e30_beruf" HPOS="424" VPOS="1630" WIDTH="259" HEIGHT="53">
+          <String ID="s_e30_beruf" CONTENT="Katastergehülfe" HPOS="424" VPOS="1630" WIDTH="259" HEIGHT="53" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e30_adresse" HPOS="697" VPOS="1629" WIDTH="180" HEIGHT="48">
+          <String ID="s_e30_adresse" CONTENT="Katstr. 38." HPOS="697" VPOS="1629" WIDTH="180" HEIGHT="48" WC="0.40" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_31" TAGREFS="ORT_h_e10e25ecce CERTAINTY_HOUSE_LEVEL" HPOS="193" VPOS="1666" WIDTH="588" HEIGHT="53">
+        <TextLine ID="e31_ort" HPOS="193" VPOS="1666" WIDTH="1" HEIGHT="52">
+          <String ID="s_e31_ort" CONTENT="Stadt Blomberg" HPOS="193" VPOS="1666" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e31_nachname" HPOS="193" VPOS="1666" WIDTH="85" HEIGHT="52">
+          <String ID="s_e31_nachname" CONTENT="Döse" HPOS="193" VPOS="1666" WIDTH="85" HEIGHT="52" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e31_vorname" HPOS="291" VPOS="1669" WIDTH="154" HEIGHT="50">
+          <String ID="s_e31_vorname" CONTENT="Friedrich" HPOS="291" VPOS="1669" WIDTH="154" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e31_beruf" HPOS="462" VPOS="1668" WIDTH="126" HEIGHT="51">
+          <String ID="s_e31_beruf" CONTENT="Ziegler" HPOS="462" VPOS="1668" WIDTH="126" HEIGHT="51" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e31_adresse" HPOS="603" VPOS="1666" WIDTH="178" HEIGHT="49">
+          <String ID="s_e31_adresse" CONTENT="Kuhstr. 33." HPOS="603" VPOS="1666" WIDTH="178" HEIGHT="49" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_32" HPOS="194" VPOS="1699" WIDTH="701" HEIGHT="54">
+        <TextLine ID="e32_ort" HPOS="194" VPOS="1699" WIDTH="1" HEIGHT="52">
+          <String ID="s_e32_ort" CONTENT="Stadt Blomberg" HPOS="194" VPOS="1699" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e32_nachname" HPOS="194" VPOS="1700" WIDTH="118" HEIGHT="45">
+          <String ID="s_e32_nachname" CONTENT="Dreier" HPOS="194" VPOS="1700" WIDTH="118" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e32_vorname" HPOS="325" VPOS="1709" WIDTH="157" HEIGHT="44">
+          <String ID="s_e32_vorname" CONTENT="Friedrich" HPOS="325" VPOS="1709" WIDTH="157" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e32_beruf" HPOS="499" VPOS="1709" WIDTH="138" HEIGHT="44">
+          <String ID="s_e32_beruf" CONTENT="Tischler" HPOS="499" VPOS="1709" WIDTH="138" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e32_adresse" HPOS="652" VPOS="1699" WIDTH="243" HEIGHT="52">
+          <String ID="s_e32_adresse" CONTENT="Am Brink 12." HPOS="652" VPOS="1699" WIDTH="243" HEIGHT="52" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_33" TAGREFS="ORT_h_9376dcd760 CERTAINTY_HOUSE_LEVEL" HPOS="250" VPOS="1739" WIDTH="530" HEIGHT="45">
+        <TextLine ID="e33_ort" HPOS="250" VPOS="1739" WIDTH="1" HEIGHT="43">
+          <String ID="s_e33_ort" CONTENT="Stadt Blomberg" HPOS="250" VPOS="1739" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e33_nachname" HPOS="250" VPOS="1739" WIDTH="1" HEIGHT="43">
+          <String ID="s_e33_nachname" CONTENT="Dreier" HPOS="250" VPOS="1739" WIDTH="1" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e33_vorname" HPOS="250" VPOS="1739" WIDTH="153" HEIGHT="43">
+          <String ID="s_e33_vorname" CONTENT="Friedrich" HPOS="250" VPOS="1739" WIDTH="153" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e33_beruf" HPOS="418" VPOS="1742" WIDTH="138" HEIGHT="42">
+          <String ID="s_e33_beruf" CONTENT="Tischler" HPOS="418" VPOS="1742" WIDTH="138" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e33_adresse" HPOS="571" VPOS="1744" WIDTH="209" HEIGHT="40">
+          <String ID="s_e33_adresse" CONTENT="Braugasse 4." HPOS="571" VPOS="1744" WIDTH="209" HEIGHT="40" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_34" HPOS="191" VPOS="1771" WIDTH="687" HEIGHT="51">
+        <TextLine ID="e34_ort" HPOS="191" VPOS="1771" WIDTH="1" HEIGHT="50">
+          <String ID="s_e34_ort" CONTENT="Stadt Blomberg" HPOS="191" VPOS="1771" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e34_nachname" HPOS="191" VPOS="1771" WIDTH="133" HEIGHT="46">
+          <String ID="s_e34_nachname" CONTENT="Drewes" HPOS="191" VPOS="1771" WIDTH="133" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e34_vorname" HPOS="335" VPOS="1780" WIDTH="94" HEIGHT="38">
+          <String ID="s_e34_vorname" CONTENT="Karl" HPOS="335" VPOS="1780" WIDTH="94" HEIGHT="38" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e34_beruf" HPOS="442" VPOS="1780" WIDTH="195" HEIGHT="41">
+          <String ID="s_e34_beruf" CONTENT="Tagelöhner" HPOS="442" VPOS="1780" WIDTH="195" HEIGHT="41" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e34_adresse" HPOS="651" VPOS="1772" WIDTH="227" HEIGHT="50">
+          <String ID="s_e34_adresse" CONTENT="Winkelstr. 22." HPOS="651" VPOS="1772" WIDTH="227" HEIGHT="50" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_35" HPOS="196" VPOS="1806" WIDTH="668" HEIGHT="48">
+        <TextLine ID="e35_ort" HPOS="196" VPOS="1806" WIDTH="1" HEIGHT="48">
+          <String ID="s_e35_ort" CONTENT="Stadt Blomberg" HPOS="196" VPOS="1806" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e35_nachname" HPOS="196" VPOS="1806" WIDTH="111" HEIGHT="47">
+          <String ID="s_e35_nachname" CONTENT="Drücke" HPOS="196" VPOS="1806" WIDTH="111" HEIGHT="47" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e35_vorname" HPOS="319" VPOS="1814" WIDTH="110" HEIGHT="40">
+          <String ID="s_e35_vorname" CONTENT="Wilh." HPOS="319" VPOS="1814" WIDTH="110" HEIGHT="40" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e35_beruf" HPOS="442" VPOS="1818" WIDTH="144" HEIGHT="36">
+          <String ID="s_e35_beruf" CONTENT="Maurer" HPOS="442" VPOS="1818" WIDTH="144" HEIGHT="36" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e35_adresse" HPOS="601" VPOS="1806" WIDTH="263" HEIGHT="48">
+          <String ID="s_e35_adresse" CONTENT="Neuethorstr. 20." HPOS="601" VPOS="1806" WIDTH="263" HEIGHT="48" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_36" HPOS="248" VPOS="1846" WIDTH="578" HEIGHT="48">
+        <TextLine ID="e36_ort" HPOS="248" VPOS="1846" WIDTH="1" HEIGHT="47">
+          <String ID="s_e36_ort" CONTENT="Stadt Blomberg" HPOS="248" VPOS="1846" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e36_nachname" HPOS="248" VPOS="1846" WIDTH="1" HEIGHT="47">
+          <String ID="s_e36_nachname" CONTENT="Drücke" HPOS="248" VPOS="1846" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e36_vorname" HPOS="248" VPOS="1848" WIDTH="149" HEIGHT="45">
+          <String ID="s_e36_vorname" CONTENT="Wilhelm" HPOS="248" VPOS="1848" WIDTH="149" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e36_beruf" HPOS="410" VPOS="1847" WIDTH="142" HEIGHT="47">
+          <String ID="s_e36_beruf" CONTENT="Maurer" HPOS="410" VPOS="1847" WIDTH="142" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e36_adresse" HPOS="566" VPOS="1846" WIDTH="260" HEIGHT="46">
+          <String ID="s_e36_adresse" CONTENT="Neuethorstr. 22." HPOS="566" VPOS="1846" WIDTH="260" HEIGHT="46" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_37" TAGREFS="ORT_h_4efe8399a3 CERTAINTY_HOUSE_LEVEL" HPOS="197" VPOS="1876" WIDTH="611" HEIGHT="55">
+        <TextLine ID="e37_ort" HPOS="197" VPOS="1876" WIDTH="1" HEIGHT="51">
+          <String ID="s_e37_ort" CONTENT="Stadt Blomberg" HPOS="197" VPOS="1876" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e37_nachname" HPOS="197" VPOS="1876" WIDTH="166" HEIGHT="51">
+          <String ID="s_e37_nachname" CONTENT="Düllmann" HPOS="197" VPOS="1876" WIDTH="166" HEIGHT="51" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e37_vorname" HPOS="375" VPOS="1882" WIDTH="90" HEIGHT="49">
+          <String ID="s_e37_vorname" CONTENT="Karl" HPOS="375" VPOS="1882" WIDTH="90" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e37_beruf" HPOS="477" VPOS="1879" WIDTH="134" HEIGHT="50">
+          <String ID="s_e37_beruf" CONTENT="Tischler" HPOS="477" VPOS="1879" WIDTH="134" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e37_adresse" HPOS="623" VPOS="1878" WIDTH="185" HEIGHT="48">
+          <String ID="s_e37_adresse" CONTENT="Kuhstr. 23." HPOS="623" VPOS="1878" WIDTH="185" HEIGHT="48" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_38" TAGREFS="ORT_s_8e8d35712e CERTAINTY_STREET_LEVEL" HPOS="196" VPOS="1911" WIDTH="688" HEIGHT="57">
+        <TextLine ID="e38_ort" HPOS="196" VPOS="1911" WIDTH="1" HEIGHT="54">
+          <String ID="s_e38_ort" CONTENT="Stadt Blomberg" HPOS="196" VPOS="1911" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e38_nachname" HPOS="196" VPOS="1911" WIDTH="185" HEIGHT="54">
+          <String ID="s_e38_nachname" CONTENT="Düsterwald" HPOS="196" VPOS="1911" WIDTH="185" HEIGHT="54" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e38_vorname" HPOS="394" VPOS="1925" WIDTH="98" HEIGHT="41">
+          <String ID="s_e38_vorname" CONTENT="Ernst" HPOS="394" VPOS="1925" WIDTH="98" HEIGHT="41" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e38_beruf" HPOS="507" VPOS="1914" WIDTH="214" HEIGHT="50">
+          <String ID="s_e38_beruf" CONTENT="Pedell a. D." HPOS="507" VPOS="1914" WIDTH="214" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e38_adresse" HPOS="735" VPOS="1916" WIDTH="149" HEIGHT="52">
+          <String ID="s_e38_adresse" CONTENT="Hagenstr." HPOS="735" VPOS="1916" WIDTH="149" HEIGHT="52" WC="0.95" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_39" TAGREFS="ORT_h_e10e25ecce CERTAINTY_HOUSE_LEVEL" HPOS="249" VPOS="1950" WIDTH="497" HEIGHT="53">
+        <TextLine ID="e39_ort" HPOS="249" VPOS="1950" WIDTH="1" HEIGHT="53">
+          <String ID="s_e39_ort" CONTENT="Stadt Blomberg" HPOS="249" VPOS="1950" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e39_nachname" HPOS="249" VPOS="1950" WIDTH="1" HEIGHT="53">
+          <String ID="s_e39_nachname" CONTENT="Düsterwald" HPOS="249" VPOS="1950" WIDTH="1" HEIGHT="53" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e39_vorname" HPOS="249" VPOS="1950" WIDTH="155" HEIGHT="53">
+          <String ID="s_e39_vorname" CONTENT="Wilhelm" HPOS="249" VPOS="1950" WIDTH="155" HEIGHT="53" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e39_beruf" HPOS="419" VPOS="1952" WIDTH="127" HEIGHT="50">
+          <String ID="s_e39_beruf" CONTENT="Ziegler" HPOS="419" VPOS="1952" WIDTH="127" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e39_adresse" HPOS="560" VPOS="1954" WIDTH="186" HEIGHT="47">
+          <String ID="s_e39_adresse" CONTENT="Kuhstr. 33." HPOS="560" VPOS="1954" WIDTH="186" HEIGHT="47" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_40" TAGREFS="ORT_h_709115a91e CERTAINTY_HOUSE_LEVEL" HPOS="202" VPOS="1981" WIDTH="677" HEIGHT="57">
+        <TextLine ID="e40_ort" HPOS="202" VPOS="1981" WIDTH="1" HEIGHT="57">
+          <String ID="s_e40_ort" CONTENT="Stadt Blomberg" HPOS="202" VPOS="1981" WIDTH="1" HEIGHT="57" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e40_nachname" HPOS="202" VPOS="1982" WIDTH="182" HEIGHT="50">
+          <String ID="s_e40_nachname" CONTENT="Lüwelhenke" HPOS="202" VPOS="1982" WIDTH="182" HEIGHT="50" WC="0.40" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e40_vorname" HPOS="396" VPOS="1987" WIDTH="124" HEIGHT="47">
+          <String ID="s_e40_vorname" CONTENT="Amalie" HPOS="396" VPOS="1987" WIDTH="124" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e40_beruf" HPOS="535" VPOS="1988" WIDTH="120" HEIGHT="49">
+          <String ID="s_e40_beruf" CONTENT="Gastw." HPOS="535" VPOS="1988" WIDTH="120" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e40_adresse" HPOS="669" VPOS="1981" WIDTH="210" HEIGHT="57">
+          <String ID="s_e40_adresse" CONTENT="Petersilienst 19" HPOS="669" VPOS="1981" WIDTH="210" HEIGHT="57" WC="0.80" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_41" TAGREFS="ORT_h_ec4f14ff47 CERTAINTY_HOUSE_LEVEL" HPOS="248" VPOS="2021" WIDTH="379" HEIGHT="54">
+        <TextLine ID="e41_ort" HPOS="248" VPOS="2021" WIDTH="1" HEIGHT="51">
+          <String ID="s_e41_ort" CONTENT="Stadt Blomberg" HPOS="248" VPOS="2021" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e41_nachname" HPOS="248" VPOS="2021" WIDTH="1" HEIGHT="51">
+          <String ID="s_e41_nachname" CONTENT="Lüwelhenke" HPOS="248" VPOS="2021" WIDTH="1" HEIGHT="51" WC="0.40" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e41_vorname" HPOS="248" VPOS="2021" WIDTH="214" HEIGHT="51">
+          <String ID="s_e41_vorname" CONTENT="Karl" HPOS="248" VPOS="2021" WIDTH="214" HEIGHT="51" WC="0.85" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e41_beruf" HPOS="248" VPOS="2021" WIDTH="1" HEIGHT="51">
+          <String ID="s_e41_beruf" CONTENT="Heizer" HPOS="248" VPOS="2021" WIDTH="1" HEIGHT="51" WC="0.55" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e41_adresse" HPOS="475" VPOS="2024" WIDTH="152" HEIGHT="51">
+          <String ID="s_e41_adresse" CONTENT="Kuhstr. 8." HPOS="475" VPOS="2024" WIDTH="152" HEIGHT="51" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_42" TAGREFS="ORT_h_7244278d87 CERTAINTY_HOUSE_LEVEL" HPOS="196" VPOS="2054" WIDTH="702" HEIGHT="57">
+        <TextLine ID="e42_ort" HPOS="196" VPOS="2054" WIDTH="1" HEIGHT="57">
+          <String ID="s_e42_ort" CONTENT="Stadt Blomberg" HPOS="196" VPOS="2054" WIDTH="1" HEIGHT="57" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e42_nachname" HPOS="196" VPOS="2054" WIDTH="102" HEIGHT="57">
+          <String ID="s_e42_nachname" CONTENT="Dump" HPOS="196" VPOS="2054" WIDTH="102" HEIGHT="57" WC="0.85" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e42_vorname" HPOS="307" VPOS="2058" WIDTH="118" HEIGHT="53">
+          <String ID="s_e42_vorname" CONTENT="Israel" HPOS="307" VPOS="2058" WIDTH="118" HEIGHT="53" WC="0.90" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e42_beruf" HPOS="441" VPOS="2066" WIDTH="111" HEIGHT="43">
+          <String ID="s_e42_beruf" CONTENT="Lehrer" HPOS="441" VPOS="2066" WIDTH="111" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e42_adresse" HPOS="565" VPOS="2054" WIDTH="333" HEIGHT="54">
+          <String ID="s_e42_adresse" CONTENT="Kurzer Steinweg 14." HPOS="565" VPOS="2054" WIDTH="333" HEIGHT="54" WC="0.50" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_43" TAGREFS="ORT_h_25712970cb CERTAINTY_HOUSE_LEVEL" HPOS="196" VPOS="2120" WIDTH="698" HEIGHT="61">
+        <TextLine ID="e43_ort" HPOS="196" VPOS="2120" WIDTH="1" HEIGHT="59">
+          <String ID="s_e43_ort" CONTENT="Stadt Blomberg" HPOS="196" VPOS="2120" WIDTH="1" HEIGHT="59" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e43_nachname" HPOS="196" VPOS="2121" WIDTH="181" HEIGHT="58">
+          <String ID="s_e43_nachname" CONTENT="Eikermann" HPOS="196" VPOS="2121" WIDTH="181" HEIGHT="58" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e43_vorname" HPOS="390" VPOS="2126" WIDTH="139" HEIGHT="55">
+          <String ID="s_e43_vorname" CONTENT="Auguste" HPOS="390" VPOS="2126" WIDTH="139" HEIGHT="55" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e43_beruf" HPOS="544" VPOS="2129" WIDTH="111" HEIGHT="52">
+          <String ID="s_e43_beruf" CONTENT="Wwe." HPOS="544" VPOS="2129" WIDTH="111" HEIGHT="52" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e43_adresse" HPOS="667" VPOS="2120" WIDTH="227" HEIGHT="59">
+          <String ID="s_e43_adresse" CONTENT="Schiederstr. 4." HPOS="667" VPOS="2120" WIDTH="227" HEIGHT="59" WC="0.50" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_44" HPOS="195" VPOS="2161" WIDTH="684" HEIGHT="55">
+        <TextLine ID="e44_ort" HPOS="195" VPOS="2161" WIDTH="1" HEIGHT="55">
+          <String ID="s_e44_ort" CONTENT="Stadt Blomberg" HPOS="195" VPOS="2161" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e44_nachname" HPOS="195" VPOS="2161" WIDTH="173" HEIGHT="55">
+          <String ID="s_e44_nachname" CONTENT="Elmendorf" HPOS="195" VPOS="2161" WIDTH="173" HEIGHT="55" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e44_vorname" HPOS="383" VPOS="2164" WIDTH="119" HEIGHT="52">
+          <String ID="s_e44_vorname" CONTENT="Minna" HPOS="383" VPOS="2164" WIDTH="119" HEIGHT="52" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e44_beruf" HPOS="517" VPOS="2165" WIDTH="146" HEIGHT="51">
+          <String ID="s_e44_beruf" CONTENT="Lehrerin" HPOS="517" VPOS="2165" WIDTH="146" HEIGHT="51" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e44_adresse" HPOS="678" VPOS="2161" WIDTH="201" HEIGHT="54">
+          <String ID="s_e44_adresse" CONTENT="Neuethorst. 14" HPOS="678" VPOS="2161" WIDTH="201" HEIGHT="54" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_45" HPOS="196" VPOS="2196" WIDTH="701" HEIGHT="55">
+        <TextLine ID="e45_ort" HPOS="196" VPOS="2196" WIDTH="1" HEIGHT="52">
+          <String ID="s_e45_ort" CONTENT="Stadt Blomberg" HPOS="196" VPOS="2196" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e45_nachname" HPOS="196" VPOS="2196" WIDTH="167" HEIGHT="52">
+          <String ID="s_e45_nachname" CONTENT="Engelking" HPOS="196" VPOS="2196" WIDTH="167" HEIGHT="52" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e45_vorname" HPOS="375" VPOS="2207" WIDTH="126" HEIGHT="44">
+          <String ID="s_e45_vorname" CONTENT="August" HPOS="375" VPOS="2207" WIDTH="126" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e45_adresse" HPOS="519" VPOS="2199" WIDTH="378" HEIGHT="52">
+          <String ID="s_e45_adresse" CONTENT="Maurer Gartenstr. 37." HPOS="519" VPOS="2199" WIDTH="378" HEIGHT="52" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_46" HPOS="251" VPOS="2234" WIDTH="631" HEIGHT="53">
+        <TextLine ID="e46_ort" HPOS="251" VPOS="2234" WIDTH="1" HEIGHT="51">
+          <String ID="s_e46_ort" CONTENT="Stadt Blomberg" HPOS="251" VPOS="2234" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e46_nachname" HPOS="251" VPOS="2234" WIDTH="1" HEIGHT="51">
+          <String ID="s_e46_nachname" CONTENT="Engelking" HPOS="251" VPOS="2234" WIDTH="1" HEIGHT="51" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e46_vorname" HPOS="251" VPOS="2236" WIDTH="111" HEIGHT="51">
+          <String ID="s_e46_vorname" CONTENT="Heinr." HPOS="251" VPOS="2236" WIDTH="111" HEIGHT="51" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e46_beruf" HPOS="375" VPOS="2239" WIDTH="138" HEIGHT="46">
+          <String ID="s_e46_beruf" CONTENT="Maurer" HPOS="375" VPOS="2239" WIDTH="138" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e46_adresse" HPOS="526" VPOS="2234" WIDTH="356" HEIGHT="50">
+          <String ID="s_e46_adresse" CONTENT="An der gr. Mauer 24." HPOS="526" VPOS="2234" WIDTH="356" HEIGHT="50" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_47" HPOS="194" VPOS="2298" WIDTH="704" HEIGHT="61">
+        <TextLine ID="e47_ort" HPOS="194" VPOS="2298" WIDTH="1" HEIGHT="56">
+          <String ID="s_e47_ort" CONTENT="Stadt Blomberg" HPOS="194" VPOS="2298" WIDTH="1" HEIGHT="56" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e47_nachname" HPOS="194" VPOS="2298" WIDTH="90" HEIGHT="50">
+          <String ID="s_e47_nachname" CONTENT="Fasse" HPOS="194" VPOS="2298" WIDTH="90" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e47_vorname" HPOS="297" VPOS="2300" WIDTH="124" HEIGHT="56">
+          <String ID="s_e47_vorname" CONTENT="Friedr." HPOS="297" VPOS="2300" WIDTH="124" HEIGHT="56" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e47_beruf" HPOS="436" VPOS="2303" WIDTH="127" HEIGHT="51">
+          <String ID="s_e47_beruf" CONTENT="Kaufm." HPOS="436" VPOS="2303" WIDTH="127" HEIGHT="51" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e47_adresse" HPOS="579" VPOS="2303" WIDTH="319" HEIGHT="56">
+          <String ID="s_e47_adresse" CONTENT="Langer Steinw. 35." HPOS="579" VPOS="2303" WIDTH="319" HEIGHT="56" WC="0.50" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_48" TAGREFS="ORT_h_812226a202 CERTAINTY_HOUSE_LEVEL" HPOS="252" VPOS="2343" WIDTH="615" HEIGHT="50">
+        <TextLine ID="e48_ort" HPOS="252" VPOS="2343" WIDTH="1" HEIGHT="49">
+          <String ID="s_e48_ort" CONTENT="Stadt Blomberg" HPOS="252" VPOS="2343" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e48_nachname" HPOS="252" VPOS="2343" WIDTH="1" HEIGHT="49">
+          <String ID="s_e48_nachname" CONTENT="Fasse" HPOS="252" VPOS="2343" WIDTH="1" HEIGHT="49" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e48_vorname" HPOS="252" VPOS="2344" WIDTH="124" HEIGHT="49">
+          <String ID="s_e48_vorname" CONTENT="Friedr." HPOS="252" VPOS="2344" WIDTH="124" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e48_beruf" HPOS="390" VPOS="2344" WIDTH="229" HEIGHT="49">
+          <String ID="s_e48_beruf" CONTENT="Zimmermann" HPOS="390" VPOS="2344" WIDTH="229" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e48_adresse" HPOS="632" VPOS="2343" WIDTH="235" HEIGHT="46">
+          <String ID="s_e48_adresse" CONTENT="Gartenstr. 27." HPOS="632" VPOS="2343" WIDTH="235" HEIGHT="46" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_49" HPOS="196" VPOS="2380" WIDTH="685" HEIGHT="50">
+        <TextLine ID="e49_ort" HPOS="196" VPOS="2380" WIDTH="1" HEIGHT="49">
+          <String ID="s_e49_ort" CONTENT="Stadt Blomberg" HPOS="196" VPOS="2380" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e49_nachname" HPOS="196" VPOS="2381" WIDTH="102" HEIGHT="49">
+          <String ID="s_e49_nachname" CONTENT="Felser" HPOS="196" VPOS="2381" WIDTH="102" HEIGHT="49" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e49_vorname" HPOS="307" VPOS="2386" WIDTH="86" HEIGHT="43">
+          <String ID="s_e49_vorname" CONTENT="Karl" HPOS="307" VPOS="2386" WIDTH="86" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e49_beruf" HPOS="404" VPOS="2386" WIDTH="238" HEIGHT="43">
+          <String ID="s_e49_beruf" CONTENT="Schmiedemstr." HPOS="404" VPOS="2386" WIDTH="238" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e49_adresse" HPOS="655" VPOS="2380" WIDTH="226" HEIGHT="48">
+          <String ID="s_e49_adresse" CONTENT="Am Heuthor 19" HPOS="655" VPOS="2380" WIDTH="226" HEIGHT="48" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_50" HPOS="196" VPOS="2410" WIDTH="689" HEIGHT="54">
+        <TextLine ID="e50_ort" HPOS="196" VPOS="2410" WIDTH="1" HEIGHT="54">
+          <String ID="s_e50_ort" CONTENT="Stadt Blomberg" HPOS="196" VPOS="2410" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e50_nachname" HPOS="196" VPOS="2410" WIDTH="122" HEIGHT="51">
+          <String ID="s_e50_nachname" CONTENT="Festing" HPOS="196" VPOS="2410" WIDTH="122" HEIGHT="51" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e50_vorname" HPOS="330" VPOS="2414" WIDTH="75" HEIGHT="50">
+          <String ID="s_e50_vorname" CONTENT="Hch." HPOS="330" VPOS="2414" WIDTH="75" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e50_beruf" HPOS="419" VPOS="2422" WIDTH="267" HEIGHT="42">
+          <String ID="s_e50_beruf" CONTENT="Bäcker u. Kond." HPOS="419" VPOS="2422" WIDTH="267" HEIGHT="42" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e50_adresse" HPOS="700" VPOS="2410" WIDTH="185" HEIGHT="54">
+          <String ID="s_e50_adresse" CONTENT="Neuethorst. 3" HPOS="700" VPOS="2410" WIDTH="185" HEIGHT="54" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_51" HPOS="199" VPOS="2446" WIDTH="696" HEIGHT="56">
+        <TextLine ID="e51_ort" HPOS="199" VPOS="2446" WIDTH="1" HEIGHT="54">
+          <String ID="s_e51_ort" CONTENT="Stadt Blomberg" HPOS="199" VPOS="2446" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e51_nachname" HPOS="199" VPOS="2446" WIDTH="132" HEIGHT="50">
+          <String ID="s_e51_nachname" CONTENT="Fichtner" HPOS="199" VPOS="2446" WIDTH="132" HEIGHT="50" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e51_vorname" HPOS="339" VPOS="2454" WIDTH="134" HEIGHT="48">
+          <String ID="s_e51_vorname" CONTENT="Richard" HPOS="339" VPOS="2454" WIDTH="134" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e51_beruf" HPOS="487" VPOS="2450" WIDTH="144" HEIGHT="52">
+          <String ID="s_e51_beruf" CONTENT="Stuhlm." HPOS="487" VPOS="2450" WIDTH="144" HEIGHT="52" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e51_adresse" HPOS="646" VPOS="2448" WIDTH="249" HEIGHT="54">
+          <String ID="s_e51_adresse" CONTENT="Neuethorstr. 41." HPOS="646" VPOS="2448" WIDTH="249" HEIGHT="54" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_52" HPOS="197" VPOS="2481" WIDTH="685" HEIGHT="57">
+        <TextLine ID="e52_ort" HPOS="197" VPOS="2481" WIDTH="1" HEIGHT="56">
+          <String ID="s_e52_ort" CONTENT="Stadt Blomberg" HPOS="197" VPOS="2481" WIDTH="1" HEIGHT="56" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e52_nachname" HPOS="197" VPOS="2481" WIDTH="117" HEIGHT="46">
+          <String ID="s_e52_nachname" CONTENT="Fischer" HPOS="197" VPOS="2481" WIDTH="117" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e52_vorname" HPOS="323" VPOS="2484" WIDTH="127" HEIGHT="54">
+          <String ID="s_e52_vorname" CONTENT="August" HPOS="323" VPOS="2484" WIDTH="127" HEIGHT="54" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e52_beruf" HPOS="464" VPOS="2494" WIDTH="126" HEIGHT="44">
+          <String ID="s_e52_beruf" CONTENT="Ziegler" HPOS="464" VPOS="2494" WIDTH="126" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e52_adresse" HPOS="605" VPOS="2482" WIDTH="277" HEIGHT="56">
+          <String ID="s_e52_adresse" CONTENT="Neuethorstr. 100." HPOS="605" VPOS="2482" WIDTH="277" HEIGHT="56" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_53" TAGREFS="ORT_h_d181fd4255 CERTAINTY_HOUSE_LEVEL" HPOS="251" VPOS="2519" WIDTH="631" HEIGHT="54">
+        <TextLine ID="e53_ort" HPOS="251" VPOS="2519" WIDTH="1" HEIGHT="54">
+          <String ID="s_e53_ort" CONTENT="Stadt Blomberg" HPOS="251" VPOS="2519" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e53_nachname" HPOS="251" VPOS="2519" WIDTH="1" HEIGHT="54">
+          <String ID="s_e53_nachname" CONTENT="Fischer" HPOS="251" VPOS="2519" WIDTH="1" HEIGHT="54" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e53_vorname" HPOS="251" VPOS="2521" WIDTH="164" HEIGHT="47">
+          <String ID="s_e53_vorname" CONTENT="Christian" HPOS="251" VPOS="2521" WIDTH="164" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e53_beruf" HPOS="427" VPOS="2524" WIDTH="149" HEIGHT="47">
+          <String ID="s_e53_beruf" CONTENT="Schmied" HPOS="427" VPOS="2524" WIDTH="149" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e53_adresse" HPOS="591" VPOS="2519" WIDTH="291" HEIGHT="54">
+          <String ID="s_e53_adresse" CONTENT="Petersilienstr. 39." HPOS="591" VPOS="2519" WIDTH="291" HEIGHT="54" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_54" HPOS="254" VPOS="2555" WIDTH="571" HEIGHT="52">
+        <TextLine ID="e54_ort" HPOS="254" VPOS="2555" WIDTH="1" HEIGHT="51">
+          <String ID="s_e54_ort" CONTENT="Stadt Blomberg" HPOS="254" VPOS="2555" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e54_nachname" HPOS="254" VPOS="2555" WIDTH="1" HEIGHT="51">
+          <String ID="s_e54_nachname" CONTENT="Fischer" HPOS="254" VPOS="2555" WIDTH="1" HEIGHT="51" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e54_vorname" HPOS="254" VPOS="2555" WIDTH="155" HEIGHT="47">
+          <String ID="s_e54_vorname" CONTENT="Friedrich" HPOS="254" VPOS="2555" WIDTH="155" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e54_beruf" HPOS="424" VPOS="2565" WIDTH="126" HEIGHT="40">
+          <String ID="s_e54_beruf" CONTENT="Färber" HPOS="424" VPOS="2565" WIDTH="126" HEIGHT="40" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e54_adresse" HPOS="564" VPOS="2556" WIDTH="261" HEIGHT="51">
+          <String ID="s_e54_adresse" CONTENT="Neuethorstr. 17." HPOS="564" VPOS="2556" WIDTH="261" HEIGHT="51" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_55" TAGREFS="ORT_s_a53fc82577 CERTAINTY_STREET_LEVEL" HPOS="253" VPOS="2591" WIDTH="570" HEIGHT="44">
+        <TextLine ID="e55_ort" HPOS="253" VPOS="2591" WIDTH="1" HEIGHT="44">
+          <String ID="s_e55_ort" CONTENT="Stadt Blomberg" HPOS="253" VPOS="2591" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e55_nachname" HPOS="253" VPOS="2591" WIDTH="1" HEIGHT="44">
+          <String ID="s_e55_nachname" CONTENT="Fischer" HPOS="253" VPOS="2591" WIDTH="1" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e55_vorname" HPOS="253" VPOS="2595" WIDTH="118" HEIGHT="40">
+          <String ID="s_e55_vorname" CONTENT="Heinr." HPOS="253" VPOS="2595" WIDTH="118" HEIGHT="40" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e55_beruf" HPOS="382" VPOS="2591" WIDTH="250" HEIGHT="44">
+          <String ID="s_e55_beruf" CONTENT="Fabrikarbeiter" HPOS="382" VPOS="2591" WIDTH="250" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e55_adresse" HPOS="643" VPOS="2591" WIDTH="180" HEIGHT="44">
+          <String ID="s_e55_adresse" CONTENT="Schiederstr." HPOS="643" VPOS="2591" WIDTH="180" HEIGHT="44" WC="0.95" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_56" HPOS="197" VPOS="2620" WIDTH="612" HEIGHT="59">
+        <TextLine ID="e56_ort" HPOS="197" VPOS="2620" WIDTH="1" HEIGHT="54">
+          <String ID="s_e56_ort" CONTENT="Stadt Blomberg" HPOS="197" VPOS="2620" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e56_nachname" HPOS="197" VPOS="2620" WIDTH="117" HEIGHT="54">
+          <String ID="s_e56_nachname" CONTENT="Flügge" HPOS="197" VPOS="2620" WIDTH="117" HEIGHT="54" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e56_vorname" HPOS="326" VPOS="2627" WIDTH="122" HEIGHT="50">
+          <String ID="s_e56_vorname" CONTENT="August" HPOS="326" VPOS="2627" WIDTH="122" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e56_beruf" HPOS="463" VPOS="2626" WIDTH="145" HEIGHT="53">
+          <String ID="s_e56_beruf" CONTENT="Arbeiter" HPOS="463" VPOS="2626" WIDTH="145" HEIGHT="53" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e56_adresse" HPOS="623" VPOS="2626" WIDTH="186" HEIGHT="50">
+          <String ID="s_e56_adresse" CONTENT="Strollstr. 2." HPOS="623" VPOS="2626" WIDTH="186" HEIGHT="50" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_57" HPOS="254" VPOS="2659" WIDTH="630" HEIGHT="55">
+        <TextLine ID="e57_ort" HPOS="254" VPOS="2659" WIDTH="1" HEIGHT="54">
+          <String ID="s_e57_ort" CONTENT="Stadt Blomberg" HPOS="254" VPOS="2659" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e57_nachname" HPOS="254" VPOS="2659" WIDTH="1" HEIGHT="54">
+          <String ID="s_e57_nachname" CONTENT="Flügge" HPOS="254" VPOS="2659" WIDTH="1" HEIGHT="54" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e57_vorname" HPOS="254" VPOS="2663" WIDTH="158" HEIGHT="50">
+          <String ID="s_e57_vorname" CONTENT="Christian" HPOS="254" VPOS="2663" WIDTH="158" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e57_beruf" HPOS="427" VPOS="2662" WIDTH="182" HEIGHT="52">
+          <String ID="s_e57_beruf" CONTENT="Landwirth" HPOS="427" VPOS="2662" WIDTH="182" HEIGHT="52" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e57_adresse" HPOS="626" VPOS="2659" WIDTH="258" HEIGHT="54">
+          <String ID="s_e57_adresse" CONTENT="Neuethorstr. 26." HPOS="626" VPOS="2659" WIDTH="258" HEIGHT="54" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_58" TAGREFS="ORT_h_4fe0ce0304 CERTAINTY_HOUSE_LEVEL" HPOS="255" VPOS="2696" WIDTH="552" HEIGHT="54">
+        <TextLine ID="e58_ort" HPOS="255" VPOS="2696" WIDTH="1" HEIGHT="54">
+          <String ID="s_e58_ort" CONTENT="Stadt Blomberg" HPOS="255" VPOS="2696" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e58_nachname" HPOS="255" VPOS="2696" WIDTH="1" HEIGHT="54">
+          <String ID="s_e58_nachname" CONTENT="Flügge" HPOS="255" VPOS="2696" WIDTH="1" HEIGHT="54" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e58_vorname" HPOS="255" VPOS="2696" WIDTH="153" HEIGHT="54">
+          <String ID="s_e58_vorname" CONTENT="Wilhelm" HPOS="255" VPOS="2696" WIDTH="153" HEIGHT="54" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e58_beruf" HPOS="426" VPOS="2702" WIDTH="150" HEIGHT="48">
+          <String ID="s_e58_beruf" CONTENT="Arbeiter" HPOS="426" VPOS="2702" WIDTH="150" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e58_adresse" HPOS="592" VPOS="2698" WIDTH="215" HEIGHT="51">
+          <String ID="s_e58_adresse" CONTENT="Gartenstr. 4." HPOS="592" VPOS="2698" WIDTH="215" HEIGHT="51" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_59" HPOS="199" VPOS="2727" WIDTH="701" HEIGHT="61">
+        <TextLine ID="e59_ort" HPOS="199" VPOS="2727" WIDTH="1" HEIGHT="59">
+          <String ID="s_e59_ort" CONTENT="Stadt Blomberg" HPOS="199" VPOS="2727" WIDTH="1" HEIGHT="59" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e59_nachname" HPOS="199" VPOS="2727" WIDTH="406" HEIGHT="59">
+          <String ID="s_e59_nachname" CONTENT="Forsthaus bei Blomberg" HPOS="199" VPOS="2727" WIDTH="406" HEIGHT="59" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e59_vorname" HPOS="615" VPOS="2734" WIDTH="119" HEIGHT="54">
+          <String ID="s_e59_vorname" CONTENT="Städt." HPOS="615" VPOS="2734" WIDTH="119" HEIGHT="54" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e59_beruf" HPOS="750" VPOS="2732" WIDTH="150" HEIGHT="56">
+          <String ID="s_e59_beruf" CONTENT="Feldmark." HPOS="750" VPOS="2732" WIDTH="150" HEIGHT="56" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_60" HPOS="202" VPOS="2759" WIDTH="503" HEIGHT="58">
+        <TextLine ID="e60_ort" HPOS="202" VPOS="2759" WIDTH="1" HEIGHT="58">
+          <String ID="s_e60_ort" CONTENT="Stadt Blomberg" HPOS="202" VPOS="2759" WIDTH="1" HEIGHT="58" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e60_nachname" HPOS="202" VPOS="2759" WIDTH="298" HEIGHT="58">
+          <String ID="s_e60_nachname" CONTENT="Fortbildungsschule" HPOS="202" VPOS="2759" WIDTH="298" HEIGHT="58" WC="0.80" TAGREFS="SP_firma"/>
+        </TextLine>
+        <TextLine ID="e60_vorname" HPOS="515" VPOS="2771" WIDTH="190" HEIGHT="46">
+          <String ID="s_e60_vorname" CONTENT="Im Winkel." HPOS="515" VPOS="2771" WIDTH="190" HEIGHT="46" WC="0.90" TAGREFS="SP_vorname"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_61" HPOS="199" VPOS="2798" WIDTH="701" HEIGHT="61">
+        <TextLine ID="e61_ort" HPOS="199" VPOS="2798" WIDTH="1" HEIGHT="61">
+          <String ID="s_e61_ort" CONTENT="Stadt Blomberg" HPOS="199" VPOS="2798" WIDTH="1" HEIGHT="61" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e61_nachname" HPOS="199" VPOS="2798" WIDTH="107" HEIGHT="61">
+          <String ID="s_e61_nachname" CONTENT="Frank" HPOS="199" VPOS="2798" WIDTH="107" HEIGHT="61" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e61_vorname" HPOS="311" VPOS="2802" WIDTH="139" HEIGHT="57">
+          <String ID="s_e61_vorname" CONTENT="Johann" HPOS="311" VPOS="2802" WIDTH="139" HEIGHT="57" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e61_adresse" HPOS="463" VPOS="2798" WIDTH="437" HEIGHT="61">
+          <String ID="s_e61_adresse" CONTENT="Maschinist, Weinbergstr. 4." HPOS="463" VPOS="2798" WIDTH="437" HEIGHT="61" WC="0.95" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_62" TAGREFS="ORT_h_62d0495e1e CERTAINTY_HOUSE_LEVEL" HPOS="934" VPOS="334" WIDTH="693" HEIGHT="63">
+        <TextLine ID="e62_ort" HPOS="934" VPOS="334" WIDTH="1" HEIGHT="57">
+          <String ID="s_e62_ort" CONTENT="Stadt Blomberg" HPOS="934" VPOS="334" WIDTH="1" HEIGHT="57" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e62_nachname" HPOS="934" VPOS="346" WIDTH="195" HEIGHT="51">
+          <String ID="s_e62_nachname" CONTENT="Franke sen." HPOS="934" VPOS="346" WIDTH="195" HEIGHT="51" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e62_vorname" HPOS="1144" VPOS="342" WIDTH="86" HEIGHT="53">
+          <String ID="s_e62_vorname" CONTENT="Aug." HPOS="1144" VPOS="342" WIDTH="86" HEIGHT="53" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e62_beruf" HPOS="1247" VPOS="342" WIDTH="126" HEIGHT="50">
+          <String ID="s_e62_beruf" CONTENT="Zeugm." HPOS="1247" VPOS="342" WIDTH="126" HEIGHT="50" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e62_adresse" HPOS="1387" VPOS="334" WIDTH="240" HEIGHT="57">
+          <String ID="s_e62_adresse" CONTENT="Petersilienstr. 27" HPOS="1387" VPOS="334" WIDTH="240" HEIGHT="57" WC="0.80" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_63" HPOS="994" VPOS="376" WIDTH="554" HEIGHT="46">
+        <TextLine ID="e63_ort" HPOS="994" VPOS="376" WIDTH="1" HEIGHT="46">
+          <String ID="s_e63_ort" CONTENT="Stadt Blomberg" HPOS="994" VPOS="376" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e63_nachname" HPOS="994" VPOS="376" WIDTH="1" HEIGHT="46">
+          <String ID="s_e63_nachname" CONTENT="Franke" HPOS="994" VPOS="376" WIDTH="1" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e63_vorname" HPOS="994" VPOS="380" WIDTH="129" HEIGHT="42">
+          <String ID="s_e63_vorname" CONTENT="August" HPOS="994" VPOS="380" WIDTH="129" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e63_beruf" HPOS="1136" VPOS="377" WIDTH="138" HEIGHT="45">
+          <String ID="s_e63_beruf" CONTENT="Kaufm." HPOS="1136" VPOS="377" WIDTH="138" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e63_adresse" HPOS="1287" VPOS="376" WIDTH="261" HEIGHT="46">
+          <String ID="s_e63_adresse" CONTENT="Neuethorstr. 25." HPOS="1287" VPOS="376" WIDTH="261" HEIGHT="46" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_64" HPOS="995" VPOS="410" WIDTH="635" HEIGHT="47">
+        <TextLine ID="e64_ort" HPOS="995" VPOS="410" WIDTH="1" HEIGHT="44">
+          <String ID="s_e64_ort" CONTENT="Stadt Blomberg" HPOS="995" VPOS="410" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e64_nachname" HPOS="995" VPOS="410" WIDTH="1" HEIGHT="44">
+          <String ID="s_e64_nachname" CONTENT="Franke" HPOS="995" VPOS="410" WIDTH="1" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e64_vorname" HPOS="995" VPOS="414" WIDTH="156" HEIGHT="43">
+          <String ID="s_e64_vorname" CONTENT="Friedrich" HPOS="995" VPOS="414" WIDTH="156" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e64_beruf" HPOS="1165" VPOS="412" WIDTH="129" HEIGHT="43">
+          <String ID="s_e64_beruf" CONTENT="Wollsp." HPOS="1165" VPOS="412" WIDTH="129" HEIGHT="43" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e64_adresse" HPOS="1309" VPOS="410" WIDTH="321" HEIGHT="44">
+          <String ID="s_e64_adresse" CONTENT="Kurzer Steinw. 19." HPOS="1309" VPOS="410" WIDTH="321" HEIGHT="44" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_65" HPOS="996" VPOS="446" WIDTH="575" HEIGHT="51">
+        <TextLine ID="e65_ort" HPOS="996" VPOS="446" WIDTH="1" HEIGHT="48">
+          <String ID="s_e65_ort" CONTENT="Stadt Blomberg" HPOS="996" VPOS="446" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e65_nachname" HPOS="996" VPOS="446" WIDTH="1" HEIGHT="48">
+          <String ID="s_e65_nachname" CONTENT="Franke" HPOS="996" VPOS="446" WIDTH="1" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e65_vorname" HPOS="996" VPOS="449" WIDTH="157" HEIGHT="48">
+          <String ID="s_e65_vorname" CONTENT="Friedrich" HPOS="996" VPOS="449" WIDTH="157" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e65_beruf" HPOS="1168" VPOS="448" WIDTH="129" HEIGHT="46">
+          <String ID="s_e65_beruf" CONTENT="Ziegler" HPOS="1168" VPOS="448" WIDTH="129" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e65_adresse" HPOS="1310" VPOS="446" WIDTH="261" HEIGHT="48">
+          <String ID="s_e65_adresse" CONTENT="Neuethorstr. 24." HPOS="1310" VPOS="446" WIDTH="261" HEIGHT="48" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_66" TAGREFS="ORT_h_62d0495e1e CERTAINTY_HOUSE_LEVEL" HPOS="997" VPOS="480" WIDTH="611" HEIGHT="50">
+        <TextLine ID="e66_ort" HPOS="997" VPOS="480" WIDTH="1" HEIGHT="46">
+          <String ID="s_e66_ort" CONTENT="Stadt Blomberg" HPOS="997" VPOS="480" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e66_nachname" HPOS="997" VPOS="480" WIDTH="1" HEIGHT="46">
+          <String ID="s_e66_nachname" CONTENT="Franke" HPOS="997" VPOS="480" WIDTH="1" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e66_vorname" HPOS="997" VPOS="488" WIDTH="94" HEIGHT="42">
+          <String ID="s_e66_vorname" CONTENT="Karl" HPOS="997" VPOS="488" WIDTH="94" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e66_beruf" HPOS="1106" VPOS="483" WIDTH="202" HEIGHT="46">
+          <String ID="s_e66_beruf" CONTENT="Zeugmacher" HPOS="1106" VPOS="483" WIDTH="202" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e66_adresse" HPOS="1320" VPOS="480" WIDTH="288" HEIGHT="46">
+          <String ID="s_e66_adresse" CONTENT="Petersilienstr. 27." HPOS="1320" VPOS="480" WIDTH="288" HEIGHT="46" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_67" HPOS="935" VPOS="515" WIDTH="712" HEIGHT="84">
+        <TextLine ID="e67_ort" HPOS="935" VPOS="515" WIDTH="1" HEIGHT="51">
+          <String ID="s_e67_ort" CONTENT="Stadt Blomberg" HPOS="935" VPOS="515" WIDTH="1" HEIGHT="51" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e67_nachname" HPOS="935" VPOS="523" WIDTH="191" HEIGHT="51">
+          <String ID="s_e67_nachname" CONTENT="Freimuth" HPOS="935" VPOS="523" WIDTH="191" HEIGHT="51" WC="0.80" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e67_vorname" HPOS="1139" VPOS="520" WIDTH="178" HEIGHT="50">
+          <String ID="s_e67_vorname" CONTENT="Friedrich" HPOS="1139" VPOS="520" WIDTH="178" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e67_beruf" HPOS="1337" VPOS="515" WIDTH="310" HEIGHT="49">
+          <String ID="s_e67_beruf" CONTENT="Wurstwaarenfabrik" HPOS="1337" VPOS="515" WIDTH="310" HEIGHT="49" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e67_zusatz" HPOS="1011" VPOS="551" WIDTH="601" HEIGHT="48">
+          <String ID="s_e67_zusatz" CONTENT="Gartenstr. 41. - Siehe Inserat." HPOS="1011" VPOS="551" WIDTH="601" HEIGHT="48" WC="0.96" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_68" HPOS="937" VPOS="586" WIDTH="694" HEIGHT="50">
+        <TextLine ID="e68_ort" HPOS="937" VPOS="586" WIDTH="1" HEIGHT="46">
+          <String ID="s_e68_ort" CONTENT="Stadt Blomberg" HPOS="937" VPOS="586" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e68_nachname" HPOS="937" VPOS="595" WIDTH="141" HEIGHT="41">
+          <String ID="s_e68_nachname" CONTENT="Frenger" HPOS="937" VPOS="595" WIDTH="141" HEIGHT="41" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e68_vorname" HPOS="1091" VPOS="590" WIDTH="129" HEIGHT="45">
+          <String ID="s_e68_vorname" CONTENT="Friedr." HPOS="1091" VPOS="590" WIDTH="129" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e68_beruf" HPOS="1235" VPOS="588" WIDTH="122" HEIGHT="46">
+          <String ID="s_e68_beruf" CONTENT="Gastw." HPOS="1235" VPOS="588" WIDTH="122" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e68_adresse" HPOS="1372" VPOS="586" WIDTH="259" HEIGHT="46">
+          <String ID="s_e68_adresse" CONTENT="Neuethorstr. 12." HPOS="1372" VPOS="586" WIDTH="259" HEIGHT="46" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_69" HPOS="938" VPOS="627" WIDTH="707" HEIGHT="53">
+        <TextLine ID="e69_ort" HPOS="938" VPOS="627" WIDTH="1" HEIGHT="50">
+          <String ID="s_e69_ort" CONTENT="Stadt Blomberg" HPOS="938" VPOS="627" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e69_nachname" HPOS="938" VPOS="630" WIDTH="130" HEIGHT="50">
+          <String ID="s_e69_nachname" CONTENT="Frevert" HPOS="938" VPOS="630" WIDTH="130" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e69_vorname" HPOS="1082" VPOS="627" WIDTH="120" HEIGHT="50">
+          <String ID="s_e69_vorname" CONTENT="Friedr." HPOS="1082" VPOS="627" WIDTH="120" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e69_beruf" HPOS="1216" VPOS="627" WIDTH="156" HEIGHT="48">
+          <String ID="s_e69_beruf" CONTENT="Bierverl." HPOS="1216" VPOS="627" WIDTH="156" HEIGHT="48" WC="0.85" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e69_adresse" HPOS="1384" VPOS="627" WIDTH="261" HEIGHT="46">
+          <String ID="s_e69_adresse" CONTENT="Am Heuthor 13." HPOS="1384" VPOS="627" WIDTH="261" HEIGHT="46" WC="0.80" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_70" TAGREFS="ORT_h_f811546e28 CERTAINTY_HOUSE_LEVEL" HPOS="997" VPOS="657" WIDTH="617" HEIGHT="55">
+        <TextLine ID="e70_ort" HPOS="997" VPOS="657" WIDTH="1" HEIGHT="50">
+          <String ID="s_e70_ort" CONTENT="Stadt Blomberg" HPOS="997" VPOS="657" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e70_nachname" HPOS="997" VPOS="657" WIDTH="1" HEIGHT="50">
+          <String ID="s_e70_nachname" CONTENT="Frevert" HPOS="997" VPOS="657" WIDTH="1" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e70_vorname" HPOS="997" VPOS="662" WIDTH="155" HEIGHT="50">
+          <String ID="s_e70_vorname" CONTENT="Friedrich" HPOS="997" VPOS="662" WIDTH="155" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e70_beruf" HPOS="1169" VPOS="662" WIDTH="145" HEIGHT="47">
+          <String ID="s_e70_beruf" CONTENT="Kutscher" HPOS="1169" VPOS="662" WIDTH="145" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e70_adresse" HPOS="1328" VPOS="657" WIDTH="286" HEIGHT="49">
+          <String ID="s_e70_adresse" CONTENT="Petersilienstr. 22." HPOS="1328" VPOS="657" WIDTH="286" HEIGHT="49" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_71" HPOS="1000" VPOS="698" WIDTH="573" HEIGHT="50">
+        <TextLine ID="e71_ort" HPOS="1000" VPOS="698" WIDTH="1" HEIGHT="50">
+          <String ID="s_e71_ort" CONTENT="Stadt Blomberg" HPOS="1000" VPOS="698" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e71_nachname" HPOS="1000" VPOS="698" WIDTH="1" HEIGHT="50">
+          <String ID="s_e71_nachname" CONTENT="Frevert" HPOS="1000" VPOS="698" WIDTH="1" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e71_vorname" HPOS="1000" VPOS="698" WIDTH="146" HEIGHT="50">
+          <String ID="s_e71_vorname" CONTENT="Heinrich" HPOS="1000" VPOS="698" WIDTH="146" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e71_beruf" HPOS="1159" VPOS="698" WIDTH="193" HEIGHT="47">
+          <String ID="s_e71_beruf" CONTENT="Tagelöhner" HPOS="1159" VPOS="698" WIDTH="193" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e71_adresse" HPOS="1368" VPOS="700" WIDTH="205" HEIGHT="41">
+          <String ID="s_e71_adresse" CONTENT="Thurmstr. 5." HPOS="1368" VPOS="700" WIDTH="205" HEIGHT="41" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_72" HPOS="999" VPOS="734" WIDTH="632" HEIGHT="47">
+        <TextLine ID="e72_ort" HPOS="999" VPOS="734" WIDTH="1" HEIGHT="45">
+          <String ID="s_e72_ort" CONTENT="Stadt Blomberg" HPOS="999" VPOS="734" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e72_nachname" HPOS="999" VPOS="734" WIDTH="1" HEIGHT="45">
+          <String ID="s_e72_nachname" CONTENT="Frevert" HPOS="999" VPOS="734" WIDTH="1" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e72_vorname" HPOS="999" VPOS="739" WIDTH="110" HEIGHT="42">
+          <String ID="s_e72_vorname" CONTENT="Heinr." HPOS="999" VPOS="739" WIDTH="110" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e72_beruf" HPOS="1124" VPOS="737" WIDTH="224" HEIGHT="44">
+          <String ID="s_e72_beruf" CONTENT="Zimmermann" HPOS="1124" VPOS="737" WIDTH="224" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e72_adresse" HPOS="1360" VPOS="734" WIDTH="271" HEIGHT="45">
+          <String ID="s_e72_adresse" CONTENT="Kurzer Steinw.26" HPOS="1360" VPOS="734" WIDTH="271" HEIGHT="45" WC="0.80" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_73" HPOS="996" VPOS="769" WIDTH="635" HEIGHT="47">
+        <TextLine ID="e73_ort" HPOS="996" VPOS="769" WIDTH="1" HEIGHT="47">
+          <String ID="s_e73_ort" CONTENT="Stadt Blomberg" HPOS="996" VPOS="769" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e73_nachname" HPOS="996" VPOS="769" WIDTH="1" HEIGHT="47">
+          <String ID="s_e73_nachname" CONTENT="Frevert" HPOS="996" VPOS="769" WIDTH="1" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e73_vorname" HPOS="996" VPOS="772" WIDTH="166" HEIGHT="44">
+          <String ID="s_e73_vorname" CONTENT="Hermann" HPOS="996" VPOS="772" WIDTH="166" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e73_beruf" HPOS="1175" VPOS="770" WIDTH="217" HEIGHT="46">
+          <String ID="s_e73_beruf" CONTENT="Schuhmacher" HPOS="1175" VPOS="770" WIDTH="217" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e73_adresse" HPOS="1404" VPOS="769" WIDTH="227" HEIGHT="47">
+          <String ID="s_e73_adresse" CONTENT="Winkelstr. 16." HPOS="1404" VPOS="769" WIDTH="227" HEIGHT="47" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_74" TAGREFS="ORT_h_cfc755273b CERTAINTY_HOUSE_LEVEL" HPOS="999" VPOS="802" WIDTH="474" HEIGHT="49">
+        <TextLine ID="e74_ort" HPOS="999" VPOS="802" WIDTH="1" HEIGHT="46">
+          <String ID="s_e74_ort" CONTENT="Stadt Blomberg" HPOS="999" VPOS="802" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e74_nachname" HPOS="999" VPOS="802" WIDTH="1" HEIGHT="46">
+          <String ID="s_e74_nachname" CONTENT="Frevert" HPOS="999" VPOS="802" WIDTH="1" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e74_vorname" HPOS="999" VPOS="805" WIDTH="122" HEIGHT="46">
+          <String ID="s_e74_vorname" CONTENT="Minna" HPOS="999" VPOS="805" WIDTH="122" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e74_beruf" HPOS="1132" VPOS="804" WIDTH="103" HEIGHT="46">
+          <String ID="s_e74_beruf" CONTENT="Wwe." HPOS="1132" VPOS="804" WIDTH="103" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e74_adresse" HPOS="1251" VPOS="802" WIDTH="222" HEIGHT="46">
+          <String ID="s_e74_adresse" CONTENT="Gartenstr. 32." HPOS="1251" VPOS="802" WIDTH="222" HEIGHT="46" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_75" HPOS="944" VPOS="833" WIDTH="689" HEIGHT="91">
+        <TextLine ID="e75_ort" HPOS="944" VPOS="833" WIDTH="1" HEIGHT="53">
+          <String ID="s_e75_ort" CONTENT="Stadt Blomberg" HPOS="944" VPOS="833" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e75_nachname" HPOS="944" VPOS="840" WIDTH="254" HEIGHT="46">
+          <String ID="s_e75_nachname" CONTENT="Friedrichsmeier" HPOS="944" VPOS="840" WIDTH="254" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e75_vorname" HPOS="1211" VPOS="840" WIDTH="75" HEIGHT="44">
+          <String ID="s_e75_vorname" CONTENT="Aug." HPOS="1211" VPOS="840" WIDTH="75" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e75_beruf" HPOS="1295" VPOS="837" WIDTH="112" HEIGHT="46">
+          <String ID="s_e75_beruf" CONTENT="Gastw." HPOS="1295" VPOS="837" WIDTH="112" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e75_adresse" HPOS="1413" VPOS="833" WIDTH="220" HEIGHT="49">
+          <String ID="s_e75_adresse" CONTENT="Kurz.Steinw. 4" HPOS="1413" VPOS="833" WIDTH="220" HEIGHT="49" WC="0.40" TAGREFS="SP_adresse"/>
+        </TextLine>
+        <TextLine ID="e75_zusatz" HPOS="947" VPOS="871" WIDTH="679" HEIGHT="53">
+          <String ID="s_e75_zusatz" CONTENT="Herm., Schuhm., Hinter d. Kirchhof 6." HPOS="947" VPOS="871" WIDTH="679" HEIGHT="53" WC="0.94" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_76" TAGREFS="ORT_h_7d94d76377 CERTAINTY_HOUSE_LEVEL" HPOS="1000" VPOS="906" WIDTH="632" HEIGHT="51">
+        <TextLine ID="e76_ort" HPOS="1000" VPOS="906" WIDTH="1" HEIGHT="48">
+          <String ID="s_e76_ort" CONTENT="Stadt Blomberg" HPOS="1000" VPOS="906" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e76_nachname" HPOS="1000" VPOS="906" WIDTH="1" HEIGHT="48">
+          <String ID="s_e76_nachname" CONTENT="Friedrichsmeier" HPOS="1000" VPOS="906" WIDTH="1" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e76_vorname" HPOS="1000" VPOS="914" WIDTH="86" HEIGHT="43">
+          <String ID="s_e76_vorname" CONTENT="Karl" HPOS="1000" VPOS="914" WIDTH="86" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e76_beruf" HPOS="1099" VPOS="913" WIDTH="177" HEIGHT="43">
+          <String ID="s_e76_beruf" CONTENT="Schlachter" HPOS="1099" VPOS="913" WIDTH="177" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e76_adresse" HPOS="1288" VPOS="906" WIDTH="344" HEIGHT="48">
+          <String ID="s_e76_adresse" CONTENT="Hinter d. Kirchhof 6." HPOS="1288" VPOS="906" WIDTH="344" HEIGHT="48" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_77" TAGREFS="ORT_h_86482f13e2 CERTAINTY_HOUSE_LEVEL" HPOS="942" VPOS="947" WIDTH="708" HEIGHT="49">
+        <TextLine ID="e77_ort" HPOS="942" VPOS="947" WIDTH="1" HEIGHT="46">
+          <String ID="s_e77_ort" CONTENT="Stadt Blomberg" HPOS="942" VPOS="947" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e77_nachname" HPOS="942" VPOS="950" WIDTH="210" HEIGHT="46">
+          <String ID="s_e77_nachname" CONTENT="Frischemeier" HPOS="942" VPOS="950" WIDTH="210" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e77_vorname" HPOS="1168" VPOS="950" WIDTH="115" HEIGHT="43">
+          <String ID="s_e77_vorname" CONTENT="Louise" HPOS="1168" VPOS="950" WIDTH="115" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e77_beruf" HPOS="1299" VPOS="949" WIDTH="110" HEIGHT="42">
+          <String ID="s_e77_beruf" CONTENT="Wwe." HPOS="1299" VPOS="949" WIDTH="110" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e77_adresse" HPOS="1420" VPOS="947" WIDTH="230" HEIGHT="41">
+          <String ID="s_e77_adresse" CONTENT="Gartenstr. 10." HPOS="1420" VPOS="947" WIDTH="230" HEIGHT="41" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_78" TAGREFS="ORT_h_7555915234 CERTAINTY_HOUSE_LEVEL" HPOS="941" VPOS="980" WIDTH="692" HEIGHT="50">
+        <TextLine ID="e78_ort" HPOS="941" VPOS="980" WIDTH="1" HEIGHT="46">
+          <String ID="s_e78_ort" CONTENT="Stadt Blomberg" HPOS="941" VPOS="980" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e78_nachname" HPOS="941" VPOS="984" WIDTH="192" HEIGHT="46">
+          <String ID="s_e78_nachname" CONTENT="Fritzemeier" HPOS="941" VPOS="984" WIDTH="192" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e78_vorname" HPOS="1144" VPOS="983" WIDTH="118" HEIGHT="42">
+          <String ID="s_e78_vorname" CONTENT="Heinr." HPOS="1144" VPOS="983" WIDTH="118" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e78_beruf" HPOS="1273" VPOS="982" WIDTH="150" HEIGHT="42">
+          <String ID="s_e78_beruf" CONTENT="Stuhlm." HPOS="1273" VPOS="982" WIDTH="150" HEIGHT="42" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e78_adresse" HPOS="1434" VPOS="980" WIDTH="199" HEIGHT="41">
+          <String ID="s_e78_adresse" CONTENT="Friedrichstr. 5" HPOS="1434" VPOS="980" WIDTH="199" HEIGHT="41" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_79" TAGREFS="ORT_h_9c98ec9550 CERTAINTY_HOUSE_LEVEL" HPOS="941" VPOS="1014" WIDTH="634" HEIGHT="51">
+        <TextLine ID="e79_ort" HPOS="941" VPOS="1014" WIDTH="1" HEIGHT="50">
+          <String ID="s_e79_ort" CONTENT="Stadt Blomberg" HPOS="941" VPOS="1014" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e79_nachname" HPOS="941" VPOS="1024" WIDTH="146" HEIGHT="41">
+          <String ID="s_e79_nachname" CONTENT="Führing" HPOS="941" VPOS="1024" WIDTH="146" HEIGHT="41" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e79_vorname" HPOS="1100" VPOS="1024" WIDTH="105" HEIGHT="40">
+          <String ID="s_e79_vorname" CONTENT="Ernst" HPOS="1100" VPOS="1024" WIDTH="105" HEIGHT="40" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e79_beruf" HPOS="1219" VPOS="1024" WIDTH="136" HEIGHT="40">
+          <String ID="s_e79_beruf" CONTENT="Tischler" HPOS="1219" VPOS="1024" WIDTH="136" HEIGHT="40" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e79_adresse" HPOS="1368" VPOS="1014" WIDTH="207" HEIGHT="50">
+          <String ID="s_e79_adresse" CONTENT="Braugasse 3." HPOS="1368" VPOS="1014" WIDTH="207" HEIGHT="50" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_80" HPOS="943" VPOS="1047" WIDTH="673" HEIGHT="63">
+        <TextLine ID="e80_ort" HPOS="943" VPOS="1047" WIDTH="1" HEIGHT="58">
+          <String ID="s_e80_ort" CONTENT="Stadt Blomberg" HPOS="943" VPOS="1047" WIDTH="1" HEIGHT="58" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e80_nachname" HPOS="943" VPOS="1059" WIDTH="104" HEIGHT="51">
+          <String ID="s_e80_nachname" CONTENT="Funke" HPOS="943" VPOS="1059" WIDTH="104" HEIGHT="51" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e80_vorname" HPOS="1062" VPOS="1059" WIDTH="123" HEIGHT="45">
+          <String ID="s_e80_vorname" CONTENT="Friedr." HPOS="1062" VPOS="1059" WIDTH="123" HEIGHT="45" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e80_beruf" HPOS="1196" VPOS="1050" WIDTH="203" HEIGHT="55">
+          <String ID="s_e80_beruf" CONTENT="Stuhlflecher" HPOS="1196" VPOS="1050" WIDTH="203" HEIGHT="55" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e80_adresse" HPOS="1415" VPOS="1047" WIDTH="201" HEIGHT="58">
+          <String ID="s_e80_adresse" CONTENT="Am Brink 6." HPOS="1415" VPOS="1047" WIDTH="201" HEIGHT="58" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_81" TAGREFS="ORT_s_a53fc82577 CERTAINTY_STREET_LEVEL" HPOS="945" VPOS="1114" WIDTH="637" HEIGHT="57">
+        <TextLine ID="e81_ort" HPOS="945" VPOS="1114" WIDTH="1" HEIGHT="57">
+          <String ID="s_e81_ort" CONTENT="Stadt Blomberg" HPOS="945" VPOS="1114" WIDTH="1" HEIGHT="57" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e81_nachname" HPOS="945" VPOS="1120" WIDTH="92" HEIGHT="50">
+          <String ID="s_e81_nachname" CONTENT="Gees" HPOS="945" VPOS="1120" WIDTH="92" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e81_vorname" HPOS="1052" VPOS="1118" WIDTH="151" HEIGHT="53">
+          <String ID="s_e81_vorname" CONTENT="Friedrich" HPOS="1052" VPOS="1118" WIDTH="151" HEIGHT="53" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e81_beruf" HPOS="1218" VPOS="1116" WIDTH="171" HEIGHT="55">
+          <String ID="s_e81_beruf" CONTENT="Gastwirth" HPOS="1218" VPOS="1116" WIDTH="171" HEIGHT="55" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e81_adresse" HPOS="1404" VPOS="1114" WIDTH="178" HEIGHT="57">
+          <String ID="s_e81_adresse" CONTENT="Schiederstr." HPOS="1404" VPOS="1114" WIDTH="178" HEIGHT="57" WC="0.95" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_82" TAGREFS="ORT_h_591e1858aa CERTAINTY_HOUSE_LEVEL" HPOS="946" VPOS="1158" WIDTH="600" HEIGHT="48">
+        <TextLine ID="e82_ort" HPOS="946" VPOS="1158" WIDTH="1" HEIGHT="44">
+          <String ID="s_e82_ort" CONTENT="Stadt Blomberg" HPOS="946" VPOS="1158" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e82_nachname" HPOS="946" VPOS="1162" WIDTH="126" HEIGHT="44">
+          <String ID="s_e82_nachname" CONTENT="Gehrdt" HPOS="946" VPOS="1162" WIDTH="126" HEIGHT="44" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e82_vorname" HPOS="1088" VPOS="1162" WIDTH="90" HEIGHT="43">
+          <String ID="s_e82_vorname" CONTENT="Karl" HPOS="1088" VPOS="1162" WIDTH="90" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e82_beruf" HPOS="1193" VPOS="1160" WIDTH="129" HEIGHT="43">
+          <String ID="s_e82_beruf" CONTENT="Ziegler" HPOS="1193" VPOS="1160" WIDTH="129" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e82_adresse" HPOS="1333" VPOS="1158" WIDTH="213" HEIGHT="44">
+          <String ID="s_e82_adresse" CONTENT="Gartenstr. 6." HPOS="1333" VPOS="1158" WIDTH="213" HEIGHT="44" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_83" TAGREFS="ORT_h_4d566cef63 CERTAINTY_HOUSE_LEVEL" HPOS="948" VPOS="1198" WIDTH="704" HEIGHT="44">
+        <TextLine ID="e83_ort" HPOS="948" VPOS="1198" WIDTH="1" HEIGHT="42">
+          <String ID="s_e83_ort" CONTENT="Stadt Blomberg" HPOS="948" VPOS="1198" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e83_nachname" HPOS="948" VPOS="1200" WIDTH="142" HEIGHT="42">
+          <String ID="s_e83_nachname" CONTENT="Gehring" HPOS="948" VPOS="1200" WIDTH="142" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e83_vorname" HPOS="1102" VPOS="1200" WIDTH="94" HEIGHT="42">
+          <String ID="s_e83_vorname" CONTENT="Frdr." HPOS="1102" VPOS="1200" WIDTH="94" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e83_beruf" HPOS="1206" VPOS="1199" WIDTH="217" HEIGHT="42">
+          <String ID="s_e83_beruf" CONTENT="Oberwachtm." HPOS="1206" VPOS="1199" WIDTH="217" HEIGHT="42" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e83_adresse" HPOS="1432" VPOS="1198" WIDTH="220" HEIGHT="42">
+          <String ID="s_e83_adresse" CONTENT="Schiederstr. 2." HPOS="1432" VPOS="1198" WIDTH="220" HEIGHT="42" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_84" HPOS="948" VPOS="1234" WIDTH="688" HEIGHT="46">
+        <TextLine ID="e84_ort" HPOS="948" VPOS="1234" WIDTH="1" HEIGHT="45">
+          <String ID="s_e84_ort" CONTENT="Stadt Blomberg" HPOS="948" VPOS="1234" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e84_nachname" HPOS="948" VPOS="1235" WIDTH="94" HEIGHT="45">
+          <String ID="s_e84_nachname" CONTENT="Geise" HPOS="948" VPOS="1235" WIDTH="94" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e84_vorname" HPOS="1055" VPOS="1234" WIDTH="82" HEIGHT="44">
+          <String ID="s_e84_vorname" CONTENT="Aug." HPOS="1055" VPOS="1234" WIDTH="82" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e84_beruf" HPOS="1149" VPOS="1234" WIDTH="287" HEIGHT="42">
+          <String ID="s_e84_beruf" CONTENT="Sattler u. Tapez." HPOS="1149" VPOS="1234" WIDTH="287" HEIGHT="42" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e84_adresse" HPOS="1451" VPOS="1234" WIDTH="185" HEIGHT="39">
+          <String ID="s_e84_adresse" CONTENT="L. Steinw. 19" HPOS="1451" VPOS="1234" WIDTH="185" HEIGHT="39" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_85" HPOS="1004" VPOS="1266" WIDTH="635" HEIGHT="46">
+        <TextLine ID="e85_ort" HPOS="1004" VPOS="1266" WIDTH="1" HEIGHT="44">
+          <String ID="s_e85_ort" CONTENT="Stadt Blomberg" HPOS="1004" VPOS="1266" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e85_nachname" HPOS="1004" VPOS="1266" WIDTH="1" HEIGHT="44">
+          <String ID="s_e85_nachname" CONTENT="Geise" HPOS="1004" VPOS="1266" WIDTH="1" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e85_vorname" HPOS="1004" VPOS="1270" WIDTH="111" HEIGHT="42">
+          <String ID="s_e85_vorname" CONTENT="Herm." HPOS="1004" VPOS="1270" WIDTH="111" HEIGHT="42" WC="0.85" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e85_beruf" HPOS="1127" VPOS="1267" WIDTH="225" HEIGHT="44">
+          <String ID="s_e85_beruf" CONTENT="Schneidermst." HPOS="1127" VPOS="1267" WIDTH="225" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e85_adresse" HPOS="1366" VPOS="1266" WIDTH="273" HEIGHT="44">
+          <String ID="s_e85_adresse" CONTENT="Langer Steinw. 48" HPOS="1366" VPOS="1266" WIDTH="273" HEIGHT="44" WC="0.80" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_86" HPOS="948" VPOS="1300" WIDTH="707" HEIGHT="54">
+        <TextLine ID="e86_ort" HPOS="948" VPOS="1300" WIDTH="1" HEIGHT="50">
+          <String ID="s_e86_ort" CONTENT="Stadt Blomberg" HPOS="948" VPOS="1300" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e86_nachname" HPOS="948" VPOS="1305" WIDTH="105" HEIGHT="46">
+          <String ID="s_e86_nachname" CONTENT="Gerdt" HPOS="948" VPOS="1305" WIDTH="105" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e86_vorname" HPOS="1065" VPOS="1304" WIDTH="88" HEIGHT="50">
+          <String ID="s_e86_vorname" CONTENT="Aug." HPOS="1065" VPOS="1304" WIDTH="88" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e86_beruf" HPOS="1167" VPOS="1304" WIDTH="152" HEIGHT="49">
+          <String ID="s_e86_beruf" CONTENT="Handlgr." HPOS="1167" VPOS="1304" WIDTH="152" HEIGHT="49" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e86_adresse" HPOS="1332" VPOS="1300" WIDTH="323" HEIGHT="50">
+          <String ID="s_e86_adresse" CONTENT="A. d. gr. Mauer 14." HPOS="1332" VPOS="1300" WIDTH="323" HEIGHT="50" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_87" HPOS="1006" VPOS="1337" WIDTH="590" HEIGHT="46">
+        <TextLine ID="e87_ort" HPOS="1006" VPOS="1337" WIDTH="1" HEIGHT="43">
+          <String ID="s_e87_ort" CONTENT="Stadt Blomberg" HPOS="1006" VPOS="1337" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e87_nachname" HPOS="1006" VPOS="1337" WIDTH="1" HEIGHT="43">
+          <String ID="s_e87_nachname" CONTENT="Gerdt" HPOS="1006" VPOS="1337" WIDTH="1" HEIGHT="43" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e87_vorname" HPOS="1006" VPOS="1342" WIDTH="114" HEIGHT="41">
+          <String ID="s_e87_vorname" CONTENT="Heinr." HPOS="1006" VPOS="1342" WIDTH="114" HEIGHT="41" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e87_beruf" HPOS="1131" VPOS="1341" WIDTH="117" HEIGHT="41">
+          <String ID="s_e87_beruf" CONTENT="Tagel." HPOS="1131" VPOS="1341" WIDTH="117" HEIGHT="41" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e87_adresse" HPOS="1261" VPOS="1337" WIDTH="335" HEIGHT="43">
+          <String ID="s_e87_adresse" CONTENT="An d. gr. Mauer 20." HPOS="1261" VPOS="1337" WIDTH="335" HEIGHT="43" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_88" TAGREFS="ORT_s_8e8d35712e CERTAINTY_STREET_LEVEL" HPOS="1004" VPOS="1375" WIDTH="519" HEIGHT="51">
+        <TextLine ID="e88_ort" HPOS="1004" VPOS="1375" WIDTH="1" HEIGHT="49">
+          <String ID="s_e88_ort" CONTENT="Stadt Blomberg" HPOS="1004" VPOS="1375" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e88_nachname" HPOS="1004" VPOS="1375" WIDTH="1" HEIGHT="49">
+          <String ID="s_e88_nachname" CONTENT="Gerdt" HPOS="1004" VPOS="1375" WIDTH="1" HEIGHT="49" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e88_vorname" HPOS="1004" VPOS="1377" WIDTH="172" HEIGHT="49">
+          <String ID="s_e88_vorname" CONTENT="Johannes" HPOS="1004" VPOS="1377" WIDTH="172" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e88_beruf" HPOS="1190" VPOS="1376" WIDTH="175" HEIGHT="46">
+          <String ID="s_e88_beruf" CONTENT="Bildhauer" HPOS="1190" VPOS="1376" WIDTH="175" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e88_adresse" HPOS="1379" VPOS="1375" WIDTH="144" HEIGHT="48">
+          <String ID="s_e88_adresse" CONTENT="Hagenstr." HPOS="1379" VPOS="1375" WIDTH="144" HEIGHT="48" WC="0.95" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_89" TAGREFS="ORT_h_74be443099 CERTAINTY_HOUSE_LEVEL" HPOS="1004" VPOS="1410" WIDTH="638" HEIGHT="46">
+        <TextLine ID="e89_ort" HPOS="1004" VPOS="1410" WIDTH="1" HEIGHT="44">
+          <String ID="s_e89_ort" CONTENT="Stadt Blomberg" HPOS="1004" VPOS="1410" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e89_nachname" HPOS="1004" VPOS="1410" WIDTH="1" HEIGHT="44">
+          <String ID="s_e89_nachname" CONTENT="Gerdt" HPOS="1004" VPOS="1410" WIDTH="1" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e89_vorname" HPOS="1004" VPOS="1412" WIDTH="92" HEIGHT="44">
+          <String ID="s_e89_vorname" CONTENT="Karl" HPOS="1004" VPOS="1412" WIDTH="92" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e89_beruf" HPOS="1108" VPOS="1411" WIDTH="239" HEIGHT="44">
+          <String ID="s_e89_beruf" CONTENT="Schweinemstr." HPOS="1108" VPOS="1411" WIDTH="239" HEIGHT="44" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e89_adresse" HPOS="1364" VPOS="1410" WIDTH="278" HEIGHT="44">
+          <String ID="s_e89_adresse" CONTENT="Neubourggasse 3." HPOS="1364" VPOS="1410" WIDTH="278" HEIGHT="44" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_90" TAGREFS="ORT_h_60587dedc1 CERTAINTY_HOUSE_LEVEL" HPOS="948" VPOS="1445" WIDTH="705" HEIGHT="53">
+        <TextLine ID="e90_ort" HPOS="948" VPOS="1445" WIDTH="1" HEIGHT="52">
+          <String ID="s_e90_ort" CONTENT="Stadt Blomberg" HPOS="948" VPOS="1445" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e90_nachname" HPOS="948" VPOS="1447" WIDTH="113" HEIGHT="50">
+          <String ID="s_e90_nachname" CONTENT="Göder" HPOS="948" VPOS="1447" WIDTH="113" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e90_vorname" HPOS="1079" VPOS="1446" WIDTH="155" HEIGHT="52">
+          <String ID="s_e90_vorname" CONTENT="Friedrich" HPOS="1079" VPOS="1446" WIDTH="155" HEIGHT="52" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e90_beruf" HPOS="1248" VPOS="1446" WIDTH="130" HEIGHT="50">
+          <String ID="s_e90_beruf" CONTENT="Ziegler" HPOS="1248" VPOS="1446" WIDTH="130" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e90_adresse" HPOS="1393" VPOS="1445" WIDTH="260" HEIGHT="50">
+          <String ID="s_e90_adresse" CONTENT="Huxwiedestr. 12." HPOS="1393" VPOS="1445" WIDTH="260" HEIGHT="50" WC="0.85" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_91" HPOS="947" VPOS="1484" WIDTH="694" HEIGHT="50">
+        <TextLine ID="e91_ort" HPOS="947" VPOS="1484" WIDTH="1" HEIGHT="49">
+          <String ID="s_e91_ort" CONTENT="Stadt Blomberg" HPOS="947" VPOS="1484" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e91_nachname" HPOS="947" VPOS="1485" WIDTH="130" HEIGHT="49">
+          <String ID="s_e91_nachname" CONTENT="Golücke" HPOS="947" VPOS="1485" WIDTH="130" HEIGHT="49" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e91_vorname" HPOS="1090" VPOS="1484" WIDTH="98" HEIGHT="46">
+          <String ID="s_e91_vorname" CONTENT="Frdr." HPOS="1090" VPOS="1484" WIDTH="98" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e91_beruf" HPOS="1201" VPOS="1484" WIDTH="136" HEIGHT="44">
+          <String ID="s_e91_beruf" CONTENT="Maurer" HPOS="1201" VPOS="1484" WIDTH="136" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e91_adresse" HPOS="1351" VPOS="1484" WIDTH="290" HEIGHT="42">
+          <String ID="s_e91_adresse" CONTENT="An d. gr. Mauer 15" HPOS="1351" VPOS="1484" WIDTH="290" HEIGHT="42" WC="0.80" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_92" HPOS="1008" VPOS="1514" WIDTH="579" HEIGHT="46">
+        <TextLine ID="e92_ort" HPOS="1008" VPOS="1514" WIDTH="1" HEIGHT="43">
+          <String ID="s_e92_ort" CONTENT="Stadt Blomberg" HPOS="1008" VPOS="1514" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e92_nachname" HPOS="1008" VPOS="1514" WIDTH="1" HEIGHT="43">
+          <String ID="s_e92_nachname" CONTENT="Golücke" HPOS="1008" VPOS="1514" WIDTH="1" HEIGHT="43" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e92_vorname" HPOS="1008" VPOS="1518" WIDTH="141" HEIGHT="42">
+          <String ID="s_e92_vorname" CONTENT="Heinrich" HPOS="1008" VPOS="1518" WIDTH="141" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e92_beruf" HPOS="1163" VPOS="1518" WIDTH="147" HEIGHT="42">
+          <String ID="s_e92_beruf" CONTENT="Schuhm." HPOS="1163" VPOS="1518" WIDTH="147" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e92_adresse" HPOS="1322" VPOS="1514" WIDTH="265" HEIGHT="43">
+          <String ID="s_e92_adresse" CONTENT="Weinbergstr. 10." HPOS="1322" VPOS="1514" WIDTH="265" HEIGHT="43" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_93" HPOS="948" VPOS="1548" WIDTH="700" HEIGHT="54">
+        <TextLine ID="e93_ort" HPOS="948" VPOS="1548" WIDTH="1" HEIGHT="49">
+          <String ID="s_e93_ort" CONTENT="Stadt Blomberg" HPOS="948" VPOS="1548" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e93_nachname" HPOS="948" VPOS="1554" WIDTH="128" HEIGHT="48">
+          <String ID="s_e93_nachname" CONTENT="Golüke" HPOS="948" VPOS="1554" WIDTH="128" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e93_vorname" HPOS="1089" VPOS="1554" WIDTH="101" HEIGHT="46">
+          <String ID="s_e93_vorname" CONTENT="Frdr." HPOS="1089" VPOS="1554" WIDTH="101" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e93_beruf" HPOS="1207" VPOS="1553" WIDTH="124" HEIGHT="46">
+          <String ID="s_e93_beruf" CONTENT="Ziegler" HPOS="1207" VPOS="1553" WIDTH="124" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e93_adresse" HPOS="1347" VPOS="1548" WIDTH="301" HEIGHT="49">
+          <String ID="s_e93_adresse" CONTENT="An d. kl. Mauer 11" HPOS="1347" VPOS="1548" WIDTH="301" HEIGHT="49" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_94" TAGREFS="ORT_h_de8ce4d4f2 CERTAINTY_HOUSE_LEVEL" HPOS="1008" VPOS="1587" WIDTH="559" HEIGHT="52">
+        <TextLine ID="e94_ort" HPOS="1008" VPOS="1587" WIDTH="1" HEIGHT="49">
+          <String ID="s_e94_ort" CONTENT="Stadt Blomberg" HPOS="1008" VPOS="1587" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e94_nachname" HPOS="1008" VPOS="1587" WIDTH="1" HEIGHT="49">
+          <String ID="s_e94_nachname" CONTENT="Golüke" HPOS="1008" VPOS="1587" WIDTH="1" HEIGHT="49" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e94_vorname" HPOS="1008" VPOS="1592" WIDTH="118" HEIGHT="46">
+          <String ID="s_e94_vorname" CONTENT="Heinr." HPOS="1008" VPOS="1592" WIDTH="118" HEIGHT="46" WC="0.90" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e94_beruf" HPOS="1138" VPOS="1590" WIDTH="140" HEIGHT="49">
+          <String ID="s_e94_beruf" CONTENT="Maurer" HPOS="1138" VPOS="1590" WIDTH="140" HEIGHT="49" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e94_adresse" HPOS="1291" VPOS="1587" WIDTH="276" HEIGHT="46">
+          <String ID="s_e94_adresse" CONTENT="Neubourggasse 4." HPOS="1291" VPOS="1587" WIDTH="276" HEIGHT="46" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_95" HPOS="1008" VPOS="1622" WIDTH="614" HEIGHT="49">
+        <TextLine ID="e95_ort" HPOS="1008" VPOS="1622" WIDTH="1" HEIGHT="47">
+          <String ID="s_e95_ort" CONTENT="Stadt Blomberg" HPOS="1008" VPOS="1622" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e95_nachname" HPOS="1008" VPOS="1622" WIDTH="1" HEIGHT="47">
+          <String ID="s_e95_nachname" CONTENT="Golüke" HPOS="1008" VPOS="1622" WIDTH="1" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e95_vorname" HPOS="1008" VPOS="1624" WIDTH="158" HEIGHT="47">
+          <String ID="s_e95_vorname" CONTENT="Henriette" HPOS="1008" VPOS="1624" WIDTH="158" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e95_beruf" HPOS="1182" VPOS="1624" WIDTH="101" HEIGHT="45">
+          <String ID="s_e95_beruf" CONTENT="Wwe." HPOS="1182" VPOS="1624" WIDTH="101" HEIGHT="45" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e95_adresse" HPOS="1296" VPOS="1622" WIDTH="326" HEIGHT="45">
+          <String ID="s_e95_adresse" CONTENT="An d. kl. Mauer 11." HPOS="1296" VPOS="1622" WIDTH="326" HEIGHT="45" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_96" HPOS="951" VPOS="1655" WIDTH="704" HEIGHT="82">
+        <TextLine ID="e96_ort" HPOS="951" VPOS="1655" WIDTH="1" HEIGHT="50">
+          <String ID="s_e96_ort" CONTENT="Stadt Blomberg" HPOS="951" VPOS="1655" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e96_nachname" HPOS="951" VPOS="1660" WIDTH="222" HEIGHT="46">
+          <String ID="s_e96_nachname" CONTENT="Gondermann" HPOS="951" VPOS="1660" WIDTH="222" HEIGHT="46" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e96_vorname" HPOS="1189" VPOS="1658" WIDTH="81" HEIGHT="47">
+          <String ID="s_e96_vorname" CONTENT="Hch." HPOS="1189" VPOS="1658" WIDTH="81" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e96_adresse" HPOS="1284" VPOS="1655" WIDTH="371" HEIGHT="50">
+          <String ID="s_e96_adresse" CONTENT="Dentist, Neuethorst. 11." HPOS="1284" VPOS="1655" WIDTH="371" HEIGHT="50" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+        <TextLine ID="e96_zusatz" HPOS="1050" VPOS="1696" WIDTH="319" HEIGHT="41">
+          <String ID="s_e96_zusatz" CONTENT="Siehe Inserat." HPOS="1050" VPOS="1696" WIDTH="319" HEIGHT="41" WC="0.95" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_97" HPOS="947" VPOS="1725" WIDTH="698" HEIGHT="52">
+        <TextLine ID="e97_ort" HPOS="947" VPOS="1725" WIDTH="1" HEIGHT="47">
+          <String ID="s_e97_ort" CONTENT="Stadt Blomberg" HPOS="947" VPOS="1725" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e97_nachname" HPOS="947" VPOS="1731" WIDTH="178" HEIGHT="46">
+          <String ID="s_e97_nachname" CONTENT="Graupner" HPOS="947" VPOS="1731" WIDTH="178" HEIGHT="46" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e97_vorname" HPOS="1136" VPOS="1730" WIDTH="144" HEIGHT="44">
+          <String ID="s_e97_vorname" CONTENT="Auguste" HPOS="1136" VPOS="1730" WIDTH="144" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e97_beruf" HPOS="1291" VPOS="1725" WIDTH="354" HEIGHT="47">
+          <String ID="s_e97_beruf" CONTENT="Manufaktw." HPOS="1291" VPOS="1725" WIDTH="354" HEIGHT="47" WC="0.80" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e97_adresse" HPOS="947" VPOS="1725" WIDTH="1" HEIGHT="47">
+          <String ID="s_e97_adresse" CONTENT="K.Seinw.1" HPOS="947" VPOS="1725" WIDTH="1" HEIGHT="47" WC="0.40" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_98" TAGREFS="ORT_h_1565eb0085 CERTAINTY_HOUSE_LEVEL" HPOS="951" VPOS="1766" WIDTH="600" HEIGHT="53">
+        <TextLine ID="e98_ort" HPOS="951" VPOS="1766" WIDTH="1" HEIGHT="50">
+          <String ID="s_e98_ort" CONTENT="Stadt Blomberg" HPOS="951" VPOS="1766" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e98_nachname" HPOS="951" VPOS="1769" WIDTH="114" HEIGHT="50">
+          <String ID="s_e98_nachname" CONTENT="Gröne" HPOS="951" VPOS="1769" WIDTH="114" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e98_vorname" HPOS="1078" VPOS="1769" WIDTH="111" HEIGHT="48">
+          <String ID="s_e98_vorname" CONTENT="Marie" HPOS="1078" VPOS="1769" WIDTH="111" HEIGHT="48" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e98_beruf" HPOS="1206" VPOS="1767" WIDTH="101" HEIGHT="48">
+          <String ID="s_e98_beruf" CONTENT="Wwe." HPOS="1206" VPOS="1767" WIDTH="101" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e98_adresse" HPOS="1320" VPOS="1766" WIDTH="231" HEIGHT="48">
+          <String ID="s_e98_adresse" CONTENT="Garienstr. 51." HPOS="1320" VPOS="1766" WIDTH="231" HEIGHT="48" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_99" TAGREFS="ORT_s_dbea0f1b7a CERTAINTY_STREET_LEVEL" HPOS="952" VPOS="1802" WIDTH="708" HEIGHT="44">
+        <TextLine ID="e99_ort" HPOS="952" VPOS="1802" WIDTH="1" HEIGHT="44">
+          <String ID="s_e99_ort" CONTENT="Stadt Blomberg" HPOS="952" VPOS="1802" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e99_nachname" HPOS="952" VPOS="1802" WIDTH="170" HEIGHT="44">
+          <String ID="s_e99_nachname" CONTENT="Grönnert" HPOS="952" VPOS="1802" WIDTH="170" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e99_vorname" HPOS="1133" VPOS="1802" WIDTH="110" HEIGHT="42">
+          <String ID="s_e99_vorname" CONTENT="Wilh." HPOS="1133" VPOS="1802" WIDTH="110" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e99_beruf" HPOS="1255" VPOS="1803" WIDTH="153" HEIGHT="40">
+          <String ID="s_e99_beruf" CONTENT="Arbeiter" HPOS="1255" VPOS="1803" WIDTH="153" HEIGHT="40" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e99_adresse" HPOS="1420" VPOS="1804" WIDTH="240" HEIGHT="38">
+          <String ID="s_e99_adresse" CONTENT="Imt Haspel 5." HPOS="1420" VPOS="1804" WIDTH="240" HEIGHT="38" WC="0.40" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_100" HPOS="953" VPOS="1834" WIDTH="710" HEIGHT="89">
+        <TextLine ID="e100_ort" HPOS="953" VPOS="1834" WIDTH="1" HEIGHT="52">
+          <String ID="s_e100_ort" CONTENT="Stadt Blomberg" HPOS="953" VPOS="1834" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e100_nachname" HPOS="953" VPOS="1839" WIDTH="210" HEIGHT="46">
+          <String ID="s_e100_nachname" CONTENT="Gronemann" HPOS="953" VPOS="1839" WIDTH="210" HEIGHT="46" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e100_vorname" HPOS="1180" VPOS="1839" WIDTH="98" HEIGHT="44">
+          <String ID="s_e100_vorname" CONTENT="Karl" HPOS="1180" VPOS="1839" WIDTH="98" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e100_beruf" HPOS="1293" VPOS="1834" WIDTH="370" HEIGHT="49">
+          <String ID="s_e100_beruf" CONTENT="Gärtner, Hoflieferant" HPOS="1293" VPOS="1834" WIDTH="370" HEIGHT="49" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e100_zusatz" HPOS="1023" VPOS="1871" WIDTH="564" HEIGHT="52">
+          <String ID="s_e100_zusatz" CONTENT="Burgbezirk. - Siehe Inserat." HPOS="1023" VPOS="1871" WIDTH="564" HEIGHT="52" WC="1.00" TAGREFS="SP_zusatz"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_101" HPOS="951" VPOS="1905" WIDTH="696" HEIGHT="57">
+        <TextLine ID="e101_ort" HPOS="951" VPOS="1905" WIDTH="1" HEIGHT="52">
+          <String ID="s_e101_ort" CONTENT="Stadt Blomberg" HPOS="951" VPOS="1905" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e101_nachname" HPOS="951" VPOS="1911" WIDTH="123" HEIGHT="50">
+          <String ID="s_e101_nachname" CONTENT="Grothe" HPOS="951" VPOS="1911" WIDTH="123" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e101_vorname" HPOS="1092" VPOS="1910" WIDTH="113" HEIGHT="52">
+          <String ID="s_e101_vorname" CONTENT="Marie" HPOS="1092" VPOS="1910" WIDTH="113" HEIGHT="52" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e101_beruf" HPOS="1218" VPOS="1908" WIDTH="158" HEIGHT="50">
+          <String ID="s_e101_beruf" CONTENT="Plätterei" HPOS="1218" VPOS="1908" WIDTH="158" HEIGHT="50" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e101_adresse" HPOS="1389" VPOS="1905" WIDTH="258" HEIGHT="51">
+          <String ID="s_e101_adresse" CONTENT="Lang. Steinw. 52" HPOS="1389" VPOS="1905" WIDTH="258" HEIGHT="51" WC="0.80" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_102" HPOS="952" VPOS="1942" WIDTH="652" HEIGHT="55">
+        <TextLine ID="e102_ort" HPOS="952" VPOS="1942" WIDTH="1" HEIGHT="54">
+          <String ID="s_e102_ort" CONTENT="Stadt Blomberg" HPOS="952" VPOS="1942" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e102_nachname" HPOS="952" VPOS="1947" WIDTH="113" HEIGHT="48">
+          <String ID="s_e102_nachname" CONTENT="Grupe" HPOS="952" VPOS="1947" WIDTH="113" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e102_vorname" HPOS="1083" VPOS="1946" WIDTH="119" HEIGHT="50">
+          <String ID="s_e102_vorname" CONTENT="August" HPOS="1083" VPOS="1946" WIDTH="119" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e102_beruf" HPOS="1216" VPOS="1943" WIDTH="117" HEIGHT="54">
+          <String ID="s_e102_beruf" CONTENT="Knecht" HPOS="1216" VPOS="1943" WIDTH="117" HEIGHT="54" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e102_adresse" HPOS="1348" VPOS="1942" WIDTH="256" HEIGHT="52">
+          <String ID="s_e102_adresse" CONTENT="Neuethorstr. 86." HPOS="1348" VPOS="1942" WIDTH="256" HEIGHT="52" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_103" HPOS="949" VPOS="2009" WIDTH="644" HEIGHT="60">
+        <TextLine ID="e103_ort" HPOS="949" VPOS="2009" WIDTH="1" HEIGHT="57">
+          <String ID="s_e103_ort" CONTENT="Stadt Blomberg" HPOS="949" VPOS="2009" WIDTH="1" HEIGHT="57" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e103_nachname" HPOS="949" VPOS="2012" WIDTH="106" HEIGHT="57">
+          <String ID="s_e103_nachname" CONTENT="Haase" HPOS="949" VPOS="2012" WIDTH="106" HEIGHT="57" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e103_vorname" HPOS="1070" VPOS="2011" WIDTH="170" HEIGHT="54">
+          <String ID="s_e103_vorname" CONTENT="Friederike" HPOS="1070" VPOS="2011" WIDTH="170" HEIGHT="54" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e103_beruf" HPOS="1255" VPOS="2010" WIDTH="100" HEIGHT="52">
+          <String ID="s_e103_beruf" CONTENT="Wwe." HPOS="1255" VPOS="2010" WIDTH="100" HEIGHT="52" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e103_adresse" HPOS="1370" VPOS="2009" WIDTH="223" HEIGHT="50">
+          <String ID="s_e103_adresse" CONTENT="Winkelstr. 26." HPOS="1370" VPOS="2009" WIDTH="223" HEIGHT="50" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_104" TAGREFS="ORT_h_0082bf1b04 CERTAINTY_HOUSE_LEVEL" HPOS="952" VPOS="2049" WIDTH="538" HEIGHT="49">
+        <TextLine ID="e104_ort" HPOS="952" VPOS="2049" WIDTH="1" HEIGHT="45">
+          <String ID="s_e104_ort" CONTENT="Stadt Blomberg" HPOS="952" VPOS="2049" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e104_nachname" HPOS="952" VPOS="2054" WIDTH="100" HEIGHT="44">
+          <String ID="s_e104_nachname" CONTENT="Hache" HPOS="952" VPOS="2054" WIDTH="100" HEIGHT="44" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e104_vorname" HPOS="1066" VPOS="2054" WIDTH="113" HEIGHT="42">
+          <String ID="s_e104_vorname" CONTENT="Louise" HPOS="1066" VPOS="2054" WIDTH="113" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e104_beruf" HPOS="1193" VPOS="2052" WIDTH="104" HEIGHT="43">
+          <String ID="s_e104_beruf" CONTENT="Wwe." HPOS="1193" VPOS="2052" WIDTH="104" HEIGHT="43" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e104_adresse" HPOS="1308" VPOS="2049" WIDTH="182" HEIGHT="45">
+          <String ID="s_e104_adresse" CONTENT="Kuhstr. 35." HPOS="1308" VPOS="2049" WIDTH="182" HEIGHT="45" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_105" TAGREFS="ORT_h_b2aa37d1fe CERTAINTY_HOUSE_LEVEL" HPOS="950" VPOS="2082" WIDTH="712" HEIGHT="54">
+        <TextLine ID="e105_ort" HPOS="950" VPOS="2082" WIDTH="1" HEIGHT="54">
+          <String ID="s_e105_ort" CONTENT="Stadt Blomberg" HPOS="950" VPOS="2082" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e105_nachname" HPOS="950" VPOS="2090" WIDTH="167" HEIGHT="45">
+          <String ID="s_e105_nachname" CONTENT="Hagedorn" HPOS="950" VPOS="2090" WIDTH="167" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e105_vorname" HPOS="1131" VPOS="2089" WIDTH="96" HEIGHT="46">
+          <String ID="s_e105_vorname" CONTENT="Aug." HPOS="1131" VPOS="2089" WIDTH="96" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e105_beruf" HPOS="1240" VPOS="2087" WIDTH="230" HEIGHT="48">
+          <String ID="s_e105_beruf" CONTENT="Zimmermann" HPOS="1240" VPOS="2087" WIDTH="230" HEIGHT="48" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e105_adresse" HPOS="1484" VPOS="2082" WIDTH="178" HEIGHT="54">
+          <String ID="s_e105_adresse" CONTENT="Bruchstr. 7." HPOS="1484" VPOS="2082" WIDTH="178" HEIGHT="54" WC="0.95" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_106" HPOS="1010" VPOS="2122" WIDTH="581" HEIGHT="46">
+        <TextLine ID="e106_ort" HPOS="1010" VPOS="2122" WIDTH="1" HEIGHT="44">
+          <String ID="s_e106_ort" CONTENT="Stadt Blomberg" HPOS="1010" VPOS="2122" WIDTH="1" HEIGHT="44" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e106_nachname" HPOS="1010" VPOS="2122" WIDTH="1" HEIGHT="44">
+          <String ID="s_e106_nachname" CONTENT="Hagedorn" HPOS="1010" VPOS="2122" WIDTH="1" HEIGHT="44" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e106_vorname" HPOS="1010" VPOS="2126" WIDTH="113" HEIGHT="42">
+          <String ID="s_e106_vorname" CONTENT="Charl." HPOS="1010" VPOS="2126" WIDTH="113" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e106_beruf" HPOS="1135" VPOS="2124" WIDTH="104" HEIGHT="42">
+          <String ID="s_e106_beruf" CONTENT="Wwe." HPOS="1135" VPOS="2124" WIDTH="104" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e106_adresse" HPOS="1253" VPOS="2122" WIDTH="338" HEIGHT="44">
+          <String ID="s_e106_adresse" CONTENT="An d. gr. Mauer 32." HPOS="1253" VPOS="2122" WIDTH="338" HEIGHT="44" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_107" TAGREFS="ORT_h_2b983d7276 CERTAINTY_HOUSE_LEVEL" HPOS="1012" VPOS="2158" WIDTH="545" HEIGHT="43">
+        <TextLine ID="e107_ort" HPOS="1012" VPOS="2158" WIDTH="1" HEIGHT="41">
+          <String ID="s_e107_ort" CONTENT="Stadt Blomberg" HPOS="1012" VPOS="2158" WIDTH="1" HEIGHT="41" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e107_nachname" HPOS="1012" VPOS="2158" WIDTH="1" HEIGHT="41">
+          <String ID="s_e107_nachname" CONTENT="Hagedorn" HPOS="1012" VPOS="2158" WIDTH="1" HEIGHT="41" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e107_vorname" HPOS="1012" VPOS="2160" WIDTH="154" HEIGHT="41">
+          <String ID="s_e107_vorname" CONTENT="Friedrich" HPOS="1012" VPOS="2160" WIDTH="154" HEIGHT="41" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e107_beruf" HPOS="1180" VPOS="2160" WIDTH="138" HEIGHT="39">
+          <String ID="s_e107_beruf" CONTENT="Maurer" HPOS="1180" VPOS="2160" WIDTH="138" HEIGHT="39" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e107_adresse" HPOS="1332" VPOS="2158" WIDTH="225" HEIGHT="41">
+          <String ID="s_e107_adresse" CONTENT="Gartenstr. 18." HPOS="1332" VPOS="2158" WIDTH="225" HEIGHT="41" WC="0.95" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_108" TAGREFS="ORT_h_fcd0385c85 CERTAINTY_HOUSE_LEVEL" HPOS="1012" VPOS="2190" WIDTH="595" HEIGHT="48">
+        <TextLine ID="e108_ort" HPOS="1012" VPOS="2190" WIDTH="1" HEIGHT="46">
+          <String ID="s_e108_ort" CONTENT="Stadt Blomberg" HPOS="1012" VPOS="2190" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e108_nachname" HPOS="1012" VPOS="2190" WIDTH="1" HEIGHT="46">
+          <String ID="s_e108_nachname" CONTENT="Hagedorn" HPOS="1012" VPOS="2190" WIDTH="1" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e108_vorname" HPOS="1012" VPOS="2194" WIDTH="154" HEIGHT="44">
+          <String ID="s_e108_vorname" CONTENT="Friedrich" HPOS="1012" VPOS="2194" WIDTH="154" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e108_beruf" HPOS="1182" VPOS="2192" WIDTH="130" HEIGHT="46">
+          <String ID="s_e108_beruf" CONTENT="Tischler" HPOS="1182" VPOS="2192" WIDTH="130" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e108_adresse" HPOS="1326" VPOS="2190" WIDTH="281" HEIGHT="46">
+          <String ID="s_e108_adresse" CONTENT="Petersilienstr. 25." HPOS="1326" VPOS="2190" WIDTH="281" HEIGHT="46" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_109" HPOS="1012" VPOS="2230" WIDTH="638" HEIGHT="52">
+        <TextLine ID="e109_ort" HPOS="1012" VPOS="2230" WIDTH="1" HEIGHT="52">
+          <String ID="s_e109_ort" CONTENT="Stadt Blomberg" HPOS="1012" VPOS="2230" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e109_nachname" HPOS="1012" VPOS="2230" WIDTH="1" HEIGHT="52">
+          <String ID="s_e109_nachname" CONTENT="Hagedorn" HPOS="1012" VPOS="2230" WIDTH="1" HEIGHT="52" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e109_vorname" HPOS="1012" VPOS="2230" WIDTH="120" HEIGHT="52">
+          <String ID="s_e109_vorname" CONTENT="Friedr." HPOS="1012" VPOS="2230" WIDTH="120" HEIGHT="52" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e109_beruf" HPOS="1149" VPOS="2230" WIDTH="226" HEIGHT="50">
+          <String ID="s_e109_beruf" CONTENT="Zimmermann" HPOS="1149" VPOS="2230" WIDTH="226" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e109_adresse" HPOS="1389" VPOS="2230" WIDTH="261" HEIGHT="48">
+          <String ID="s_e109_adresse" CONTENT="An d. kl. Mauer 1" HPOS="1389" VPOS="2230" WIDTH="261" HEIGHT="48" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_110" TAGREFS="ORT_h_006945d9bb CERTAINTY_HOUSE_LEVEL" HPOS="1013" VPOS="2262" WIDTH="538" HEIGHT="49">
+        <TextLine ID="e110_ort" HPOS="1013" VPOS="2262" WIDTH="1" HEIGHT="49">
+          <String ID="s_e110_ort" CONTENT="Stadt Blomberg" HPOS="1013" VPOS="2262" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e110_nachname" HPOS="1013" VPOS="2262" WIDTH="1" HEIGHT="49">
+          <String ID="s_e110_nachname" CONTENT="Hagedorn" HPOS="1013" VPOS="2262" WIDTH="1" HEIGHT="49" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e110_vorname" HPOS="1013" VPOS="2268" WIDTH="146" HEIGHT="43">
+          <String ID="s_e110_vorname" CONTENT="Heinrich" HPOS="1013" VPOS="2268" WIDTH="146" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e110_beruf" HPOS="1172" VPOS="2265" WIDTH="139" HEIGHT="46">
+          <String ID="s_e110_beruf" CONTENT="Tischler" HPOS="1172" VPOS="2265" WIDTH="139" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e110_adresse" HPOS="1320" VPOS="2262" WIDTH="231" HEIGHT="49">
+          <String ID="s_e110_adresse" CONTENT="Gartenstr. 24." HPOS="1320" VPOS="2262" WIDTH="231" HEIGHT="49" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_111" TAGREFS="ORT_s_8e8d35712e CERTAINTY_STREET_LEVEL" HPOS="1011" VPOS="2297" WIDTH="541" HEIGHT="57">
+        <TextLine ID="e111_ort" HPOS="1011" VPOS="2297" WIDTH="1" HEIGHT="54">
+          <String ID="s_e111_ort" CONTENT="Stadt Blomberg" HPOS="1011" VPOS="2297" WIDTH="1" HEIGHT="54" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e111_nachname" HPOS="1011" VPOS="2297" WIDTH="1" HEIGHT="54">
+          <String ID="s_e111_nachname" CONTENT="Hagedorn" HPOS="1011" VPOS="2297" WIDTH="1" HEIGHT="54" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e111_vorname" HPOS="1011" VPOS="2300" WIDTH="144" HEIGHT="54">
+          <String ID="s_e111_vorname" CONTENT="Heinrich" HPOS="1011" VPOS="2300" WIDTH="144" HEIGHT="54" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e111_beruf" HPOS="1173" VPOS="2299" WIDTH="222" HEIGHT="54">
+          <String ID="s_e111_beruf" CONTENT="Ziegelmeister" HPOS="1173" VPOS="2299" WIDTH="222" HEIGHT="54" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e111_adresse" HPOS="1410" VPOS="2297" WIDTH="142" HEIGHT="53">
+          <String ID="s_e111_adresse" CONTENT="Hagenstr." HPOS="1410" VPOS="2297" WIDTH="142" HEIGHT="53" WC="0.95" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_112" TAGREFS="ORT_h_7474fe77c6 CERTAINTY_HOUSE_LEVEL" HPOS="1016" VPOS="2337" WIDTH="441" HEIGHT="48">
+        <TextLine ID="e112_ort" HPOS="1016" VPOS="2337" WIDTH="1" HEIGHT="48">
+          <String ID="s_e112_ort" CONTENT="Stadt Blomberg" HPOS="1016" VPOS="2337" WIDTH="1" HEIGHT="48" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e112_nachname" HPOS="1016" VPOS="2337" WIDTH="1" HEIGHT="48">
+          <String ID="s_e112_nachname" CONTENT="Hagedorn" HPOS="1016" VPOS="2337" WIDTH="1" HEIGHT="48" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e112_vorname" HPOS="1016" VPOS="2338" WIDTH="116" HEIGHT="47">
+          <String ID="s_e112_vorname" CONTENT="Louise" HPOS="1016" VPOS="2338" WIDTH="116" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e112_beruf" HPOS="1146" VPOS="2338" WIDTH="106" HEIGHT="46">
+          <String ID="s_e112_beruf" CONTENT="Wwe." HPOS="1146" VPOS="2338" WIDTH="106" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e112_adresse" HPOS="1266" VPOS="2337" WIDTH="191" HEIGHT="48">
+          <String ID="s_e112_adresse" CONTENT="Schulstr. 5." HPOS="1266" VPOS="2337" WIDTH="191" HEIGHT="48" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_113" TAGREFS="ORT_h_e96c38c002 CERTAINTY_HOUSE_LEVEL" HPOS="1014" VPOS="2369" WIDTH="475" HEIGHT="48">
+        <TextLine ID="e113_ort" HPOS="1014" VPOS="2369" WIDTH="1" HEIGHT="47">
+          <String ID="s_e113_ort" CONTENT="Stadt Blomberg" HPOS="1014" VPOS="2369" WIDTH="1" HEIGHT="47" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e113_nachname" HPOS="1014" VPOS="2369" WIDTH="1" HEIGHT="47">
+          <String ID="s_e113_nachname" CONTENT="Hagedorn" HPOS="1014" VPOS="2369" WIDTH="1" HEIGHT="47" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e113_vorname" HPOS="1014" VPOS="2374" WIDTH="113" HEIGHT="43">
+          <String ID="s_e113_vorname" CONTENT="Marie" HPOS="1014" VPOS="2374" WIDTH="113" HEIGHT="43" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e113_beruf" HPOS="1140" VPOS="2370" WIDTH="103" HEIGHT="46">
+          <String ID="s_e113_beruf" CONTENT="Wwe." HPOS="1140" VPOS="2370" WIDTH="103" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e113_adresse" HPOS="1259" VPOS="2369" WIDTH="230" HEIGHT="47">
+          <String ID="s_e113_adresse" CONTENT="Gartenstr. 47." HPOS="1259" VPOS="2369" WIDTH="230" HEIGHT="47" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_114" HPOS="1012" VPOS="2406" WIDTH="635" HEIGHT="49">
+        <TextLine ID="e114_ort" HPOS="1012" VPOS="2406" WIDTH="1" HEIGHT="46">
+          <String ID="s_e114_ort" CONTENT="Stadt Blomberg" HPOS="1012" VPOS="2406" WIDTH="1" HEIGHT="46" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e114_nachname" HPOS="1012" VPOS="2406" WIDTH="1" HEIGHT="46">
+          <String ID="s_e114_nachname" CONTENT="Hagedorn" HPOS="1012" VPOS="2406" WIDTH="1" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e114_vorname" HPOS="1012" VPOS="2409" WIDTH="147" HEIGHT="46">
+          <String ID="s_e114_vorname" CONTENT="Wilhelm" HPOS="1012" VPOS="2409" WIDTH="147" HEIGHT="46" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e114_beruf" HPOS="1172" VPOS="2407" WIDTH="182" HEIGHT="46">
+          <String ID="s_e114_beruf" CONTENT="Fuhrmann" HPOS="1172" VPOS="2407" WIDTH="182" HEIGHT="46" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e114_adresse" HPOS="1368" VPOS="2406" WIDTH="279" HEIGHT="44">
+          <String ID="s_e114_adresse" CONTENT="An d. gr. Mauer32" HPOS="1368" VPOS="2406" WIDTH="279" HEIGHT="44" WC="0.80" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_115" TAGREFS="ORT_h_f9121c03e4 CERTAINTY_HOUSE_LEVEL" HPOS="1014" VPOS="2442" WIDTH="592" HEIGHT="54">
+        <TextLine ID="e115_ort" HPOS="1014" VPOS="2442" WIDTH="1" HEIGHT="50">
+          <String ID="s_e115_ort" CONTENT="Stadt Blomberg" HPOS="1014" VPOS="2442" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e115_nachname" HPOS="1014" VPOS="2442" WIDTH="1" HEIGHT="50">
+          <String ID="s_e115_nachname" CONTENT="Hagedorn" HPOS="1014" VPOS="2442" WIDTH="1" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e115_vorname" HPOS="1014" VPOS="2446" WIDTH="150" HEIGHT="50">
+          <String ID="s_e115_vorname" CONTENT="Wilhelm" HPOS="1014" VPOS="2446" WIDTH="150" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e115_beruf" HPOS="1180" VPOS="2442" WIDTH="205" HEIGHT="49">
+          <String ID="s_e115_beruf" CONTENT="Wollspinner" HPOS="1180" VPOS="2442" WIDTH="205" HEIGHT="49" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e115_adresse" HPOS="1400" VPOS="2442" WIDTH="206" HEIGHT="50">
+          <String ID="s_e115_adresse" CONTENT="Gartenstr. 1." HPOS="1400" VPOS="2442" WIDTH="206" HEIGHT="50" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_116" HPOS="955" VPOS="2472" WIDTH="691" HEIGHT="56">
+        <TextLine ID="e116_ort" HPOS="955" VPOS="2472" WIDTH="1" HEIGHT="52">
+          <String ID="s_e116_ort" CONTENT="Stadt Blomberg" HPOS="955" VPOS="2472" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e116_nachname" HPOS="955" VPOS="2482" WIDTH="180" HEIGHT="46">
+          <String ID="s_e116_nachname" CONTENT="Hagemann" HPOS="955" VPOS="2482" WIDTH="180" HEIGHT="46" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e116_vorname" HPOS="1148" VPOS="2479" WIDTH="89" HEIGHT="47">
+          <String ID="s_e116_vorname" CONTENT="Aug." HPOS="1148" VPOS="2479" WIDTH="89" HEIGHT="47" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e116_beruf" HPOS="1250" VPOS="2478" WIDTH="138" HEIGHT="47">
+          <String ID="s_e116_beruf" CONTENT="Maurer" HPOS="1250" VPOS="2478" WIDTH="138" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e116_adresse" HPOS="1402" VPOS="2472" WIDTH="244" HEIGHT="52">
+          <String ID="s_e116_adresse" CONTENT="A. d.gr.Mauer19" HPOS="1402" VPOS="2472" WIDTH="244" HEIGHT="52" WC="0.40" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_117" TAGREFS="ORT_h_127a6a9672 CERTAINTY_HOUSE_LEVEL" HPOS="1016" VPOS="2513" WIDTH="527" HEIGHT="47">
+        <TextLine ID="e117_ort" HPOS="1016" VPOS="2513" WIDTH="1" HEIGHT="45">
+          <String ID="s_e117_ort" CONTENT="Stadt Blomberg" HPOS="1016" VPOS="2513" WIDTH="1" HEIGHT="45" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e117_nachname" HPOS="1016" VPOS="2513" WIDTH="1" HEIGHT="45">
+          <String ID="s_e117_nachname" CONTENT="Hagemann" HPOS="1016" VPOS="2513" WIDTH="1" HEIGHT="45" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e117_vorname" HPOS="1016" VPOS="2516" WIDTH="66" HEIGHT="44">
+          <String ID="s_e117_vorname" CONTENT="Fr." HPOS="1016" VPOS="2516" WIDTH="66" HEIGHT="44" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e117_beruf" HPOS="1094" VPOS="2515" WIDTH="147" HEIGHT="44">
+          <String ID="s_e117_beruf" CONTENT="Arbeiter" HPOS="1094" VPOS="2515" WIDTH="147" HEIGHT="44" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e117_adresse" HPOS="1253" VPOS="2513" WIDTH="290" HEIGHT="45">
+          <String ID="s_e117_adresse" CONTENT="Petersilienstr. 24." HPOS="1253" VPOS="2513" WIDTH="290" HEIGHT="45" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_118" TAGREFS="ORT_h_febd88a602 CERTAINTY_HOUSE_LEVEL" HPOS="1016" VPOS="2546" WIDTH="539" HEIGHT="56">
+        <TextLine ID="e118_ort" HPOS="1016" VPOS="2546" WIDTH="1" HEIGHT="52">
+          <String ID="s_e118_ort" CONTENT="Stadt Blomberg" HPOS="1016" VPOS="2546" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e118_nachname" HPOS="1016" VPOS="2546" WIDTH="1" HEIGHT="52">
+          <String ID="s_e118_nachname" CONTENT="Hagemann" HPOS="1016" VPOS="2546" WIDTH="1" HEIGHT="52" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e118_vorname" HPOS="1016" VPOS="2550" WIDTH="142" HEIGHT="52">
+          <String ID="s_e118_vorname" CONTENT="Theodor" HPOS="1016" VPOS="2550" WIDTH="142" HEIGHT="52" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e118_beruf" HPOS="1172" VPOS="2550" WIDTH="146" HEIGHT="50">
+          <String ID="s_e118_beruf" CONTENT="Rentner" HPOS="1172" VPOS="2550" WIDTH="146" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e118_adresse" HPOS="1328" VPOS="2546" WIDTH="227" HEIGHT="51">
+          <String ID="s_e118_adresse" CONTENT="Pideritplatz 4." HPOS="1328" VPOS="2546" WIDTH="227" HEIGHT="51" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_119" HPOS="954" VPOS="2582" WIDTH="587" HEIGHT="58">
+        <TextLine ID="e119_ort" HPOS="954" VPOS="2582" WIDTH="1" HEIGHT="53">
+          <String ID="s_e119_ort" CONTENT="Stadt Blomberg" HPOS="954" VPOS="2582" WIDTH="1" HEIGHT="53" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e119_nachname" HPOS="954" VPOS="2590" WIDTH="106" HEIGHT="50">
+          <String ID="s_e119_nachname" CONTENT="Hahn" HPOS="954" VPOS="2590" WIDTH="106" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e119_vorname" HPOS="1072" VPOS="2588" WIDTH="88" HEIGHT="50">
+          <String ID="s_e119_vorname" CONTENT="Fritz" HPOS="1072" VPOS="2588" WIDTH="88" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e119_adresse" HPOS="1176" VPOS="2582" WIDTH="365" HEIGHT="53">
+          <String ID="s_e119_adresse" CONTENT="Ziegler Am Brink 16." HPOS="1176" VPOS="2582" WIDTH="365" HEIGHT="53" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_120" HPOS="961" VPOS="2614" WIDTH="690" HEIGHT="56">
+        <TextLine ID="e120_ort" HPOS="961" VPOS="2614" WIDTH="1" HEIGHT="50">
+          <String ID="s_e120_ort" CONTENT="Stadt Blomberg" HPOS="961" VPOS="2614" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e120_nachname" HPOS="961" VPOS="2621" WIDTH="251" HEIGHT="49">
+          <String ID="s_e120_nachname" CONTENT="Hammerschmidt" HPOS="961" VPOS="2621" WIDTH="251" HEIGHT="49" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e120_vorname" HPOS="1218" VPOS="2620" WIDTH="73" HEIGHT="47">
+          <String ID="s_e120_vorname" CONTENT="Joh." HPOS="1218" VPOS="2620" WIDTH="73" HEIGHT="47" WC="0.90" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e120_beruf" HPOS="1297" VPOS="2616" WIDTH="189" HEIGHT="50">
+          <String ID="s_e120_beruf" CONTENT="Kupferschm." HPOS="1297" VPOS="2616" WIDTH="189" HEIGHT="50" WC="0.90" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e120_adresse" HPOS="1496" VPOS="2614" WIDTH="155" HEIGHT="50">
+          <String ID="s_e120_adresse" CONTENT="Neuethst50" HPOS="1496" VPOS="2614" WIDTH="155" HEIGHT="50" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_121" HPOS="958" VPOS="2659" WIDTH="442" HEIGHT="46">
+        <TextLine ID="e121_ort" HPOS="958" VPOS="2659" WIDTH="1" HEIGHT="42">
+          <String ID="s_e121_ort" CONTENT="Stadt Blomberg" HPOS="958" VPOS="2659" WIDTH="1" HEIGHT="42" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e121_nachname" HPOS="958" VPOS="2663" WIDTH="111" HEIGHT="42">
+          <String ID="s_e121_nachname" CONTENT="Hanke" HPOS="958" VPOS="2663" WIDTH="111" HEIGHT="42" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e121_vorname" HPOS="1081" VPOS="2662" WIDTH="126" HEIGHT="42">
+          <String ID="s_e121_vorname" CONTENT="Friedr." HPOS="1081" VPOS="2662" WIDTH="126" HEIGHT="42" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e121_beruf" HPOS="1219" VPOS="2659" WIDTH="181" HEIGHT="42">
+          <String ID="s_e121_beruf" CONTENT="Buchhalter" HPOS="1219" VPOS="2659" WIDTH="181" HEIGHT="42" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_122" TAGREFS="ORT_s_e37b3293d9 CERTAINTY_STREET_LEVEL" HPOS="956" VPOS="2689" WIDTH="694" HEIGHT="55">
+        <TextLine ID="e122_ort" HPOS="956" VPOS="2689" WIDTH="1" HEIGHT="49">
+          <String ID="s_e122_ort" CONTENT="Stadt Blomberg" HPOS="956" VPOS="2689" WIDTH="1" HEIGHT="49" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e122_nachname" HPOS="956" VPOS="2698" WIDTH="103" HEIGHT="46">
+          <String ID="s_e122_nachname" CONTENT="Hardt" HPOS="956" VPOS="2698" WIDTH="103" HEIGHT="46" WC="0.90" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e122_vorname" HPOS="1073" VPOS="2696" WIDTH="109" HEIGHT="47">
+          <String ID="s_e122_vorname" CONTENT="Detlev" HPOS="1073" VPOS="2696" WIDTH="109" HEIGHT="47" WC="0.90" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e122_beruf" HPOS="1196" VPOS="2694" WIDTH="136" HEIGHT="47">
+          <String ID="s_e122_beruf" CONTENT="Böttcher" HPOS="1196" VPOS="2694" WIDTH="136" HEIGHT="47" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e122_adresse" HPOS="1345" VPOS="2689" WIDTH="305" HEIGHT="49">
+          <String ID="s_e122_adresse" CONTENT="Langer Steinweg 39" HPOS="1345" VPOS="2689" WIDTH="305" HEIGHT="49" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_123" HPOS="956" VPOS="2722" WIDTH="695" HEIGHT="58">
+        <TextLine ID="e123_ort" HPOS="956" VPOS="2722" WIDTH="1" HEIGHT="52">
+          <String ID="s_e123_ort" CONTENT="Stadt Blomberg" HPOS="956" VPOS="2722" WIDTH="1" HEIGHT="52" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e123_nachname" HPOS="956" VPOS="2730" WIDTH="189" HEIGHT="50">
+          <String ID="s_e123_nachname" CONTENT="Hausmann" HPOS="956" VPOS="2730" WIDTH="189" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e123_vorname" HPOS="1157" VPOS="2729" WIDTH="97" HEIGHT="49">
+          <String ID="s_e123_vorname" CONTENT="Adolf" HPOS="1157" VPOS="2729" WIDTH="97" HEIGHT="49" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e123_beruf" HPOS="1267" VPOS="2726" WIDTH="141" HEIGHT="50">
+          <String ID="s_e123_beruf" CONTENT="Arbeiter" HPOS="1267" VPOS="2726" WIDTH="141" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e123_adresse" HPOS="1424" VPOS="2722" WIDTH="227" HEIGHT="52">
+          <String ID="s_e123_adresse" CONTENT="Neuethorstr. 84" HPOS="1424" VPOS="2722" WIDTH="227" HEIGHT="52" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_124" HPOS="1016" VPOS="2763" WIDTH="577" HEIGHT="52">
+        <TextLine ID="e124_ort" HPOS="1016" VPOS="2763" WIDTH="1" HEIGHT="50">
+          <String ID="s_e124_ort" CONTENT="Stadt Blomberg" HPOS="1016" VPOS="2763" WIDTH="1" HEIGHT="50" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e124_nachname" HPOS="1016" VPOS="2763" WIDTH="1" HEIGHT="50">
+          <String ID="s_e124_nachname" CONTENT="Hausmann" HPOS="1016" VPOS="2763" WIDTH="1" HEIGHT="50" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e124_vorname" HPOS="1016" VPOS="2765" WIDTH="123" HEIGHT="50">
+          <String ID="s_e124_vorname" CONTENT="August" HPOS="1016" VPOS="2765" WIDTH="123" HEIGHT="50" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e124_beruf" HPOS="1152" VPOS="2764" WIDTH="182" HEIGHT="50">
+          <String ID="s_e124_beruf" CONTENT="Kaufmann" HPOS="1152" VPOS="2764" WIDTH="182" HEIGHT="50" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e124_adresse" HPOS="1348" VPOS="2763" WIDTH="245" HEIGHT="46">
+          <String ID="s_e124_adresse" CONTENT="Am Heuthor 2." HPOS="1348" VPOS="2763" WIDTH="245" HEIGHT="46" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      <TextBlock ID="eintrag_125" TAGREFS="ORT_h_df26e1f438 CERTAINTY_HOUSE_LEVEL" HPOS="1016" VPOS="2798" WIDTH="615" HEIGHT="56">
+        <TextLine ID="e125_ort" HPOS="1016" VPOS="2798" WIDTH="1" HEIGHT="55">
+          <String ID="s_e125_ort" CONTENT="Stadt Blomberg" HPOS="1016" VPOS="2798" WIDTH="1" HEIGHT="55" WC="0.90" TAGREFS="SP_ort" SUBS_TYPE="dito"/>
+        </TextLine>
+        <TextLine ID="e125_nachname" HPOS="1016" VPOS="2798" WIDTH="1" HEIGHT="55">
+          <String ID="s_e125_nachname" CONTENT="Hausmann" HPOS="1016" VPOS="2798" WIDTH="1" HEIGHT="55" WC="0.95" TAGREFS="SP_nachname"/>
+        </TextLine>
+        <TextLine ID="e125_vorname" HPOS="1016" VPOS="2801" WIDTH="177" HEIGHT="53">
+          <String ID="s_e125_vorname" CONTENT="Bernhard" HPOS="1016" VPOS="2801" WIDTH="177" HEIGHT="53" WC="0.95" TAGREFS="SP_vorname"/>
+        </TextLine>
+        <TextLine ID="e125_beruf" HPOS="1208" VPOS="2798" WIDTH="173" HEIGHT="55">
+          <String ID="s_e125_beruf" CONTENT="Fabrikant" HPOS="1208" VPOS="2798" WIDTH="173" HEIGHT="55" WC="0.95" TAGREFS="SP_beruf"/>
+        </TextLine>
+        <TextLine ID="e125_adresse" HPOS="1400" VPOS="2798" WIDTH="231" HEIGHT="53">
+          <String ID="s_e125_adresse" CONTENT="Schiederstr. 7." HPOS="1400" VPOS="2798" WIDTH="231" HEIGHT="53" WC="0.90" TAGREFS="SP_adresse"/>
+        </TextLine>
+      </TextBlock>
+      </PrintSpace>
+    </Page>
+  </Layout>
+</alto>
