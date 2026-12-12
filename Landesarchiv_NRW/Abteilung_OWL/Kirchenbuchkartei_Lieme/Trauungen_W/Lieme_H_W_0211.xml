@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alto xmlns="http://www.loc.gov/standards/alto/ns-v4#"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v4# http://www.loc.gov/standards/alto/v4/alto-4-2.xsd">
+  <Description>
+    <MeasurementUnit>pixel</MeasurementUnit>
+    <sourceImageInformation>
+      <fileName>https://www.landesarchiv-nrw.de/data01/Abt_Ostwestfalen-Lippe/Findmittel/Kirchenbuch-Kartei/Lieme/Lieme_H_W/OWL_KB_Kartei_Lieme_H_W_0211.jpg</fileName>
+    </sourceImageInformation>
+    <Processing ID="P1">
+      <processingCategory>contentGeneration</processingCategory>
+      <processingAgency>Nils Lüpke</processingAgency>
+      <processingStepDescription>Karteikarte (Vorder- und Rückseite) als Ganzes durch ein Bildsprachmodell gelesen, Felder nach dem gedruckten Formular</processingStepDescription>
+      <processingStepSettings>KI-Engine: Claude Opus</processingStepSettings>
+      <processingSoftware>
+        <softwareCreator>Nils Lüpke</softwareCreator>
+        <softwareName>ahnenforschung.nilsluepke.de</softwareName>
+        <softwareVersion>Claude Opus</softwareVersion>
+        <applicationDescription>ahnenforschung.nilsluepke.de</applicationDescription>
+      </processingSoftware>
+    </Processing>
+  </Description>
+  <Tags>
+      <OtherTag ID="SP_bemerkungen" TYPE="column" LABEL="Verweis"/>
+      <OtherTag ID="SP_jahr" TYPE="column" LABEL="Jahrgang"/>
+  </Tags>
+  <Layout>
+    <Page ID="seite_9143" PHYSICAL_IMG_NR="9143" WIDTH="1007" HEIGHT="632" ACCURACY="100.0">
+      <PrintSpace HPOS="0" VPOS="0" WIDTH="1007" HEIGHT="632">
+        <TextBlock ID="karte" HPOS="0" VPOS="34" WIDTH="1007" HEIGHT="598">
+          <TextLine ID="z_bemerkungen" HPOS="0" VPOS="34" WIDTH="1007" HEIGHT="598">
+            <String ID="s_bemerkungen" CONTENT="Verweiskarte (grün): „Woltmann“ – „siehe Woltmann“. Weitere Karte im Rückseitenbild: Begräbniskarte (grün), Familienname „Steinmeier“, Nr. 32, gest. 7. Nov. 1842, begr. 10. Nov. 1842, Vornamen/Beruf/Eltern: „Franz Heinrich Sohn des Einl. und Ziegelers Friedrich Conrad Franz Steinmeier“, Ehegatte leer, Todesursache „Wochenkind“, Alter „1 Monat“, darunter „* 21. Okt. 1842“, Ort „Lieme“, Kirchengemeinde handschriftlich „Lieme“; diagonaler Bleistiftstrich über der Karte. Name passt nicht zur Mappe." HPOS="0" VPOS="34" WIDTH="1007" HEIGHT="598" WC="0.45" TAGREFS="SP_bemerkungen"/>
+          </TextLine>
+        </TextBlock>
+      </PrintSpace>
+    </Page>
+  </Layout>
+</alto>
