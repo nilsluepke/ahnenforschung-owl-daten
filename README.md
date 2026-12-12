@@ -15,19 +15,21 @@ Hinweis: Diese Readme-Datei wurde von mir selbst geschrieben. Große Teile der W
 Die Transkriptionen werden im ALTO-XML Format bereitgestellt. Die originalen Scans, die sich auf Servern des LAV NRW befinden, werden in jeder XML-Datei referenziert. Um Speicherplatz zu sparen, enthält dieses Repo keine Kopien der Bilder.
 Für die Ansicht der Dateien benötigen Sie eine Software, die ALTO-XML Dateien visualisieren kann.
 
+Alle Bestände lassen sich auch im Viewer unter [ahnenforschung.nilsluepke.de](https://ahnenforschung.nilsluepke.de/) durchsuchen.
+
 ## Bestände
 
 Derzeit sind folgende Bestände verfügbar:
 
 | Ordner | Signatur | Titel | Laufzeit | Aufnahmen | Digitalisate |
 |---|---|---|---|---:|---|
-| `Landesarchiv_NRW/Abteilung_OWL/L_92_Z_Nr_1447` | L 92 Z Nr. 1447 | Volkszählung der Stadt Lemgo (Bestand L 92 Z: Lippische Rentkammer – Kammer- und Amtsrechnungen) | 1776 | 21 | [METS](https://www.landesarchiv-nrw.de/digitalisate/Abt_Ostwestfalen-Lippe/L92Z/~014/01447/mets.xml) |
-| `Landesarchiv_NRW/Abteilung_OWL/Kirchenbuchkartei_Brake` | KB-Kartei Brake | Kirchenbuch-Kartei Brake | 1637–1968 | 22.536 | [Landesarchiv NRW](https://www.landesarchiv-nrw.de/digitalisate/Abt_Ostwestfalen-Lippe/Findmittel/Kirchenbuch-Kartei/Brake.html) |
-| `Landesarchiv_NRW/Abteilung_OWL/Kirchenbuchkartei_Hohenhausen` | KB-Kartei Hohenhausen | Kirchenbuch-Kartei Hohenhausen | 1678–1886 | 16.318 | [Landesarchiv NRW](https://www.landesarchiv-nrw.de/digitalisate/Abt_Ostwestfalen-Lippe/Findmittel/Kirchenbuch-Kartei/Hohenhausen.html) |
-| `Landesarchiv_NRW/Abteilung_OWL/Kirchenbuchkartei_Lemgo_St_Johann` | KB-Kartei Lemgo St. Johann | Kirchenbuch-Kartei Lemgo St. Johann | 1670–1966 | 13.141 | [Landesarchiv NRW](https://www.landesarchiv-nrw.de/digitalisate/Abt_Ostwestfalen-Lippe/Findmittel/Kirchenbuch-Kartei/Lemgo_St_Johann.html) |
-| `Landesarchiv_NRW/Abteilung_OWL/Kirchenbuchkartei_Lemgo_St_Marien` | KB-Kartei Lemgo St. Marien | Kirchenbuch-Kartei Lemgo St. Marien | 1769–1780 | 736 | [Landesarchiv NRW](https://www.landesarchiv-nrw.de/digitalisate/Abt_Ostwestfalen-Lippe/Findmittel/Kirchenbuch-Kartei/Lemgo_St_Marien.html) |
-| `Landesarchiv_NRW/Abteilung_OWL/Kirchenbuchkartei_Lemgo_St_Nicolai` | KB-Kartei Lemgo St. Nicolai | Kirchenbuch-Kartei Lemgo St. Nicolai | 1720–1879 | 5.762 | [Landesarchiv NRW](https://www.landesarchiv-nrw.de/digitalisate/Abt_Ostwestfalen-Lippe/Findmittel/Kirchenbuch-Kartei/Lemgo_St_Nicola.html) |
-| `Lippische_Landesbibliothek_Detmold/LH_107_1901` | LH 107 | Adreßbuch für das Fürstenthum Lippe | 1901 | 500 | [LLB Detmold](https://nbn-resolving.org/urn:nbn:de:hbz:51:1-4371) |
+| `Landesarchiv_NRW/Abteilung_OWL/L_92_Z_Nr_1447` | L 92 Z Nr. 1447 | [Volkszählung der Stadt Lemgo (Bestand L 92 Z: Lippische Rentkammer – Kammer- und Amtsrechnungen)](https://ahnenforschung.nilsluepke.de/bestand.php?pfad=Landesarchiv_NRW/Abteilung_OWL/L_92_Z_Nr_1447) | 1776 | 21 | [METS](https://www.landesarchiv-nrw.de/digitalisate/Abt_Ostwestfalen-Lippe/L92Z/~014/01447/mets.xml) |
+| `Landesarchiv_NRW/Abteilung_OWL/Kirchenbuchkartei_Brake` | KB-Kartei Brake | [Kirchenbuch-Kartei Brake](https://ahnenforschung.nilsluepke.de/bestand.php?pfad=Landesarchiv_NRW/Abteilung_OWL/Kirchenbuchkartei_Brake) | 1637–1968 | 22.536 | [Landesarchiv NRW](https://www.landesarchiv-nrw.de/digitalisate/Abt_Ostwestfalen-Lippe/Findmittel/Kirchenbuch-Kartei/Brake.html) |
+| `Landesarchiv_NRW/Abteilung_OWL/Kirchenbuchkartei_Hohenhausen` | KB-Kartei Hohenhausen | [Kirchenbuch-Kartei Hohenhausen](https://ahnenforschung.nilsluepke.de/bestand.php?pfad=Landesarchiv_NRW/Abteilung_OWL/Kirchenbuchkartei_Hohenhausen) | 1678–1886 | 16.318 | [Landesarchiv NRW](https://www.landesarchiv-nrw.de/digitalisate/Abt_Ostwestfalen-Lippe/Findmittel/Kirchenbuch-Kartei/Hohenhausen.html) |
+| `Landesarchiv_NRW/Abteilung_OWL/Kirchenbuchkartei_Lemgo_St_Johann` | KB-Kartei Lemgo St. Johann | [Kirchenbuch-Kartei Lemgo St. Johann](https://ahnenforschung.nilsluepke.de/bestand.php?pfad=Landesarchiv_NRW/Abteilung_OWL/Kirchenbuchkartei_Lemgo_St_Johann) | 1670–1966 | 13.141 | [Landesarchiv NRW](https://www.landesarchiv-nrw.de/digitalisate/Abt_Ostwestfalen-Lippe/Findmittel/Kirchenbuch-Kartei/Lemgo_St_Johann.html) |
+| `Landesarchiv_NRW/Abteilung_OWL/Kirchenbuchkartei_Lemgo_St_Marien` | KB-Kartei Lemgo St. Marien | [Kirchenbuch-Kartei Lemgo St. Marien](https://ahnenforschung.nilsluepke.de/bestand.php?pfad=Landesarchiv_NRW/Abteilung_OWL/Kirchenbuchkartei_Lemgo_St_Marien) | 1769–1780 | 736 | [Landesarchiv NRW](https://www.landesarchiv-nrw.de/digitalisate/Abt_Ostwestfalen-Lippe/Findmittel/Kirchenbuch-Kartei/Lemgo_St_Marien.html) |
+| `Landesarchiv_NRW/Abteilung_OWL/Kirchenbuchkartei_Lemgo_St_Nicolai` | KB-Kartei Lemgo St. Nicolai | [Kirchenbuch-Kartei Lemgo St. Nicolai](https://ahnenforschung.nilsluepke.de/bestand.php?pfad=Landesarchiv_NRW/Abteilung_OWL/Kirchenbuchkartei_Lemgo_St_Nicolai) | 1720–1879 | 5.762 | [Landesarchiv NRW](https://www.landesarchiv-nrw.de/digitalisate/Abt_Ostwestfalen-Lippe/Findmittel/Kirchenbuch-Kartei/Lemgo_St_Nicola.html) |
+| `Lippische_Landesbibliothek_Detmold/LH_107_1901` | LH 107 | [Adreßbuch für das Fürstenthum Lippe](https://ahnenforschung.nilsluepke.de/bestand.php?pfad=Lippische_Landesbibliothek_Detmold/LH_107_1901) | 1901 | 500 | [LLB Detmold](https://nbn-resolving.org/urn:nbn:de:hbz:51:1-4371) |
 
 
 ## Lizenz
