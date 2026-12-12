@@ -1,0 +1,759 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alto xmlns="http://www.loc.gov/standards/alto/ns-v4#"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v4# http://www.loc.gov/standards/alto/v4/alto-4-2.xsd">
+  <Description>
+    <MeasurementUnit>pixel</MeasurementUnit>
+    <sourceImageInformation>
+      <fileName>https://www.landesarchiv-nrw.de/data01/Abt_Ostwestfalen-Lippe/L92Z/~014/01447/LAV_OWL_L92Z_01447_0119.jpg</fileName>
+    </sourceImageInformation>
+    <Processing ID="P1">
+      <processingCategory>contentGeneration</processingCategory>
+      <processingAgency>Nils Lüpke</processingAgency>
+      <processingStepDescription>Doppelseite auf das Papier beschnitten, Spaltenraster über den gemessenen Vordruck angepaßt, Zeilen als Schriftbänder erkannt, Zellen durch ein Bildsprachmodell in Kacheln gelesen und gegen die Zeilen- und Spaltensummen der Vorlage geprüft</processingStepDescription>
+      <processingStepSettings>KI-Engine: Claude Opus 5</processingStepSettings>
+      <processingSoftware>
+        <softwareCreator>Nils Lüpke</softwareCreator>
+        <softwareName>ahnenforschung-owl.nilsluepke.de</softwareName>
+        <softwareVersion>Claude Opus 5</softwareVersion>
+        <applicationDescription>ahnenforschung-owl.nilsluepke.de</applicationDescription>
+      </processingSoftware>
+    </Processing>
+  </Description>
+  <Tags>
+    <OtherTag ID="SP_nr" TYPE="column" LABEL="1. Num."/>
+    <OtherTag ID="SP_name" TYPE="column" LABEL="2. Namen der Einwohner"/>
+    <OtherTag ID="SP_maenner" TYPE="column" LABEL="3. Männer"/>
+    <OtherTag ID="SP_frauen" TYPE="column" LABEL="4. Frauen"/>
+    <OtherTag ID="SP_soehne_ueber14" TYPE="column" LABEL="5. Söhne über 14 Jahr"/>
+    <OtherTag ID="SP_soehne_unter14" TYPE="column" LABEL="6. Söhne unter 14 Jahr"/>
+    <OtherTag ID="SP_toechter" TYPE="column" LABEL="7. Töchter"/>
+    <OtherTag ID="SP_verwandte_m_ueber14" TYPE="column" LABEL="8. Bei sich habende Verwandte: Geschlechts männlich über 14"/>
+    <OtherTag ID="SP_verwandte_m_unter14" TYPE="column" LABEL="9. Bei sich habende Verwandte: Geschlechts männlich unter 14 Jahr"/>
+    <OtherTag ID="SP_verwandte_w" TYPE="column" LABEL="10. Bei sich habende Verwandte: Geschlechts weiblich"/>
+    <OtherTag ID="SP_eingeheuerte_m_ueber14" TYPE="column" LABEL="11. Eingeheuerte: Geschlechts männlich über 14"/>
+    <OtherTag ID="SP_eingeheuerte_m_unter14" TYPE="column" LABEL="12. Eingeheuerte: Geschlechts männlich unter 14 Jahr"/>
+    <OtherTag ID="SP_eingeheuerte_w" TYPE="column" LABEL="13. Eingeheuerte: Geschlechts weiblich"/>
+    <OtherTag ID="SP_ladendiener" TYPE="column" LABEL="14. Ladendiener, Schreiber"/>
+    <OtherTag ID="SP_laquaien" TYPE="column" LABEL="15. Laquaien, Kutscher, Vorreuter, Knechte"/>
+    <OtherTag ID="SP_gesellen" TYPE="column" LABEL="16. Gesellen"/>
+    <OtherTag ID="SP_lehrjungen_ueber14" TYPE="column" LABEL="17. Lehr- und Dienstjungen über 14 Jahr"/>
+    <OtherTag ID="SP_lehrjungen_unter14" TYPE="column" LABEL="18. Lehr- und Dienstjungen unter 14 Jahr"/>
+    <OtherTag ID="SP_franzoesinnen" TYPE="column" LABEL="19. Französinnen und Haushälterinnen"/>
+    <OtherTag ID="SP_koechinnen" TYPE="column" LABEL="20. Köchinnen, Ammen und Mägde"/>
+    <OtherTag ID="SP_summe_personen" TYPE="column" LABEL="21. Summe aller Personen"/>
+    <OtherTag ID="SP_auslaender" TYPE="column" LABEL="22. darunter sind Ausländer"/>
+    <OtherTag ID="SP_gewerbe" TYPE="column" LABEL="23. Art der Handthierung und des Gewerbes"/>
+    <OtherTag ID="SP_pferde" TYPE="column" LABEL="24. Halten an Vieh: Pferde"/>
+    <OtherTag ID="SP_ochsen_kuehe" TYPE="column" LABEL="25. Halten an Vieh: Ochsen und Kühe"/>
+    <OtherTag ID="SP_rinder_zuchtkaelber" TYPE="column" LABEL="26. Halten an Vieh: Rinder und Zuchtkälber"/>
+    <OtherTag ID="SP_schaafe" TYPE="column" LABEL="27. Halten an Vieh: Schaafe"/>
+    <OtherTag ID="SP_ziegen" TYPE="column" LABEL="28. Halten an Vieh: Ziegen"/>
+    <OtherTag ID="SP_schweine" TYPE="column" LABEL="29. Halten an Vieh: Schweine"/>
+    <OtherTag ID="SP_anmerkung" TYPE="column" LABEL="30. Anmerkungen"/>
+  </Tags>
+  <Layout>
+    <Page ID="seite_119" PHYSICAL_IMG_NR="119" WIDTH="3262" HEIGHT="2495">
+      <PrintSpace HPOS="151" VPOS="187" WIDTH="2972" HEIGHT="2120">
+        <TextBlock ID="zeile_00" HPOS="466" VPOS="510" WIDTH="2521" HEIGHT="104">
+          <TextLine ID="zeile_00_nr" HPOS="466" VPOS="510" WIDTH="130" HEIGHT="99">
+            <String ID="s_zeile_00_nr" CONTENT="17" HPOS="466" VPOS="510" WIDTH="130" HEIGHT="99" WC="0.90" TAGREFS="SP_nr"/>
+          </TextLine>
+          <TextLine ID="zeile_00_name" HPOS="596" VPOS="510" WIDTH="442" HEIGHT="99">
+            <String ID="s_zeile_00_name" CONTENT="J. H. [?]" HPOS="596" VPOS="510" WIDTH="442" HEIGHT="99" WC="0.45" TAGREFS="SP_name"/>
+          </TextLine>
+          <TextLine ID="zeile_00_maenner" HPOS="1038" VPOS="510" WIDTH="48" HEIGHT="99">
+            <String ID="s_zeile_00_maenner" CONTENT="1" HPOS="1038" VPOS="510" WIDTH="48" HEIGHT="99" WC="0.90" TAGREFS="SP_maenner"/>
+          </TextLine>
+          <TextLine ID="zeile_00_frauen" HPOS="1086" VPOS="510" WIDTH="47" HEIGHT="99">
+            <String ID="s_zeile_00_frauen" CONTENT="1" HPOS="1086" VPOS="510" WIDTH="47" HEIGHT="99" WC="0.90" TAGREFS="SP_frauen"/>
+          </TextLine>
+          <TextLine ID="zeile_00_soehne_unter14" HPOS="1178" VPOS="510" WIDTH="46" HEIGHT="99">
+            <String ID="s_zeile_00_soehne_unter14" CONTENT="2" HPOS="1178" VPOS="510" WIDTH="46" HEIGHT="99" WC="0.90" TAGREFS="SP_soehne_unter14"/>
+          </TextLine>
+          <TextLine ID="zeile_00_toechter" HPOS="1224" VPOS="510" WIDTH="52" HEIGHT="99">
+            <String ID="s_zeile_00_toechter" CONTENT="1" HPOS="1224" VPOS="510" WIDTH="52" HEIGHT="99" WC="0.90" TAGREFS="SP_toechter"/>
+          </TextLine>
+          <TextLine ID="zeile_00_eingeheuerte_m_ueber14" HPOS="1415" VPOS="510" WIDTH="45" HEIGHT="99">
+            <String ID="s_zeile_00_eingeheuerte_m_ueber14" CONTENT="2" HPOS="1415" VPOS="510" WIDTH="45" HEIGHT="99" WC="0.90" TAGREFS="SP_eingeheuerte_m_ueber14"/>
+          </TextLine>
+          <TextLine ID="zeile_00_summe_personen" HPOS="1867" VPOS="515" WIDTH="86" HEIGHT="99">
+            <String ID="s_zeile_00_summe_personen" CONTENT="7" HPOS="1867" VPOS="515" WIDTH="86" HEIGHT="99" WC="0.90" TAGREFS="SP_summe_personen"/>
+          </TextLine>
+          <TextLine ID="zeile_00_auslaender" HPOS="1953" VPOS="515" WIDTH="44" HEIGHT="99">
+            <String ID="s_zeile_00_auslaender" CONTENT="2" HPOS="1953" VPOS="515" WIDTH="44" HEIGHT="99" WC="0.90" TAGREFS="SP_auslaender"/>
+          </TextLine>
+          <TextLine ID="zeile_00_gewerbe" HPOS="1997" VPOS="515" WIDTH="246" HEIGHT="99">
+            <String ID="s_zeile_00_gewerbe" CONTENT="Becker" HPOS="1997" VPOS="515" WIDTH="246" HEIGHT="99" WC="0.90" TAGREFS="SP_gewerbe"/>
+          </TextLine>
+          <TextLine ID="zeile_00_ochsen_kuehe" HPOS="2292" VPOS="515" WIDTH="48" HEIGHT="99">
+            <String ID="s_zeile_00_ochsen_kuehe" CONTENT="1" HPOS="2292" VPOS="515" WIDTH="48" HEIGHT="99" WC="0.90" TAGREFS="SP_ochsen_kuehe"/>
+          </TextLine>
+          <TextLine ID="zeile_00_ziegen" HPOS="2430" VPOS="515" WIDTH="46" HEIGHT="99">
+            <String ID="s_zeile_00_ziegen" CONTENT="1" HPOS="2430" VPOS="515" WIDTH="46" HEIGHT="99" WC="0.90" TAGREFS="SP_ziegen"/>
+          </TextLine>
+          <TextLine ID="zeile_00_anmerkung" HPOS="2519" VPOS="515" WIDTH="468" HEIGHT="99">
+            <String ID="s_zeile_00_anmerkung" CONTENT="Die 2. Auswärtigen sind Studenten." HPOS="2519" VPOS="515" WIDTH="468" HEIGHT="99" WC="0.90" TAGREFS="SP_anmerkung"/>
+          </TextLine>
+        </TextBlock>
+        <TextBlock ID="zeile_01" HPOS="466" VPOS="609" WIDTH="2010" HEIGHT="81">
+          <TextLine ID="zeile_01_nr" HPOS="466" VPOS="609" WIDTH="130" HEIGHT="77">
+            <String ID="s_zeile_01_nr" CONTENT="18" HPOS="466" VPOS="609" WIDTH="130" HEIGHT="77" WC="0.90" TAGREFS="SP_nr"/>
+          </TextLine>
+          <TextLine ID="zeile_01_name" HPOS="596" VPOS="609" WIDTH="442" HEIGHT="77">
+            <String ID="s_zeile_01_name" CONTENT="H. von Donop zu alten Donop" HPOS="596" VPOS="609" WIDTH="442" HEIGHT="77" WC="0.90" TAGREFS="SP_name"/>
+          </TextLine>
+          <TextLine ID="zeile_01_maenner" HPOS="1038" VPOS="609" WIDTH="48" HEIGHT="77">
+            <String ID="s_zeile_01_maenner" CONTENT="1" HPOS="1038" VPOS="609" WIDTH="48" HEIGHT="77" WC="0.90" TAGREFS="SP_maenner"/>
+          </TextLine>
+          <TextLine ID="zeile_01_laquaien" HPOS="1603" VPOS="609" WIDTH="44" HEIGHT="77">
+            <String ID="s_zeile_01_laquaien" CONTENT="1" HPOS="1603" VPOS="609" WIDTH="44" HEIGHT="77" WC="0.90" TAGREFS="SP_laquaien"/>
+          </TextLine>
+          <TextLine ID="zeile_01_koechinnen" HPOS="1813" VPOS="614" WIDTH="54" HEIGHT="76">
+            <String ID="s_zeile_01_koechinnen" CONTENT="1" HPOS="1813" VPOS="614" WIDTH="54" HEIGHT="76" WC="0.90" TAGREFS="SP_koechinnen"/>
+          </TextLine>
+          <TextLine ID="zeile_01_summe_personen" HPOS="1867" VPOS="614" WIDTH="86" HEIGHT="76">
+            <String ID="s_zeile_01_summe_personen" CONTENT="3" HPOS="1867" VPOS="614" WIDTH="86" HEIGHT="76" WC="0.90" TAGREFS="SP_summe_personen"/>
+          </TextLine>
+          <TextLine ID="zeile_01_pferde" HPOS="2243" VPOS="614" WIDTH="49" HEIGHT="76">
+            <String ID="s_zeile_01_pferde" CONTENT="2" HPOS="2243" VPOS="614" WIDTH="49" HEIGHT="76" WC="0.90" TAGREFS="SP_pferde"/>
+          </TextLine>
+          <TextLine ID="zeile_01_ziegen" HPOS="2430" VPOS="614" WIDTH="46" HEIGHT="76">
+            <String ID="s_zeile_01_ziegen" CONTENT="1" HPOS="2430" VPOS="614" WIDTH="46" HEIGHT="76" WC="0.90" TAGREFS="SP_ziegen"/>
+          </TextLine>
+        </TextBlock>
+        <TextBlock ID="zeile_02" HPOS="466" VPOS="686" WIDTH="2521" HEIGHT="83">
+          <TextLine ID="zeile_02_nr" HPOS="466" VPOS="686" WIDTH="130" HEIGHT="79">
+            <String ID="s_zeile_02_nr" CONTENT="19" HPOS="466" VPOS="686" WIDTH="130" HEIGHT="79" WC="0.90" TAGREFS="SP_nr"/>
+          </TextLine>
+          <TextLine ID="zeile_02_name" HPOS="596" VPOS="686" WIDTH="442" HEIGHT="79">
+            <String ID="s_zeile_02_name" CONTENT="J. D. Grote[?]" HPOS="596" VPOS="686" WIDTH="442" HEIGHT="79" WC="0.45" TAGREFS="SP_name"/>
+          </TextLine>
+          <TextLine ID="zeile_02_maenner" HPOS="1038" VPOS="686" WIDTH="48" HEIGHT="79">
+            <String ID="s_zeile_02_maenner" CONTENT="1" HPOS="1038" VPOS="686" WIDTH="48" HEIGHT="79" WC="0.90" TAGREFS="SP_maenner"/>
+          </TextLine>
+          <TextLine ID="zeile_02_frauen" HPOS="1086" VPOS="686" WIDTH="47" HEIGHT="79">
+            <String ID="s_zeile_02_frauen" CONTENT="1" HPOS="1086" VPOS="686" WIDTH="47" HEIGHT="79" WC="0.90" TAGREFS="SP_frauen"/>
+          </TextLine>
+          <TextLine ID="zeile_02_toechter" HPOS="1224" VPOS="686" WIDTH="52" HEIGHT="79">
+            <String ID="s_zeile_02_toechter" CONTENT="3" HPOS="1224" VPOS="686" WIDTH="52" HEIGHT="79" WC="0.90" TAGREFS="SP_toechter"/>
+          </TextLine>
+          <TextLine ID="zeile_02_eingeheuerte_m_ueber14" HPOS="1415" VPOS="686" WIDTH="45" HEIGHT="79">
+            <String ID="s_zeile_02_eingeheuerte_m_ueber14" CONTENT="1" HPOS="1415" VPOS="686" WIDTH="45" HEIGHT="79" WC="0.90" TAGREFS="SP_eingeheuerte_m_ueber14"/>
+          </TextLine>
+          <TextLine ID="zeile_02_summe_personen" HPOS="1867" VPOS="690" WIDTH="86" HEIGHT="79">
+            <String ID="s_zeile_02_summe_personen" CONTENT="6" HPOS="1867" VPOS="690" WIDTH="86" HEIGHT="79" WC="0.90" TAGREFS="SP_summe_personen"/>
+          </TextLine>
+          <TextLine ID="zeile_02_auslaender" HPOS="1953" VPOS="690" WIDTH="44" HEIGHT="79">
+            <String ID="s_zeile_02_auslaender" CONTENT="1" HPOS="1953" VPOS="690" WIDTH="44" HEIGHT="79" WC="0.90" TAGREFS="SP_auslaender"/>
+          </TextLine>
+          <TextLine ID="zeile_02_gewerbe" HPOS="1997" VPOS="690" WIDTH="246" HEIGHT="79">
+            <String ID="s_zeile_02_gewerbe" CONTENT="Kaufmann" HPOS="1997" VPOS="690" WIDTH="246" HEIGHT="79" WC="0.90" TAGREFS="SP_gewerbe"/>
+          </TextLine>
+          <TextLine ID="zeile_02_anmerkung" HPOS="2519" VPOS="690" WIDTH="468" HEIGHT="79">
+            <String ID="s_zeile_02_anmerkung" CONTENT="Der Auswärtige ist ein Student." HPOS="2519" VPOS="690" WIDTH="468" HEIGHT="79" WC="0.90" TAGREFS="SP_anmerkung"/>
+          </TextLine>
+        </TextBlock>
+        <TextBlock ID="zeile_03" HPOS="466" VPOS="765" WIDTH="1919" HEIGHT="84">
+          <TextLine ID="zeile_03_nr" HPOS="466" VPOS="765" WIDTH="130" HEIGHT="81">
+            <String ID="s_zeile_03_nr" CONTENT="20" HPOS="466" VPOS="765" WIDTH="130" HEIGHT="81" WC="0.90" TAGREFS="SP_nr"/>
+          </TextLine>
+          <TextLine ID="zeile_03_name" HPOS="596" VPOS="765" WIDTH="442" HEIGHT="81">
+            <String ID="s_zeile_03_name" CONTENT="[?]. H. Gra[?]meÿer" HPOS="596" VPOS="765" WIDTH="442" HEIGHT="81" WC="0.45" TAGREFS="SP_name"/>
+          </TextLine>
+          <TextLine ID="zeile_03_maenner" HPOS="1038" VPOS="765" WIDTH="48" HEIGHT="81">
+            <String ID="s_zeile_03_maenner" CONTENT="1" HPOS="1038" VPOS="765" WIDTH="48" HEIGHT="81" WC="0.90" TAGREFS="SP_maenner"/>
+          </TextLine>
+          <TextLine ID="zeile_03_frauen" HPOS="1086" VPOS="765" WIDTH="47" HEIGHT="81">
+            <String ID="s_zeile_03_frauen" CONTENT="1" HPOS="1086" VPOS="765" WIDTH="47" HEIGHT="81" WC="0.90" TAGREFS="SP_frauen"/>
+          </TextLine>
+          <TextLine ID="zeile_03_soehne_ueber14" HPOS="1133" VPOS="765" WIDTH="45" HEIGHT="81">
+            <String ID="s_zeile_03_soehne_ueber14" CONTENT="1" HPOS="1133" VPOS="765" WIDTH="45" HEIGHT="81" WC="0.90" TAGREFS="SP_soehne_ueber14"/>
+          </TextLine>
+          <TextLine ID="zeile_03_toechter" HPOS="1224" VPOS="765" WIDTH="52" HEIGHT="81">
+            <String ID="s_zeile_03_toechter" CONTENT="2" HPOS="1224" VPOS="765" WIDTH="52" HEIGHT="81" WC="0.90" TAGREFS="SP_toechter"/>
+          </TextLine>
+          <TextLine ID="zeile_03_laquaien" HPOS="1603" VPOS="765" WIDTH="44" HEIGHT="81">
+            <String ID="s_zeile_03_laquaien" CONTENT="2" HPOS="1603" VPOS="765" WIDTH="44" HEIGHT="81" WC="0.90" TAGREFS="SP_laquaien"/>
+          </TextLine>
+          <TextLine ID="zeile_03_koechinnen" HPOS="1813" VPOS="769" WIDTH="54" HEIGHT="80">
+            <String ID="s_zeile_03_koechinnen" CONTENT="1" HPOS="1813" VPOS="769" WIDTH="54" HEIGHT="80" WC="0.90" TAGREFS="SP_koechinnen"/>
+          </TextLine>
+          <TextLine ID="zeile_03_summe_personen" HPOS="1867" VPOS="769" WIDTH="86" HEIGHT="80">
+            <String ID="s_zeile_03_summe_personen" CONTENT="8" HPOS="1867" VPOS="769" WIDTH="86" HEIGHT="80" WC="0.90" TAGREFS="SP_summe_personen"/>
+          </TextLine>
+          <TextLine ID="zeile_03_gewerbe" HPOS="1997" VPOS="769" WIDTH="246" HEIGHT="80">
+            <String ID="s_zeile_03_gewerbe" CONTENT="Gastwirth" HPOS="1997" VPOS="769" WIDTH="246" HEIGHT="80" WC="0.90" TAGREFS="SP_gewerbe"/>
+          </TextLine>
+          <TextLine ID="zeile_03_ochsen_kuehe" HPOS="2292" VPOS="769" WIDTH="48" HEIGHT="80">
+            <String ID="s_zeile_03_ochsen_kuehe" CONTENT="3" HPOS="2292" VPOS="769" WIDTH="48" HEIGHT="80" WC="0.90" TAGREFS="SP_ochsen_kuehe"/>
+          </TextLine>
+          <TextLine ID="zeile_03_rinder_zuchtkaelber" HPOS="2340" VPOS="769" WIDTH="45" HEIGHT="80">
+            <String ID="s_zeile_03_rinder_zuchtkaelber" CONTENT="1" HPOS="2340" VPOS="769" WIDTH="45" HEIGHT="80" WC="0.90" TAGREFS="SP_rinder_zuchtkaelber"/>
+          </TextLine>
+        </TextBlock>
+        <TextBlock ID="zeile_04" HPOS="466" VPOS="846" WIDTH="2521" HEIGHT="79">
+          <TextLine ID="zeile_04_nr" HPOS="466" VPOS="846" WIDTH="130" HEIGHT="76">
+            <String ID="s_zeile_04_nr" CONTENT="21" HPOS="466" VPOS="846" WIDTH="130" HEIGHT="76" WC="0.90" TAGREFS="SP_nr"/>
+          </TextLine>
+          <TextLine ID="zeile_04_name" HPOS="596" VPOS="846" WIDTH="442" HEIGHT="76">
+            <String ID="s_zeile_04_name" CONTENT="J. W. Krüger?" HPOS="596" VPOS="846" WIDTH="442" HEIGHT="76" WC="0.45" TAGREFS="SP_name"/>
+          </TextLine>
+          <TextLine ID="zeile_04_maenner" HPOS="1038" VPOS="846" WIDTH="48" HEIGHT="76">
+            <String ID="s_zeile_04_maenner" CONTENT="1" HPOS="1038" VPOS="846" WIDTH="48" HEIGHT="76" WC="0.90" TAGREFS="SP_maenner"/>
+          </TextLine>
+          <TextLine ID="zeile_04_frauen" HPOS="1086" VPOS="846" WIDTH="47" HEIGHT="76">
+            <String ID="s_zeile_04_frauen" CONTENT="1" HPOS="1086" VPOS="846" WIDTH="47" HEIGHT="76" WC="0.90" TAGREFS="SP_frauen"/>
+          </TextLine>
+          <TextLine ID="zeile_04_toechter" HPOS="1224" VPOS="846" WIDTH="52" HEIGHT="76">
+            <String ID="s_zeile_04_toechter" CONTENT="2" HPOS="1224" VPOS="846" WIDTH="52" HEIGHT="76" WC="0.90" TAGREFS="SP_toechter"/>
+          </TextLine>
+          <TextLine ID="zeile_04_eingeheuerte_w" HPOS="1513" VPOS="846" WIDTH="45" HEIGHT="76">
+            <String ID="s_zeile_04_eingeheuerte_w" CONTENT="2" HPOS="1513" VPOS="846" WIDTH="45" HEIGHT="76" WC="0.90" TAGREFS="SP_eingeheuerte_w"/>
+          </TextLine>
+          <TextLine ID="zeile_04_summe_personen" HPOS="1867" VPOS="849" WIDTH="86" HEIGHT="76">
+            <String ID="s_zeile_04_summe_personen" CONTENT="6" HPOS="1867" VPOS="849" WIDTH="86" HEIGHT="76" WC="0.90" TAGREFS="SP_summe_personen"/>
+          </TextLine>
+          <TextLine ID="zeile_04_auslaender" HPOS="1953" VPOS="849" WIDTH="44" HEIGHT="76">
+            <String ID="s_zeile_04_auslaender" CONTENT="2" HPOS="1953" VPOS="849" WIDTH="44" HEIGHT="76" WC="0.90" TAGREFS="SP_auslaender"/>
+          </TextLine>
+          <TextLine ID="zeile_04_gewerbe" HPOS="1997" VPOS="849" WIDTH="246" HEIGHT="76">
+            <String ID="s_zeile_04_gewerbe" CONTENT="Uhrmacher" HPOS="1997" VPOS="849" WIDTH="246" HEIGHT="76" WC="0.90" TAGREFS="SP_gewerbe"/>
+          </TextLine>
+          <TextLine ID="zeile_04_anmerkung" HPOS="2519" VPOS="849" WIDTH="468" HEIGHT="76">
+            <String ID="s_zeile_04_anmerkung" CONTENT="Die Auswärtigen sind Hut=macherinnen." HPOS="2519" VPOS="849" WIDTH="468" HEIGHT="76" WC="0.90" TAGREFS="SP_anmerkung"/>
+          </TextLine>
+        </TextBlock>
+        <TextBlock ID="zeile_05" HPOS="466" VPOS="922" WIDTH="2053" HEIGHT="70">
+          <TextLine ID="zeile_05_nr" HPOS="466" VPOS="922" WIDTH="130" HEIGHT="68">
+            <String ID="s_zeile_05_nr" CONTENT="22" HPOS="466" VPOS="922" WIDTH="130" HEIGHT="68" WC="0.90" TAGREFS="SP_nr"/>
+          </TextLine>
+          <TextLine ID="zeile_05_name" HPOS="596" VPOS="922" WIDTH="442" HEIGHT="68">
+            <String ID="s_zeile_05_name" CONTENT="J. H. Schnitger" HPOS="596" VPOS="922" WIDTH="442" HEIGHT="68" WC="0.90" TAGREFS="SP_name"/>
+          </TextLine>
+          <TextLine ID="zeile_05_maenner" HPOS="1038" VPOS="922" WIDTH="48" HEIGHT="68">
+            <String ID="s_zeile_05_maenner" CONTENT="1" HPOS="1038" VPOS="922" WIDTH="48" HEIGHT="68" WC="0.90" TAGREFS="SP_maenner"/>
+          </TextLine>
+          <TextLine ID="zeile_05_frauen" HPOS="1086" VPOS="922" WIDTH="47" HEIGHT="68">
+            <String ID="s_zeile_05_frauen" CONTENT="1" HPOS="1086" VPOS="922" WIDTH="47" HEIGHT="68" WC="0.90" TAGREFS="SP_frauen"/>
+          </TextLine>
+          <TextLine ID="zeile_05_soehne_ueber14" HPOS="1133" VPOS="922" WIDTH="45" HEIGHT="68">
+            <String ID="s_zeile_05_soehne_ueber14" CONTENT="1" HPOS="1133" VPOS="922" WIDTH="45" HEIGHT="68" WC="0.90" TAGREFS="SP_soehne_ueber14"/>
+          </TextLine>
+          <TextLine ID="zeile_05_toechter" HPOS="1224" VPOS="922" WIDTH="52" HEIGHT="68">
+            <String ID="s_zeile_05_toechter" CONTENT="4" HPOS="1224" VPOS="922" WIDTH="52" HEIGHT="68" WC="0.90" TAGREFS="SP_toechter"/>
+          </TextLine>
+          <TextLine ID="zeile_05_verwandte_w" HPOS="1369" VPOS="922" WIDTH="46" HEIGHT="68">
+            <String ID="s_zeile_05_verwandte_w" CONTENT="1" HPOS="1369" VPOS="922" WIDTH="46" HEIGHT="68" WC="0.90" TAGREFS="SP_verwandte_w"/>
+          </TextLine>
+          <TextLine ID="zeile_05_laquaien" HPOS="1603" VPOS="922" WIDTH="44" HEIGHT="68">
+            <String ID="s_zeile_05_laquaien" CONTENT="1" HPOS="1603" VPOS="922" WIDTH="44" HEIGHT="68" WC="0.90" TAGREFS="SP_laquaien"/>
+          </TextLine>
+          <TextLine ID="zeile_05_gesellen" HPOS="1647" VPOS="922" WIDTH="14" HEIGHT="68">
+            <String ID="s_zeile_05_gesellen" CONTENT="1" HPOS="1647" VPOS="922" WIDTH="14" HEIGHT="68" WC="0.90" TAGREFS="SP_gesellen"/>
+          </TextLine>
+          <TextLine ID="zeile_05_koechinnen" HPOS="1813" VPOS="925" WIDTH="54" HEIGHT="67">
+            <String ID="s_zeile_05_koechinnen" CONTENT="1" HPOS="1813" VPOS="925" WIDTH="54" HEIGHT="67" WC="0.90" TAGREFS="SP_koechinnen"/>
+          </TextLine>
+          <TextLine ID="zeile_05_summe_personen" HPOS="1867" VPOS="925" WIDTH="86" HEIGHT="67">
+            <String ID="s_zeile_05_summe_personen" CONTENT="11" HPOS="1867" VPOS="925" WIDTH="86" HEIGHT="67" WC="0.90" TAGREFS="SP_summe_personen"/>
+          </TextLine>
+          <TextLine ID="zeile_05_auslaender" HPOS="1953" VPOS="925" WIDTH="44" HEIGHT="67">
+            <String ID="s_zeile_05_auslaender" CONTENT="1" HPOS="1953" VPOS="925" WIDTH="44" HEIGHT="67" WC="0.90" TAGREFS="SP_auslaender"/>
+          </TextLine>
+          <TextLine ID="zeile_05_gewerbe" HPOS="1997" VPOS="925" WIDTH="246" HEIGHT="67">
+            <String ID="s_zeile_05_gewerbe" CONTENT="Kaufmann" HPOS="1997" VPOS="925" WIDTH="246" HEIGHT="67" WC="0.90" TAGREFS="SP_gewerbe"/>
+          </TextLine>
+          <TextLine ID="zeile_05_pferde" HPOS="2243" VPOS="925" WIDTH="49" HEIGHT="67">
+            <String ID="s_zeile_05_pferde" CONTENT="3" HPOS="2243" VPOS="925" WIDTH="49" HEIGHT="67" WC="0.90" TAGREFS="SP_pferde"/>
+          </TextLine>
+          <TextLine ID="zeile_05_ochsen_kuehe" HPOS="2292" VPOS="925" WIDTH="48" HEIGHT="67">
+            <String ID="s_zeile_05_ochsen_kuehe" CONTENT="3" HPOS="2292" VPOS="925" WIDTH="48" HEIGHT="67" WC="0.90" TAGREFS="SP_ochsen_kuehe"/>
+          </TextLine>
+          <TextLine ID="zeile_05_schaafe" HPOS="2385" VPOS="925" WIDTH="45" HEIGHT="67">
+            <String ID="s_zeile_05_schaafe" CONTENT="100" HPOS="2385" VPOS="925" WIDTH="45" HEIGHT="67" WC="0.90" TAGREFS="SP_schaafe"/>
+          </TextLine>
+          <TextLine ID="zeile_05_schweine" HPOS="2476" VPOS="925" WIDTH="43" HEIGHT="67">
+            <String ID="s_zeile_05_schweine" CONTENT="5" HPOS="2476" VPOS="925" WIDTH="43" HEIGHT="67" WC="0.90" TAGREFS="SP_schweine"/>
+          </TextLine>
+        </TextBlock>
+        <TextBlock ID="zeile_06" HPOS="466" VPOS="990" WIDTH="1487" HEIGHT="72">
+          <TextLine ID="zeile_06_nr" HPOS="466" VPOS="990" WIDTH="130" HEIGHT="70">
+            <String ID="s_zeile_06_nr" CONTENT="23" HPOS="466" VPOS="990" WIDTH="130" HEIGHT="70" WC="0.90" TAGREFS="SP_nr"/>
+          </TextLine>
+          <TextLine ID="zeile_06_name" HPOS="596" VPOS="990" WIDTH="442" HEIGHT="70">
+            <String ID="s_zeile_06_name" CONTENT="Not: [?] Procur: Schnitger" HPOS="596" VPOS="990" WIDTH="442" HEIGHT="70" WC="0.45" TAGREFS="SP_name"/>
+          </TextLine>
+          <TextLine ID="zeile_06_maenner" HPOS="1038" VPOS="990" WIDTH="48" HEIGHT="70">
+            <String ID="s_zeile_06_maenner" CONTENT="1" HPOS="1038" VPOS="990" WIDTH="48" HEIGHT="70" WC="0.90" TAGREFS="SP_maenner"/>
+          </TextLine>
+          <TextLine ID="zeile_06_summe_personen" HPOS="1867" VPOS="992" WIDTH="86" HEIGHT="70">
+            <String ID="s_zeile_06_summe_personen" CONTENT="1" HPOS="1867" VPOS="992" WIDTH="86" HEIGHT="70" WC="0.90" TAGREFS="SP_summe_personen"/>
+          </TextLine>
+        </TextBlock>
+        <TextBlock ID="zeile_07" HPOS="466" VPOS="1060" WIDTH="1919" HEIGHT="74">
+          <TextLine ID="zeile_07_nr" HPOS="466" VPOS="1060" WIDTH="130" HEIGHT="72">
+            <String ID="s_zeile_07_nr" CONTENT="24" HPOS="466" VPOS="1060" WIDTH="130" HEIGHT="72" WC="0.90" TAGREFS="SP_nr"/>
+          </TextLine>
+          <TextLine ID="zeile_07_name" HPOS="596" VPOS="1060" WIDTH="442" HEIGHT="72">
+            <String ID="s_zeile_07_name" CONTENT="H. H. [?]ö[?]er" HPOS="596" VPOS="1060" WIDTH="442" HEIGHT="72" WC="0.45" TAGREFS="SP_name"/>
+          </TextLine>
+          <TextLine ID="zeile_07_maenner" HPOS="1038" VPOS="1060" WIDTH="48" HEIGHT="72">
+            <String ID="s_zeile_07_maenner" CONTENT="1" HPOS="1038" VPOS="1060" WIDTH="48" HEIGHT="72" WC="0.90" TAGREFS="SP_maenner"/>
+          </TextLine>
+          <TextLine ID="zeile_07_frauen" HPOS="1086" VPOS="1060" WIDTH="47" HEIGHT="72">
+            <String ID="s_zeile_07_frauen" CONTENT="1" HPOS="1086" VPOS="1060" WIDTH="47" HEIGHT="72" WC="0.90" TAGREFS="SP_frauen"/>
+          </TextLine>
+          <TextLine ID="zeile_07_koechinnen" HPOS="1813" VPOS="1062" WIDTH="54" HEIGHT="72">
+            <String ID="s_zeile_07_koechinnen" CONTENT="1" HPOS="1813" VPOS="1062" WIDTH="54" HEIGHT="72" WC="0.90" TAGREFS="SP_koechinnen"/>
+          </TextLine>
+          <TextLine ID="zeile_07_summe_personen" HPOS="1867" VPOS="1062" WIDTH="86" HEIGHT="72">
+            <String ID="s_zeile_07_summe_personen" CONTENT="3" HPOS="1867" VPOS="1062" WIDTH="86" HEIGHT="72" WC="0.90" TAGREFS="SP_summe_personen"/>
+          </TextLine>
+          <TextLine ID="zeile_07_gewerbe" HPOS="1997" VPOS="1062" WIDTH="246" HEIGHT="72">
+            <String ID="s_zeile_07_gewerbe" CONTENT="Becker" HPOS="1997" VPOS="1062" WIDTH="246" HEIGHT="72" WC="0.90" TAGREFS="SP_gewerbe"/>
+          </TextLine>
+          <TextLine ID="zeile_07_ochsen_kuehe" HPOS="2292" VPOS="1062" WIDTH="48" HEIGHT="72">
+            <String ID="s_zeile_07_ochsen_kuehe" CONTENT="1" HPOS="2292" VPOS="1062" WIDTH="48" HEIGHT="72" WC="0.90" TAGREFS="SP_ochsen_kuehe"/>
+          </TextLine>
+          <TextLine ID="zeile_07_rinder_zuchtkaelber" HPOS="2340" VPOS="1062" WIDTH="45" HEIGHT="72">
+            <String ID="s_zeile_07_rinder_zuchtkaelber" CONTENT="1" HPOS="2340" VPOS="1062" WIDTH="45" HEIGHT="72" WC="0.90" TAGREFS="SP_rinder_zuchtkaelber"/>
+          </TextLine>
+        </TextBlock>
+        <TextBlock ID="zeile_08" HPOS="466" VPOS="1132" WIDTH="1874" HEIGHT="85">
+          <TextLine ID="zeile_08_nr" HPOS="466" VPOS="1132" WIDTH="130" HEIGHT="84">
+            <String ID="s_zeile_08_nr" CONTENT="25" HPOS="466" VPOS="1132" WIDTH="130" HEIGHT="84" WC="0.90" TAGREFS="SP_nr"/>
+          </TextLine>
+          <TextLine ID="zeile_08_name" HPOS="596" VPOS="1132" WIDTH="442" HEIGHT="84">
+            <String ID="s_zeile_08_name" CONTENT="A. E. Corfeÿ" HPOS="596" VPOS="1132" WIDTH="442" HEIGHT="84" WC="0.90" TAGREFS="SP_name"/>
+          </TextLine>
+          <TextLine ID="zeile_08_maenner" HPOS="1038" VPOS="1132" WIDTH="48" HEIGHT="84">
+            <String ID="s_zeile_08_maenner" CONTENT="1" HPOS="1038" VPOS="1132" WIDTH="48" HEIGHT="84" WC="0.90" TAGREFS="SP_maenner"/>
+          </TextLine>
+          <TextLine ID="zeile_08_frauen" HPOS="1086" VPOS="1132" WIDTH="47" HEIGHT="84">
+            <String ID="s_zeile_08_frauen" CONTENT="1" HPOS="1086" VPOS="1132" WIDTH="47" HEIGHT="84" WC="0.90" TAGREFS="SP_frauen"/>
+          </TextLine>
+          <TextLine ID="zeile_08_toechter" HPOS="1224" VPOS="1132" WIDTH="52" HEIGHT="84">
+            <String ID="s_zeile_08_toechter" CONTENT="1" HPOS="1224" VPOS="1132" WIDTH="52" HEIGHT="84" WC="0.90" TAGREFS="SP_toechter"/>
+          </TextLine>
+          <TextLine ID="zeile_08_summe_personen" HPOS="1867" VPOS="1134" WIDTH="86" HEIGHT="83">
+            <String ID="s_zeile_08_summe_personen" CONTENT="3" HPOS="1867" VPOS="1134" WIDTH="86" HEIGHT="83" WC="0.90" TAGREFS="SP_summe_personen"/>
+          </TextLine>
+          <TextLine ID="zeile_08_gewerbe" HPOS="1997" VPOS="1134" WIDTH="246" HEIGHT="83">
+            <String ID="s_zeile_08_gewerbe" CONTENT="Pförtner?" HPOS="1997" VPOS="1134" WIDTH="246" HEIGHT="83" WC="0.45" TAGREFS="SP_gewerbe"/>
+          </TextLine>
+          <TextLine ID="zeile_08_ochsen_kuehe" HPOS="2292" VPOS="1134" WIDTH="48" HEIGHT="83">
+            <String ID="s_zeile_08_ochsen_kuehe" CONTENT="1" HPOS="2292" VPOS="1134" WIDTH="48" HEIGHT="83" WC="0.90" TAGREFS="SP_ochsen_kuehe"/>
+          </TextLine>
+        </TextBlock>
+        <TextBlock ID="zeile_09" HPOS="466" VPOS="1216" WIDTH="2053" HEIGHT="85">
+          <TextLine ID="zeile_09_nr" HPOS="466" VPOS="1216" WIDTH="130" HEIGHT="84">
+            <String ID="s_zeile_09_nr" CONTENT="26" HPOS="466" VPOS="1216" WIDTH="130" HEIGHT="84" WC="0.90" TAGREFS="SP_nr"/>
+          </TextLine>
+          <TextLine ID="zeile_09_name" HPOS="596" VPOS="1216" WIDTH="442" HEIGHT="84">
+            <String ID="s_zeile_09_name" CONTENT="A. H. Wiggermann" HPOS="596" VPOS="1216" WIDTH="442" HEIGHT="84" WC="0.90" TAGREFS="SP_name"/>
+          </TextLine>
+          <TextLine ID="zeile_09_maenner" HPOS="1038" VPOS="1216" WIDTH="48" HEIGHT="84">
+            <String ID="s_zeile_09_maenner" CONTENT="1" HPOS="1038" VPOS="1216" WIDTH="48" HEIGHT="84" WC="0.90" TAGREFS="SP_maenner"/>
+          </TextLine>
+          <TextLine ID="zeile_09_frauen" HPOS="1086" VPOS="1216" WIDTH="47" HEIGHT="84">
+            <String ID="s_zeile_09_frauen" CONTENT="1" HPOS="1086" VPOS="1216" WIDTH="47" HEIGHT="84" WC="0.90" TAGREFS="SP_frauen"/>
+          </TextLine>
+          <TextLine ID="zeile_09_toechter" HPOS="1224" VPOS="1216" WIDTH="52" HEIGHT="84">
+            <String ID="s_zeile_09_toechter" CONTENT="1" HPOS="1224" VPOS="1216" WIDTH="52" HEIGHT="84" WC="0.90" TAGREFS="SP_toechter"/>
+          </TextLine>
+          <TextLine ID="zeile_09_verwandte_m_unter14" HPOS="1322" VPOS="1216" WIDTH="47" HEIGHT="84">
+            <String ID="s_zeile_09_verwandte_m_unter14" CONTENT="1" HPOS="1322" VPOS="1216" WIDTH="47" HEIGHT="84" WC="0.90" TAGREFS="SP_verwandte_m_unter14"/>
+          </TextLine>
+          <TextLine ID="zeile_09_laquaien" HPOS="1603" VPOS="1216" WIDTH="44" HEIGHT="84">
+            <String ID="s_zeile_09_laquaien" CONTENT="1" HPOS="1603" VPOS="1216" WIDTH="44" HEIGHT="84" WC="0.90" TAGREFS="SP_laquaien"/>
+          </TextLine>
+          <TextLine ID="zeile_09_koechinnen" HPOS="1813" VPOS="1217" WIDTH="54" HEIGHT="84">
+            <String ID="s_zeile_09_koechinnen" CONTENT="1" HPOS="1813" VPOS="1217" WIDTH="54" HEIGHT="84" WC="0.90" TAGREFS="SP_koechinnen"/>
+          </TextLine>
+          <TextLine ID="zeile_09_summe_personen" HPOS="1867" VPOS="1217" WIDTH="86" HEIGHT="84">
+            <String ID="s_zeile_09_summe_personen" CONTENT="6" HPOS="1867" VPOS="1217" WIDTH="86" HEIGHT="84" WC="0.90" TAGREFS="SP_summe_personen"/>
+          </TextLine>
+          <TextLine ID="zeile_09_gewerbe" HPOS="1997" VPOS="1217" WIDTH="246" HEIGHT="84">
+            <String ID="s_zeile_09_gewerbe" CONTENT="Gastwirth" HPOS="1997" VPOS="1217" WIDTH="246" HEIGHT="84" WC="0.90" TAGREFS="SP_gewerbe"/>
+          </TextLine>
+          <TextLine ID="zeile_09_pferde" HPOS="2243" VPOS="1217" WIDTH="49" HEIGHT="84">
+            <String ID="s_zeile_09_pferde" CONTENT="5" HPOS="2243" VPOS="1217" WIDTH="49" HEIGHT="84" WC="0.90" TAGREFS="SP_pferde"/>
+          </TextLine>
+          <TextLine ID="zeile_09_ochsen_kuehe" HPOS="2292" VPOS="1217" WIDTH="48" HEIGHT="84">
+            <String ID="s_zeile_09_ochsen_kuehe" CONTENT="2" HPOS="2292" VPOS="1217" WIDTH="48" HEIGHT="84" WC="0.90" TAGREFS="SP_ochsen_kuehe"/>
+          </TextLine>
+          <TextLine ID="zeile_09_rinder_zuchtkaelber" HPOS="2340" VPOS="1217" WIDTH="45" HEIGHT="84">
+            <String ID="s_zeile_09_rinder_zuchtkaelber" CONTENT="4" HPOS="2340" VPOS="1217" WIDTH="45" HEIGHT="84" WC="0.90" TAGREFS="SP_rinder_zuchtkaelber"/>
+          </TextLine>
+          <TextLine ID="zeile_09_schweine" HPOS="2476" VPOS="1217" WIDTH="43" HEIGHT="84">
+            <String ID="s_zeile_09_schweine" CONTENT="2" HPOS="2476" VPOS="1217" WIDTH="43" HEIGHT="84" WC="0.90" TAGREFS="SP_schweine"/>
+          </TextLine>
+        </TextBlock>
+        <TextBlock ID="zeile_10" HPOS="466" VPOS="1300" WIDTH="1919" HEIGHT="80">
+          <TextLine ID="zeile_10_nr" HPOS="466" VPOS="1300" WIDTH="130" HEIGHT="80">
+            <String ID="s_zeile_10_nr" CONTENT="27" HPOS="466" VPOS="1300" WIDTH="130" HEIGHT="80" WC="0.90" TAGREFS="SP_nr"/>
+          </TextLine>
+          <TextLine ID="zeile_10_name" HPOS="596" VPOS="1300" WIDTH="442" HEIGHT="80">
+            <String ID="s_zeile_10_name" CONTENT="Con[?]: H[?]" HPOS="596" VPOS="1300" WIDTH="442" HEIGHT="80" WC="0.45" TAGREFS="SP_name"/>
+          </TextLine>
+          <TextLine ID="zeile_10_maenner" HPOS="1038" VPOS="1300" WIDTH="48" HEIGHT="80">
+            <String ID="s_zeile_10_maenner" CONTENT="1" HPOS="1038" VPOS="1300" WIDTH="48" HEIGHT="80" WC="0.90" TAGREFS="SP_maenner"/>
+          </TextLine>
+          <TextLine ID="zeile_10_frauen" HPOS="1086" VPOS="1300" WIDTH="47" HEIGHT="80">
+            <String ID="s_zeile_10_frauen" CONTENT="1" HPOS="1086" VPOS="1300" WIDTH="47" HEIGHT="80" WC="0.90" TAGREFS="SP_frauen"/>
+          </TextLine>
+          <TextLine ID="zeile_10_soehne_unter14" HPOS="1178" VPOS="1300" WIDTH="46" HEIGHT="80">
+            <String ID="s_zeile_10_soehne_unter14" CONTENT="1" HPOS="1178" VPOS="1300" WIDTH="46" HEIGHT="80" WC="0.90" TAGREFS="SP_soehne_unter14"/>
+          </TextLine>
+          <TextLine ID="zeile_10_toechter" HPOS="1224" VPOS="1300" WIDTH="52" HEIGHT="80">
+            <String ID="s_zeile_10_toechter" CONTENT="1" HPOS="1224" VPOS="1300" WIDTH="52" HEIGHT="80" WC="0.90" TAGREFS="SP_toechter"/>
+          </TextLine>
+          <TextLine ID="zeile_10_summe_personen" HPOS="1867" VPOS="1301" WIDTH="86" HEIGHT="79">
+            <String ID="s_zeile_10_summe_personen" CONTENT="4" HPOS="1867" VPOS="1301" WIDTH="86" HEIGHT="79" WC="0.90" TAGREFS="SP_summe_personen"/>
+          </TextLine>
+          <TextLine ID="zeile_10_gewerbe" HPOS="1997" VPOS="1301" WIDTH="246" HEIGHT="79">
+            <String ID="s_zeile_10_gewerbe" CONTENT="Faßbinder?" HPOS="1997" VPOS="1301" WIDTH="246" HEIGHT="79" WC="0.45" TAGREFS="SP_gewerbe"/>
+          </TextLine>
+          <TextLine ID="zeile_10_ochsen_kuehe" HPOS="2292" VPOS="1301" WIDTH="48" HEIGHT="79">
+            <String ID="s_zeile_10_ochsen_kuehe" CONTENT="1" HPOS="2292" VPOS="1301" WIDTH="48" HEIGHT="79" WC="0.90" TAGREFS="SP_ochsen_kuehe"/>
+          </TextLine>
+          <TextLine ID="zeile_10_rinder_zuchtkaelber" HPOS="2340" VPOS="1301" WIDTH="45" HEIGHT="79">
+            <String ID="s_zeile_10_rinder_zuchtkaelber" CONTENT="1" HPOS="2340" VPOS="1301" WIDTH="45" HEIGHT="79" WC="0.90" TAGREFS="SP_rinder_zuchtkaelber"/>
+          </TextLine>
+        </TextBlock>
+        <TextBlock ID="zeile_11" HPOS="466" VPOS="1380" WIDTH="2521" HEIGHT="83">
+          <TextLine ID="zeile_11_nr" HPOS="466" VPOS="1380" WIDTH="130" HEIGHT="83">
+            <String ID="s_zeile_11_nr" CONTENT="28" HPOS="466" VPOS="1380" WIDTH="130" HEIGHT="83" WC="0.90" TAGREFS="SP_nr"/>
+          </TextLine>
+          <TextLine ID="zeile_11_name" HPOS="596" VPOS="1380" WIDTH="442" HEIGHT="83">
+            <String ID="s_zeile_11_name" CONTENT="Wittwe J. H. [?]a[?]en" HPOS="596" VPOS="1380" WIDTH="442" HEIGHT="83" WC="0.45" TAGREFS="SP_name"/>
+          </TextLine>
+          <TextLine ID="zeile_11_anmerkung" HPOS="2519" VPOS="1380" WIDTH="468" HEIGHT="83">
+            <String ID="s_zeile_11_anmerkung" CONTENT="Ist unter der Num 27. begriffen." HPOS="2519" VPOS="1380" WIDTH="468" HEIGHT="83" WC="0.90" TAGREFS="SP_anmerkung"/>
+          </TextLine>
+        </TextBlock>
+        <TextBlock ID="zeile_12" HPOS="466" VPOS="1463" WIDTH="1919" HEIGHT="78">
+          <TextLine ID="zeile_12_nr" HPOS="466" VPOS="1463" WIDTH="130" HEIGHT="78">
+            <String ID="s_zeile_12_nr" CONTENT="29" HPOS="466" VPOS="1463" WIDTH="130" HEIGHT="78" WC="0.90" TAGREFS="SP_nr"/>
+          </TextLine>
+          <TextLine ID="zeile_12_name" HPOS="596" VPOS="1463" WIDTH="442" HEIGHT="78">
+            <String ID="s_zeile_12_name" CONTENT="J. D. Bor[?]hard" HPOS="596" VPOS="1463" WIDTH="442" HEIGHT="78" WC="0.45" TAGREFS="SP_name"/>
+          </TextLine>
+          <TextLine ID="zeile_12_maenner" HPOS="1038" VPOS="1463" WIDTH="48" HEIGHT="78">
+            <String ID="s_zeile_12_maenner" CONTENT="1" HPOS="1038" VPOS="1463" WIDTH="48" HEIGHT="78" WC="0.90" TAGREFS="SP_maenner"/>
+          </TextLine>
+          <TextLine ID="zeile_12_frauen" HPOS="1086" VPOS="1463" WIDTH="47" HEIGHT="78">
+            <String ID="s_zeile_12_frauen" CONTENT="1" HPOS="1086" VPOS="1463" WIDTH="47" HEIGHT="78" WC="0.90" TAGREFS="SP_frauen"/>
+          </TextLine>
+          <TextLine ID="zeile_12_verwandte_w" HPOS="1369" VPOS="1463" WIDTH="46" HEIGHT="78">
+            <String ID="s_zeile_12_verwandte_w" CONTENT="1" HPOS="1369" VPOS="1463" WIDTH="46" HEIGHT="78" WC="0.90" TAGREFS="SP_verwandte_w"/>
+          </TextLine>
+          <TextLine ID="zeile_12_gesellen" HPOS="1647" VPOS="1463" WIDTH="14" HEIGHT="78">
+            <String ID="s_zeile_12_gesellen" CONTENT="1" HPOS="1647" VPOS="1463" WIDTH="14" HEIGHT="78" WC="0.90" TAGREFS="SP_gesellen"/>
+          </TextLine>
+          <TextLine ID="zeile_12_lehrjungen_ueber14" HPOS="1661" VPOS="1463" WIDTH="60" HEIGHT="77">
+            <String ID="s_zeile_12_lehrjungen_ueber14" CONTENT="1" HPOS="1661" VPOS="1463" WIDTH="60" HEIGHT="77" WC="0.90" TAGREFS="SP_lehrjungen_ueber14"/>
+          </TextLine>
+          <TextLine ID="zeile_12_summe_personen" HPOS="1867" VPOS="1463" WIDTH="86" HEIGHT="77">
+            <String ID="s_zeile_12_summe_personen" CONTENT="5" HPOS="1867" VPOS="1463" WIDTH="86" HEIGHT="77" WC="0.90" TAGREFS="SP_summe_personen"/>
+          </TextLine>
+          <TextLine ID="zeile_12_auslaender" HPOS="1953" VPOS="1463" WIDTH="44" HEIGHT="77">
+            <String ID="s_zeile_12_auslaender" CONTENT="1" HPOS="1953" VPOS="1463" WIDTH="44" HEIGHT="77" WC="0.90" TAGREFS="SP_auslaender"/>
+          </TextLine>
+          <TextLine ID="zeile_12_gewerbe" HPOS="1997" VPOS="1463" WIDTH="246" HEIGHT="77">
+            <String ID="s_zeile_12_gewerbe" CONTENT="Grobschmidt" HPOS="1997" VPOS="1463" WIDTH="246" HEIGHT="77" WC="0.90" TAGREFS="SP_gewerbe"/>
+          </TextLine>
+          <TextLine ID="zeile_12_ochsen_kuehe" HPOS="2292" VPOS="1463" WIDTH="48" HEIGHT="77">
+            <String ID="s_zeile_12_ochsen_kuehe" CONTENT="1" HPOS="2292" VPOS="1463" WIDTH="48" HEIGHT="77" WC="0.90" TAGREFS="SP_ochsen_kuehe"/>
+          </TextLine>
+          <TextLine ID="zeile_12_rinder_zuchtkaelber" HPOS="2340" VPOS="1463" WIDTH="45" HEIGHT="77">
+            <String ID="s_zeile_12_rinder_zuchtkaelber" CONTENT="3" HPOS="2340" VPOS="1463" WIDTH="45" HEIGHT="77" WC="0.90" TAGREFS="SP_rinder_zuchtkaelber"/>
+          </TextLine>
+        </TextBlock>
+        <TextBlock ID="zeile_13" HPOS="466" VPOS="1540" WIDTH="2053" HEIGHT="73">
+          <TextLine ID="zeile_13_nr" HPOS="466" VPOS="1541" WIDTH="130" HEIGHT="72">
+            <String ID="s_zeile_13_nr" CONTENT="30" HPOS="466" VPOS="1541" WIDTH="130" HEIGHT="72" WC="0.90" TAGREFS="SP_nr"/>
+          </TextLine>
+          <TextLine ID="zeile_13_name" HPOS="596" VPOS="1541" WIDTH="442" HEIGHT="72">
+            <String ID="s_zeile_13_name" CONTENT="A. C. [?]an[?]" HPOS="596" VPOS="1541" WIDTH="442" HEIGHT="72" WC="0.45" TAGREFS="SP_name"/>
+          </TextLine>
+          <TextLine ID="zeile_13_maenner" HPOS="1038" VPOS="1541" WIDTH="48" HEIGHT="72">
+            <String ID="s_zeile_13_maenner" CONTENT="1" HPOS="1038" VPOS="1541" WIDTH="48" HEIGHT="72" WC="0.90" TAGREFS="SP_maenner"/>
+          </TextLine>
+          <TextLine ID="zeile_13_frauen" HPOS="1086" VPOS="1541" WIDTH="47" HEIGHT="72">
+            <String ID="s_zeile_13_frauen" CONTENT="1" HPOS="1086" VPOS="1541" WIDTH="47" HEIGHT="72" WC="0.90" TAGREFS="SP_frauen"/>
+          </TextLine>
+          <TextLine ID="zeile_13_toechter" HPOS="1224" VPOS="1541" WIDTH="52" HEIGHT="72">
+            <String ID="s_zeile_13_toechter" CONTENT="3" HPOS="1224" VPOS="1541" WIDTH="52" HEIGHT="72" WC="0.90" TAGREFS="SP_toechter"/>
+          </TextLine>
+          <TextLine ID="zeile_13_summe_personen" HPOS="1867" VPOS="1540" WIDTH="86" HEIGHT="72">
+            <String ID="s_zeile_13_summe_personen" CONTENT="5" HPOS="1867" VPOS="1540" WIDTH="86" HEIGHT="72" WC="0.90" TAGREFS="SP_summe_personen"/>
+          </TextLine>
+          <TextLine ID="zeile_13_gewerbe" HPOS="1997" VPOS="1540" WIDTH="246" HEIGHT="72">
+            <String ID="s_zeile_13_gewerbe" CONTENT="Rademacher" HPOS="1997" VPOS="1540" WIDTH="246" HEIGHT="72" WC="0.90" TAGREFS="SP_gewerbe"/>
+          </TextLine>
+          <TextLine ID="zeile_13_ochsen_kuehe" HPOS="2292" VPOS="1540" WIDTH="48" HEIGHT="72">
+            <String ID="s_zeile_13_ochsen_kuehe" CONTENT="1" HPOS="2292" VPOS="1540" WIDTH="48" HEIGHT="72" WC="0.90" TAGREFS="SP_ochsen_kuehe"/>
+          </TextLine>
+          <TextLine ID="zeile_13_rinder_zuchtkaelber" HPOS="2340" VPOS="1540" WIDTH="45" HEIGHT="72">
+            <String ID="s_zeile_13_rinder_zuchtkaelber" CONTENT="2" HPOS="2340" VPOS="1540" WIDTH="45" HEIGHT="72" WC="0.90" TAGREFS="SP_rinder_zuchtkaelber"/>
+          </TextLine>
+          <TextLine ID="zeile_13_schweine" HPOS="2476" VPOS="1540" WIDTH="43" HEIGHT="72">
+            <String ID="s_zeile_13_schweine" CONTENT="1" HPOS="2476" VPOS="1540" WIDTH="43" HEIGHT="72" WC="0.90" TAGREFS="SP_schweine"/>
+          </TextLine>
+        </TextBlock>
+        <TextBlock ID="zeile_14" HPOS="466" VPOS="1612" WIDTH="1874" HEIGHT="74">
+          <TextLine ID="zeile_14_nr" HPOS="466" VPOS="1613" WIDTH="130" HEIGHT="73">
+            <String ID="s_zeile_14_nr" CONTENT="31" HPOS="466" VPOS="1613" WIDTH="130" HEIGHT="73" WC="0.90" TAGREFS="SP_nr"/>
+          </TextLine>
+          <TextLine ID="zeile_14_name" HPOS="596" VPOS="1613" WIDTH="442" HEIGHT="73">
+            <String ID="s_zeile_14_name" CONTENT="Rath und Bürg: [?]" HPOS="596" VPOS="1613" WIDTH="442" HEIGHT="73" WC="0.45" TAGREFS="SP_name"/>
+          </TextLine>
+          <TextLine ID="zeile_14_maenner" HPOS="1038" VPOS="1613" WIDTH="48" HEIGHT="73">
+            <String ID="s_zeile_14_maenner" CONTENT="1" HPOS="1038" VPOS="1613" WIDTH="48" HEIGHT="73" WC="0.90" TAGREFS="SP_maenner"/>
+          </TextLine>
+          <TextLine ID="zeile_14_verwandte_m_unter14" HPOS="1322" VPOS="1613" WIDTH="47" HEIGHT="73">
+            <String ID="s_zeile_14_verwandte_m_unter14" CONTENT="2" HPOS="1322" VPOS="1613" WIDTH="47" HEIGHT="73" WC="0.90" TAGREFS="SP_verwandte_m_unter14"/>
+          </TextLine>
+          <TextLine ID="zeile_14_verwandte_w" HPOS="1369" VPOS="1613" WIDTH="46" HEIGHT="73">
+            <String ID="s_zeile_14_verwandte_w" CONTENT="1" HPOS="1369" VPOS="1613" WIDTH="46" HEIGHT="73" WC="0.90" TAGREFS="SP_verwandte_w"/>
+          </TextLine>
+          <TextLine ID="zeile_14_laquaien" HPOS="1603" VPOS="1613" WIDTH="44" HEIGHT="73">
+            <String ID="s_zeile_14_laquaien" CONTENT="1" HPOS="1603" VPOS="1613" WIDTH="44" HEIGHT="73" WC="0.90" TAGREFS="SP_laquaien"/>
+          </TextLine>
+          <TextLine ID="zeile_14_koechinnen" HPOS="1813" VPOS="1612" WIDTH="54" HEIGHT="72">
+            <String ID="s_zeile_14_koechinnen" CONTENT="2" HPOS="1813" VPOS="1612" WIDTH="54" HEIGHT="72" WC="0.90" TAGREFS="SP_koechinnen"/>
+          </TextLine>
+          <TextLine ID="zeile_14_summe_personen" HPOS="1867" VPOS="1612" WIDTH="86" HEIGHT="72">
+            <String ID="s_zeile_14_summe_personen" CONTENT="7" HPOS="1867" VPOS="1612" WIDTH="86" HEIGHT="72" WC="0.90" TAGREFS="SP_summe_personen"/>
+          </TextLine>
+          <TextLine ID="zeile_14_ochsen_kuehe" HPOS="2292" VPOS="1612" WIDTH="48" HEIGHT="72">
+            <String ID="s_zeile_14_ochsen_kuehe" CONTENT="3" HPOS="2292" VPOS="1612" WIDTH="48" HEIGHT="72" WC="0.90" TAGREFS="SP_ochsen_kuehe"/>
+          </TextLine>
+        </TextBlock>
+        <TextBlock ID="zeile_15" HPOS="466" VPOS="1684" WIDTH="1777" HEIGHT="78">
+          <TextLine ID="zeile_15_nr" HPOS="466" VPOS="1686" WIDTH="130" HEIGHT="76">
+            <String ID="s_zeile_15_nr" CONTENT="32" HPOS="466" VPOS="1686" WIDTH="130" HEIGHT="76" WC="0.90" TAGREFS="SP_nr"/>
+          </TextLine>
+          <TextLine ID="zeile_15_name" HPOS="596" VPOS="1686" WIDTH="442" HEIGHT="76">
+            <String ID="s_zeile_15_name" CONTENT="Wittwe J. H. Ma[?]oltz" HPOS="596" VPOS="1686" WIDTH="442" HEIGHT="76" WC="0.45" TAGREFS="SP_name"/>
+          </TextLine>
+          <TextLine ID="zeile_15_frauen" HPOS="1086" VPOS="1686" WIDTH="47" HEIGHT="76">
+            <String ID="s_zeile_15_frauen" CONTENT="1" HPOS="1086" VPOS="1686" WIDTH="47" HEIGHT="76" WC="0.90" TAGREFS="SP_frauen"/>
+          </TextLine>
+          <TextLine ID="zeile_15_toechter" HPOS="1224" VPOS="1686" WIDTH="52" HEIGHT="76">
+            <String ID="s_zeile_15_toechter" CONTENT="1" HPOS="1224" VPOS="1686" WIDTH="52" HEIGHT="76" WC="0.90" TAGREFS="SP_toechter"/>
+          </TextLine>
+          <TextLine ID="zeile_15_summe_personen" HPOS="1867" VPOS="1684" WIDTH="86" HEIGHT="76">
+            <String ID="s_zeile_15_summe_personen" CONTENT="2" HPOS="1867" VPOS="1684" WIDTH="86" HEIGHT="76" WC="0.90" TAGREFS="SP_summe_personen"/>
+          </TextLine>
+          <TextLine ID="zeile_15_gewerbe" HPOS="1997" VPOS="1684" WIDTH="246" HEIGHT="76">
+            <String ID="s_zeile_15_gewerbe" CONTENT="Wollenspinnerin" HPOS="1997" VPOS="1684" WIDTH="246" HEIGHT="76" WC="0.90" TAGREFS="SP_gewerbe"/>
+          </TextLine>
+        </TextBlock>
+        <TextBlock ID="zeile_16" HPOS="466" VPOS="1760" WIDTH="1777" HEIGHT="81">
+          <TextLine ID="zeile_16_nr" HPOS="466" VPOS="1762" WIDTH="130" HEIGHT="79">
+            <String ID="s_zeile_16_nr" CONTENT="33" HPOS="466" VPOS="1762" WIDTH="130" HEIGHT="79" WC="0.90" TAGREFS="SP_nr"/>
+          </TextLine>
+          <TextLine ID="zeile_16_name" HPOS="596" VPOS="1762" WIDTH="442" HEIGHT="79">
+            <String ID="s_zeile_16_name" CONTENT="[?]lbrecht" HPOS="596" VPOS="1762" WIDTH="442" HEIGHT="79" WC="0.45" TAGREFS="SP_name"/>
+          </TextLine>
+          <TextLine ID="zeile_16_maenner" HPOS="1038" VPOS="1762" WIDTH="48" HEIGHT="79">
+            <String ID="s_zeile_16_maenner" CONTENT="1" HPOS="1038" VPOS="1762" WIDTH="48" HEIGHT="79" WC="0.90" TAGREFS="SP_maenner"/>
+          </TextLine>
+          <TextLine ID="zeile_16_frauen" HPOS="1086" VPOS="1762" WIDTH="47" HEIGHT="79">
+            <String ID="s_zeile_16_frauen" CONTENT="1" HPOS="1086" VPOS="1762" WIDTH="47" HEIGHT="79" WC="0.90" TAGREFS="SP_frauen"/>
+          </TextLine>
+          <TextLine ID="zeile_16_soehne_unter14" HPOS="1178" VPOS="1762" WIDTH="46" HEIGHT="79">
+            <String ID="s_zeile_16_soehne_unter14" CONTENT="1" HPOS="1178" VPOS="1762" WIDTH="46" HEIGHT="79" WC="0.90" TAGREFS="SP_soehne_unter14"/>
+          </TextLine>
+          <TextLine ID="zeile_16_toechter" HPOS="1224" VPOS="1762" WIDTH="52" HEIGHT="79">
+            <String ID="s_zeile_16_toechter" CONTENT="1" HPOS="1224" VPOS="1762" WIDTH="52" HEIGHT="79" WC="0.90" TAGREFS="SP_toechter"/>
+          </TextLine>
+          <TextLine ID="zeile_16_summe_personen" HPOS="1867" VPOS="1760" WIDTH="86" HEIGHT="79">
+            <String ID="s_zeile_16_summe_personen" CONTENT="4" HPOS="1867" VPOS="1760" WIDTH="86" HEIGHT="79" WC="0.90" TAGREFS="SP_summe_personen"/>
+          </TextLine>
+          <TextLine ID="zeile_16_gewerbe" HPOS="1997" VPOS="1760" WIDTH="246" HEIGHT="79">
+            <String ID="s_zeile_16_gewerbe" CONTENT="Barchen Macher?" HPOS="1997" VPOS="1760" WIDTH="246" HEIGHT="79" WC="0.45" TAGREFS="SP_gewerbe"/>
+          </TextLine>
+        </TextBlock>
+        <TextBlock ID="zeile_17" HPOS="466" VPOS="1839" WIDTH="2521" HEIGHT="81">
+          <TextLine ID="zeile_17_nr" HPOS="466" VPOS="1841" WIDTH="130" HEIGHT="79">
+            <String ID="s_zeile_17_nr" CONTENT="34" HPOS="466" VPOS="1841" WIDTH="130" HEIGHT="79" WC="0.90" TAGREFS="SP_nr"/>
+          </TextLine>
+          <TextLine ID="zeile_17_name" HPOS="596" VPOS="1841" WIDTH="442" HEIGHT="79">
+            <String ID="s_zeile_17_name" CONTENT="E. H. [?] Küster?" HPOS="596" VPOS="1841" WIDTH="442" HEIGHT="79" WC="0.45" TAGREFS="SP_name"/>
+          </TextLine>
+          <TextLine ID="zeile_17_frauen" HPOS="1086" VPOS="1841" WIDTH="47" HEIGHT="79">
+            <String ID="s_zeile_17_frauen" CONTENT="1" HPOS="1086" VPOS="1841" WIDTH="47" HEIGHT="79" WC="0.90" TAGREFS="SP_frauen"/>
+          </TextLine>
+          <TextLine ID="zeile_17_toechter" HPOS="1224" VPOS="1841" WIDTH="52" HEIGHT="79">
+            <String ID="s_zeile_17_toechter" CONTENT="1" HPOS="1224" VPOS="1841" WIDTH="52" HEIGHT="79" WC="0.90" TAGREFS="SP_toechter"/>
+          </TextLine>
+          <TextLine ID="zeile_17_summe_personen" HPOS="1867" VPOS="1839" WIDTH="86" HEIGHT="78">
+            <String ID="s_zeile_17_summe_personen" CONTENT="2" HPOS="1867" VPOS="1839" WIDTH="86" HEIGHT="78" WC="0.90" TAGREFS="SP_summe_personen"/>
+          </TextLine>
+          <TextLine ID="zeile_17_gewerbe" HPOS="1997" VPOS="1839" WIDTH="246" HEIGHT="78">
+            <String ID="s_zeile_17_gewerbe" CONTENT="Spinnet" HPOS="1997" VPOS="1839" WIDTH="246" HEIGHT="78" WC="0.90" TAGREFS="SP_gewerbe"/>
+          </TextLine>
+          <TextLine ID="zeile_17_anmerkung" HPOS="2519" VPOS="1839" WIDTH="468" HEIGHT="78">
+            <String ID="s_zeile_17_anmerkung" CONTENT="Erhält auch Almosen." HPOS="2519" VPOS="1839" WIDTH="468" HEIGHT="78" WC="0.90" TAGREFS="SP_anmerkung"/>
+          </TextLine>
+        </TextBlock>
+        <TextBlock ID="zeile_18" HPOS="466" VPOS="1917" WIDTH="1919" HEIGHT="76">
+          <TextLine ID="zeile_18_nr" HPOS="466" VPOS="1920" WIDTH="130" HEIGHT="73">
+            <String ID="s_zeile_18_nr" CONTENT="35" HPOS="466" VPOS="1920" WIDTH="130" HEIGHT="73" WC="0.90" TAGREFS="SP_nr"/>
+          </TextLine>
+          <TextLine ID="zeile_18_name" HPOS="596" VPOS="1920" WIDTH="442" HEIGHT="73">
+            <String ID="s_zeile_18_name" CONTENT="A. D. H[?]gge" HPOS="596" VPOS="1920" WIDTH="442" HEIGHT="73" WC="0.45" TAGREFS="SP_name"/>
+          </TextLine>
+          <TextLine ID="zeile_18_maenner" HPOS="1038" VPOS="1920" WIDTH="48" HEIGHT="73">
+            <String ID="s_zeile_18_maenner" CONTENT="1" HPOS="1038" VPOS="1920" WIDTH="48" HEIGHT="73" WC="0.90" TAGREFS="SP_maenner"/>
+          </TextLine>
+          <TextLine ID="zeile_18_frauen" HPOS="1086" VPOS="1920" WIDTH="47" HEIGHT="73">
+            <String ID="s_zeile_18_frauen" CONTENT="1" HPOS="1086" VPOS="1920" WIDTH="47" HEIGHT="73" WC="0.90" TAGREFS="SP_frauen"/>
+          </TextLine>
+          <TextLine ID="zeile_18_soehne_unter14" HPOS="1178" VPOS="1920" WIDTH="46" HEIGHT="73">
+            <String ID="s_zeile_18_soehne_unter14" CONTENT="1" HPOS="1178" VPOS="1920" WIDTH="46" HEIGHT="73" WC="0.90" TAGREFS="SP_soehne_unter14"/>
+          </TextLine>
+          <TextLine ID="zeile_18_toechter" HPOS="1224" VPOS="1920" WIDTH="52" HEIGHT="73">
+            <String ID="s_zeile_18_toechter" CONTENT="1" HPOS="1224" VPOS="1920" WIDTH="52" HEIGHT="73" WC="0.90" TAGREFS="SP_toechter"/>
+          </TextLine>
+          <TextLine ID="zeile_18_summe_personen" HPOS="1867" VPOS="1917" WIDTH="86" HEIGHT="73">
+            <String ID="s_zeile_18_summe_personen" CONTENT="4" HPOS="1867" VPOS="1917" WIDTH="86" HEIGHT="73" WC="0.90" TAGREFS="SP_summe_personen"/>
+          </TextLine>
+          <TextLine ID="zeile_18_gewerbe" HPOS="1997" VPOS="1917" WIDTH="246" HEIGHT="73">
+            <String ID="s_zeile_18_gewerbe" CONTENT="Schneider" HPOS="1997" VPOS="1917" WIDTH="246" HEIGHT="73" WC="0.90" TAGREFS="SP_gewerbe"/>
+          </TextLine>
+          <TextLine ID="zeile_18_ochsen_kuehe" HPOS="2292" VPOS="1917" WIDTH="48" HEIGHT="73">
+            <String ID="s_zeile_18_ochsen_kuehe" CONTENT="1" HPOS="2292" VPOS="1917" WIDTH="48" HEIGHT="73" WC="0.90" TAGREFS="SP_ochsen_kuehe"/>
+          </TextLine>
+          <TextLine ID="zeile_18_rinder_zuchtkaelber" HPOS="2340" VPOS="1917" WIDTH="45" HEIGHT="73">
+            <String ID="s_zeile_18_rinder_zuchtkaelber" CONTENT="1" HPOS="2340" VPOS="1917" WIDTH="45" HEIGHT="73" WC="0.90" TAGREFS="SP_rinder_zuchtkaelber"/>
+          </TextLine>
+        </TextBlock>
+        <TextBlock ID="zeile_19" HPOS="466" VPOS="1990" WIDTH="1777" HEIGHT="68">
+          <TextLine ID="zeile_19_nr" HPOS="466" VPOS="1993" WIDTH="130" HEIGHT="65">
+            <String ID="s_zeile_19_nr" CONTENT="36" HPOS="466" VPOS="1993" WIDTH="130" HEIGHT="65" WC="0.90" TAGREFS="SP_nr"/>
+          </TextLine>
+          <TextLine ID="zeile_19_name" HPOS="596" VPOS="1993" WIDTH="442" HEIGHT="65">
+            <String ID="s_zeile_19_name" CONTENT="J. D. [?]latte" HPOS="596" VPOS="1993" WIDTH="442" HEIGHT="65" WC="0.45" TAGREFS="SP_name"/>
+          </TextLine>
+          <TextLine ID="zeile_19_maenner" HPOS="1038" VPOS="1993" WIDTH="48" HEIGHT="65">
+            <String ID="s_zeile_19_maenner" CONTENT="1" HPOS="1038" VPOS="1993" WIDTH="48" HEIGHT="65" WC="0.90" TAGREFS="SP_maenner"/>
+          </TextLine>
+          <TextLine ID="zeile_19_frauen" HPOS="1086" VPOS="1993" WIDTH="47" HEIGHT="65">
+            <String ID="s_zeile_19_frauen" CONTENT="1" HPOS="1086" VPOS="1993" WIDTH="47" HEIGHT="65" WC="0.90" TAGREFS="SP_frauen"/>
+          </TextLine>
+          <TextLine ID="zeile_19_toechter" HPOS="1224" VPOS="1993" WIDTH="52" HEIGHT="65">
+            <String ID="s_zeile_19_toechter" CONTENT="1" HPOS="1224" VPOS="1993" WIDTH="52" HEIGHT="65" WC="0.90" TAGREFS="SP_toechter"/>
+          </TextLine>
+          <TextLine ID="zeile_19_summe_personen" HPOS="1867" VPOS="1990" WIDTH="86" HEIGHT="64">
+            <String ID="s_zeile_19_summe_personen" CONTENT="3" HPOS="1867" VPOS="1990" WIDTH="86" HEIGHT="64" WC="0.90" TAGREFS="SP_summe_personen"/>
+          </TextLine>
+          <TextLine ID="zeile_19_gewerbe" HPOS="1997" VPOS="1990" WIDTH="246" HEIGHT="64">
+            <String ID="s_zeile_19_gewerbe" CONTENT="Knopfmacher?" HPOS="1997" VPOS="1990" WIDTH="246" HEIGHT="64" WC="0.45" TAGREFS="SP_gewerbe"/>
+          </TextLine>
+        </TextBlock>
+        <TextBlock ID="zeile_20" HPOS="466" VPOS="2054" WIDTH="1874" HEIGHT="55">
+          <TextLine ID="zeile_20_nr" HPOS="466" VPOS="2058" WIDTH="130" HEIGHT="51">
+            <String ID="s_zeile_20_nr" CONTENT="37" HPOS="466" VPOS="2058" WIDTH="130" HEIGHT="51" WC="0.90" TAGREFS="SP_nr"/>
+          </TextLine>
+          <TextLine ID="zeile_20_name" HPOS="596" VPOS="2058" WIDTH="442" HEIGHT="51">
+            <String ID="s_zeile_20_name" CONTENT="C. H. B[?]" HPOS="596" VPOS="2058" WIDTH="442" HEIGHT="51" WC="0.45" TAGREFS="SP_name"/>
+          </TextLine>
+          <TextLine ID="zeile_20_maenner" HPOS="1038" VPOS="2058" WIDTH="48" HEIGHT="51">
+            <String ID="s_zeile_20_maenner" CONTENT="1" HPOS="1038" VPOS="2058" WIDTH="48" HEIGHT="51" WC="0.90" TAGREFS="SP_maenner"/>
+          </TextLine>
+          <TextLine ID="zeile_20_frauen" HPOS="1086" VPOS="2058" WIDTH="47" HEIGHT="51">
+            <String ID="s_zeile_20_frauen" CONTENT="1" HPOS="1086" VPOS="2058" WIDTH="47" HEIGHT="51" WC="0.90" TAGREFS="SP_frauen"/>
+          </TextLine>
+          <TextLine ID="zeile_20_soehne_ueber14" HPOS="1133" VPOS="2058" WIDTH="45" HEIGHT="51">
+            <String ID="s_zeile_20_soehne_ueber14" CONTENT="1" HPOS="1133" VPOS="2058" WIDTH="45" HEIGHT="51" WC="0.90" TAGREFS="SP_soehne_ueber14"/>
+          </TextLine>
+          <TextLine ID="zeile_20_summe_personen" HPOS="1867" VPOS="2054" WIDTH="86" HEIGHT="51">
+            <String ID="s_zeile_20_summe_personen" CONTENT="3" HPOS="1867" VPOS="2054" WIDTH="86" HEIGHT="51" WC="0.90" TAGREFS="SP_summe_personen"/>
+          </TextLine>
+          <TextLine ID="zeile_20_gewerbe" HPOS="1997" VPOS="2054" WIDTH="246" HEIGHT="51">
+            <String ID="s_zeile_20_gewerbe" CONTENT="Grobschmidt" HPOS="1997" VPOS="2054" WIDTH="246" HEIGHT="51" WC="0.90" TAGREFS="SP_gewerbe"/>
+          </TextLine>
+          <TextLine ID="zeile_20_ochsen_kuehe" HPOS="2292" VPOS="2054" WIDTH="48" HEIGHT="51">
+            <String ID="s_zeile_20_ochsen_kuehe" CONTENT="1" HPOS="2292" VPOS="2054" WIDTH="48" HEIGHT="51" WC="0.90" TAGREFS="SP_ochsen_kuehe"/>
+          </TextLine>
+        </TextBlock>
+        <TextBlock ID="summe_00" HPOS="466" VPOS="2105" WIDTH="2053" HEIGHT="46">
+          <TextLine ID="summe_00_nr" HPOS="466" VPOS="2109" WIDTH="130" HEIGHT="42">
+            <String ID="s_summe_00_nr" CONTENT="Summe" HPOS="466" VPOS="2109" WIDTH="130" HEIGHT="42" WC="0.90" TAGREFS="SP_nr"/>
+          </TextLine>
+          <TextLine ID="summe_00_name" HPOS="596" VPOS="2109" WIDTH="442" HEIGHT="42">
+            <String ID="s_summe_00_name" CONTENT="Summe — Tröger Bauerschaft" HPOS="596" VPOS="2109" WIDTH="442" HEIGHT="42" WC="0.90" TAGREFS="SP_name"/>
+          </TextLine>
+          <TextLine ID="summe_00_maenner" HPOS="1038" VPOS="2109" WIDTH="48" HEIGHT="42">
+            <String ID="s_summe_00_maenner" CONTENT="18" HPOS="1038" VPOS="2109" WIDTH="48" HEIGHT="42" WC="0.90" TAGREFS="SP_maenner"/>
+          </TextLine>
+          <TextLine ID="summe_00_frauen" HPOS="1086" VPOS="2109" WIDTH="47" HEIGHT="42">
+            <String ID="s_summe_00_frauen" CONTENT="17" HPOS="1086" VPOS="2109" WIDTH="47" HEIGHT="42" WC="0.90" TAGREFS="SP_frauen"/>
+          </TextLine>
+          <TextLine ID="summe_00_soehne_ueber14" HPOS="1133" VPOS="2109" WIDTH="45" HEIGHT="42">
+            <String ID="s_summe_00_soehne_ueber14" CONTENT="3" HPOS="1133" VPOS="2109" WIDTH="45" HEIGHT="42" WC="0.90" TAGREFS="SP_soehne_ueber14"/>
+          </TextLine>
+          <TextLine ID="summe_00_soehne_unter14" HPOS="1178" VPOS="2109" WIDTH="46" HEIGHT="42">
+            <String ID="s_summe_00_soehne_unter14" CONTENT="5" HPOS="1178" VPOS="2109" WIDTH="46" HEIGHT="42" WC="0.90" TAGREFS="SP_soehne_unter14"/>
+          </TextLine>
+          <TextLine ID="summe_00_toechter" HPOS="1224" VPOS="2109" WIDTH="52" HEIGHT="42">
+            <String ID="s_summe_00_toechter" CONTENT="23" HPOS="1224" VPOS="2109" WIDTH="52" HEIGHT="42" WC="0.90" TAGREFS="SP_toechter"/>
+          </TextLine>
+          <TextLine ID="summe_00_verwandte_m_unter14" HPOS="1322" VPOS="2109" WIDTH="47" HEIGHT="42">
+            <String ID="s_summe_00_verwandte_m_unter14" CONTENT="3" HPOS="1322" VPOS="2109" WIDTH="47" HEIGHT="42" WC="0.90" TAGREFS="SP_verwandte_m_unter14"/>
+          </TextLine>
+          <TextLine ID="summe_00_verwandte_w" HPOS="1369" VPOS="2109" WIDTH="46" HEIGHT="42">
+            <String ID="s_summe_00_verwandte_w" CONTENT="3" HPOS="1369" VPOS="2109" WIDTH="46" HEIGHT="42" WC="0.90" TAGREFS="SP_verwandte_w"/>
+          </TextLine>
+          <TextLine ID="summe_00_eingeheuerte_m_ueber14" HPOS="1415" VPOS="2109" WIDTH="45" HEIGHT="42">
+            <String ID="s_summe_00_eingeheuerte_m_ueber14" CONTENT="3" HPOS="1415" VPOS="2109" WIDTH="45" HEIGHT="42" WC="0.90" TAGREFS="SP_eingeheuerte_m_ueber14"/>
+          </TextLine>
+          <TextLine ID="summe_00_eingeheuerte_w" HPOS="1513" VPOS="2109" WIDTH="45" HEIGHT="42">
+            <String ID="s_summe_00_eingeheuerte_w" CONTENT="2" HPOS="1513" VPOS="2109" WIDTH="45" HEIGHT="42" WC="0.90" TAGREFS="SP_eingeheuerte_w"/>
+          </TextLine>
+          <TextLine ID="summe_00_laquaien" HPOS="1603" VPOS="2109" WIDTH="44" HEIGHT="42">
+            <String ID="s_summe_00_laquaien" CONTENT="6" HPOS="1603" VPOS="2109" WIDTH="44" HEIGHT="42" WC="0.90" TAGREFS="SP_laquaien"/>
+          </TextLine>
+          <TextLine ID="summe_00_gesellen" HPOS="1647" VPOS="2109" WIDTH="14" HEIGHT="42">
+            <String ID="s_summe_00_gesellen" CONTENT="2" HPOS="1647" VPOS="2109" WIDTH="14" HEIGHT="42" WC="0.90" TAGREFS="SP_gesellen"/>
+          </TextLine>
+          <TextLine ID="summe_00_lehrjungen_ueber14" HPOS="1661" VPOS="2105" WIDTH="60" HEIGHT="42">
+            <String ID="s_summe_00_lehrjungen_ueber14" CONTENT="1" HPOS="1661" VPOS="2105" WIDTH="60" HEIGHT="42" WC="0.90" TAGREFS="SP_lehrjungen_ueber14"/>
+          </TextLine>
+          <TextLine ID="summe_00_koechinnen" HPOS="1813" VPOS="2105" WIDTH="54" HEIGHT="42">
+            <String ID="s_summe_00_koechinnen" CONTENT="7" HPOS="1813" VPOS="2105" WIDTH="54" HEIGHT="42" WC="0.90" TAGREFS="SP_koechinnen"/>
+          </TextLine>
+          <TextLine ID="summe_00_summe_personen" HPOS="1867" VPOS="2105" WIDTH="86" HEIGHT="42">
+            <String ID="s_summe_00_summe_personen" CONTENT="93" HPOS="1867" VPOS="2105" WIDTH="86" HEIGHT="42" WC="0.90" TAGREFS="SP_summe_personen"/>
+          </TextLine>
+          <TextLine ID="summe_00_auslaender" HPOS="1953" VPOS="2105" WIDTH="44" HEIGHT="42">
+            <String ID="s_summe_00_auslaender" CONTENT="7" HPOS="1953" VPOS="2105" WIDTH="44" HEIGHT="42" WC="0.90" TAGREFS="SP_auslaender"/>
+          </TextLine>
+          <TextLine ID="summe_00_pferde" HPOS="2243" VPOS="2105" WIDTH="49" HEIGHT="42">
+            <String ID="s_summe_00_pferde" CONTENT="10" HPOS="2243" VPOS="2105" WIDTH="49" HEIGHT="42" WC="0.90" TAGREFS="SP_pferde"/>
+          </TextLine>
+          <TextLine ID="summe_00_ochsen_kuehe" HPOS="2292" VPOS="2105" WIDTH="48" HEIGHT="42">
+            <String ID="s_summe_00_ochsen_kuehe" CONTENT="19" HPOS="2292" VPOS="2105" WIDTH="48" HEIGHT="42" WC="0.90" TAGREFS="SP_ochsen_kuehe"/>
+          </TextLine>
+          <TextLine ID="summe_00_rinder_zuchtkaelber" HPOS="2340" VPOS="2105" WIDTH="45" HEIGHT="42">
+            <String ID="s_summe_00_rinder_zuchtkaelber" CONTENT="13" HPOS="2340" VPOS="2105" WIDTH="45" HEIGHT="42" WC="0.90" TAGREFS="SP_rinder_zuchtkaelber"/>
+          </TextLine>
+          <TextLine ID="summe_00_schaafe" HPOS="2385" VPOS="2105" WIDTH="45" HEIGHT="42">
+            <String ID="s_summe_00_schaafe" CONTENT="100" HPOS="2385" VPOS="2105" WIDTH="45" HEIGHT="42" WC="0.90" TAGREFS="SP_schaafe"/>
+          </TextLine>
+          <TextLine ID="summe_00_ziegen" HPOS="2430" VPOS="2105" WIDTH="46" HEIGHT="42">
+            <String ID="s_summe_00_ziegen" CONTENT="2" HPOS="2430" VPOS="2105" WIDTH="46" HEIGHT="42" WC="0.90" TAGREFS="SP_ziegen"/>
+          </TextLine>
+          <TextLine ID="summe_00_schweine" HPOS="2476" VPOS="2105" WIDTH="43" HEIGHT="42">
+            <String ID="s_summe_00_schweine" CONTENT="8" HPOS="2476" VPOS="2105" WIDTH="43" HEIGHT="42" WC="0.90" TAGREFS="SP_schweine"/>
+          </TextLine>
+        </TextBlock>
+      </PrintSpace>
+    </Page>
+  </Layout>
+</alto>

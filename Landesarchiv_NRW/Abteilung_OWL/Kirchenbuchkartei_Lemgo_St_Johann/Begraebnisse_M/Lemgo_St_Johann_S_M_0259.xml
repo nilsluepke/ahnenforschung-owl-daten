@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alto xmlns="http://www.loc.gov/standards/alto/ns-v4#"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v4# http://www.loc.gov/standards/alto/v4/alto-4-2.xsd">
+  <Description>
+    <MeasurementUnit>pixel</MeasurementUnit>
+    <sourceImageInformation>
+      <fileName>https://www.landesarchiv-nrw.de/data01/Abt_Ostwestfalen-Lippe/Findmittel/Kirchenbuch-Kartei/Lemgo_St_Johann/Lemgo_St_Johann_S_M/OWL_KB_Kartei_Lemgo%2C%20St.%20Johann_S_M_0259.jpg</fileName>
+    </sourceImageInformation>
+    <Processing ID="P1">
+      <processingCategory>contentGeneration</processingCategory>
+      <processingAgency>Nils Lüpke</processingAgency>
+      <processingStepDescription>Karteikarte (Vorder- und Rückseite) als Ganzes durch ein Bildsprachmodell gelesen, Felder nach dem gedruckten Formular</processingStepDescription>
+      <processingStepSettings>KI-Engine: Claude Opus</processingStepSettings>
+      <processingSoftware>
+        <softwareCreator>Nils Lüpke</softwareCreator>
+        <softwareName>ahnenforschung-owl.nilsluepke.de</softwareName>
+        <softwareVersion>Claude Opus</softwareVersion>
+        <applicationDescription>ahnenforschung-owl.nilsluepke.de</applicationDescription>
+      </processingSoftware>
+    </Processing>
+  </Description>
+  <Tags>
+      <OtherTag ID="SP_familienname" TYPE="column" LABEL="Familienname"/>
+      <OtherTag ID="SP_vornamen" TYPE="column" LABEL="Vornamen"/>
+      <OtherTag ID="SP_gestorben" TYPE="column" LABEL="Gestorben"/>
+      <OtherTag ID="SP_begraben" TYPE="column" LABEL="Begraben"/>
+      <OtherTag ID="SP_beruf" TYPE="column" LABEL="Beruf"/>
+      <OtherTag ID="SP_eltern" TYPE="column" LABEL="Eltern"/>
+      <OtherTag ID="SP_ehegatte" TYPE="column" LABEL="Ehegatte"/>
+      <OtherTag ID="SP_todesursache" TYPE="column" LABEL="Todesursache"/>
+      <OtherTag ID="SP_alter" TYPE="column" LABEL="Alter"/>
+      <OtherTag ID="SP_ort" TYPE="column" LABEL="Ort"/>
+      <OtherTag ID="SP_nr" TYPE="column" LABEL="Nr. im Kirchenbuch"/>
+      <OtherTag ID="SP_nr_haus" TYPE="column" LABEL="Nr. neben dem Namen"/>
+      <OtherTag ID="SP_kirchengemeinde" TYPE="column" LABEL="Kirchengemeinde"/>
+      <OtherTag ID="SP_bemerkungen" TYPE="column" LABEL="Bemerkungen"/>
+      <OtherTag ID="SP_rueckseite" TYPE="column" LABEL="Rückseite"/>
+      <OtherTag ID="SP_jahr" TYPE="column" LABEL="Jahrgang"/>
+  </Tags>
+  <Layout>
+    <Page ID="seite_11364" PHYSICAL_IMG_NR="11364" WIDTH="1019" HEIGHT="635" ACCURACY="100.0">
+      <PrintSpace HPOS="0" VPOS="0" WIDTH="1019" HEIGHT="635">
+        <TextBlock ID="karte" HPOS="0" VPOS="34" WIDTH="1019" HEIGHT="601">
+          <TextLine ID="z_familienname" HPOS="0" VPOS="34" WIDTH="1019" HEIGHT="601">
+            <String ID="s_familienname" CONTENT="Meier Dinglinghausen" HPOS="0" VPOS="34" WIDTH="1019" HEIGHT="601" WC="0.90" TAGREFS="SP_familienname"/>
+          </TextLine>
+          <TextLine ID="z_vornamen" HPOS="0" VPOS="34" WIDTH="1019" HEIGHT="601">
+            <String ID="s_vornamen" CONTENT="Friedrike Henriette" HPOS="0" VPOS="34" WIDTH="1019" HEIGHT="601" WC="0.90" TAGREFS="SP_vornamen"/>
+          </TextLine>
+          <TextLine ID="z_begraben" HPOS="0" VPOS="34" WIDTH="1019" HEIGHT="601">
+            <String ID="s_begraben" CONTENT="28.9.1781" HPOS="0" VPOS="34" WIDTH="1019" HEIGHT="601" WC="0.90" TAGREFS="SP_begraben"/>
+          </TextLine>
+          <TextLine ID="z_todesursache" HPOS="0" VPOS="34" WIDTH="1019" HEIGHT="601">
+            <String ID="s_todesursache" CONTENT="R. Ruhr" HPOS="0" VPOS="34" WIDTH="1019" HEIGHT="601" WC="0.90" TAGREFS="SP_todesursache"/>
+          </TextLine>
+          <TextLine ID="z_alter" HPOS="0" VPOS="34" WIDTH="1019" HEIGHT="601">
+            <String ID="s_alter" CONTENT="2 J." HPOS="0" VPOS="34" WIDTH="1019" HEIGHT="601" WC="0.90" TAGREFS="SP_alter"/>
+          </TextLine>
+          <TextLine ID="z_ort" HPOS="0" VPOS="34" WIDTH="1019" HEIGHT="601">
+            <String ID="s_ort" CONTENT="Dinglinghausen" HPOS="0" VPOS="34" WIDTH="1019" HEIGHT="601" WC="0.90" TAGREFS="SP_ort"/>
+          </TextLine>
+          <TextLine ID="z_kirchengemeinde" HPOS="0" VPOS="34" WIDTH="1019" HEIGHT="601">
+            <String ID="s_kirchengemeinde" CONTENT="Lemgo St. Joh." HPOS="0" VPOS="34" WIDTH="1019" HEIGHT="601" WC="0.90" TAGREFS="SP_kirchengemeinde"/>
+          </TextLine>
+          <TextLine ID="z_bemerkungen" HPOS="0" VPOS="34" WIDTH="1019" HEIGHT="601">
+            <String ID="s_bemerkungen" CONTENT="Familienname zweizeilig" HPOS="0" VPOS="34" WIDTH="1019" HEIGHT="601" WC="0.90" TAGREFS="SP_bemerkungen"/>
+          </TextLine>
+          <TextLine ID="z_jahr" HPOS="0" VPOS="34" WIDTH="1019" HEIGHT="601">
+            <String ID="s_jahr" CONTENT="1781" HPOS="0" VPOS="34" WIDTH="1019" HEIGHT="601" WC="0.90" TAGREFS="SP_jahr"/>
+          </TextLine>
+        </TextBlock>
+      </PrintSpace>
+    </Page>
+  </Layout>
+</alto>

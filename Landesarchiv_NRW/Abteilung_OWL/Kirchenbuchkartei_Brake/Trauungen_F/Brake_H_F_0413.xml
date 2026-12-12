@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alto xmlns="http://www.loc.gov/standards/alto/ns-v4#"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v4# http://www.loc.gov/standards/alto/v4/alto-4-2.xsd">
+  <Description>
+    <MeasurementUnit>pixel</MeasurementUnit>
+    <sourceImageInformation>
+      <fileName>https://www.landesarchiv-nrw.de/data01/Abt_Ostwestfalen-Lippe/Findmittel/Kirchenbuch-Kartei/Brake/Brake_H_F/OWL_KB_Kartei_Brake_H_F_0413.jpg</fileName>
+    </sourceImageInformation>
+    <Processing ID="P1">
+      <processingCategory>contentGeneration</processingCategory>
+      <processingAgency>Nils Lüpke</processingAgency>
+      <processingStepDescription>Karteikarte (Vorder- und Rückseite) als Ganzes durch ein Bildsprachmodell gelesen, Felder nach dem gedruckten Formular</processingStepDescription>
+      <processingStepSettings>KI-Engine: Claude Opus</processingStepSettings>
+      <processingSoftware>
+        <softwareCreator>Nils Lüpke</softwareCreator>
+        <softwareName>ahnenforschung-owl.nilsluepke.de</softwareName>
+        <softwareVersion>Claude Opus</softwareVersion>
+        <applicationDescription>ahnenforschung-owl.nilsluepke.de</applicationDescription>
+      </processingSoftware>
+    </Processing>
+  </Description>
+  <Tags>
+      <OtherTag ID="SP_familienname" TYPE="column" LABEL="Familienname (Kopf der Karte)"/>
+      <OtherTag ID="SP_getraut" TYPE="column" LABEL="Getraut"/>
+      <OtherTag ID="SP_ehemann" TYPE="column" LABEL="Ehemann"/>
+      <OtherTag ID="SP_ehemann_angaben" TYPE="column" LABEL="Ehemann: Stand, Herkunft"/>
+      <OtherTag ID="SP_ehefrau" TYPE="column" LABEL="Ehefrau"/>
+      <OtherTag ID="SP_ehefrau_angaben" TYPE="column" LABEL="Ehefrau: Stand, Herkunft"/>
+      <OtherTag ID="SP_ort" TYPE="column" LABEL="Ort der Niederlassung"/>
+      <OtherTag ID="SP_nr" TYPE="column" LABEL="Nr. im Kirchenbuch"/>
+      <OtherTag ID="SP_nr_haus" TYPE="column" LABEL="Nr. neben dem Namen"/>
+      <OtherTag ID="SP_kirchengemeinde" TYPE="column" LABEL="Kirchengemeinde"/>
+      <OtherTag ID="SP_bemerkungen" TYPE="column" LABEL="Bemerkungen"/>
+      <OtherTag ID="SP_rueckseite" TYPE="column" LABEL="Rückseite"/>
+      <OtherTag ID="SP_jahr" TYPE="column" LABEL="Jahrgang"/>
+  </Tags>
+  <Layout>
+    <Page ID="seite_13920" PHYSICAL_IMG_NR="13920" WIDTH="1031" HEIGHT="743" ACCURACY="100.0">
+      <PrintSpace HPOS="0" VPOS="0" WIDTH="1031" HEIGHT="743">
+        <TextBlock ID="karte" HPOS="0" VPOS="34" WIDTH="1031" HEIGHT="709">
+          <TextLine ID="z_familienname" HPOS="0" VPOS="34" WIDTH="1031" HEIGHT="709">
+            <String ID="s_familienname" CONTENT="Fuhlhagen" HPOS="0" VPOS="34" WIDTH="1031" HEIGHT="709" WC="0.90" TAGREFS="SP_familienname"/>
+          </TextLine>
+          <TextLine ID="z_getraut" HPOS="0" VPOS="34" WIDTH="1031" HEIGHT="709">
+            <String ID="s_getraut" CONTENT="29.12.1770" HPOS="0" VPOS="34" WIDTH="1031" HEIGHT="709" WC="0.90" TAGREFS="SP_getraut"/>
+          </TextLine>
+          <TextLine ID="z_ehemann" HPOS="0" VPOS="34" WIDTH="1031" HEIGHT="709">
+            <String ID="s_ehemann" CONTENT="Fuhlhagen" HPOS="0" VPOS="34" WIDTH="1031" HEIGHT="709" WC="0.90" TAGREFS="SP_ehemann"/>
+          </TextLine>
+          <TextLine ID="z_ehemann_angaben" HPOS="0" VPOS="34" WIDTH="1031" HEIGHT="709">
+            <String ID="s_ehemann_angaben" CONTENT="der junge Kruger; Hasebecke" HPOS="0" VPOS="34" WIDTH="1031" HEIGHT="709" WC="0.45" TAGREFS="SP_ehemann_angaben"/>
+          </TextLine>
+          <TextLine ID="z_ehefrau" HPOS="0" VPOS="34" WIDTH="1031" HEIGHT="709">
+            <String ID="s_ehefrau" CONTENT="Fasse" HPOS="0" VPOS="34" WIDTH="1031" HEIGHT="709" WC="0.45" TAGREFS="SP_ehefrau"/>
+          </TextLine>
+          <TextLine ID="z_bemerkungen" HPOS="0" VPOS="34" WIDTH="1031" HEIGHT="709">
+            <String ID="s_bemerkungen" CONTENT="Violette Kurrent, kein Stempel, keine Kirchengemeinde eingetragen. Vornamen der Gatten nicht angegeben. Ehefrau nur mit Familiennamen, a/u unsicher („Fasse“/„Fusse“)." HPOS="0" VPOS="34" WIDTH="1031" HEIGHT="709" WC="0.90" TAGREFS="SP_bemerkungen"/>
+          </TextLine>
+          <TextLine ID="z_jahr" HPOS="0" VPOS="34" WIDTH="1031" HEIGHT="709">
+            <String ID="s_jahr" CONTENT="1770" HPOS="0" VPOS="34" WIDTH="1031" HEIGHT="709" WC="0.90" TAGREFS="SP_jahr"/>
+          </TextLine>
+        </TextBlock>
+      </PrintSpace>
+    </Page>
+  </Layout>
+</alto>

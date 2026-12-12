@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alto xmlns="http://www.loc.gov/standards/alto/ns-v4#"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v4# http://www.loc.gov/standards/alto/v4/alto-4-2.xsd">
+  <Description>
+    <MeasurementUnit>pixel</MeasurementUnit>
+    <sourceImageInformation>
+      <fileName>https://www.landesarchiv-nrw.de/data01/Abt_Ostwestfalen-Lippe/Findmittel/Kirchenbuch-Kartei/Hohenhausen/Hohenhausen_G_K/OWL_KB_Kartei_Hohenhausen_G_K_0155.jpg</fileName>
+    </sourceImageInformation>
+    <Processing ID="P1">
+      <processingCategory>contentGeneration</processingCategory>
+      <processingAgency>Nils Lüpke</processingAgency>
+      <processingStepDescription>Karteikarte (Vorder- und Rückseite) als Ganzes durch ein Bildsprachmodell gelesen, Felder nach dem gedruckten Formular</processingStepDescription>
+      <processingStepSettings>KI-Engine: Claude Opus</processingStepSettings>
+      <processingSoftware>
+        <softwareCreator>Nils Lüpke</softwareCreator>
+        <softwareName>ahnenforschung-owl.nilsluepke.de</softwareName>
+        <softwareVersion>Claude Opus</softwareVersion>
+        <applicationDescription>ahnenforschung-owl.nilsluepke.de</applicationDescription>
+      </processingSoftware>
+    </Processing>
+  </Description>
+  <Tags>
+      <OtherTag ID="SP_familienname" TYPE="column" LABEL="Familienname"/>
+      <OtherTag ID="SP_vornamen" TYPE="column" LABEL="Vornamen"/>
+      <OtherTag ID="SP_geboren" TYPE="column" LABEL="Geboren"/>
+      <OtherTag ID="SP_getauft" TYPE="column" LABEL="Getauft"/>
+      <OtherTag ID="SP_vater" TYPE="column" LABEL="Vater"/>
+      <OtherTag ID="SP_mutter" TYPE="column" LABEL="Mutter"/>
+      <OtherTag ID="SP_ort" TYPE="column" LABEL="Ort"/>
+      <OtherTag ID="SP_paten" TYPE="column" LABEL="Paten"/>
+      <OtherTag ID="SP_nr" TYPE="column" LABEL="Nr. im Kirchenbuch"/>
+      <OtherTag ID="SP_nr_haus" TYPE="column" LABEL="Nr. neben dem Namen"/>
+      <OtherTag ID="SP_kirchengemeinde" TYPE="column" LABEL="Kirchengemeinde"/>
+      <OtherTag ID="SP_bemerkungen" TYPE="column" LABEL="Bemerkungen"/>
+      <OtherTag ID="SP_rueckseite" TYPE="column" LABEL="Rückseite"/>
+      <OtherTag ID="SP_jahr" TYPE="column" LABEL="Jahrgang"/>
+  </Tags>
+  <Layout>
+    <Page ID="seite_3309" PHYSICAL_IMG_NR="3309" WIDTH="1001" HEIGHT="636" ACCURACY="100.0">
+      <PrintSpace HPOS="0" VPOS="0" WIDTH="1001" HEIGHT="636">
+        <TextBlock ID="karte" HPOS="0" VPOS="34" WIDTH="1001" HEIGHT="602">
+          <TextLine ID="z_familienname" HPOS="0" VPOS="34" WIDTH="1001" HEIGHT="602">
+            <String ID="s_familienname" CONTENT="Klemme" HPOS="0" VPOS="34" WIDTH="1001" HEIGHT="602" WC="0.90" TAGREFS="SP_familienname"/>
+          </TextLine>
+          <TextLine ID="z_vornamen" HPOS="0" VPOS="34" WIDTH="1001" HEIGHT="602">
+            <String ID="s_vornamen" CONTENT="Anna Maria Luise" HPOS="0" VPOS="34" WIDTH="1001" HEIGHT="602" WC="0.90" TAGREFS="SP_vornamen"/>
+          </TextLine>
+          <TextLine ID="z_geboren" HPOS="0" VPOS="34" WIDTH="1001" HEIGHT="602">
+            <String ID="s_geboren" CONTENT="29.3.1795" HPOS="0" VPOS="34" WIDTH="1001" HEIGHT="602" WC="0.90" TAGREFS="SP_geboren"/>
+          </TextLine>
+          <TextLine ID="z_getauft" HPOS="0" VPOS="34" WIDTH="1001" HEIGHT="602">
+            <String ID="s_getauft" CONTENT="3.4.1795" HPOS="0" VPOS="34" WIDTH="1001" HEIGHT="602" WC="0.90" TAGREFS="SP_getauft"/>
+          </TextLine>
+          <TextLine ID="z_vater" HPOS="0" VPOS="34" WIDTH="1001" HEIGHT="602">
+            <String ID="s_vater" CONTENT="Hermann Kord Klemme" HPOS="0" VPOS="34" WIDTH="1001" HEIGHT="602" WC="0.90" TAGREFS="SP_vater"/>
+          </TextLine>
+          <TextLine ID="z_mutter" HPOS="0" VPOS="34" WIDTH="1001" HEIGHT="602">
+            <String ID="s_mutter" CONTENT="Anna Maria Elisabeth" HPOS="0" VPOS="34" WIDTH="1001" HEIGHT="602" WC="0.90" TAGREFS="SP_mutter"/>
+          </TextLine>
+          <TextLine ID="z_ort" HPOS="0" VPOS="34" WIDTH="1001" HEIGHT="602">
+            <String ID="s_ort" CONTENT="Hohenh." HPOS="0" VPOS="34" WIDTH="1001" HEIGHT="602" WC="0.90" TAGREFS="SP_ort"/>
+          </TextLine>
+          <TextLine ID="z_bemerkungen" HPOS="0" VPOS="34" WIDTH="1001" HEIGHT="602">
+            <String ID="s_bemerkungen" CONTENT="Jahr einmal rechts neben geb./get." HPOS="0" VPOS="34" WIDTH="1001" HEIGHT="602" WC="0.90" TAGREFS="SP_bemerkungen"/>
+          </TextLine>
+          <TextLine ID="z_jahr" HPOS="0" VPOS="34" WIDTH="1001" HEIGHT="602">
+            <String ID="s_jahr" CONTENT="1795" HPOS="0" VPOS="34" WIDTH="1001" HEIGHT="602" WC="0.90" TAGREFS="SP_jahr"/>
+          </TextLine>
+        </TextBlock>
+      </PrintSpace>
+    </Page>
+  </Layout>
+</alto>
